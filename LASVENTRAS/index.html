@@ -3,8 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>اخبار ایالت لاسونتراس - گلهای رنگارنگ</title>
+    <meta name="theme-color" content="#8e1b1b">
+    <meta name="description" content="اخبار ایالت لاسونتراس - گلهای رنگارنگ | ویژه کریسمس ۲۰۲۶">
+    <title>اخبار ایالت لاسونتراس - گلهای رنگارنگ | Christmas 2026</title>
     <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
     <style>
         @font-face {
             font-family: 'IRANSans';
@@ -19,116 +24,452 @@
         * { box-sizing: border-box; margin: 0; padding: 0; }
         
         :root {
-            --primary: #c0392b;
-            --primary-dark: #7d1f17;
-            --accent: #f39c12;
-            --dark: #1a1a2e;
-            --gray: #666;
-            --light: #f4f4f9;
+            --primary: #b82525;
+            --primary-dark: #781414;
+            --pine: #145a32;
+            --pine-dark: #0b351e;
+            --accent: #e5a93c;
+            --gold: #ffd700;
+            --dark: #131b26;
+            --gray: #5f6b7a;
+            --light: #f2f5f8;
             --white: #ffffff;
-            --border: #e8e8e8;
+            --border: #e2e8ee;
         }
         
         body {
-            font-family: 'IRANSans', Tahoma, Arial, sans-serif;
-            background-color: #f5f5f7;
+            font-family: 'IRANSans', 'Vazirmatn', Tahoma, Arial, sans-serif;
+            background-color: #f2f6f9;
+            background-image:
+                radial-gradient(circle at 12% 18%, rgba(20, 90, 50, 0.065) 0%, transparent 38%),
+                radial-gradient(circle at 88% 12%, rgba(184, 37, 37, 0.065) 0%, transparent 36%),
+                radial-gradient(circle at 50% 85%, rgba(212, 175, 55, 0.055) 0%, transparent 45%),
+                radial-gradient(rgba(180, 205, 225, 0.28) 1px, transparent 1px);
+            background-size: 100% 100%, 100% 100%, 100% 100%, 34px 34px;
+            background-attachment: fixed;
             color: #1a1a1a;
             min-height: 100vh;
             display: flex;
             flex-direction: column;
             line-height: 1.7;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* ============================ */
+        /* بارش برف بسیار ملایم و سبک   */
+        /* ============================ */
+        .snow-container {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 1;
+            overflow: hidden;
+        }
+        .snowflake {
+            position: absolute;
+            top: -20px;
+            color: rgba(160, 195, 225, 0.55);
+            user-select: none;
+            animation: snowfall linear infinite;
+            text-shadow: 0 0 4px rgba(255, 255, 255, 0.9);
+        }
+        @keyframes snowfall {
+            0% {
+                transform: translateY(-10vh) translateX(0) rotate(0deg);
+                opacity: 0;
+            }
+            10% { opacity: 0.75; }
+            90% { opacity: 0.65; }
+            100% {
+                transform: translateY(108vh) translateX(35px) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        .top-ad-wrapper,
+        .main-header,
+        .menu-dropdown,
+        .main-content,
+        footer {
+            position: relative;
+            z-index: 2;
         }
         
         /* ============================ */
-        /* تبلیغ بالای سایت              */
+        /* بنر کریسمسی《 شب ماندگار 》  */
         /* ============================ */
         .top-ad-wrapper {
-            max-width: 1100px; width: 100%;
-            margin: 15px auto 0 auto; padding: 0 20px;
+            max-width: 1100px;
+            width: 100%;
+            margin: 14px auto 0 auto;
+            padding: 0 20px;
         }
         .top-ad {
-            position: relative; width: 100%; height: 130px;
-            border-radius: 12px; overflow: hidden;
-            box-shadow: 0 8px 30px rgba(192, 57, 43, 0.4);
-            border: 3px solid #c0392b;
+            position: relative;
+            width: 100%;
+            min-height: 104px;
+            border-radius: 16px;
+            overflow: hidden;
+            background: linear-gradient(125deg, #092017 0%, #123c2a 32%, #6e121a 72%, #29070d 100%);
+            box-shadow: 0 10px 30px rgba(18, 45, 32, 0.32), inset 0 0 0 1px rgba(255, 215, 0, 0.25);
+            border: 2px solid rgba(255, 215, 0, 0.45);
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
         }
-        .top-ad a { display: block; width: 100%; height: 100%; position: relative; text-decoration: none; }
-        .ad-bg {
-            position: absolute; top: 0; left: 0; width: 100%; height: 100%;
-            object-fit: cover; z-index: 1; filter: saturate(1.2);
+        .top-ad:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 14px 36px rgba(150, 25, 32, 0.38);
+            border-color: var(--gold);
         }
-        .ad-overlay {
-            position: relative; z-index: 2; width: 100%; height: 100%;
-            display: flex; align-items: center; justify-content: center; gap: 20px;
-            background: linear-gradient(135deg, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0.2) 50%, rgba(0,0,0,0.4) 100%);
-            padding: 15px 25px;
+        .top-ad::before {
+            content: '';
+            position: absolute;
+            top: 0; left: -120%;
+            width: 70%; height: 100%;
+            background: linear-gradient(100deg, transparent, rgba(255, 235, 165, 0.14), transparent);
+            animation: bannerShimmer 5.5s infinite;
+            z-index: 2;
+            pointer-events: none;
         }
-        .ad-brand {
-            font-family: Georgia, serif; font-size: 42px; font-weight: bold;
-            color: #ffffff; letter-spacing: 6px;
-            text-shadow: 3px 3px 0 #c0392b, 5px 5px 15px rgba(0,0,0,0.9);
+        @keyframes bannerShimmer {
+            0% { left: -120%; }
+            45% { left: 140%; }
+            100% { left: 140%; }
         }
-        .ad-grg {
-            font-family: 'IRANSans', sans-serif; font-size: 16px; font-weight: bold;
-            color: white; background: linear-gradient(135deg, #c0392b, #7d1f17);
-            padding: 6px 14px; border-radius: 8px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.5); border: 2px solid rgba(255,255,255,0.3);
+        .banner-xmas-pattern {
+            position: absolute;
+            inset: 0;
+            background-image:
+                radial-gradient(2px 2px at 14% 25%, rgba(255, 215, 0, 0.8), transparent),
+                radial-gradient(1.5px 1.5px at 28% 72%, rgba(255, 255, 255, 0.65), transparent),
+                radial-gradient(2.5px 2.5px at 48% 20%, rgba(255, 223, 128, 0.75), transparent),
+                radial-gradient(1.5px 1.5px at 66% 78%, rgba(255, 255, 255, 0.6), transparent),
+                radial-gradient(2px 2px at 82% 30%, rgba(255, 215, 0, 0.85), transparent),
+                radial-gradient(2px 2px at 93% 68%, rgba(255, 255, 255, 0.55), transparent);
+            z-index: 1;
+            pointer-events: none;
         }
-        .ad-slogan {
-            font-family: 'IRANSans', sans-serif; font-size: 14px; font-weight: bold;
-            color: #ffffff; background: linear-gradient(135deg, rgba(192, 57, 43, 0.95), rgba(125, 31, 23, 0.95));
-            padding: 8px 20px; border-radius: 25px; border: 2px solid rgba(255, 255, 255, 0.4);
+        .top-ad a {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            min-height: 104px;
+            padding: 14px 28px;
+            position: relative;
+            z-index: 3;
+            text-decoration: none;
+            gap: 18px;
+        }
+        .event-right {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+        .event-emblem {
+            width: 58px;
+            height: 58px;
+            border-radius: 14px;
+            background: radial-gradient(circle at 30% 30%, rgba(255, 215, 0, 0.25), rgba(10, 30, 20, 0.7));
+            border: 1.5px solid rgba(255, 215, 0, 0.55);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+        }
+        .event-titles {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+        .event-main-title {
+            font-family: 'Lalezar', 'IRANSans', sans-serif;
+            font-size: 32px;
+            font-weight: normal;
+            letter-spacing: 0.5px;
+            line-height: 1.15;
+            background: linear-gradient(180deg, #fffbe6 0%, #ffd76a 55%, #e2a225 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.7));
+        }
+        .event-subtitle {
+            font-size: 13.5px;
+            font-weight: bold;
+            color: #eef5f0;
+            text-shadow: 0 2px 6px rgba(0, 0, 0, 0.65);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        .event-xmas-tag {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-style: italic;
+            font-size: 11px;
+            color: #ffe28a;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 1px 9px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 215, 0, 0.35);
+            direction: ltr;
+        }
+        .event-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-shrink: 0;
+        }
+        .coming-soon-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            background: linear-gradient(135deg, #ffd700 0%, #e59819 100%);
+            color: #24070a;
+            font-size: 13.5px;
+            font-weight: bold;
+            padding: 8px 20px;
+            border-radius: 30px;
+            box-shadow: 0 4px 18px rgba(255, 215, 0, 0.38);
+            white-space: nowrap;
+            animation: softGlow 2.4s ease-in-out infinite;
+        }
+        @keyframes softGlow {
+            0%, 100% { box-shadow: 0 4px 16px rgba(255, 215, 0, 0.35); transform: scale(1); }
+            50% { box-shadow: 0 4px 24px rgba(255, 215, 0, 0.65); transform: scale(1.03); }
+        }
+        .event-cta-hint {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 12px;
+            font-weight: bold;
+            color: #ffffff;
+            background: rgba(37, 211, 102, 0.2);
+            border: 1px solid rgba(37, 211, 102, 0.55);
+            padding: 7px 14px;
+            border-radius: 24px;
+            white-space: nowrap;
+            transition: background 0.25s;
+        }
+        .top-ad:hover .event-cta-hint {
+            background: rgba(37, 211, 102, 0.38);
+        }
+        .event-cta-hint svg {
+            width: 15px;
+            height: 15px;
+            fill: #4ef086;
         }
         
         /* ============================ */
-        /* هدر اصلی - Sticky            */
+        /* هدر کریسمسی - Sticky         */
         /* ============================ */
         .main-header {
-            background-color: white; box-shadow: 0 2px 20px rgba(0,0,0,0.06);
-            position: sticky; top: 0; z-index: 100; margin-top: 15px;
+            background: rgba(255, 255, 255, 0.94);
+            backdrop-filter: blur(12px);
+            box-shadow: 0 4px 20px rgba(15, 35, 30, 0.07);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            margin-top: 14px;
+            border-bottom: 2px solid rgba(20, 90, 50, 0.14);
+        }
+        .xmas-lights-bar {
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, #b82525 0%, #ffd700 25%, #145a32 50%, #ffd700 75%, #b82525 100%);
+            background-size: 200% 100%;
+            animation: lightsFlow 8s linear infinite;
+            opacity: 0.85;
+        }
+        @keyframes lightsFlow {
+            0% { background-position: 0% 50%; }
+            100% { background-position: 200% 50%; }
         }
         .header-container {
-            max-width: 1100px; margin: 0 auto; padding: 15px 20px;
-            display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 13px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+            flex-wrap: wrap;
         }
         .header-brand {
-            display: flex; align-items: center; gap: 14px; text-decoration: none; color: inherit;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            text-decoration: none;
+            color: inherit;
         }
         .menu-btn {
-            background-color: white; border: 2px solid #e0e0e0; border-radius: 10px;
-            width: 46px; height: 46px; display: flex; flex-direction: column;
-            justify-content: center; align-items: center; gap: 5px; cursor: pointer;
-            transition: all 0.25s; flex-shrink: 0;
+            background-color: white;
+            border: 2px solid #e0e5ea;
+            border-radius: 10px;
+            width: 46px; height: 46px;
+            display: flex; flex-direction: column;
+            justify-content: center; align-items: center;
+            gap: 5px; cursor: pointer;
+            transition: all 0.25s;
+            flex-shrink: 0;
         }
-        .menu-btn:hover { border-color: var(--primary); background-color: #fff5f5; transform: scale(1.05); }
+        .menu-btn:hover {
+            border-color: var(--primary);
+            background-color: #fff5f5;
+            transform: scale(1.04);
+        }
         .menu-btn span {
-            display: block; width: 22px; height: 2.5px; background-color: #333;
-            border-radius: 3px; transition: all 0.3s;
+            display: block;
+            width: 22px; height: 2.5px;
+            background-color: #24303c;
+            border-radius: 3px;
+            transition: all 0.3s;
         }
         .menu-btn.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 6px); }
         .menu-btn.active span:nth-child(2) { opacity: 0; }
         .menu-btn.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -6px); }
         
-        .brand-text { display: flex; flex-direction: column; line-height: 1.15; }
-        .brand-title {
-            font-size: 22px; font-weight: bold; color: var(--primary);
-            font-family: 'IRANSans', sans-serif; letter-spacing: -0.3px;
+        .brand-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.2;
         }
+        .brand-title-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .brand-title {
+            position: relative;
+            display: inline-block;
+            font-size: 22px;
+            font-weight: bold;
+            color: var(--primary);
+            font-family: 'IRANSans', sans-serif;
+            letter-spacing: -0.3px;
+            padding-top: 2px;
+        }
+        /* کلاه قرمز کریسمس روی نام گلهای رنگارنگ */
+        .santa-hat-svg {
+            position: absolute;
+            top: -13px;
+            right: -9px;
+            width: 27px;
+            height: 23px;
+            transform: rotate(15deg);
+            filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.22));
+            pointer-events: none;
+            animation: hatBob 4s ease-in-out infinite;
+            transform-origin: bottom center;
+        }
+        @keyframes hatBob {
+            0%, 100% { transform: rotate(15deg) translateY(0); }
+            50% { transform: rotate(19deg) translateY(-1px); }
+        }
+        /* درخت کریسمس متحرک کوچک و مدرن جلوی نوشته */
+        .xmas-tree-svg {
+            width: 30px;
+            height: 34px;
+            flex-shrink: 0;
+            filter: drop-shadow(0 2px 4px rgba(20, 90, 50, 0.25));
+            animation: treeSway 3.8s ease-in-out infinite;
+            transform-origin: bottom center;
+        }
+        @keyframes treeSway {
+            0%, 100% { transform: rotate(0deg); }
+            35% { transform: rotate(2.5deg); }
+            70% { transform: rotate(-2.5deg); }
+        }
+        .tree-star {
+            animation: starPulse 1.8s ease-in-out infinite;
+            transform-origin: center;
+        }
+        @keyframes starPulse {
+            0%, 100% { opacity: 1; filter: drop-shadow(0 0 2px #ffd700); }
+            50% { opacity: 0.6; filter: drop-shadow(0 0 6px #ffd700); }
+        }
+        .ornament-1 { animation: twinkle 1.6s infinite 0s; }
+        .ornament-2 { animation: twinkle 1.6s infinite 0.4s; }
+        .ornament-3 { animation: twinkle 1.6s infinite 0.8s; }
+        .ornament-4 { animation: twinkle 1.6s infinite 1.2s; }
+        @keyframes twinkle {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.25; }
+        }
+
         .brand-subtitle {
-            font-size: 11px; color: var(--gray); margin-top: 3px; display: flex; align-items: center; gap: 6px;
+            font-size: 11px;
+            color: var(--gray);
+            margin-top: 2px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
         }
         .brand-subtitle::before {
-            content: '●'; color: #27ae60; font-size: 8px; animation: pulse 2s infinite;
+            content: '●';
+            color: #1e8449;
+            font-size: 8px;
+            animation: pulse 2s infinite;
         }
         @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+
+        .header-left-group {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        /* نشان انگلیسی Christmas 2026 */
+        .christmas-2026-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            background: linear-gradient(135deg, #103c26 0%, #195938 55%, #8f1d1d 100%);
+            color: #fff8df;
+            padding: 7px 15px;
+            border-radius: 26px;
+            border: 1.5px solid rgba(255, 215, 0, 0.55);
+            box-shadow: 0 4px 14px rgba(16, 60, 38, 0.22);
+            direction: ltr;
+            white-space: nowrap;
+        }
+        .christmas-2026-badge .c-text {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 0.7px;
+            color: #ffe58f;
+        }
+        .christmas-2026-badge .c-flake {
+            font-size: 13px;
+            animation: spinSlow 9s linear infinite;
+            display: inline-block;
+        }
+        @keyframes spinSlow {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
         
         .header-live {
-            display: flex; align-items: center; gap: 8px; background-color: #fff5f5;
-            border: 2px solid var(--primary); padding: 8px 16px; border-radius: 25px;
-            font-size: 12px; font-weight: bold; color: var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            background-color: #fff5f5;
+            border: 1.5px solid var(--primary);
+            padding: 6px 14px;
+            border-radius: 25px;
+            font-size: 11.5px;
+            font-weight: bold;
+            color: var(--primary);
+            white-space: nowrap;
         }
         .header-live::before {
-            content: '●'; color: var(--primary); animation: blink 1.5s infinite; font-size: 14px;
+            content: '●';
+            color: var(--primary);
+            animation: blink 1.5s infinite;
+            font-size: 13px;
         }
         @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
         
@@ -148,15 +489,16 @@
         .menu-dropdown a {
             display: flex; align-items: center; gap: 10px; padding: 12px 15px; color: #333; text-decoration: none;
             font-size: 14px; border-radius: 10px; transition: all 0.25s; font-family: 'IRANSans', sans-serif; font-weight: bold;
-            background-color: #f8f9fa;
+            background-color: #f8fafb;
         }
         .menu-dropdown a:hover {
-            background: linear-gradient(135deg, var(--primary), var(--primary-dark)); color: white; transform: translateY(-2px);
-            box-shadow: 0 6px 18px rgba(192, 57, 43, 0.3);
+            background: linear-gradient(135deg, var(--primary), var(--pine)); color: white; transform: translateY(-2px);
+            box-shadow: 0 6px 18px rgba(184, 37, 37, 0.28);
         }
         .menu-dropdown a.back-to-home {
-            background: linear-gradient(135deg, var(--primary), var(--primary-dark)); color: white; justify-content: center;
+            background: linear-gradient(135deg, var(--primary), var(--pine-dark)); color: white; justify-content: center;
             margin-bottom: 10px; font-size: 15px; padding: 14px;
+            border: 1px solid rgba(255, 215, 0, 0.35);
         }
         .menu-icon { font-size: 18px; width: 24px; text-align: center; }
         
@@ -164,53 +506,120 @@
         /* محتوای اصلی                  */
         /* ============================ */
         .main-content {
-            max-width: 1100px; width: 100%; margin: 30px auto 30px auto; padding: 0 20px; flex: 1;
+            max-width: 1100px; width: 100%; margin: 28px auto 30px auto; padding: 0 20px; flex: 1;
         }
         
         /* Section Title */
         .section-header {
             display: flex; align-items: center; justify-content: space-between;
-            margin-bottom: 20px; padding-bottom: 12px; border-bottom: 3px solid #1a1a1a;
+            margin-bottom: 20px; padding-bottom: 12px;
+            border-bottom: 2.5px solid #163024;
+            margin-top: 38px;
+        }
+        .section-header:first-of-type { margin-top: 0; }
+        .section-header::after {
+            content: '❄';
+            font-size: 13px;
+            color: rgba(20, 90, 50, 0.45);
         }
         .section-title {
-            display: flex; align-items: center; gap: 10px; font-size: 22px; font-weight: bold; color: #1a1a1a; font-family: 'IRANSans', sans-serif;
+            display: flex; align-items: center; gap: 10px; font-size: 21px; font-weight: bold;
+            color: #14221c; font-family: 'IRANSans', sans-serif;
         }
         .section-title::before {
-            content: ''; width: 6px; height: 28px; background: linear-gradient(180deg, var(--primary), var(--primary-dark)); border-radius: 3px;
+            content: ''; width: 6px; height: 26px;
+            background: linear-gradient(180deg, var(--primary), var(--pine));
+            border-radius: 3px;
         }
         
         /* ============================ */
-        /* HERO - کارت خبر اصلی بزرگ    */
+        /* HERO - خبر بزرگ (تیتر روی عکس بدون کادر سفید) */
         /* ============================ */
-        .hero-card {
-            display: grid; grid-template-columns: 1.3fr 1fr; gap: 0; background-color: white; border-radius: 20px;
-            overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.1); margin-bottom: 30px; text-decoration: none; color: inherit;
-            transition: transform 0.35s, box-shadow 0.35s; border: 1px solid var(--border);
+        .hero-poster {
+            display: block;
+            position: relative;
+            width: 100%;
+            min-height: 430px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 35px rgba(15, 35, 30, 0.22);
+            margin-bottom: 30px;
+            text-decoration: none;
+            border: 2px solid rgba(229, 169, 60, 0.45);
+            background: linear-gradient(135deg, #132820, #1f3344);
+            transition: transform 0.35s, box-shadow 0.35s, border-color 0.35s;
         }
-        .hero-card:hover { transform: translateY(-5px); box-shadow: 0 20px 60px rgba(192, 57, 43, 0.2); border-color: var(--primary); }
-        .hero-image { width: 100%; height: 100%; min-height: 400px; overflow: hidden; position: relative; background: linear-gradient(135deg, #1a1a2e, #2c3e50); }
-        .hero-image img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s; }
-        .hero-card:hover .hero-image img { transform: scale(1.05); }
-        .hero-badge {
-            position: absolute; top: 20px; right: 20px; background: linear-gradient(135deg, var(--primary), var(--primary-dark));
-            color: white; padding: 8px 18px; border-radius: 25px; font-size: 12px; font-weight: bold; letter-spacing: 1px; box-shadow: 0 4px 15px rgba(192, 57, 43, 0.5); z-index: 2;
+        .hero-poster:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 18px 46px rgba(184, 37, 37, 0.28);
+            border-color: var(--gold);
         }
-        .hero-content {
-            padding: 35px 30px; display: flex; flex-direction: column; justify-content: center; background: linear-gradient(135deg, #ffffff, #fafafa);
+        .hero-poster img {
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            object-fit: cover;
+            z-index: 1;
+            transition: transform 0.6s ease;
         }
-        .hero-category {
-            display: inline-flex; align-items: center; gap: 6px; color: var(--primary); font-size: 13px; font-weight: bold; margin-bottom: 15px; letter-spacing: 1px;
+        .hero-poster:hover img {
+            transform: scale(1.05);
         }
-        .hero-category::before { content: ''; width: 20px; height: 3px; background: var(--primary); border-radius: 2px; }
-        .hero-title {
-            font-size: 26px; font-weight: bold; color: #1a1a1a; line-height: 1.55; margin: 0 0 18px 0; font-family: 'IRANSans', sans-serif;
+        .hero-poster-badge {
+            position: absolute;
+            top: 20px; right: 20px;
+            background: linear-gradient(135deg, var(--primary), var(--pine-dark));
+            color: white;
+            padding: 6px 18px;
+            border-radius: 25px;
+            font-size: 11.5px;
+            font-weight: bold;
+            z-index: 3;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.45);
+            border: 1px solid rgba(255, 215, 0, 0.4);
         }
-        .hero-excerpt {
-            font-size: 15px; color: #555; line-height: 1.85; margin: 0 0 25px 0; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+        .hero-poster-overlay {
+            position: absolute;
+            bottom: 0; left: 0; right: 0;
+            padding: 130px 30px 28px 30px;
+            background: linear-gradient(to top, rgba(6, 16, 12, 0.98) 0%, rgba(10, 20, 18, 0.88) 32%, rgba(0, 0, 0, 0.4) 70%, transparent 100%);
+            z-index: 2;
         }
-        .hero-meta {
-            display: flex; align-items: center; gap: 20px; padding-top: 20px; border-top: 1px solid #eee; color: #888; font-size: 12px; flex-wrap: wrap;
+        .hero-poster-title {
+            color: #ffffff;
+            font-size: 21px;
+            font-weight: bold;
+            margin: 0;
+            line-height: 1.55;
+            text-shadow: 0 3px 10px rgba(0, 0, 0, 0.9);
+            font-family: 'IRANSans', sans-serif;
         }
+        
+        /* ============================ */
+        /* کارت ۳:۴ (Featured)          */
+        /* ============================ */
+        .featured-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; margin-bottom: 36px; }
+        .featured-card {
+            display: block; position: relative; width: 100%; aspect-ratio: 3 / 4; border-radius: 18px; overflow: hidden;
+            box-shadow: 0 8px 25px rgba(15, 35, 30, 0.14); text-decoration: none;
+            transition: transform 0.35s, box-shadow 0.35s, border-color 0.35s;
+            background-color: #162420; border: 2px solid #dfe6ec;
+        }
+        .featured-card:hover { transform: translateY(-7px); box-shadow: 0 20px 46px rgba(184, 37, 37, 0.28); border-color: var(--accent); }
+        .featured-card img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.6s; }
+        .featured-card:hover img { transform: scale(1.06); }
+        .featured-topic {
+            position: absolute; top: 14px; right: 14px; z-index: 3; font-size: 11px; color: white; font-weight: bold;
+            background: linear-gradient(135deg, var(--primary), var(--pine-dark));
+            padding: 5px 14px; border-radius: 20px; font-family: 'IRANSans', sans-serif;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+            border: 1px solid rgba(255, 215, 0, 0.35);
+        }
+        .featured-overlay {
+            position: absolute; bottom: 0; left: 0; right: 0; padding: 70px 20px 20px 20px;
+            background: linear-gradient(to top, rgba(6, 16, 12, 0.98) 0%, rgba(10, 20, 18, 0.9) 35%, rgba(0,0,0,0.55) 65%, transparent 100%); z-index: 2;
+        }
+        .featured-title { margin: 0; color: #ffffff; font-size: 16px; font-weight: bold; line-height: 1.65; text-shadow: 0 2px 8px rgba(0,0,0,0.9); font-family: 'IRANSans', sans-serif; }
         
         /* ============================ */
         /* Grid اخبار                  */
@@ -220,58 +629,57 @@
         
         /* کارت خبر معمولی */
         .news-card {
-            display: flex; flex-direction: column; background-color: white; border-radius: 16px; overflow: hidden;
-            text-decoration: none; color: inherit; box-shadow: 0 3px 15px rgba(0,0,0,0.06); border: 1px solid var(--border); transition: transform 0.35s, box-shadow 0.35s, border-color 0.35s;
+            display: flex; flex-direction: column;
+            background-color: rgba(255, 255, 255, 0.96);
+            border-radius: 16px; overflow: hidden;
+            text-decoration: none; color: inherit;
+            box-shadow: 0 3px 15px rgba(15, 35, 30, 0.06);
+            border: 1px solid var(--border);
+            transition: transform 0.35s, box-shadow 0.35s, border-color 0.35s;
         }
-        .news-card:hover { transform: translateY(-6px); box-shadow: 0 15px 40px rgba(192, 57, 43, 0.15); border-color: var(--primary); }
-        .news-card-image { width: 100%; aspect-ratio: 16 / 10; overflow: hidden; background: linear-gradient(135deg, #1a1a2e, #2c3e50); position: relative; }
+        .news-card:hover { transform: translateY(-6px); box-shadow: 0 15px 38px rgba(20, 90, 50, 0.14); border-color: var(--pine); }
+        .news-card-image { width: 100%; aspect-ratio: 16 / 10; overflow: hidden; background: linear-gradient(135deg, #132820, #233849); position: relative; }
         .news-card-image img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s; }
         .news-card:hover .news-card-image img { transform: scale(1.06); }
         .news-card-badge {
-            position: absolute; top: 14px; right: 14px; background: linear-gradient(135deg, var(--primary), var(--primary-dark));
-            color: white; padding: 5px 14px; border-radius: 20px; font-size: 11px; font-weight: bold; box-shadow: 0 3px 10px rgba(0,0,0,0.3); z-index: 2;
+            position: absolute; top: 14px; right: 14px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white; padding: 5px 14px; border-radius: 20px; font-size: 11px; font-weight: bold;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.3); z-index: 2;
         }
         .news-card-content { padding: 20px; flex: 1; display: flex; flex-direction: column; }
-        .news-card-category { font-size: 11px; color: var(--primary); font-weight: bold; margin-bottom: 8px; letter-spacing: 1px; }
+        .news-card-category { font-size: 11px; color: var(--pine); font-weight: bold; margin-bottom: 8px; letter-spacing: 0.5px; }
         .news-card-title {
             font-size: 16px; font-weight: bold; color: #1a1a1a; line-height: 1.65; margin: 0 0 12px 0; font-family: 'IRANSans', sans-serif;
             display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; transition: color 0.2s;
         }
         .news-card:hover .news-card-title { color: var(--primary); }
-        .news-card-meta { margin-top: auto; padding-top: 12px; border-top: 1px solid #f0f0f0; display: flex; align-items: center; justify-content: space-between; font-size: 11px; color: #999; gap: 10px; flex-wrap: wrap; }
+        .news-card-meta { margin-top: auto; padding-top: 12px; border-top: 1px solid #f0f3f6; display: flex; align-items: center; justify-content: space-between; font-size: 11px; color: #8c98a4; gap: 10px; flex-wrap: wrap; }
+
+        /* کارت‌های آخرین اخبار بدون عکس - نوار رنگی کریسمسی */
+        .news-grid-2 .news-card {
+            border-right: 4px solid var(--primary);
+        }
+        .news-grid-2 .news-card:hover {
+            border-right-color: var(--pine);
+        }
         
         /* ============================ */
-        /* کارت ۳:۴ (Featured)          */
+        /* فوتر کریسمسی شیک             */
         /* ============================ */
-        .featured-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; margin-bottom: 40px; }
-        .featured-card {
-            display: block; position: relative; width: 100%; aspect-ratio: 3 / 4; border-radius: 20px; overflow: hidden;
-            box-shadow: 0 8px 25px rgba(0,0,0,0.15); text-decoration: none; transition: transform 0.35s, box-shadow 0.35s; background-color: #1a1a2e; border: 2px solid #e0e0e0;
+        footer {
+            background: linear-gradient(180deg, #0b1914 0%, #0d111d 100%);
+            padding: 40px 20px 25px 20px;
+            margin-top: auto;
+            border-top: 3px solid rgba(255, 215, 0, 0.35);
         }
-        .featured-card:hover { transform: translateY(-8px); box-shadow: 0 20px 50px rgba(192, 57, 43, 0.35); border-color: var(--primary); }
-        .featured-card img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.6s; }
-        .featured-card:hover img { transform: scale(1.06); }
-        .featured-topic {
-            position: absolute; top: 16px; right: 16px; z-index: 3; font-size: 11px; color: white; font-weight: bold;
-            background: linear-gradient(135deg, var(--primary), var(--primary-dark)); padding: 6px 16px; border-radius: 20px; font-family: 'IRANSans', sans-serif; box-shadow: 0 4px 12px rgba(0,0,0,0.4);
-        }
-        .featured-overlay {
-            position: absolute; bottom: 0; left: 0; right: 0; padding: 70px 22px 22px 22px;
-            background: linear-gradient(to top, rgba(0,0,0,0.98) 0%, rgba(0,0,0,0.92) 30%, rgba(0,0,0,0.6) 60%, transparent 100%); z-index: 2;
-        }
-        .featured-title { margin: 0; color: #ffffff; font-size: 17px; font-weight: bold; line-height: 1.7; text-shadow: 0 2px 8px rgba(0,0,0,0.9); font-family: 'IRANSans', sans-serif; }
-        
-        /* ============================ */
-        /* فوتر                        */
-        /* ============================ */
-        footer { background-color: #0f0f1e; padding: 40px 20px 25px 20px; margin-top: auto; }
         .footer-links { max-width: 1100px; margin: 0 auto 30px auto; display: flex; flex-direction: column; gap: 18px; }
         .footer-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 25px 35px; }
-        .footer-row a { color: #b8b8c8; text-decoration: none; font-size: 13px; font-family: 'IRANSans', sans-serif; transition: color 0.25s; white-space: nowrap; }
+        .footer-row a { color: #b8c6c0; text-decoration: none; font-size: 13px; font-family: 'IRANSans', sans-serif; transition: color 0.25s; white-space: nowrap; }
         .footer-row a:hover { color: #ffffff; }
-        .footer-row a.about-link { font-weight: bold; color: var(--accent); }
-        .footer-row a.about-link:hover { color: #ffd700; }
-        .follow-section { max-width: 1100px; margin: 0 auto 25px auto; padding-top: 25px; border-top: 1px solid #2a2a3a; text-align: center; }
+        .footer-row a.about-link { font-weight: bold; color: var(--gold); }
+        .footer-row a.about-link:hover { color: #fff0a8; }
+        .follow-section { max-width: 1100px; margin: 0 auto 25px auto; padding-top: 25px; border-top: 1px solid rgba(255, 255, 255, 0.1); text-align: center; }
         .follow-title { color: #ffffff; font-size: 15px; font-weight: bold; margin-bottom: 15px; }
         .whatsapp-channel-btn {
             display: inline-flex; align-items: center; gap: 10px; background-color: #25D366; color: white; text-decoration: none;
@@ -279,25 +687,50 @@
         }
         .whatsapp-channel-btn:hover { background-color: #20b858; transform: translateY(-3px); box-shadow: 0 8px 22px rgba(37, 211, 102, 0.5); }
         .whatsapp-channel-btn svg { width: 20px; height: 20px; fill: white; }
-        .footer-copyright { max-width: 1100px; margin: 0 auto; text-align: center; padding-top: 22px; border-top: 1px solid #2a2a3a; color: #888; font-size: 12px; line-height: 2; font-family: 'IRANSans', sans-serif; }
+        .footer-copyright { max-width: 1100px; margin: 0 auto; text-align: center; padding-top: 22px; border-top: 1px solid rgba(255, 255, 255, 0.1); color: #8c9c95; font-size: 12px; line-height: 2; font-family: 'IRANSans', sans-serif; }
+        .footer-copyright .network { font-size: 11px; color: #6c7d76; margin-top: 4px; }
+        .footer-xmas-edition {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 11.5px;
+            color: #e5c158;
+            letter-spacing: 1px;
+            margin-top: 6px;
+            direction: ltr;
+        }
         
         @media (max-width: 900px) {
-            .hero-card { grid-template-columns: 1fr; }
-            .hero-image { min-height: 280px; aspect-ratio: 16/10; }
-            .hero-content { padding: 25px 22px; }
+            .event-cta-hint { display: none; }
+            .hero-poster { min-height: 360px; }
         }
         
         @media (max-width: 600px) {
-            .top-ad { height: 110px; }
-            .ad-brand { font-size: 30px; letter-spacing: 4px; }
-            .ad-grg { font-size: 13px; padding: 4px 10px; }
-            .ad-slogan { font-size: 11px; padding: 6px 14px; }
-            .ad-overlay { flex-direction: column; gap: 6px; }
-            .brand-title { font-size: 18px; }
-            .header-live { font-size: 10px; padding: 6px 12px; }
-            .menu-btn { width: 42px; height: 42px; }
-            .section-title { font-size: 18px; }
-            .hero-content { padding: 20px 18px; }
+            .top-ad-wrapper { padding: 0 14px; }
+            .top-ad { min-height: 92px; }
+            .top-ad a { padding: 12px 14px; gap: 10px; }
+            .event-emblem { width: 44px; height: 44px; border-radius: 10px; }
+            .event-emblem svg { width: 28px; height: 28px; }
+            .event-main-title { font-size: 22px; }
+            .event-subtitle { font-size: 11px; gap: 5px; }
+            .event-xmas-tag { font-size: 9.5px; padding: 1px 6px; }
+            .coming-soon-pill { font-size: 11px; padding: 6px 12px; }
+
+            .header-container { padding: 10px 14px; gap: 8px; }
+            .brand-title { font-size: 17px; }
+            .santa-hat-svg { width: 21px; height: 18px; top: -10px; right: -7px; }
+            .xmas-tree-svg { width: 24px; height: 28px; }
+            .brand-subtitle { font-size: 9.5px; }
+            .christmas-2026-badge { padding: 5px 10px; gap: 5px; }
+            .christmas-2026-badge .c-text { font-size: 10.5px; }
+            .christmas-2026-badge .c-flake { font-size: 10.5px; }
+            .header-live { display: none; }
+            .menu-btn { width: 40px; height: 40px; }
+            .menu-btn span { width: 18px; height: 2px; }
+
+            .main-content { padding: 0 14px; margin-top: 20px; }
+            .section-title { font-size: 17px; }
+            .hero-poster { min-height: 310px; border-radius: 16px; }
+            .hero-poster-overlay { padding: 90px 18px 20px 18px; }
+            .hero-poster-title { font-size: 17px; }
             .news-grid, .news-grid-2, .featured-grid { grid-template-columns: 1fr; }
             .footer-row { gap: 12px 18px; }
             .footer-row a { font-size: 11px; }
@@ -306,34 +739,121 @@
 </head>
 <body>
 
-    <!-- تبلیغ Heinz -->
+    <!-- لایه بارش برف بسیار ملایم و سبک -->
+    <div class="snow-container" id="snowContainer" aria-hidden="true"></div>
+
+    <!-- ============================================================ -->
+    <!-- بنر ویژه کریسمس《 شب ماندگار 》 - جایگزین تبلیغ بالایی       -->
+    <!-- لینک گروه واتس‌اپ خود را می‌توانید در href زیر جایگزین کنید -->
+    <!-- ============================================================ -->
     <div class="top-ad-wrapper">
         <div class="top-ad">
-            <a href="https://www.heinz.com" target="_blank">
-                <img src="../products/heinz.jpg" alt="Heinz Ketchup" class="ad-bg" onerror="this.style.background='linear-gradient(135deg,#c0392b,#7d1f17)';">
-                <div class="ad-overlay">
-                    <span class="ad-brand">HEINZ</span>
-                    <span class="ad-grg">GRG</span>
-                    <span class="ad-slogan">هیچ‌کس مثل هاینز کچاب پرورش نمی‌ده</span>
+            <div class="banner-xmas-pattern"></div>
+            <a href="https://chat.whatsapp.com/Ij0qPvO3twGH7AgHeAXwxX?s=cl&p=a&ilr=1" target="_blank" rel="noopener">
+                <div class="event-right">
+                    <div class="event-emblem" aria-hidden="true">
+                        <svg width="36" height="36" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="27" y="6" width="10" height="7" rx="2" fill="#FFD700"/>
+                            <path d="M32 2V6" stroke="#FFD700" stroke-width="2.5" stroke-linecap="round"/>
+                            <circle cx="32" cy="36" r="22" fill="url(#baubleGradLV)" stroke="#FFD700" stroke-width="2"/>
+                            <path d="M12 33C20 40 44 40 52 33" stroke="#FFD700" stroke-width="2" stroke-dasharray="4 3" opacity="0.85"/>
+                            <path d="M32 21L34.4 27.6L41.4 27.9L35.9 32.2L37.8 39L32 35.1L26.2 39L28.1 32.2L22.6 27.9L29.6 27.6L32 21Z" fill="#FFF4B8"/>
+                            <defs>
+                                <radialGradient id="baubleGradLV" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(24 27) rotate(45) scale(34)">
+                                    <stop stop-color="#E74C3C"/>
+                                    <stop offset="1" stop-color="#6B0F1A"/>
+                                </radialGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="event-titles">
+                        <div class="event-main-title">《 شب ماندگار 》</div>
+                        <div class="event-subtitle">
+                            <span>ویژه برنامه گلهای رنگارنگ</span>
+                            <span class="event-xmas-tag">Christmas 2026</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="event-left">
+                    <span class="coming-soon-pill">✨ به زودی</span>
+                    <span class="event-cta-hint">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                            <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157z"/>
+                        </svg>
+                        <span>عضویت در واتس‌اپ ←</span>
+                    </span>
                 </div>
             </a>
         </div>
     </div>
 
-    <!-- هدر اصلی -->
+    <!-- هدر اصلی کریسمسی -->
     <header class="main-header">
         <div class="header-container">
             <div class="header-brand">
-                <button class="menu-btn" id="menuBtn" onclick="toggleMenu()">
+                <button class="menu-btn" id="menuBtn" onclick="toggleMenu()" aria-label="منو">
                     <span></span><span></span><span></span>
                 </button>
                 <div class="brand-text">
-                    <div class="brand-title">گلهای رنگارنگ</div>
+                    <div class="brand-title-row">
+                        <div class="brand-title">
+                            <!-- کلاه قرمز کریسمس روی نام گلهای رنگارنگ -->
+                            <svg class="santa-hat-svg" viewBox="0 0 64 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path d="M12 42C13 22 28 8 46 11C52 12 56 17 55 23C47 19 41 21 38 27C35 32 39 39 42 42H12Z" fill="url(#hatRedLV)"/>
+                                <rect x="7" y="38" width="40" height="10" rx="5" fill="#FFFFFF" stroke="#E8EDF2" stroke-width="1.5"/>
+                                <circle cx="55" cy="23" r="6" fill="#FFFFFF" stroke="#E8EDF2" stroke-width="1.5"/>
+                                <defs>
+                                    <linearGradient id="hatRedLV" x1="12" y1="10" x2="52" y2="42" gradientUnits="userSpaceOnUse">
+                                        <stop stop-color="#E53935"/>
+                                        <stop offset="1" stop-color="#8E0E0E"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                            گلهای رنگارنگ
+                        </div>
+
+                        <!-- درخت کریسمس متحرک، کوچک و مدرن جلوی نوشته -->
+                        <svg class="xmas-tree-svg" viewBox="0 0 48 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <rect x="20.5" y="45" width="7" height="8" rx="2" fill="#7B4B2A"/>
+                            <path d="M24 23L42 46H6L24 23Z" fill="url(#pine3LV)"/>
+                            <path d="M24 15L38 35H10L24 15Z" fill="url(#pine2LV)"/>
+                            <path d="M24 8L34 24H14L24 8Z" fill="url(#pine1LV)"/>
+                            <path class="tree-star" d="M24 1.5L25.7 5.7L30.2 6L26.7 8.8L27.8 13.2L24 10.7L20.2 13.2L21.3 8.8L17.8 6L22.3 5.7L24 1.5Z" fill="#FFD700"/>
+                            <circle class="ornament-1" cx="21" cy="21" r="2" fill="#FF4D4D"/>
+                            <circle class="ornament-2" cx="28" cy="29" r="2.1" fill="#FFD700"/>
+                            <circle class="ornament-3" cx="18" cy="33" r="2" fill="#5CE1E6"/>
+                            <circle class="ornament-4" cx="31" cy="40" r="2.2" fill="#FF4D4D"/>
+                            <circle class="ornament-1" cx="19" cy="41" r="2" fill="#FFD700"/>
+                            <defs>
+                                <linearGradient id="pine1LV" x1="24" y1="8" x2="24" y2="24" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#2ECC71"/>
+                                    <stop offset="1" stop-color="#1E8449"/>
+                                </linearGradient>
+                                <linearGradient id="pine2LV" x1="24" y1="15" x2="24" y2="35" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#27AE60"/>
+                                    <stop offset="1" stop-color="#145A32"/>
+                                </linearGradient>
+                                <linearGradient id="pine3LV" x1="24" y1="23" x2="24" y2="46" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#1E8449"/>
+                                    <stop offset="1" stop-color="#0B3B20"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
                     <div class="brand-subtitle">اخبار ایالت لاسونتراس</div>
                 </div>
             </div>
-            <div class="header-live">پوشش زنده</div>
+
+            <div class="header-left-group">
+                <div class="christmas-2026-badge">
+                    <span class="c-flake">❄</span>
+                    <span class="c-text">Christmas 2026</span>
+                    <span class="c-flake">❄</span>
+                </div>
+                <div class="header-live">پوشش زنده</div>
+            </div>
         </div>
+        <div class="xmas-lights-bar"></div>
     </header>
 
     <!-- منو -->
@@ -344,10 +864,12 @@
                 <span>بازگشت به صفحه اصلی سایت</span>
             </a>
             <div class="menu-grid">
-                <a href="#"><span class="menu-icon">🏛️</span><span>سیاسی</span></a>
-                <a href="#"><span class="menu-icon">👥</span><span>اجتماعی</span></a>
-                <a href="#"><span class="menu-icon">💰</span><span>اقتصادی</span></a>
-                <a href="#"><span class="menu-icon">🚨</span><span>حوادث</span></a>
+                <a href="#special-analysis"><span class="menu-icon">⭐</span><span>تحلیل ویژه</span></a>
+                <a href="#politics-news"><span class="menu-icon">🏛️</span><span>اخبار سیاسی</span></a>
+                <a href="#latest-news"><span class="menu-icon">📰</span><span>آخرین اخبار</span></a>
+                <a href="../bours.html"><span class="menu-icon">📊</span><span>تحلیل بورس</span></a>
+                <a href="../shop.html"><span class="menu-icon">🛍️</span><span>فروشگاه</span></a>
+                <a href="https://chat.whatsapp.com/Ij0qPvO3twGH7AgHeAXwxX?s=cl&p=a&ilr=1" target="_blank"><span class="menu-icon">💬</span><span>کانال واتس‌اپ</span></a>
             </div>
         </div>
     </div>
@@ -358,68 +880,45 @@
         <!-- ==================================== -->
         <!-- بخش ۱: تحلیل ویژه                   -->
         <!-- ==================================== -->
-        <div class="section-header">
+        <div class="section-header" id="special-analysis">
             <h2 class="section-title">تحلیل ویژه</h2>
         </div>
-        <!-- ==================================== -->
-        <!-- ==================================== -->
-        <!-- HERO - خبر بزرگ (تیتر روی عکس)       -->
-        <!-- ==================================== -->
-        <a href="N2/news8.html" style="display: block; position: relative; width: 100%; min-height: 420px; border-radius: 20px; overflow: hidden; box-shadow: 0 8px 30px rgba(0,0,0,0.2); margin-bottom: 30px; text-decoration: none; border: 1px solid #333;">
-            
-            <!-- عکس تمام‌صفحه -->
-            <img src="../products/lasventras-featured.jpg" alt="بازگشت محمد علی‌نیا" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; transition: transform 0.5s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'" onerror="this.style.background='linear-gradient(135deg,#1a1a2e,#2c3e50)';this.removeAttribute('src');">
-            
-            <!-- برچسب سیاسی در بالا -->
-            <div style="position: absolute; top: 20px; right: 20px; background: linear-gradient(135deg, #c0392b, #7d1f17); color: white; padding: 6px 18px; border-radius: 25px; font-size: 11px; font-weight: bold; z-index: 3; box-shadow: 0 4px 15px rgba(0,0,0,0.5);">سیاسی</div>
-            
-            <!-- هاله تاریک و تیتر در پایین عکس (بدون هیچ کادر سفیدی) -->
-            <div style="position: absolute; bottom: 0; left: 0; right: 0; padding: 120px 30px 30px 30px; background: linear-gradient(to top, rgba(0,0,0,0.98) 0%, rgba(0,0,0,0.85) 30%, rgba(0,0,0,0.4) 70%, transparent 100%); z-index: 2;">
-                <h2 style="color: #ffffff; font-size: 21px; font-weight: bold; margin: 0; line-height: 1.5; text-shadow: 0 3px 10px rgba(0,0,0,0.9); font-family: 'IRANSans', sans-serif;">بازگشت پرحاشیه محمد علی‌نیا؛ لاسونتراس با یک فرماندار پرسش‌برانگیز روبه‌روست؛ آیا تاریخ دوباره تکرار می‌شود؟</h2>
-            </div>
-            
-        </a>
 
-
-        <!-- HERO - خبر بزرگ انتخابات -->
-        <a href="N2/news7.html" class="hero-card">
-            <div class="hero-image">
-                <div class="hero-badge">تحلیل ویژه</div>
-                <img src="../products/IMG-20260818-WA0001.jpg" alt="انتخابات لاسونتراس" onerror="this.style.background='linear-gradient(135deg,#1a1a2e,#2c3e50)';this.removeAttribute('src');">
-            </div>
-            <div class="hero-content">
-                <div class="hero-category">سیاسی - انتخاباتی</div>
-                <h2 class="hero-title">شمارش معادلات انتخاباتی به سود علی‌نیا؛ آیا فرمانداری لاسونتراس از همین حالا تعیین شده است؟</h2>
-                <p class="hero-excerpt">
-                    رقابت نفس‌گیر فرمانداری لاسونتراس وارد مرحله حساسی شده و محمد علی‌نیا با عبور از ۱۱ میلیون رأی، فاصله قابل‌توجهی با رقبای اصلی خود ایجاد کرده است.
-                </p>
-                <div class="hero-meta">
-                    <span class="hero-meta-item">✍️ آناهیتا بهرامی</span>
-                    <span class="hero-meta-item">📅 13 نوامبر ۲۰۲۶</span>
-                    <span class="hero-meta-item">🕐 15:01 بعدظهر</span>
-                </div>
+        <!-- HERO - خبر بزرگ (تیتر روی عکس بدون کادر سفید) -->
+        <a href="N2/news8.html" class="hero-poster">
+            <img src="../products/lasventras-featured.jpg" alt="بازگشت محمد علی‌نیا" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
+            <div class="hero-poster-badge">سیاسی</div>
+            <div class="hero-poster-overlay">
+                <h2 class="hero-poster-title">بازگشت پرحاشیه محمد علی‌نیا؛ لاسونتراس با یک فرماندار پرسش‌برانگیز روبه‌روست؛ آیا تاریخ دوباره تکرار می‌شود؟</h2>
             </div>
         </a>
 
-        <!-- سایر تحلیل‌ها -->
+        <!-- سایر تحلیل‌ها (تمام اخبار قبلی بدون حذف حفظ شده‌اند) -->
         <div class="featured-grid">
+            <a href="N2/news7.html" class="featured-card">
+                <div class="featured-topic">| تحلیل ویژه</div>
+                <img src="../products/lasventras-featured.jpg" alt="انتخابات لاسونتراس" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
+                <div class="featured-overlay">
+                    <h3 class="featured-title">شمارش معادلات انتخاباتی به سود علی‌نیا؛ آیا فرمانداری لاسونتراس از همین حالا تعیین شده است؟</h3>
+                </div>
+            </a>
             <a href="N2/news1.html" class="featured-card">
                 <div class="featured-topic">| تحلیل</div>
-                <img src="../products/IMG-20260818-WA0001.jpg" alt="اعلام پیروزی گارد ملی" onerror="this.style.background='linear-gradient(135deg,#1a1a2e,#2c3e50)';this.removeAttribute('src');">
+                <img src="../products/lasventras-featured.jpg" alt="اعلام پیروزی گارد ملی" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
                 <div class="featured-overlay">
                     <h3 class="featured-title">اعلام پیروزی گارد ملی؛ آیا درگیری‌ها در لاسونتراس به پایان نزدیک شده است؟</h3>
                 </div>
             </a>
             <a href="N2/news5.html" class="featured-card">
                 <div class="featured-topic">| سیاسی</div>
-                <img src="../products/lasontras.jpg" alt="مذاکرات فرانسه و کره‌جنوبی" onerror="this.style.background='linear-gradient(135deg,#1a1a2e,#2c3e50)';this.removeAttribute('src');">
+                <img src="../products/lasontras.jpg" alt="مذاکرات فرانسه و کره‌جنوبی" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
                 <div class="featured-overlay">
                     <h3 class="featured-title">فرانسه و کره‌جنوبی در آستانه مذاکرات جدید با لاسونتراس</h3>
                 </div>
             </a>
             <a href="N2/news6.html" class="featured-card">
                 <div class="featured-topic">| سیاسی-اجتماعی</div>
-                <img src="../products/governor-budget.jpg" alt="فرماندار لاسونتراس" onerror="this.style.background='linear-gradient(135deg,#1a1a2e,#2c3e50)';this.removeAttribute('src');">
+                <img src="../products/governor-budget.jpg" alt="فرماندار لاسونتراس" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
                 <div class="featured-overlay">
                     <h3 class="featured-title">فرماندار لاسونتراس: بودجه ایالت برای بازسازی و حمایت اجتماعی افزایش می‌یابد</h3>
                 </div>
@@ -429,15 +928,30 @@
         <!-- ==================================== -->
         <!-- بخش ۲: اخبار سیاسی                   -->
         <!-- ==================================== -->
-        <div class="section-header">
+        <div class="section-header" id="politics-news">
             <h2 class="section-title">اخبار سیاسی</h2>
         </div>
 
         <div class="news-grid">
+            <a href="N2/news7.html" class="news-card">
+                <div class="news-card-image">
+                    <div class="news-card-badge">| ویژه</div>
+                    <img src="../products/lasventras-featured.jpg" alt="انتخابات لاسونتراس" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
+                </div>
+                <div class="news-card-content">
+                    <div class="news-card-category">سیاسی - انتخابات</div>
+                    <h3 class="news-card-title">شمارش معادلات انتخاباتی به سود علی‌نیا؛ آیا فرمانداری لاسونتراس از همین حالا تعیین شده است؟</h3>
+                    <div class="news-card-meta">
+                        <span>✍️ آناهیتا بهرامی</span>
+                        <span>📅 ۱۳ نوامبر ۲۰۲۶</span>
+                    </div>
+                </div>
+            </a>
+
             <a href="N2/news1.html" class="news-card">
                 <div class="news-card-image">
                     <div class="news-card-badge">| سیاسی</div>
-                    <img src="../products/IMG-20260818-WA0001.jpg" alt="اعلام پیروزی گارد ملی" onerror="this.style.background='linear-gradient(135deg,#1a1a2e,#2c3e50)';this.removeAttribute('src');">
+                    <img src="../products/lasventras-featured.jpg" alt="اعلام پیروزی گارد ملی" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
                 </div>
                 <div class="news-card-content">
                     <div class="news-card-category">تحلیل</div>
@@ -452,7 +966,7 @@
             <a href="N2/news5.html" class="news-card">
                 <div class="news-card-image">
                     <div class="news-card-badge">| سیاسی</div>
-                    <img src="../products/lasontras.jpg" alt="مذاکرات فرانسه و کره‌جنوبی" onerror="this.style.background='linear-gradient(135deg,#1a1a2e,#2c3e50)';this.removeAttribute('src');">
+                    <img src="../products/lasontras.jpg" alt="مذاکرات فرانسه و کره‌جنوبی" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
                 </div>
                 <div class="news-card-content">
                     <div class="news-card-category">سیاسی</div>
@@ -482,7 +996,7 @@
         <!-- ==================================== -->
         <!-- بخش ۳: آخرین اخبار                   -->
         <!-- ==================================== -->
-        <div class="section-header">
+        <div class="section-header" id="latest-news">
             <h2 class="section-title">آخرین اخبار</h2>
         </div>
 
@@ -541,6 +1055,7 @@
         <div class="footer-copyright">
             <p>© ۲۰۲۶ گلهای رنگارنگ — متعلق به حامد صادقیان و محمد علی‌نیا می‌باشد و حقوق محفوظ است</p>
             <p class="network">© ۲۰۲۶ شبکه خبر سان آندریاس ۲۰۱۹</p>
+            <p class="footer-xmas-edition">🎄 Christmas 2026 Special Edition 🎄</p>
         </div>
     </footer>
 
@@ -551,6 +1066,24 @@
             btn.classList.toggle('active');
             dropdown.classList.toggle('open');
         }
+
+        // ایجاد بارش برف بسیار ملایم و سبک
+        (function initSnow() {
+            const container = document.getElementById('snowContainer');
+            if (!container) return;
+            const flakes = ['❄', '❅', '•'];
+            const count = window.innerWidth < 600 ? 10 : 18;
+            for (let i = 0; i < count; i++) {
+                const el = document.createElement('span');
+                el.className = 'snowflake';
+                el.textContent = flakes[i % flakes.length];
+                el.style.left = Math.random() * 100 + 'vw';
+                el.style.fontSize = (Math.random() * 8 + 8) + 'px';
+                el.style.animationDuration = (Math.random() * 10 + 12) + 's';
+                el.style.animationDelay = -(Math.random() * 16) + 's';
+                container.appendChild(el);
+            }
+        })();
     </script>
 </body>
 </html>
