@@ -1768,6 +1768,455 @@
         </a>
     </div>
 </section>
+    <!-- ============================================================ -->
+<!-- بخش جدید: اسلایدر هواشناسی تحلیلی (۵ دسامبر ۲۰۲۶)            -->
+<!-- این کد را دقیقاً بعد از </section> بخش غذا قرار دهید         -->
+<!-- ============================================================ -->
+<style>
+    .weather-section-wrap {
+        margin: 10px auto 34px auto;
+    }
+    .weather-top-bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 14px;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+    .weather-heading {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 18px;
+        font-weight: bold;
+        color: #14221c;
+        font-family: 'IRANSans', 'Vazirmatn', sans-serif;
+    }
+    .weather-heading::before {
+        content: '';
+        width: 5px;
+        height: 21px;
+        background: linear-gradient(180deg, #b82525, #145a32);
+        border-radius: 3px;
+    }
+    .weather-nav-controls {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+    }
+    .weather-arrow-btn {
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        border: 1px solid #dce2e8;
+        background-color: #ffffff;
+        color: #1a1a1a;
+        font-size: 16px;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.2s ease;
+    }
+    .weather-arrow-btn:hover {
+        border-color: #1a1a1a;
+        background-color: #1a1a1a;
+        color: #ffffff;
+    }
+
+    /* ترک اسلایدر افقی با نمای کارت بعدی */
+    .weather-track {
+        display: flex;
+        gap: 14px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        scroll-behavior: smooth;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        padding: 4px 2px 10px 2px;
+    }
+    .weather-track::-webkit-scrollbar {
+        display: none;
+    }
+
+    /* کارت مینیمال مشابه نمونه */
+    .weather-card {
+        flex: 0 0 84%;
+        max-width: 440px;
+        scroll-snap-align: start;
+        background-color: #ffffff;
+        border: 1px solid #e0e4e8;
+        border-radius: 14px;
+        padding: 20px 22px 18px 22px;
+        box-shadow: 0 3px 14px rgba(15, 35, 30, 0.05);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        transition: border-color 0.25s, box-shadow 0.25s;
+    }
+    .weather-card:hover {
+        border-color: #c8d1da;
+        box-shadow: 0 8px 22px rgba(15, 35, 30, 0.08);
+    }
+
+    .weather-card-top {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 12px;
+    }
+    .weather-title-area {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+    }
+    .weather-city-line {
+        display: flex;
+        align-items: center;
+        gap: 7px;
+        font-size: 14px;
+        line-height: 1.4;
+    }
+    .weather-label-bold {
+        font-weight: bold;
+        color: #121212;
+    }
+    .weather-city-name {
+        color: #555555;
+        font-weight: normal;
+    }
+    .weather-chevron {
+        color: #888888;
+        font-size: 14px;
+    }
+    .weather-temp {
+        font-family: 'IRANSans', 'Vazirmatn', Georgia, serif;
+        font-size: 40px;
+        font-weight: bold;
+        color: #121212;
+        line-height: 1.1;
+        letter-spacing: -1px;
+    }
+    .weather-icon-box {
+        width: 58px;
+        height: 58px;
+        flex-shrink: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .weather-icon-box svg {
+        width: 54px;
+        height: 54px;
+    }
+
+    .weather-analysis {
+        font-size: 13.5px;
+        color: #2b2b2b;
+        line-height: 1.8;
+        margin-bottom: 16px;
+    }
+    .weather-analysis strong {
+        color: #121212;
+    }
+    .weather-footer-meta {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-size: 11px;
+        color: #767676;
+        padding-top: 10px;
+        border-top: 1px solid #f2f4f7;
+        gap: 8px;
+    }
+
+    /* نقطه‌های پایین اسلایدر */
+    .weather-dots {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        margin-top: 12px;
+    }
+    .weather-dot {
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background-color: #cfd5dc;
+        border: none;
+        padding: 0;
+        cursor: pointer;
+        transition: all 0.25s ease;
+    }
+    .weather-dot.active {
+        width: 9px;
+        height: 9px;
+        background-color: #121212;
+    }
+
+    @media (max-width: 600px) {
+        .weather-heading { font-size: 16px; }
+        .weather-card {
+            flex: 0 0 86%;
+            padding: 18px 18px 15px 18px;
+        }
+        .weather-temp { font-size: 36px; }
+        .weather-icon-box { width: 50px; height: 50px; }
+        .weather-icon-box svg { width: 48px; height: 48px; }
+        .weather-analysis { font-size: 13px; }
+    }
+</style>
+
+<section class="weather-section-wrap" aria-label="هواشناسی امروز">
+    <div class="weather-top-bar">
+        <h2 class="weather-heading">هواشناسی امروز، ۵ دسامبر ۲۰۲۶ 🇺🇸</h2>
+        <div class="weather-nav-controls">
+            <button type="button" class="weather-arrow-btn" onclick="weatherStep(-1)" aria-label="شهر قبلی">›</button>
+            <button type="button" class="weather-arrow-btn" onclick="weatherStep(1)" aria-label="شهر بعدی">‹</button>
+        </div>
+    </div>
+
+    <div class="weather-track" id="weatherTrack">
+        <!-- ۱. لوس سانتوس -->
+        <article class="weather-card" data-windex="0">
+            <div>
+                <div class="weather-card-top">
+                    <div class="weather-title-area">
+                        <div class="weather-city-line">
+                            <span class="weather-label-bold">هواشناسی</span>
+                            <span class="weather-city-name">لوس سانتوس</span>
+                            <span class="weather-chevron">‹</span>
+                        </div>
+                        <div class="weather-temp">۱۴°</div>
+                    </div>
+                    <div class="weather-icon-box" aria-hidden="true">
+                        <!-- آیکون آفتابی -->
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <circle cx="32" cy="32" r="24" stroke="#F4C400" stroke-width="1.5" opacity="0.55"/>
+                            <circle cx="32" cy="32" r="20" stroke="#F4C400" stroke-width="1.5" opacity="0.8"/>
+                            <circle cx="32" cy="32" r="15" fill="#F4C400"/>
+                        </svg>
+                    </div>
+                </div>
+                <p class="weather-analysis">
+                    آسمان صاف و آفتابی همراه با نسیم ملایم ساحلی. <strong>بیشینه دما ۱۶°</strong> در ساعت ۱۳ پیش‌بینی می‌شود و شرایط برای تردد شهری کاملاً مساعد است.
+                </p>
+            </div>
+            <div class="weather-footer-meta">
+                <span>منبع: هواشناسی گلهای رنگارنگ</span>
+                <span>۵ دسامبر ۲۰۲۶</span>
+            </div>
+        </article>
+
+        <!-- ۲. سن فیرو -->
+        <article class="weather-card" data-windex="1">
+            <div>
+                <div class="weather-card-top">
+                    <div class="weather-title-area">
+                        <div class="weather-city-line">
+                            <span class="weather-label-bold">هواشناسی</span>
+                            <span class="weather-city-name">سن فیرو</span>
+                            <span class="weather-chevron">‹</span>
+                        </div>
+                        <div class="weather-temp">۹°</div>
+                    </div>
+                    <div class="weather-icon-box" aria-hidden="true">
+                        <!-- آیکون نیمه‌ابری -->
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <circle cx="24" cy="24" r="11" fill="#F4C400"/>
+                            <circle cx="24" cy="24" r="15" stroke="#F4C400" stroke-width="1.5" opacity="0.5"/>
+                            <path d="M21 46H45C50.5 46 55 41.8 55 36.5C55 31.6 51.2 27.6 46.3 27.1C44.8 21.8 40 18 34.2 18C27.4 18 21.8 23.4 21.6 30.2C17.2 31.1 14 35 14 39.6C14 43.2 17.1 46 21 46Z" fill="#DFE6ED" stroke="#9AA8B6" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                </div>
+                <p class="weather-analysis">
+                    هوای خنک و نیمه‌ابری همراه با رطوبت نسبی و مه رقیق در نواحی بندری. <strong>بیشینه امروز ۱۱°</strong> و افت محسوس دما در ساعات عصر.
+                </p>
+            </div>
+            <div class="weather-footer-meta">
+                <span>منبع: هواشناسی گلهای رنگارنگ</span>
+                <span>۵ دسامبر ۲۰۲۶</span>
+            </div>
+        </article>
+
+        <!-- ۳. لیبرتی سیتی -->
+        <article class="weather-card" data-windex="2">
+            <div>
+                <div class="weather-card-top">
+                    <div class="weather-title-area">
+                        <div class="weather-city-line">
+                            <span class="weather-label-bold">هواشناسی</span>
+                            <span class="weather-city-name">لیبرتی سیتی</span>
+                            <span class="weather-chevron">‹</span>
+                        </div>
+                        <div class="weather-temp">۱۷°</div>
+                    </div>
+                    <div class="weather-icon-box" aria-hidden="true">
+                        <!-- آیکون عمدتاً ابری -->
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <circle cx="42" cy="21" r="8.5" fill="#F4C400" opacity="0.9"/>
+                            <path d="M18 46H44C49.8 46 54.5 41.5 54.5 36C54.5 31 50.6 26.8 45.6 26.2C43.9 20.5 38.7 16.5 32.5 16.5C25.2 16.5 19.3 22.1 19 29.3C14.1 30.2 10.5 34.4 10.5 39.4C10.5 43.1 13.8 46 18 46Z" fill="#CBD5DF" stroke="#8595A5" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                </div>
+                <p class="weather-analysis">
+                    آسمان عمدتاً ابری با وزش نسیم معتدل در مناطق مرکزی. <strong>بیشینه دما ۱۸°</strong> در اوایل بعدازظهر و احتمال بارش ناچیز است.
+                </p>
+            </div>
+            <div class="weather-footer-meta">
+                <span>منبع: هواشناسی گلهای رنگارنگ</span>
+                <span>۵ دسامبر ۲۰۲۶</span>
+            </div>
+        </article>
+
+        <!-- ۴. وای سیتی -->
+        <article class="weather-card" data-windex="3">
+            <div>
+                <div class="weather-card-top">
+                    <div class="weather-title-area">
+                        <div class="weather-city-line">
+                            <span class="weather-label-bold">هواشناسی</span>
+                            <span class="weather-city-name">وای سیتی</span>
+                            <span class="weather-chevron">‹</span>
+                        </div>
+                        <div class="weather-temp">۲۸°</div>
+                    </div>
+                    <div class="weather-icon-box" aria-hidden="true">
+                        <!-- آیکون آفتابی گرم -->
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <circle cx="32" cy="32" r="24" stroke="#F59E0B" stroke-width="1.5" opacity="0.5"/>
+                            <circle cx="32" cy="32" r="20" stroke="#F59E0B" stroke-width="1.5" opacity="0.8"/>
+                            <circle cx="32" cy="32" r="15" fill="#F59E0B"/>
+                        </svg>
+                    </div>
+                </div>
+                <p class="weather-analysis">
+                    گرم‌ترین شهر امروز با تابش مستقیم آفتاب و رطوبت ساحلی. <strong>بیشینه دما ۲۹°</strong> در میانه روز؛ از غروب نسیم خنک دریایی می‌وزد.
+                </p>
+            </div>
+            <div class="weather-footer-meta">
+                <span>منبع: هواشناسی گلهای رنگارنگ</span>
+                <span>۵ دسامبر ۲۰۲۶</span>
+            </div>
+        </article>
+
+        <!-- ۵. کارل سیتی -->
+        <article class="weather-card" data-windex="4">
+            <div>
+                <div class="weather-card-top">
+                    <div class="weather-title-area">
+                        <div class="weather-city-line">
+                            <span class="weather-label-bold">هواشناسی</span>
+                            <span class="weather-city-name">کارل سیتی</span>
+                            <span class="weather-chevron">‹</span>
+                        </div>
+                        <div class="weather-temp">۱۰°</div>
+                    </div>
+                    <div class="weather-icon-box" aria-hidden="true">
+                        <!-- آیکون بارانی -->
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <path d="M18 39H45C50.2 39 54.5 34.9 54.5 29.8C54.5 25.1 50.9 21.2 46.2 20.6C44.6 15.4 39.7 11.5 33.8 11.5C26.9 11.5 21.3 16.8 21 23.5C16.5 24.3 13 28.1 13 32.8C13 36.2 15.2 39 18 39Z" fill="#C7D3DF" stroke="#7A8B9B" stroke-width="1.5"/>
+                            <line x1="24" y1="44" x2="21" y2="53" stroke="#2D8CFF" stroke-width="2.4" stroke-linecap="round"/>
+                            <line x1="34" y1="44" x2="31" y2="53" stroke="#2D8CFF" stroke-width="2.4" stroke-linecap="round"/>
+                            <line x1="44" y1="44" x2="41" y2="53" stroke="#2D8CFF" stroke-width="2.4" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                </div>
+                <p class="weather-analysis">
+                    بارش پیوسته باران و آسمان تمام‌ابری در بیشتر ساعات روز. <strong>بیشینه دما ۱۲°</strong> همراه با لغزندگی معابر و کاهش نسبی دید افقی.
+                </p>
+            </div>
+            <div class="weather-footer-meta">
+                <span>منبع: هواشناسی گلهای رنگارنگ</span>
+                <span>۵ دسامبر ۲۰۲۶</span>
+            </div>
+        </article>
+
+        <!-- ۶. لاسونتراس -->
+        <article class="weather-card" data-windex="5">
+            <div>
+                <div class="weather-card-top">
+                    <div class="weather-title-area">
+                        <div class="weather-city-line">
+                            <span class="weather-label-bold">هواشناسی</span>
+                            <span class="weather-city-name">لاسونتراس</span>
+                            <span class="weather-chevron">‹</span>
+                        </div>
+                        <div class="weather-temp">۱۲°</div>
+                    </div>
+                    <div class="weather-icon-box" aria-hidden="true">
+                        <!-- آیکون آفتابی -->
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <circle cx="32" cy="32" r="24" stroke="#F4C400" stroke-width="1.5" opacity="0.55"/>
+                            <circle cx="32" cy="32" r="20" stroke="#F4C400" stroke-width="1.5" opacity="0.8"/>
+                            <circle cx="32" cy="32" r="15" fill="#F4C400"/>
+                        </svg>
+                    </div>
+                </div>
+                <p class="weather-analysis">
+                    آسمان صاف با هوای خشک و خنک کویری در سطح ایالت. <strong>بیشینه دما ۱۴°</strong> در میانه روز و کاهش محسوس دما پس از غروب آفتاب.
+                </p>
+            </div>
+            <div class="weather-footer-meta">
+                <span>منبع: هواشناسی گلهای رنگارنگ</span>
+                <span>۵ دسامبر ۲۰۲۶</span>
+            </div>
+        </article>
+    </div>
+
+    <!-- نقطه‌های راهنمای اسلایدر -->
+    <div class="weather-dots" id="weatherDots" role="tablist" aria-label="انتخاب شهر">
+        <button type="button" class="weather-dot active" onclick="weatherGo(0)" aria-label="لوس سانتوس"></button>
+        <button type="button" class="weather-dot" onclick="weatherGo(1)" aria-label="سن فیرو"></button>
+        <button type="button" class="weather-dot" onclick="weatherGo(2)" aria-label="لیبرتی سیتی"></button>
+        <button type="button" class="weather-dot" onclick="weatherGo(3)" aria-label="وای سیتی"></button>
+        <button type="button" class="weather-dot" onclick="weatherGo(4)" aria-label="کارل سیتی"></button>
+        <button type="button" class="weather-dot" onclick="weatherGo(5)" aria-label="لاسونتراس"></button>
+    </div>
+</section>
+
+<script>
+    (function initWeatherSlider() {
+        const track = document.getElementById('weatherTrack');
+        if (!track) return;
+        const cards = track.querySelectorAll('.weather-card');
+        const dots = document.querySelectorAll('#weatherDots .weather-dot');
+        let activeIdx = 0;
+
+        function setDot(idx) {
+            activeIdx = idx;
+            dots.forEach((d, i) => d.classList.toggle('active', i === idx));
+        }
+
+        window.weatherGo = function(idx) {
+            const safeIdx = Math.max(0, Math.min(cards.length - 1, idx));
+            const target = cards[safeIdx];
+            const delta = target.getBoundingClientRect().right - track.getBoundingClientRect().right;
+            track.scrollBy({ left: delta, behavior: 'smooth' });
+            setDot(safeIdx);
+        };
+
+        window.weatherStep = function(dir) {
+            const next = (activeIdx + dir + cards.length) % cards.length;
+            window.weatherGo(next);
+        };
+
+        if ('IntersectionObserver' in window) {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        const idx = parseInt(entry.target.getAttribute('data-windex'), 10);
+                        if (!isNaN(idx)) setDot(idx);
+                    }
+                });
+            }, { root: track, threshold: 0.6 });
+            cards.forEach((c) => observer.observe(c));
+        }
+    })();
+</script>
+
 
     <!-- صفحه‌بندی -->
     <div class="pagination">
