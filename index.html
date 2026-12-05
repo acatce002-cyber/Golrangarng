@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#c0392b">
-    <meta name="description" content="گلهای رنگارنگ - پایگاه خبری مستقل">
+    <meta name="theme-color" content="#8e1b1b">
+    <meta name="description" content="گلهای رنگارنگ - پایگاه خبری مستقل | ویژه کریسمس ۲۰۲۶">
     
     <!-- PWA Meta Tags -->
     <meta name="apple-mobile-web-app-capable" content="yes">
@@ -15,8 +15,12 @@
     <!-- Manifest -->
     <link rel="manifest" href="manifest.json">
     
-    <title>گلهای رنگارنگ - پایگاه خبری اصلی</title>
+    <title>گلهای رنگارنگ - پایگاه خبری اصلی | Christmas 2026</title>
     <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    
     <style>
         @font-face {
             font-family: 'IRANSans';
@@ -31,140 +35,280 @@
         * { box-sizing: border-box; margin: 0; padding: 0; }
         
         :root {
-            --primary: #c0392b;
-            --primary-dark: #7d1f17;
-            --accent: #f39c12;
+            --primary: #b82525;
+            --primary-dark: #781414;
+            --pine: #145a32;
+            --pine-dark: #0b351e;
+            --accent: #e5a93c;
             --gold: #ffd700;
-            --dark: #1a1a2e;
-            --gray: #666;
-            --light: #f5f5f7;
+            --dark: #131b26;
+            --gray: #5f6b7a;
+            --light: #f2f5f8;
             --white: #ffffff;
-            --border: #e8e8e8;
-            --shadow: 0 4px 20px rgba(0,0,0,0.08);
+            --border: #e2e8ee;
+            --shadow: 0 4px 20px rgba(15, 35, 30, 0.07);
         }
         
         body {
-            font-family: 'IRANSans', Tahoma, Arial, sans-serif;
-            background-color: #f5f5f7;
+            font-family: 'IRANSans', 'Vazirmatn', Tahoma, Arial, sans-serif;
+            background-color: #f2f6f9;
+            background-image:
+                radial-gradient(circle at 12% 18%, rgba(20, 90, 50, 0.065) 0%, transparent 38%),
+                radial-gradient(circle at 88% 12%, rgba(184, 37, 37, 0.065) 0%, transparent 36%),
+                radial-gradient(circle at 50% 85%, rgba(212, 175, 55, 0.055) 0%, transparent 45%),
+                radial-gradient(rgba(180, 205, 225, 0.28) 1px, transparent 1px);
+            background-size: 100% 100%, 100% 100%, 100% 100%, 34px 34px;
+            background-attachment: fixed;
             color: #1a1a1a;
             min-height: 100vh;
             display: flex;
             flex-direction: column;
             line-height: 1.7;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* ============================ */
+        /* بارش برف بسیار ملایم و سبک   */
+        /* ============================ */
+        .snow-container {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 1;
+            overflow: hidden;
+        }
+        .snowflake {
+            position: absolute;
+            top: -20px;
+            color: rgba(160, 195, 225, 0.55);
+            user-select: none;
+            animation: snowfall linear infinite;
+            text-shadow: 0 0 4px rgba(255, 255, 255, 0.9);
+        }
+        @keyframes snowfall {
+            0% {
+                transform: translateY(-10vh) translateX(0) rotate(0deg);
+                opacity: 0;
+            }
+            10% { opacity: 0.75; }
+            90% { opacity: 0.65; }
+            100% {
+                transform: translateY(108vh) translateX(35px) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* قرار گرفتن محتوای سایت بالای لایه برف */
+        .top-ad-wrapper,
+        .main-header,
+        .menu-dropdown,
+        .lasontras-banner-wrap,
+        .main-content,
+        .pagination,
+        footer {
+            position: relative;
+            z-index: 2;
         }
         
         /* ============================ */
-        /* تبلیغ Heinz - مدرن          */
+        /* بنر کریسمسی《 شب ماندگار 》  */
         /* ============================ */
         .top-ad-wrapper {
             max-width: 1200px;
             width: 100%;
-            margin: 12px auto 0 auto;
+            margin: 14px auto 0 auto;
             padding: 0 16px;
         }
         .top-ad {
             position: relative;
             width: 100%;
-            height: 100px;
-            border-radius: 14px;
+            min-height: 104px;
+            border-radius: 16px;
             overflow: hidden;
-            background: linear-gradient(135deg, #c0392b 0%, #7d1f17 100%);
-            box-shadow: 0 8px 25px rgba(192, 57, 43, 0.35);
-            border: 2px solid rgba(255, 215, 0, 0.3);
+            background: linear-gradient(125deg, #092017 0%, #123c2a 32%, #6e121a 72%, #29070d 100%);
+            box-shadow: 0 10px 30px rgba(18, 45, 32, 0.32), inset 0 0 0 1px rgba(255, 215, 0, 0.25);
+            border: 2px solid rgba(255, 215, 0, 0.45);
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
         }
-        .top-ad a { display: block; width: 100%; height: 100%; position: relative; text-decoration: none; }
-        .ad-bg {
+        .top-ad:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 14px 36px rgba(150, 25, 32, 0.38);
+            border-color: var(--gold);
+        }
+        /* افکت درخشش ملایم روی بنر */
+        .top-ad::before {
+            content: '';
             position: absolute;
-            top: 0; left: 0;
-            width: 100%; height: 100%;
-            object-fit: cover;
-            opacity: 0.25;
-            z-index: 1;
-        }
-        .ad-overlay {
-            position: relative;
+            top: 0; left: -120%;
+            width: 70%; height: 100%;
+            background: linear-gradient(100deg, transparent, rgba(255, 235, 165, 0.14), transparent);
+            animation: bannerShimmer 5.5s infinite;
             z-index: 2;
-            width: 100%; height: 100%;
+            pointer-events: none;
+        }
+        @keyframes bannerShimmer {
+            0% { left: -120%; }
+            45% { left: 140%; }
+            100% { left: 140%; }
+        }
+        /* بافت ستاره و دانه‌های برف داخل بنر */
+        .banner-xmas-pattern {
+            position: absolute;
+            inset: 0;
+            background-image:
+                radial-gradient(2px 2px at 14% 25%, rgba(255, 215, 0, 0.8), transparent),
+                radial-gradient(1.5px 1.5px at 28% 72%, rgba(255, 255, 255, 0.65), transparent),
+                radial-gradient(2.5px 2.5px at 48% 20%, rgba(255, 223, 128, 0.75), transparent),
+                radial-gradient(1.5px 1.5px at 66% 78%, rgba(255, 255, 255, 0.6), transparent),
+                radial-gradient(2px 2px at 82% 30%, rgba(255, 215, 0, 0.85), transparent),
+                radial-gradient(2px 2px at 93% 68%, rgba(255, 255, 255, 0.55), transparent);
+            z-index: 1;
+            pointer-events: none;
+        }
+        .top-ad a {
             display: flex;
             align-items: center;
             justify-content: space-between;
-            padding: 0 30px;
-            background: linear-gradient(90deg, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0) 50%, rgba(0,0,0,0.3) 100%);
+            width: 100%;
+            min-height: 104px;
+            padding: 14px 28px;
+            position: relative;
+            z-index: 3;
+            text-decoration: none;
+            gap: 18px;
         }
-        .ad-left {
+        .event-right {
             display: flex;
             align-items: center;
             gap: 16px;
         }
-        .ad-brand {
-            font-family: Georgia, serif;
-            font-size: 38px;
-            font-weight: bold;
-            color: #ffd700;
-            letter-spacing: 5px;
-            text-shadow: 
-                2px 2px 0 #7d1f17,
-                4px 4px 12px rgba(0,0,0,0.9);
-            line-height: 1;
+        .event-emblem {
+            width: 58px;
+            height: 58px;
+            border-radius: 14px;
+            background: radial-gradient(circle at 30% 30%, rgba(255, 215, 0, 0.25), rgba(10, 30, 20, 0.7));
+            border: 1.5px solid rgba(255, 215, 0, 0.55);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
         }
-        .ad-grg-badge {
+        .event-titles {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+        .event-main-title {
+            font-family: 'Lalezar', 'IRANSans', sans-serif;
+            font-size: 32px;
+            font-weight: normal;
+            letter-spacing: 0.5px;
+            line-height: 1.15;
+            background: linear-gradient(180deg, #fffbe6 0%, #ffd76a 55%, #e2a225 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.7));
+        }
+        .event-subtitle {
+            font-size: 13.5px;
+            font-weight: bold;
+            color: #eef5f0;
+            text-shadow: 0 2px 6px rgba(0, 0, 0, 0.65);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        .event-xmas-tag {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-style: italic;
+            font-size: 11px;
+            color: #ffe28a;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 1px 9px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 215, 0, 0.35);
+            direction: ltr;
+        }
+        .event-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-shrink: 0;
+        }
+        .coming-soon-pill {
             display: inline-flex;
             align-items: center;
-            gap: 5px;
-            background: rgba(255, 255, 255, 0.15);
-            backdrop-filter: blur(10px);
-            padding: 6px 14px;
-            border-radius: 20px;
-            border: 1.5px solid rgba(255, 255, 255, 0.3);
+            gap: 7px;
+            background: linear-gradient(135deg, #ffd700 0%, #e59819 100%);
+            color: #24070a;
+            font-size: 13.5px;
+            font-weight: bold;
+            padding: 8px 20px;
+            border-radius: 30px;
+            box-shadow: 0 4px 18px rgba(255, 215, 0, 0.38);
+            white-space: nowrap;
+            animation: softGlow 2.4s ease-in-out infinite;
         }
-        .ad-grg-badge .dot {
-            width: 8px;
-            height: 8px;
-            background: #27ae60;
-            border-radius: 50%;
-            animation: pulse 1.5s infinite;
+        @keyframes softGlow {
+            0%, 100% { box-shadow: 0 4px 16px rgba(255, 215, 0, 0.35); transform: scale(1); }
+            50% { box-shadow: 0 4px 24px rgba(255, 215, 0, 0.65); transform: scale(1.03); }
         }
-        .ad-grg-badge .text {
+        .event-cta-hint {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
             font-size: 12px;
             font-weight: bold;
-            color: white;
-            letter-spacing: 1px;
-        }
-        .ad-slogan-box {
-            text-align: left;
-            direction: rtl;
-        }
-        .ad-slogan-fa {
-            font-size: 15px;
-            font-weight: bold;
             color: #ffffff;
-            text-shadow: 0 2px 8px rgba(0,0,0,0.8);
-            margin-bottom: 4px;
+            background: rgba(37, 211, 102, 0.2);
+            border: 1px solid rgba(37, 211, 102, 0.55);
+            padding: 7px 14px;
+            border-radius: 24px;
+            white-space: nowrap;
+            transition: background 0.25s;
         }
-        .ad-slogan-en {
-            font-size: 11px;
-            color: rgba(255,255,255,0.85);
-            font-style: italic;
-            direction: ltr;
-            text-align: left;
-            font-family: Georgia, serif;
+        .top-ad:hover .event-cta-hint {
+            background: rgba(37, 211, 102, 0.38);
+        }
+        .event-cta-hint svg {
+            width: 15px;
+            height: 15px;
+            fill: #4ef086;
         }
         
         /* ============================ */
-        /* هدر                        */
+        /* هدر کریسمسی مدرن             */
         /* ============================ */
         .main-header {
-            background-color: white;
-            box-shadow: 0 2px 15px rgba(0,0,0,0.06);
+            background: rgba(255, 255, 255, 0.94);
+            backdrop-filter: blur(12px);
+            box-shadow: 0 4px 20px rgba(15, 35, 30, 0.07);
             position: sticky;
             top: 0;
             z-index: 100;
             margin-top: 12px;
+            border-bottom: 2px solid rgba(20, 90, 50, 0.14);
+        }
+        /* نوار ریسه‌های ظریف کریسمسی زیر هدر */
+        .xmas-lights-bar {
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, #b82525 0%, #ffd700 25%, #145a32 50%, #ffd700 75%, #b82525 100%);
+            background-size: 200% 100%;
+            animation: lightsFlow 8s linear infinite;
+            opacity: 0.85;
+        }
+        @keyframes lightsFlow {
+            0% { background-position: 0% 50%; }
+            100% { background-position: 200% 50%; }
         }
         .header-container {
             max-width: 1200px;
             margin: 0 auto;
-            padding: 12px 16px;
+            padding: 13px 16px;
             display: flex;
             align-items: center;
             justify-content: space-between;
@@ -173,13 +317,13 @@
         .header-brand {
             display: flex;
             align-items: center;
-            gap: 12px;
+            gap: 14px;
             text-decoration: none;
             color: inherit;
         }
         .menu-btn {
             background-color: white;
-            border: 2px solid #e0e0e0;
+            border: 2px solid #e0e5ea;
             border-radius: 10px;
             width: 44px; height: 44px;
             display: flex; flex-direction: column;
@@ -195,7 +339,7 @@
         .menu-btn span {
             display: block;
             width: 20px; height: 2.5px;
-            background-color: #333;
+            background-color: #24303c;
             border-radius: 3px;
             transition: all 0.3s;
         }
@@ -203,25 +347,120 @@
         .menu-btn.active span:nth-child(2) { opacity: 0; }
         .menu-btn.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
         
-        .brand-text { display: flex; flex-direction: column; line-height: 1.15; }
-        .brand-title {
-            font-size: 20px; font-weight: bold;
-            color: var(--primary);
+        .brand-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.2;
         }
+        .brand-title-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .brand-title {
+            position: relative;
+            display: inline-block;
+            font-size: 22px;
+            font-weight: bold;
+            color: var(--primary);
+            padding-top: 2px;
+        }
+        /* کلاه قرمز کریسمس روی نام گلهای رنگارنگ */
+        .santa-hat-svg {
+            position: absolute;
+            top: -13px;
+            right: -9px;
+            width: 27px;
+            height: 23px;
+            transform: rotate(15deg);
+            filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.22));
+            pointer-events: none;
+            animation: hatBob 4s ease-in-out infinite;
+            transform-origin: bottom center;
+        }
+        @keyframes hatBob {
+            0%, 100% { transform: rotate(15deg) translateY(0); }
+            50% { transform: rotate(19deg) translateY(-1px); }
+        }
+        /* درخت کریسمس متحرک کوچک و مدرن جلوی نوشته */
+        .xmas-tree-svg {
+            width: 30px;
+            height: 34px;
+            flex-shrink: 0;
+            filter: drop-shadow(0 2px 4px rgba(20, 90, 50, 0.25));
+            animation: treeSway 3.8s ease-in-out infinite;
+            transform-origin: bottom center;
+        }
+        @keyframes treeSway {
+            0%, 100% { transform: rotate(0deg); }
+            35% { transform: rotate(2.5deg); }
+            70% { transform: rotate(-2.5deg); }
+        }
+        .tree-star {
+            animation: starPulse 1.8s ease-in-out infinite;
+            transform-origin: center;
+        }
+        @keyframes starPulse {
+            0%, 100% { opacity: 1; filter: drop-shadow(0 0 2px #ffd700); }
+            50% { opacity: 0.6; filter: drop-shadow(0 0 6px #ffd700); }
+        }
+        .ornament-1 { animation: twinkle 1.6s infinite 0s; }
+        .ornament-2 { animation: twinkle 1.6s infinite 0.4s; }
+        .ornament-3 { animation: twinkle 1.6s infinite 0.8s; }
+        .ornament-4 { animation: twinkle 1.6s infinite 1.2s; }
+        @keyframes twinkle {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.25; }
+        }
+
         .brand-subtitle {
-            font-size: 10px; color: var(--gray);
+            font-size: 10.5px;
+            color: var(--gray);
             margin-top: 2px;
-            display: flex; align-items: center; gap: 5px;
+            display: flex;
+            align-items: center;
+            gap: 5px;
         }
         .brand-subtitle::before {
             content: '●';
-            color: #27ae60;
+            color: #1e8449;
             font-size: 7px;
             animation: pulse 2s infinite;
         }
         @keyframes pulse {
             0%, 100% { opacity: 1; }
             50% { opacity: 0.4; }
+        }
+
+        /* نشان انگلیسی Christmas 2026 در هدر */
+        .christmas-2026-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: linear-gradient(135deg, #103c26 0%, #195938 55%, #8f1d1d 100%);
+            color: #fff8df;
+            padding: 7px 16px;
+            border-radius: 26px;
+            border: 1.5px solid rgba(255, 215, 0, 0.55);
+            box-shadow: 0 4px 14px rgba(16, 60, 38, 0.22);
+            direction: ltr;
+            white-space: nowrap;
+        }
+        .christmas-2026-badge .c-text {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 13.5px;
+            font-weight: 700;
+            letter-spacing: 0.8px;
+            color: #ffe58f;
+        }
+        .christmas-2026-badge .c-flake {
+            font-size: 13px;
+            animation: spinSlow 9s linear infinite;
+            display: inline-block;
+        }
+        @keyframes spinSlow {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
         }
         
         /* منو */
@@ -254,13 +493,13 @@
             border-radius: 10px;
             transition: all 0.25s;
             font-weight: bold;
-            background-color: #f8f9fa;
+            background-color: #f8fafb;
         }
         .menu-dropdown a:hover {
-            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            background: linear-gradient(135deg, var(--primary), var(--pine));
             color: white;
             transform: translateY(-2px);
-            box-shadow: 0 6px 18px rgba(192, 57, 43, 0.3);
+            box-shadow: 0 6px 18px rgba(184, 37, 37, 0.28);
         }
         .menu-icon { font-size: 16px; width: 20px; text-align: center; }
         
@@ -278,13 +517,13 @@
             align-items: center;
             gap: 12px;
             position: relative;
-            background: linear-gradient(135deg, #1a2a4a 0%, #2c3e50 100%);
-            border-radius: 10px;
+            background: linear-gradient(135deg, #13283d 0%, #1d3c34 100%);
+            border-radius: 12px;
             overflow: hidden;
             text-decoration: none;
-            box-shadow: 0 3px 12px rgba(26, 42, 74, 0.25);
-            border: 1.5px solid var(--accent);
-            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 4px 14px rgba(19, 40, 61, 0.22);
+            border: 1.5px solid rgba(229, 169, 60, 0.65);
+            transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
             padding: 10px 14px;
         }
         .lasontras-banner::before {
@@ -292,12 +531,12 @@
             position: absolute;
             top: -50%; right: -50%;
             width: 200%; height: 200%;
-            background: radial-gradient(circle, rgba(243, 156, 18, 0.15) 0%, transparent 60%);
+            background: radial-gradient(circle, rgba(255, 215, 0, 0.12) 0%, transparent 60%);
             pointer-events: none;
         }
         .lasontras-banner:hover {
             transform: translateY(-2px);
-            box-shadow: 0 8px 22px rgba(243, 156, 18, 0.35);
+            box-shadow: 0 8px 22px rgba(229, 169, 60, 0.32);
             border-color: var(--gold);
         }
         .lasontras-image {
@@ -342,7 +581,7 @@
             white-space: nowrap;
         }
         .lasontras-subtitle {
-            color: #b8c4d9;
+            color: #c2d4ce;
             font-size: 11px;
             white-space: nowrap;
             overflow: hidden;
@@ -352,7 +591,7 @@
             position: relative;
             z-index: 2;
             flex-shrink: 0;
-            color: var(--accent);
+            color: var(--gold);
             font-size: 18px;
             font-weight: bold;
             transition: transform 0.3s;
@@ -375,134 +614,232 @@
             align-items: center;
             justify-content: space-between;
             margin-bottom: 20px;
-            padding-bottom: 12px;
-            border-bottom: 3px solid #1a1a1a;
+            padding-bottom: 11px;
+            border-bottom: 2.5px solid #163024;
             margin-top: 40px;
+            position: relative;
+        }
+        .section-header::after {
+            content: '❄';
+            font-size: 13px;
+            color: rgba(20, 90, 50, 0.45);
         }
         .section-header:first-of-type { margin-top: 10px; }
         .section-title {
-            display: flex; align-items: center; gap: 8px;
+            display: flex; align-items: center; gap: 9px;
             font-size: 19px; font-weight: bold;
-            color: #1a1a1a;
+            color: #14221c;
         }
         .section-title::before {
             content: '';
             width: 5px; height: 22px;
-            background: linear-gradient(180deg, var(--primary), var(--primary-dark));
+            background: linear-gradient(180deg, var(--primary) 0%, var(--pine) 100%);
             border-radius: 3px;
         }
         
         /* ===== اسلایدر اخبار فوری ===== */
-        .urgent-news-section { margin: 15px auto 30px auto; max-width: 900px; padding: 0 10px; }
-        .urgent-news-card { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); border-radius: 16px; overflow: hidden; border: 1px solid rgba(255, 0, 0, 0.2); box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3); }
-        .urgent-header { display: flex; align-items: center; justify-content: space-between; padding: 10px 15px; background: rgba(255, 0, 0, 0.1); border-bottom: 1px solid rgba(255, 0, 0, 0.2); gap: 10px; }
-        .urgent-badge { background: linear-gradient(135deg, #ff0000, #cc0000); color: #fff; font-size: 11px; font-weight: bold; padding: 3px 10px; border-radius: 20px; animation: pulse 2s infinite; }
+        .urgent-news-section { margin: 12px auto 30px auto; max-width: 960px; padding: 0; }
+        .urgent-news-card {
+            background: linear-gradient(135deg, #11221c 0%, #172736 55%, #2c1319 100%);
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid rgba(255, 215, 0, 0.25);
+            box-shadow: 0 8px 28px rgba(12, 26, 22, 0.24);
+        }
+        .urgent-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 16px;
+            background: rgba(184, 37, 37, 0.18);
+            border-bottom: 1px solid rgba(255, 215, 0, 0.16);
+            gap: 10px;
+        }
+        .urgent-badge {
+            background: linear-gradient(135deg, #d92626, #9c1414);
+            color: #fff;
+            font-size: 11px;
+            font-weight: bold;
+            padding: 3px 11px;
+            border-radius: 20px;
+            animation: urgentPulse 2s infinite;
+        }
+        @keyframes urgentPulse {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(217, 38, 38, 0.7); }
+            50% { box-shadow: 0 0 0 7px rgba(217, 38, 38, 0); }
+        }
         .urgent-title-header { font-size: 13px; color: #fff; font-weight: bold; flex: 1; text-align: right; }
         .urgent-nav { display: flex; align-items: center; gap: 8px; }
-        .urgent-nav-btn { background: rgba(255, 255, 255, 0.1); color: #fff; border: none; width: 26px; height: 26px; border-radius: 50%; cursor: pointer; font-size: 16px; line-height: 1; transition: all 0.3s; display: flex; align-items: center; justify-content: center; }
-        .urgent-nav-btn:hover { background: rgba(255, 0, 0, 0.5); transform: scale(1.1); }
-        .urgent-counter { color: #aaa; font-size: 11px; min-width: 28px; text-align: center; }
-        .urgent-list { position: relative; height: 90px; padding: 15px; overflow: hidden; }
-        .urgent-item { position: absolute; top: 0; left: 0; right: 0; padding: 15px; opacity: 0; transform: translateX(-30px); transition: all 0.6s ease; pointer-events: none; }
+        .urgent-nav-btn { background: rgba(255, 255, 255, 0.12); color: #fff; border: none; width: 26px; height: 26px; border-radius: 50%; cursor: pointer; font-size: 16px; line-height: 1; transition: all 0.3s; display: flex; align-items: center; justify-content: center; }
+        .urgent-nav-btn:hover { background: rgba(255, 215, 0, 0.35); transform: scale(1.1); }
+        .urgent-counter { color: #ccc; font-size: 11px; min-width: 28px; text-align: center; }
+        .urgent-list { position: relative; height: 92px; padding: 15px; overflow: hidden; }
+        .urgent-item { position: absolute; top: 0; left: 0; right: 0; padding: 15px 18px; opacity: 0; transform: translateX(-30px); transition: all 0.6s ease; pointer-events: none; }
         .urgent-item.active { opacity: 1; transform: translateX(0); pointer-events: auto; }
         .urgent-item-title { color: #fff; font-size: 14px; line-height: 1.7; font-weight: 500; margin-bottom: 8px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
         .urgent-item-meta { display: flex; gap: 10px; font-size: 11px; }
-        .urgent-item-source { color: #ff6b6b; background: rgba(255, 0, 0, 0.1); padding: 2px 8px; border-radius: 10px; }
-        .urgent-dots { display: flex; justify-content: center; gap: 6px; padding: 8px 0 12px; }
-        .urgent-dot { width: 6px; height: 6px; border-radius: 50%; background: rgba(255, 255, 255, 0.2); cursor: pointer; transition: all 0.3s; }
-        .urgent-dot.active { background: #ff0000; width: 20px; border-radius: 3px; }
+        .urgent-item-source { color: #ffe28a; background: rgba(255, 215, 0, 0.14); padding: 2px 9px; border-radius: 10px; border: 1px solid rgba(255, 215, 0, 0.25); }
+        .urgent-dots { display: flex; justify-content: center; gap: 6px; padding: 6px 0 12px; }
+        .urgent-dot { width: 6px; height: 6px; border-radius: 50%; background: rgba(255, 255, 255, 0.22); cursor: pointer; transition: all 0.3s; }
+        .urgent-dot.active { background: #ffd700; width: 20px; border-radius: 3px; }
         
         /* ============================ */
         /* HERO                        */
         /* ============================ */
         .hero-card {
             display: flex; flex-direction: column;
-            background-color: white; border-radius: 18px; overflow: hidden; box-shadow: 0 8px 30px rgba(0,0,0,0.1);
-            margin-bottom: 30px; text-decoration: none; color: inherit; transition: transform 0.35s, box-shadow 0.35s; border: 1px solid var(--border);
+            background-color: rgba(255, 255, 255, 0.96);
+            border-radius: 18px; overflow: hidden;
+            box-shadow: 0 8px 30px rgba(15, 35, 30, 0.09);
+            margin-bottom: 30px; text-decoration: none; color: inherit;
+            transition: transform 0.35s, box-shadow 0.35s, border-color 0.35s;
+            border: 1px solid var(--border);
         }
-        .hero-card:hover { transform: translateY(-4px); box-shadow: 0 20px 50px rgba(192, 57, 43, 0.2); border-color: var(--primary); }
-        .hero-image { width: 100%; min-height: 350px; overflow: hidden; position: relative; background: linear-gradient(135deg, #1a1a2e, #2c3e50); }
+        .hero-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 50px rgba(184, 37, 37, 0.16);
+            border-color: var(--primary);
+        }
+        .hero-image { width: 100%; min-height: 360px; overflow: hidden; position: relative; background: linear-gradient(135deg, #132820, #1f3344); }
         .hero-image img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s; position: absolute; top:0; left:0; }
-        .hero-card:hover .hero-image img { transform: scale(1.05); }
-        .hero-badge { position: absolute; top: 15px; right: 15px; background: linear-gradient(135deg, var(--primary), var(--primary-dark)); color: white; padding: 6px 16px; border-radius: 20px; font-size: 11px; font-weight: bold; letter-spacing: 1.5px; box-shadow: 0 4px 15px rgba(192, 57, 43, 0.5); z-index: 2; font-family: 'IRANSans', sans-serif; }
-        .hero-content { padding: 25px 30px; display: flex; flex-direction: column; justify-content: center; }
-        .hero-category { display: inline-flex; align-items: center; gap: 6px; color: var(--primary); font-size: 12px; font-weight: bold; margin-bottom: 12px; letter-spacing: 1px; }
-        .hero-category::before { content: ''; width: 18px; height: 3px; background: var(--primary); border-radius: 2px; }
-        .hero-title { font-size: 25px; font-weight: bold; color: #1a1a1a; line-height: 1.55; margin-bottom: 15px; transition: color 0.2s; }
+        .hero-card:hover .hero-image img { transform: scale(1.04); }
+        .hero-badge {
+            position: absolute; top: 15px; left: 15px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white; padding: 6px 16px; border-radius: 20px;
+            font-size: 11px; font-weight: bold; letter-spacing: 0.5px;
+            box-shadow: 0 4px 15px rgba(184, 37, 37, 0.45);
+            border: 1px solid rgba(255, 215, 0, 0.35);
+            z-index: 2; font-family: 'IRANSans', sans-serif;
+        }
+        .hero-content { padding: 26px 30px; display: flex; flex-direction: column; justify-content: center; }
+        .hero-category { display: inline-flex; align-items: center; gap: 6px; color: var(--pine); font-size: 12px; font-weight: bold; margin-bottom: 12px; letter-spacing: 0.5px; }
+        .hero-category::before { content: ''; width: 18px; height: 3px; background: linear-gradient(90deg, var(--primary), var(--pine)); border-radius: 2px; }
+        .hero-title { font-size: 24px; font-weight: bold; color: #1a1a1a; line-height: 1.55; margin-bottom: 15px; transition: color 0.2s; }
         .hero-card:hover .hero-title { color: var(--primary); }
         .hero-excerpt { font-size: 14px; color: #555; line-height: 1.85; margin-bottom: 20px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
-        .hero-meta { display: flex; align-items: center; gap: 15px; padding-top: 16px; border-top: 1px solid #eee; color: #888; font-size: 11px; flex-wrap: wrap; }
+        .hero-meta { display: flex; align-items: center; gap: 15px; padding-top: 16px; border-top: 1px solid #eef2f5; color: #7f8c9a; font-size: 11px; flex-wrap: wrap; }
         
         /* Featured Grid */
-        .featured-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin-bottom: 30px; }
-        .featured-card { display: block; position: relative; width: 100%; aspect-ratio: 3 / 4; border-radius: 16px; overflow: hidden; box-shadow: 0 6px 20px rgba(0,0,0,0.12); text-decoration: none; transition: transform 0.35s, box-shadow 0.35s; background-color: #1a1a2e; border: 2px solid #e0e0e0; }
-        .featured-card:hover { transform: translateY(-6px); box-shadow: 0 18px 45px rgba(192, 57, 43, 0.35); border-color: var(--primary); }
+        .featured-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px; margin-bottom: 30px; }
+        .featured-card {
+            display: block; position: relative; width: 100%; aspect-ratio: 3 / 4;
+            border-radius: 16px; overflow: hidden;
+            box-shadow: 0 6px 20px rgba(15, 35, 30, 0.13);
+            text-decoration: none; transition: transform 0.35s, box-shadow 0.35s, border-color 0.35s;
+            background-color: #162420; border: 2px solid #dfe6ec;
+        }
+        .featured-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 18px 42px rgba(184, 37, 37, 0.26);
+            border-color: var(--accent);
+        }
         .featured-card img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.6s; }
         .featured-card:hover img { transform: scale(1.06); }
-        .featured-topic { position: absolute; top: 14px; right: 14px; z-index: 3; font-size: 10px; color: white; font-weight: bold; background: linear-gradient(135deg, var(--primary), var(--primary-dark)); padding: 5px 14px; border-radius: 18px; box-shadow: 0 3px 10px rgba(0,0,0,0.4); }
-        .featured-overlay { position: absolute; bottom: 0; left: 0; right: 0; padding: 60px 18px 18px 18px; background: linear-gradient(to top, rgba(0,0,0,0.98) 0%, rgba(0,0,0,0.92) 30%, rgba(0,0,0,0.6) 60%, transparent 100%); z-index: 2; }
-        .featured-label { display: inline-block; font-size: 10px; color: #ffffff; font-weight: bold; background-color: rgba(192, 57, 43, 0.95); padding: 3px 10px; border-radius: 8px; margin-bottom: 8px; }
+        .featured-topic {
+            position: absolute; top: 14px; right: 14px; z-index: 3;
+            font-size: 10px; color: white; font-weight: bold;
+            background: linear-gradient(135deg, var(--primary), var(--pine-dark));
+            padding: 5px 14px; border-radius: 18px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.4);
+            border: 1px solid rgba(255, 215, 0, 0.35);
+        }
+        .featured-overlay { position: absolute; bottom: 0; left: 0; right: 0; padding: 60px 18px 18px 18px; background: linear-gradient(to top, rgba(6, 16, 12, 0.98) 0%, rgba(10, 20, 18, 0.9) 35%, rgba(0,0,0,0.55) 65%, transparent 100%); z-index: 2; }
+        .featured-label { display: inline-block; font-size: 10px; color: #ffffff; font-weight: bold; background-color: rgba(184, 37, 37, 0.95); padding: 3px 10px; border-radius: 8px; margin-bottom: 8px; }
         .featured-title { color: #ffffff; font-size: 15px; font-weight: bold; line-height: 1.7; text-shadow: 0 2px 8px rgba(0,0,0,0.9); }
         
         /* News Grid */
         .news-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; margin-bottom: 30px; }
-        .news-card { display: flex; flex-direction: column; background-color: white; border-radius: 14px; overflow: hidden; text-decoration: none; color: inherit; box-shadow: 0 3px 12px rgba(0,0,0,0.06); border: 1px solid var(--border); transition: transform 0.35s, box-shadow 0.35s, border-color 0.35s; }
-        .news-card:hover { transform: translateY(-5px); box-shadow: 0 12px 35px rgba(192, 57, 43, 0.15); border-color: var(--primary); }
-        .news-card-image { width: 100%; aspect-ratio: 16 / 10; overflow: hidden; background: linear-gradient(135deg, #1a1a2e, #2c3e50); position: relative; }
+        .news-card {
+            display: flex; flex-direction: column;
+            background-color: rgba(255, 255, 255, 0.96);
+            border-radius: 14px; overflow: hidden;
+            text-decoration: none; color: inherit;
+            box-shadow: 0 3px 14px rgba(15, 35, 30, 0.06);
+            border: 1px solid var(--border);
+            transition: transform 0.35s, box-shadow 0.35s, border-color 0.35s;
+        }
+        .news-card:hover { transform: translateY(-5px); box-shadow: 0 12px 32px rgba(20, 90, 50, 0.14); border-color: var(--pine); }
+        .news-card-image { width: 100%; aspect-ratio: 16 / 10; overflow: hidden; background: linear-gradient(135deg, #132820, #233849); position: relative; }
         .news-card-image img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s; }
         .news-card:hover .news-card-image img { transform: scale(1.06); }
         .news-card-badge { position: absolute; top: 12px; right: 12px; background: linear-gradient(135deg, var(--primary), var(--primary-dark)); color: white; padding: 4px 12px; border-radius: 16px; font-size: 10px; font-weight: bold; z-index: 2; }
         .news-card-content { padding: 16px; flex: 1; display: flex; flex-direction: column; }
-        .news-card-category { font-size: 10px; color: var(--primary); font-weight: bold; margin-bottom: 6px; }
+        .news-card-category { font-size: 10px; color: var(--pine); font-weight: bold; margin-bottom: 6px; }
         .news-card-title { font-size: 15px; font-weight: bold; color: #1a1a1a; line-height: 1.65; margin-bottom: 10px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; transition: color 0.2s; }
         .news-card:hover .news-card-title { color: var(--primary); }
-        .news-card-meta { margin-top: auto; padding-top: 10px; border-top: 1px solid #f0f0f0; display: flex; align-items: center; justify-content: space-between; font-size: 10px; color: #999; gap: 8px; }
+        .news-card-meta { margin-top: auto; padding-top: 10px; border-top: 1px solid #f0f3f6; display: flex; align-items: center; justify-content: space-between; font-size: 10px; color: #8c98a4; gap: 8px; }
         
         /* Quick News */
         .quick-news-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-bottom: 30px; }
-        .quick-news-item { display: block; padding: 18px 20px; background-color: white; text-decoration: none; color: inherit; border-radius: 12px; border: 1px solid var(--border); border-right: 4px solid var(--primary); transition: all 0.3s; box-shadow: 0 2px 6px rgba(0,0,0,0.04); }
-        .quick-news-item:hover { transform: translateX(-4px); border-right-color: var(--primary-dark); box-shadow: 0 8px 20px rgba(192, 57, 43, 0.15); }
-        .quick-news-topic { display: inline-block; font-size: 10px; color: var(--primary); font-weight: bold; background-color: #fff5f5; padding: 3px 10px; border-radius: 10px; border: 1px solid #fadbd8; margin-bottom: 8px; }
+        .quick-news-item {
+            display: block; padding: 18px 20px;
+            background-color: rgba(255, 255, 255, 0.96);
+            text-decoration: none; color: inherit;
+            border-radius: 12px; border: 1px solid var(--border);
+            border-right: 4px solid var(--primary);
+            transition: all 0.3s;
+            box-shadow: 0 2px 8px rgba(15, 35, 30, 0.04);
+        }
+        .quick-news-item:hover {
+            transform: translateX(-4px);
+            border-right-color: var(--pine);
+            box-shadow: 0 8px 20px rgba(20, 90, 50, 0.13);
+        }
+        .quick-news-topic { display: inline-block; font-size: 10px; color: var(--primary); font-weight: bold; background-color: #fff5f5; padding: 3px 10px; border-radius: 10px; border: 1px solid #f6d5d5; margin-bottom: 8px; }
         .quick-news-title { color: #1a1a1a; font-size: 14px; font-weight: bold; line-height: 1.7; transition: color 0.2s; }
-        .quick-news-desc { color: #777; font-size: 12px; line-height: 1.7; margin-top: 6px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .quick-news-desc { color: #6c7782; font-size: 12px; line-height: 1.7; margin-top: 6px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
         .quick-news-item:hover .quick-news-title { color: var(--primary); }
         
         /* صفحه‌بندی */
         .pagination { max-width: 1200px; width: 100%; margin: 25px auto; padding: 0 16px; display: flex; justify-content: center; gap: 10px; }
         .page-num { display: flex; align-items: center; justify-content: center; min-width: 48px; height: 48px; border-radius: 12px; font-family: Georgia, serif; font-size: 16px; font-weight: bold; text-decoration: none; transition: all 0.3s; padding: 0 16px; background-color: white; color: #333; border: 2px solid var(--border); }
-        .page-num:hover { border-color: var(--primary); color: var(--primary); transform: translateY(-3px); }
-        .page-num.active { background: linear-gradient(135deg, var(--primary), var(--primary-dark)); color: white; border-color: var(--primary); box-shadow: 0 6px 18px rgba(192, 57, 43, 0.4); }
+        .page-num:hover { border-color: var(--pine); color: var(--pine); transform: translateY(-3px); }
+        .page-num.active { background: linear-gradient(135deg, var(--primary), var(--pine-dark)); color: white; border-color: var(--primary); box-shadow: 0 6px 18px rgba(184, 37, 37, 0.35); }
         
-        /* فوتر */
-        footer { background-color: #0f0f1e; padding: 35px 16px 22px 16px; margin-top: auto; }
+        /* فوتر کریسمسی شیک */
+        footer {
+            background: linear-gradient(180deg, #0b1914 0%, #0d111d 100%);
+            padding: 36px 16px 24px 16px;
+            margin-top: auto;
+            border-top: 3px solid rgba(255, 215, 0, 0.35);
+        }
         .footer-links { max-width: 1200px; margin: 0 auto 25px auto; display: flex; flex-direction: column; gap: 14px; }
         .footer-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 20px 30px; }
-        .footer-row a { color: #b8b8c8; text-decoration: none; font-size: 12px; transition: color 0.25s; white-space: nowrap; }
+        .footer-row a { color: #b8c6c0; text-decoration: none; font-size: 12px; transition: color 0.25s; white-space: nowrap; }
         .footer-row a:hover { color: #ffffff; }
         .footer-row a.about-link { font-weight: bold; color: var(--gold); }
         
-        .follow-section { max-width: 1200px; margin: 0 auto 20px auto; padding-top: 22px; border-top: 1px solid #2a2a3a; text-align: center; }
+        .follow-section { max-width: 1200px; margin: 0 auto 20px auto; padding-top: 22px; border-top: 1px solid rgba(255, 255, 255, 0.1); text-align: center; }
         .follow-title { color: #ffffff; font-size: 14px; font-weight: bold; margin-bottom: 12px; }
         .whatsapp-channel-btn { display: inline-flex; align-items: center; gap: 8px; background-color: #25D366; color: white; text-decoration: none; padding: 10px 24px; border-radius: 25px; font-size: 13px; font-weight: bold; transition: all 0.3s; }
         .whatsapp-channel-btn:hover { background-color: #20b858; transform: translateY(-2px); box-shadow: 0 6px 18px rgba(37, 211, 102, 0.5); }
         .whatsapp-channel-btn svg { width: 18px; height: 18px; fill: white; }
         
-        .footer-copyright { max-width: 1200px; margin: 0 auto; text-align: center; padding-top: 18px; border-top: 1px solid #2a2a3a; color: #888; font-size: 11px; line-height: 2; }
+        .footer-copyright { max-width: 1200px; margin: 0 auto; text-align: center; padding-top: 18px; border-top: 1px solid rgba(255, 255, 255, 0.1); color: #8c9c95; font-size: 11px; line-height: 2; }
         .footer-copyright p { margin: 4px 0; }
-        .footer-copyright .network { font-size: 10px; color: #666; margin-top: 6px; }
+        .footer-copyright .network { font-size: 10px; color: #6c7d76; margin-top: 6px; }
+        .footer-xmas-edition {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 11px;
+            color: #e5c158;
+            letter-spacing: 1px;
+            margin-top: 6px;
+            direction: ltr;
+        }
         
         /* Toast */
-        .pwa-toast { position: fixed; bottom: 20px; right: 20px; background: linear-gradient(135deg, #1a1a2e, #2c3e50); color: white; border-radius: 16px; padding: 18px 20px; box-shadow: 0 10px 40px rgba(0,0,0,0.4); z-index: 9998; max-width: 360px; display: flex; align-items: flex-start; gap: 14px; transform: translateY(200px); opacity: 0; transition: all 0.5s cubic-bezier(0.68, -0.55, 0.27, 1.55); border: 2px solid var(--accent); direction: rtl; }
+        .pwa-toast { position: fixed; bottom: 20px; right: 20px; background: linear-gradient(135deg, #10241c, #1f2e3d); color: white; border-radius: 16px; padding: 18px 20px; box-shadow: 0 10px 40px rgba(0,0,0,0.4); z-index: 9998; max-width: 360px; display: flex; align-items: flex-start; gap: 14px; transform: translateY(200px); opacity: 0; transition: all 0.5s cubic-bezier(0.68, -0.55, 0.27, 1.55); border: 2px solid var(--accent); direction: rtl; }
         .pwa-toast.show { transform: translateY(0); opacity: 1; }
-        .pwa-toast-icon { width: 50px; height: 50px; border-radius: 12px; overflow: hidden; flex-shrink: 0; background: linear-gradient(135deg, var(--primary), var(--primary-dark)); display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 12px rgba(192, 57, 43, 0.4); border: 2px solid rgba(255, 255, 255, 0.2); }
+        .pwa-toast-icon { width: 50px; height: 50px; border-radius: 12px; overflow: hidden; flex-shrink: 0; background: linear-gradient(135deg, var(--primary), var(--primary-dark)); display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 12px rgba(184, 37, 37, 0.4); border: 2px solid rgba(255, 255, 255, 0.2); }
         .pwa-toast-icon img { width: 100%; height: 100%; object-fit: cover; }
         .pwa-toast-content { flex: 1; text-align: right; }
         .pwa-toast-title { font-size: 14px; font-weight: bold; margin-bottom: 5px; color: #ffffff; display: flex; align-items: center; gap: 6px; }
         .pwa-toast-title::before { content: '📲'; font-size: 16px; }
-        .pwa-toast-text { font-size: 12px; color: #b8c4d9; line-height: 1.6; margin-bottom: 12px; }
+        .pwa-toast-text { font-size: 12px; color: #c4d4cd; line-height: 1.6; margin-bottom: 12px; }
         .pwa-toast-buttons { display: flex; gap: 8px; }
-        .pwa-toast-install { background: linear-gradient(135deg, var(--accent), #e67e22); color: white; border: none; padding: 8px 16px; border-radius: 20px; font-size: 12px; font-weight: bold; font-family: 'IRANSans', Tahoma, sans-serif; cursor: pointer; transition: all 0.25s; flex: 1; }
-        .pwa-toast-install:hover { background: linear-gradient(135deg, #e67e22, #d35400); transform: translateY(-2px); box-shadow: 0 4px 12px rgba(243, 156, 18, 0.5); }
+        .pwa-toast-install { background: linear-gradient(135deg, var(--accent), #d68910); color: white; border: none; padding: 8px 16px; border-radius: 20px; font-size: 12px; font-weight: bold; font-family: 'IRANSans', Tahoma, sans-serif; cursor: pointer; transition: all 0.25s; flex: 1; }
+        .pwa-toast-install:hover { background: linear-gradient(135deg, #d68910, #b9770e); transform: translateY(-2px); box-shadow: 0 4px 12px rgba(243, 156, 18, 0.5); }
         .pwa-toast-close { background: rgba(255,255,255,0.1); color: #ffffff; border: 1px solid rgba(255,255,255,0.2); padding: 8px 14px; border-radius: 20px; font-size: 12px; font-family: 'IRANSans', Tahoma, sans-serif; cursor: pointer; transition: all 0.25s; }
         .pwa-toast-close:hover { background: rgba(255,255,255,0.2); }
         .pwa-toast-close-x { position: absolute; top: 10px; left: 12px; background: transparent; border: none; color: #888; font-size: 20px; cursor: pointer; line-height: 1; padding: 0; transition: color 0.2s; }
@@ -510,52 +847,62 @@
         
         /* Responsive */
         @media (max-width: 900px) {
-            .hero-card { grid-template-columns: 1fr; }
             .hero-image { min-height: 260px; aspect-ratio: 16/10; }
             .hero-content { padding: 22px 20px; }
             .hero-title { font-size: 19px; }
             .hero-excerpt { font-size: 13px; }
+            .event-cta-hint { display: none; }
         }
         
         @media (max-width: 600px) {
-            .top-ad { height: 80px; }
-            .ad-overlay { padding: 0 16px; }
-            .ad-brand { font-size: 26px; letter-spacing: 3px; }
-            .ad-grg-badge { padding: 4px 10px; }
-            .ad-grg-badge .text { font-size: 10px; }
-            .ad-slogan-fa { font-size: 11px; }
-            .ad-slogan-en { font-size: 9px; }
-            .header-container { padding: 10px 12px; }
+            .top-ad { min-height: 92px; }
+            .top-ad a { padding: 12px 14px; gap: 10px; }
+            .event-emblem { width: 44px; height: 44px; border-radius: 10px; }
+            .event-emblem svg { width: 28px; height: 28px; }
+            .event-main-title { font-size: 22px; }
+            .event-subtitle { font-size: 11px; gap: 5px; }
+            .event-xmas-tag { font-size: 9.5px; padding: 1px 6px; }
+            .coming-soon-pill { font-size: 11px; padding: 6px 12px; }
+            
+            .header-container { padding: 10px 12px; gap: 8px; }
             .brand-title { font-size: 17px; }
+            .santa-hat-svg { width: 21px; height: 18px; top: -10px; right: -7px; }
+            .xmas-tree-svg { width: 24px; height: 28px; }
             .brand-subtitle { font-size: 9px; }
+            .christmas-2026-badge { padding: 5px 10px; gap: 5px; }
+            .christmas-2026-badge .c-text { font-size: 11px; }
+            .christmas-2026-badge .c-flake { font-size: 11px; }
             .menu-btn { width: 40px; height: 40px; }
             .menu-btn span { width: 18px; height: 2px; }
             .menu-inner { grid-template-columns: 1fr; padding: 10px; }
             .menu-dropdown a { padding: 9px 12px; font-size: 12px; }
+            
             .lasontras-banner { padding: 8px 12px; gap: 10px; }
             .lasontras-image { width: 36px; height: 36px; }
             .lasontras-title { font-size: 13px; }
             .lasontras-subtitle { display: none; }
             .lasontras-arrow { font-size: 16px; }
+            
             .section-title { font-size: 16px; }
             .section-title::before { height: 20px; width: 4px; }
-            .urgent-news-card { padding: 16px; }
-            .urgent-header { gap: 8px; padding-bottom: 10px; margin-bottom: 14px; }
-            .urgent-badge { padding: 5px 10px; font-size: 11px; }
-            .urgent-title-header { font-size: 14px; }
+            
+            .urgent-header { gap: 8px; padding: 9px 12px; }
+            .urgent-badge { padding: 3px 9px; font-size: 10px; }
+            .urgent-title-header { font-size: 12px; }
+            .urgent-list { height: 100px; }
             .urgent-item { padding: 12px 14px; }
             .urgent-item-title { font-size: 12px; }
+            
             .hero-content { padding: 18px 16px; }
-            .hero-title { font-size: 16px; }
+            .hero-title { font-size: 17px; }
             .hero-excerpt { font-size: 12px; -webkit-line-clamp: 2; }
             .hero-meta { font-size: 10px; gap: 10px; }
+            
             .quick-news-item { padding: 14px 16px; }
             .quick-news-title { font-size: 13px; }
             .featured-title { font-size: 14px; }
             .featured-overlay { padding: 50px 14px 14px 14px; }
             .news-card-title { font-size: 14px; }
-            .simple-news-item { padding: 14px 16px; }
-            .simple-news-title { font-size: 13px; }
             .page-num { min-width: 42px; height: 42px; font-size: 14px; padding: 0 12px; }
             .footer-row { gap: 10px 16px; }
             .footer-row a { font-size: 11px; }
@@ -565,41 +912,126 @@
 </head>
 <body>
 
-    <!-- تبلیغ Heinz - مدرن -->
+    <!-- لایه بارش برف بسیار ملایم و سبک -->
+    <div class="snow-container" id="snowContainer" aria-hidden="true"></div>
+
+    <!-- ============================================================ -->
+    <!-- بنر ویژه کریسمس《 شب ماندگار 》 - جایگزین تبلیغ بالایی       -->
+    <!-- لینک گروه واتس‌اپ خود را می‌توانید در href زیر جایگزین کنید -->
+    <!-- ============================================================ -->
     <div class="top-ad-wrapper">
         <div class="top-ad">
-            <a href="https://www.heinz.com" target="_blank">
-                <img src="products/heinz.jpg" alt="Heinz" class="ad-bg" onerror="this.style.display='none';">
-                <div class="ad-overlay">
-                    <div class="ad-left">
-                        <span class="ad-brand">HEINZ</span>
-                        <div class="ad-grg-badge">
-                            <span class="dot"></span>
-                            <span class="text">GRG</span>
+            <div class="banner-xmas-pattern"></div>
+            <a href="https://chat.whatsapp.com/Ij0qPvO3twGH7AgHeAXwxX?s=cl&p=a&ilr=1" target="_blank" rel="noopener">
+                <div class="event-right">
+                    <div class="event-emblem" aria-hidden="true">
+                        <!-- نماد شیک گوی کریسمس و ستاره -->
+                        <svg width="36" height="36" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="27" y="6" width="10" height="7" rx="2" fill="#FFD700"/>
+                            <path d="M32 2V6" stroke="#FFD700" stroke-width="2.5" stroke-linecap="round"/>
+                            <circle cx="32" cy="36" r="22" fill="url(#baubleGrad)" stroke="#FFD700" stroke-width="2"/>
+                            <path d="M12 33C20 40 44 40 52 33" stroke="#FFD700" stroke-width="2" stroke-dasharray="4 3" opacity="0.85"/>
+                            <path d="M32 21L34.4 27.6L41.4 27.9L35.9 32.2L37.8 39L32 35.1L26.2 39L28.1 32.2L22.6 27.9L29.6 27.6L32 21Z" fill="#FFF4B8"/>
+                            <defs>
+                                <radialGradient id="baubleGrad" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(24 27) rotate(45) scale(34)">
+                                    <stop stop-color="#E74C3C"/>
+                                    <stop offset="1" stop-color="#6B0F1A"/>
+                                </radialGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="event-titles">
+                        <div class="event-main-title">《 شب ماندگار 》</div>
+                        <div class="event-subtitle">
+                            <span>ویژه برنامه گلهای رنگارنگ</span>
+                            <span class="event-xmas-tag">Christmas 2026</span>
                         </div>
                     </div>
-                    <div class="ad-slogan-box">
-                        <div class="ad-slogan-fa">هیچ‌کس مثل هاینز کچاب پرورش نمی‌ده</div>
-                        <div class="ad-slogan-en">No one grows Ketchup like Heinz</div>
-                    </div>
+                </div>
+                <div class="event-left">
+                    <span class="coming-soon-pill">✨ به زودی</span>
+                    <span class="event-cta-hint">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                            <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157z"/>
+                        </svg>
+                        <span>عضویت در واتس‌اپ ←</span>
+                    </span>
                 </div>
             </a>
         </div>
     </div>
 
-    <!-- هدر -->
+    <!-- هدر کریسمسی -->
     <header class="main-header">
         <div class="header-container">
             <div class="header-brand">
-                <button class="menu-btn" id="menuBtn" onclick="toggleMenu()">
+                <button class="menu-btn" id="menuBtn" onclick="toggleMenu()" aria-label="منو">
                     <span></span><span></span><span></span>
                 </button>
                 <div class="brand-text">
-                    <div class="brand-title">گلهای رنگارنگ</div>
+                    <div class="brand-title-row">
+                        <div class="brand-title">
+                            <!-- کلاه قرمز کریسمس روی نام سایت -->
+                            <svg class="santa-hat-svg" viewBox="0 0 64 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path d="M12 42C13 22 28 8 46 11C52 12 56 17 55 23C47 19 41 21 38 27C35 32 39 39 42 42H12Z" fill="url(#hatRed)"/>
+                                <rect x="7" y="38" width="40" height="10" rx="5" fill="#FFFFFF" stroke="#E8EDF2" stroke-width="1.5"/>
+                                <circle cx="55" cy="23" r="6" fill="#FFFFFF" stroke="#E8EDF2" stroke-width="1.5"/>
+                                <defs>
+                                    <linearGradient id="hatRed" x1="12" y1="10" x2="52" y2="42" gradientUnits="userSpaceOnUse">
+                                        <stop stop-color="#E53935"/>
+                                        <stop offset="1" stop-color="#8E0E0E"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                            گلهای رنگارنگ
+                        </div>
+
+                        <!-- درخت کریسمس متحرک، کوچک و مدرن جلوی نوشته -->
+                        <svg class="xmas-tree-svg" viewBox="0 0 48 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <!-- تنه درخت -->
+                            <rect x="20.5" y="45" width="7" height="8" rx="2" fill="#7B4B2A"/>
+                            <!-- لایه پایین -->
+                            <path d="M24 23L42 46H6L24 23Z" fill="url(#pine3)"/>
+                            <!-- لایه میانی -->
+                            <path d="M24 15L38 35H10L24 15Z" fill="url(#pine2)"/>
+                            <!-- لایه بالا -->
+                            <path d="M24 8L34 24H14L24 8Z" fill="url(#pine1)"/>
+                            <!-- ستاره طلایی بالا -->
+                            <path class="tree-star" d="M24 1.5L25.7 5.7L30.2 6L26.7 8.8L27.8 13.2L24 10.7L20.2 13.2L21.3 8.8L17.8 6L22.3 5.7L24 1.5Z" fill="#FFD700"/>
+                            <!-- چراغ‌های تزئینی چشمک‌زن -->
+                            <circle class="ornament-1" cx="21" cy="21" r="2" fill="#FF4D4D"/>
+                            <circle class="ornament-2" cx="28" cy="29" r="2.1" fill="#FFD700"/>
+                            <circle class="ornament-3" cx="18" cy="33" r="2" fill="#5CE1E6"/>
+                            <circle class="ornament-4" cx="31" cy="40" r="2.2" fill="#FF4D4D"/>
+                            <circle class="ornament-1" cx="19" cy="41" r="2" fill="#FFD700"/>
+                            <defs>
+                                <linearGradient id="pine1" x1="24" y1="8" x2="24" y2="24" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#2ECC71"/>
+                                    <stop offset="1" stop-color="#1E8449"/>
+                                </linearGradient>
+                                <linearGradient id="pine2" x1="24" y1="15" x2="24" y2="35" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#27AE60"/>
+                                    <stop offset="1" stop-color="#145A32"/>
+                                </linearGradient>
+                                <linearGradient id="pine3" x1="24" y1="23" x2="24" y2="46" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#1E8449"/>
+                                    <stop offset="1" stop-color="#0B3B20"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
                     <div class="brand-subtitle">پایگاه خبری مستقل</div>
                 </div>
             </div>
+
+            <!-- نشان انگلیسی Christmas 2026 -->
+            <div class="christmas-2026-badge">
+                <span class="c-flake">❄</span>
+                <span class="c-text">Christmas 2026</span>
+                <span class="c-flake">❄</span>
+            </div>
         </div>
+        <div class="xmas-lights-bar"></div>
     </header>
 
     <!-- منو -->
@@ -723,27 +1155,14 @@
             <h2 class="section-title">تحلیل ویژه</h2>
         </div>
 
-                       <!-- خبر جدید ترافیک هوایی -->
-       <a href="N1/news33.html" class="featured-card" style="margin-bottom: 30px;">
-            <div class="featured-topic">| تحلیل ویژه</div>
-                <!-- اسم عکس خودت رو به جای air-traffic.jpg قرار بده -->
-                <img src="products/air-traffic.jpg" alt="سیستم ترافیک هوایی" onerror="this.style.background='linear-gradient(135deg,#1a1a2e,#2c3e50)';this.removeAttribute('src');">
-                <div class="featured-overlay">
-                  <span class="featured-label">تحلیل ویژه</span>
-                 <div class="featured-title">توقف سراسری پروازها، ضعف‌های مزمن سیستم ترافیک هوایی را نمایان کرد</div>
+        <a href="N1/news32.html" class="hero-card">
+            <div class="hero-image">
+                <div class="hero-badge">فناوری جهانی</div>
+                <img src="products/microsoft-outage.jpg" alt="قطعی مایکروسافت" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
             </div>
-         </a>
-
-
-
-        <a href="N1/news32.html" class="hero-card" style="display: flex; flex-direction: column;">
-            <div class="hero-image" style="min-height: 350px;">
-                <div class="hero-badge" style="top: 15px; left: 15px; right: auto;">فناوری جهانی</div>
-                <img src="products/microsoft-outage.jpg" alt="قطعی مایکروسافت" onerror="this.style.background='linear-gradient(135deg,#1a1a2e,#2c3e50)';this.removeAttribute('src');">
-            </div>
-            <div class="hero-content" style="padding: 25px 30px;">
+            <div class="hero-content">
                 <div class="hero-category">تکنولوژی و امنیت</div>
-                <h2 class="hero-title" style="font-size: 25px; margin-bottom: 15px;">تلاش بی‌وقفه مایکروسافت برای رفع مشکل؛ قطعی گسترده به دومین روز خود کشیده شد</h2>
+                <h2 class="hero-title">تلاش بی‌وقفه مایکروسافت برای رفع مشکل؛ قطعی گسترده به دومین روز خود کشیده شد</h2>
                 <p class="hero-excerpt">
                     بحران در سیستم‌های ابری و سرورهای مایکروسافت وارد دومین روز خود شد. مهندسان این شرکت در سراسر جهان در حال مسابقه با زمان هستند تا این اختلال بی‌سابقه را برطرف کنند.
                 </p>
@@ -756,9 +1175,17 @@
         </a>
 
         <div class="featured-grid">
+            <a href="N1/news33.html" class="featured-card">
+                <div class="featured-topic">| تحلیل ویژه</div>
+                <img src="products/air-traffic.jpg" alt="سیستم ترافیک هوایی" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
+                <div class="featured-overlay">
+                    <span class="featured-label">تحلیل ویژه</span>
+                    <div class="featured-title">توقف سراسری پروازها، ضعف‌های مزمن سیستم ترافیک هوایی را نمایان کرد</div>
+                </div>
+            </a>
             <a href="N1/news24.html" class="featured-card">
                 <div class="featured-topic">| تکنولوژی</div>
-                <img src="products/ai-stress.jpg" alt="استرس هوش مصنوعی در آمریکا و چین" onerror="this.style.background='linear-gradient(135deg,#1a1a2e,#2c3e50)';this.removeAttribute('src');">
+                <img src="products/ai-stress.jpg" alt="استرس هوش مصنوعی در آمریکا و چین" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
                 <div class="featured-overlay">
                     <span class="featured-label">تحلیل</span>
                     <div class="featured-title">هوش مصنوعی در حال ایجاد سطوح کاملاً متفاوتی از استرس در آمریکا و چین است</div>
@@ -766,7 +1193,7 @@
             </a>
             <a href="N1/news20.html" class="featured-card">
                 <div class="featured-topic">| تحلیل</div>
-                <img src="products/china-ai.jpg" alt="چین در مسابقه هوش مصنوعی" onerror="this.style.background='linear-gradient(135deg,#1a1a2e,#2c3e50)';this.removeAttribute('src');">
+                <img src="products/china-ai.jpg" alt="چین در مسابقه هوش مصنوعی" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
                 <div class="featured-overlay">
                     <span class="featured-label">تحلیل</span>
                     <div class="featured-title">چین در مسابقه هوش مصنوعی به پیش می‌رود؛ صنعت جهانی در آستانه نقطه عطف</div>
@@ -774,7 +1201,7 @@
             </a>
             <a href="N1/news-nvidia.html" class="featured-card">
                 <div class="featured-topic">| تکنولوژی</div>
-                <img src="products/nvidia.jpg" alt="انویدیا" onerror="this.style.background='linear-gradient(135deg,#1a1a2e,#2c3e50)';this.removeAttribute('src');">
+                <img src="products/nvidia.jpg" alt="انویدیا" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
                 <div class="featured-overlay">
                     <span class="featured-label">خبر ویژه</span>
                     <div class="featured-title">احتمال ثبت یکی از بزرگ‌ترین طلاق‌های تاریخ فناوری برای مدیرعامل مستعفی انویدیا</div>
@@ -782,7 +1209,7 @@
             </a>
             <a href="N1/news19.html" class="featured-card">
                 <div class="featured-topic">| سیاسی</div>
-                <img src="products/doj-news.jpg" alt="وزارت دادگستری" onerror="this.style.background='linear-gradient(135deg,#1a1a2e,#2c3e50)';this.removeAttribute('src');">
+                <img src="products/doj-news.jpg" alt="وزارت دادگستری" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
                 <div class="featured-overlay">
                     <span class="featured-label">اختصاصی GRG</span>
                     <div class="featured-title">تماس تلفنی پرتنش و استعفا، تحقیقات وزارت دادگستری درباره دشمنان اصلی ترامپ را به هم ریخت</div>
@@ -801,7 +1228,7 @@
             <a href="N1/news-senator.html" class="news-card">
                 <div class="news-card-image">
                     <div class="news-card-badge">| سیاسی</div>
-                    <img src="products/senator.jpg" alt="کریس ون هولن" onerror="this.style.background='linear-gradient(135deg,#1a1a2e,#2c3e50)';this.removeAttribute('src');">
+                    <img src="products/senator.jpg" alt="کریس ون هولن" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
                 </div>
                 <div class="news-card-content">
                     <div class="news-card-category">سیاسی</div>
@@ -815,7 +1242,7 @@
             <a href="N1/news15.html" class="news-card">
                 <div class="news-card-image">
                     <div class="news-card-badge">| سیاسی</div>
-                    <img src="products/ai-news.jpg" alt="هشدار غول‌های هوش مصنوعی" onerror="this.style.background='linear-gradient(135deg,#1a1a2e,#2c3e50)';this.removeAttribute('src');">
+                    <img src="products/ai-news.jpg" alt="هشدار غول‌های هوش مصنوعی" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
                 </div>
                 <div class="news-card-content">
                     <div class="news-card-category">سیاسی</div>
@@ -829,7 +1256,7 @@
             <a href="N1/news16.html" class="news-card">
                 <div class="news-card-image">
                     <div class="news-card-badge">تحلیل</div>
-                    <img src="products/china-ai.jpg" alt="تحلیل ترامپ و چین" onerror="this.style.background='linear-gradient(135deg,#1a1a2e,#2c3e50)';this.removeAttribute('src');">
+                    <img src="products/china-ai.jpg" alt="تحلیل ترامپ و چین" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
                 </div>
                 <div class="news-card-content">
                     <div class="news-card-category">تحلیل سیاسی</div>
@@ -924,6 +1351,7 @@
         <div class="footer-copyright">
             <p>© ۲۰۲۶ گلهای رنگارنگ — متعلق به حامد صادقیان و محمد علی‌نیا می‌باشد و حقوق محفوظ است</p>
             <p class="network">© ۲۰۲۶ شبکه خبر سان آندریاس ۲۰۱۹</p>
+            <p class="footer-xmas-edition">🎄 Christmas 2026 Special Edition 🎄</p>
         </div>
     </footer>
 
@@ -950,6 +1378,24 @@
             btn.classList.toggle('active');
             dropdown.classList.toggle('open');
         }
+
+        // ایجاد بارش برف بسیار ملایم و سبک (۱۶ دانه برف، بدون شلوغی)
+        (function initSnow() {
+            const container = document.getElementById('snowContainer');
+            if (!container) return;
+            const flakes = ['❄', '❅', '•'];
+            const count = window.innerWidth < 600 ? 10 : 18;
+            for (let i = 0; i < count; i++) {
+                const el = document.createElement('span');
+                el.className = 'snowflake';
+                el.textContent = flakes[i % flakes.length];
+                el.style.left = Math.random() * 100 + 'vw';
+                el.style.fontSize = (Math.random() * 8 + 8) + 'px';
+                el.style.animationDuration = (Math.random() * 10 + 12) + 's';
+                el.style.animationDelay = -(Math.random() * 16) + 's';
+                container.appendChild(el);
+            }
+        })();
 
         // PWA Service Worker
         if ('serviceWorker' in navigator) {
@@ -1012,51 +1458,53 @@
         }
     </script>
     <script>
-    let urgentIndex = 0;
-    const urgentItems = document.querySelectorAll('.urgent-item');
-    const urgentDots = document.querySelectorAll('.urgent-dot');
-    const urgentCurrent = document.getElementById('urgentCurrent');
-    const urgentTotal = urgentItems.length;
-    let urgentTimer;
+        let urgentIndex = 0;
+        const urgentItems = document.querySelectorAll('.urgent-item');
+        const urgentDots = document.querySelectorAll('.urgent-dot');
+        const urgentCurrent = document.getElementById('urgentCurrent');
+        const urgentTotal = urgentItems.length;
+        let urgentTimer;
 
-    function urgentShow(index) {
-        urgentItems.forEach((item, i) => {
-            item.classList.toggle('active', i === index);
-        });
-        urgentDots.forEach((dot, i) => {
-            dot.classList.toggle('active', i === index);
-        });
-        urgentCurrent.textContent = index + 1;
-        urgentIndex = index;
-    }
+        function urgentShow(index) {
+            urgentItems.forEach((item, i) => {
+                item.classList.toggle('active', i === index);
+            });
+            urgentDots.forEach((dot, i) => {
+                dot.classList.toggle('active', i === index);
+            });
+            urgentCurrent.textContent = index + 1;
+            urgentIndex = index;
+        }
 
-    function urgentNext() {
-        const next = (urgentIndex + 1) % urgentTotal;
-        urgentShow(next);
-    }
+        function urgentNext() {
+            const next = (urgentIndex + 1) % urgentTotal;
+            urgentShow(next);
+        }
 
-    function urgentPrev() {
-        const prev = (urgentIndex - 1 + urgentTotal) % urgentTotal;
-        urgentShow(prev);
-    }
+        function urgentPrev() {
+            const prev = (urgentIndex - 1 + urgentTotal) % urgentTotal;
+            urgentShow(prev);
+        }
 
-    function urgentGo(index) {
-        urgentShow(index);
+        function urgentGo(index) {
+            urgentShow(index);
+            resetTimer();
+        }
+
+        function resetTimer() {
+            clearInterval(urgentTimer);
+            urgentTimer = setInterval(urgentNext, 3000);
+        }
+
+        // شروع خودکار
         resetTimer();
-    }
 
-    function resetTimer() {
-        clearInterval(urgentTimer);
-        urgentTimer = setInterval(urgentNext, 3000);
-    }
-
-    // شروع خودکار
-    resetTimer();
-
-    // توقف وقتی موس روشه
-    const urgentCard = document.querySelector('.urgent-news-card');
-    urgentCard.addEventListener('mouseenter', () => clearInterval(urgentTimer));
-    urgentCard.addEventListener('mouseleave', resetTimer);
+        // توقف وقتی موس روشه
+        const urgentCard = document.querySelector('.urgent-news-card');
+        if (urgentCard) {
+            urgentCard.addEventListener('mouseenter', () => clearInterval(urgentTimer));
+            urgentCard.addEventListener('mouseleave', resetTimer);
+        }
     </script>
 </body>
 </html>
