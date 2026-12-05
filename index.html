@@ -1154,6 +1154,194 @@
         <div class="section-header">
             <h2 class="section-title">تحلیل ویژه</h2>
         </div>
+        <!-- ========================================== -->
+<!-- باکس اختصاصی گلهای رنگارنگ | NYTimes       -->
+<!-- ========================================== -->
+<style>
+    .nyt-special-box {
+        background-color: #ffffff;
+        border: 1px solid #e2e8ee;
+        border-top: 4px solid #1a1a1a;
+        border-radius: 16px;
+        padding: 24px 26px;
+        margin: 0 auto 32px auto;
+        box-shadow: 0 6px 24px rgba(15, 35, 30, 0.07);
+    }
+    .nyt-box-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-bottom: 14px;
+        margin-bottom: 18px;
+        border-bottom: 1px solid #e5e5e5;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+    .nyt-brand-label {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 13px;
+        font-weight: bold;
+        color: #b82525;
+        font-family: 'IRANSans', 'Vazirmatn', sans-serif;
+    }
+    .nyt-brand-label .nyt-divider {
+        color: #bbb;
+        font-weight: normal;
+    }
+    .nyt-brand-label .nyt-en {
+        font-family: 'Playfair Display', Georgia, serif;
+        color: #121212;
+        font-size: 14px;
+        letter-spacing: 0.4px;
+        direction: ltr;
+    }
+    .nyt-external-hint {
+        font-size: 11px;
+        color: #777;
+        background: #f4f6f8;
+        padding: 3px 10px;
+        border-radius: 12px;
+    }
+    .nyt-main-link {
+        display: block;
+        text-decoration: none;
+        color: inherit;
+    }
+    .nyt-main-title {
+        font-size: 25px;
+        font-weight: bold;
+        color: #121212;
+        line-height: 1.5;
+        margin-bottom: 12px;
+        transition: color 0.2s;
+    }
+    .nyt-main-link:hover .nyt-main-title {
+        color: #b82525;
+    }
+    .nyt-main-excerpt {
+        font-size: 15px;
+        color: #555555;
+        line-height: 1.85;
+        margin-bottom: 10px;
+    }
+    .nyt-read-time {
+        font-size: 11.5px;
+        color: #767676;
+        font-weight: bold;
+        margin-bottom: 16px;
+        display: inline-block;
+    }
+    .nyt-image-wrap {
+        width: 100%;
+        border-radius: 10px;
+        overflow: hidden;
+        background: linear-gradient(135deg, #132820, #1f3344);
+        margin-bottom: 6px;
+    }
+    .nyt-image-wrap img {
+        width: 100%;
+        max-height: 520px;
+        object-fit: cover;
+        object-position: top center;
+        display: block;
+        transition: transform 0.5s ease;
+    }
+    .nyt-main-link:hover .nyt-image-wrap img {
+        transform: scale(1.03);
+    }
+    .nyt-photo-credit {
+        font-size: 11px;
+        color: #888888;
+        text-align: left;
+        margin-bottom: 18px;
+    }
+    .nyt-sub-list {
+        border-top: 1px solid #dfdfdf;
+    }
+    .nyt-sub-item {
+        display: block;
+        padding: 16px 0;
+        border-bottom: 1px solid #e6e6e6;
+        text-decoration: none;
+        color: inherit;
+        transition: background-color 0.2s, padding-right 0.2s;
+    }
+    .nyt-sub-item:last-child {
+        border-bottom: none;
+        padding-bottom: 4px;
+    }
+    .nyt-sub-item:hover {
+        padding-right: 6px;
+    }
+    .nyt-sub-title {
+        font-size: 17px;
+        font-weight: bold;
+        color: #121212;
+        line-height: 1.6;
+        margin-bottom: 6px;
+        transition: color 0.2s;
+    }
+    .nyt-sub-item:hover .nyt-sub-title {
+        color: #b82525;
+    }
+    .nyt-sub-time {
+        font-size: 11px;
+        color: #767676;
+    }
+    @media (max-width: 600px) {
+        .nyt-special-box { padding: 18px 16px; }
+        .nyt-main-title { font-size: 20px; }
+        .nyt-main-excerpt { font-size: 13.5px; }
+        .nyt-sub-title { font-size: 15px; }
+        .nyt-image-wrap img { max-height: 360px; }
+    }
+</style>
+
+<section class="nyt-special-box">
+    <!-- نوار عنوان بالایی -->
+    <div class="nyt-box-header">
+        <div class="nyt-brand-label">
+            <span>اختصاصی گلهای رنگارنگ</span>
+            <span class="nyt-divider">|</span>
+            <span class="nyt-en">nytimes</span>
+        </div>
+        <span class="nyt-external-hint">گزارش ویژه بین‌الملل ↗</span>
+    </div>
+
+    <!-- خبر اصلی (لینک اول) -->
+    <a href="https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html" target="_blank" rel="noopener noreferrer" class="nyt-main-link">
+        <h2 class="nyt-main-title">مدیرعامل انویدیا در مصاحبه با قانون‌گذاران ۱۳۸ بار گفت «به یاد نمی‌آورم»</h2>
+        <p class="nyt-main-excerpt">جنسن هوانگ همچنین به اعضای مجلس نمایندگان گفت پس از همراهی رئیس‌جمهور ترامپ در سفر ماه مه به چین، با زنی مرتبط با دستگاه اطلاعاتی چین دیدار کرده است.</p>
+        <span class="nyt-read-time">۵ دقیقه مطالعه</span>
+
+        <div class="nyt-image-wrap">
+            <!-- عکس را با نام jensen-huang-congress.jpg در پوشه products قرار دهید -->
+            <img src="products/jensen-huang-congress.jpg" alt="جنسن هوانگ مدیرعامل انویدیا در کنگره" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.style.height='260px';this.removeAttribute('src');">
+        </div>
+        <div class="nyt-photo-credit">عکس: کنی هالستون / نیویورک تایمز</div>
+    </a>
+
+    <!-- خبرهای مرتبط زیر عکس (لینک دوم تا چهارم) -->
+    <div class="nyt-sub-list">
+        <a href="https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html" target="_blank" rel="noopener noreferrer" class="nyt-sub-item">
+            <h3 class="nyt-sub-title">۵ نکته کلیدی از شهادت پشت درهای بسته هوانگ در کنگره</h3>
+            <span class="nyt-sub-time">۴ دقیقه مطالعه</span>
+        </a>
+
+        <a href="https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html" target="_blank" rel="noopener noreferrer" class="nyt-sub-item">
+            <h3 class="nyt-sub-title">رقابت هوش مصنوعی آمریکا و چین، جهانی از تماشاگران نگران ساخته است</h3>
+            <span class="nyt-sub-time">۶ دقیقه مطالعه</span>
+        </a>
+
+        <a href="https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html" target="_blank" rel="noopener noreferrer" class="nyt-sub-item">
+            <h3 class="nyt-sub-title">همدردی و خشم در چین پس از بازجویی هوانگ در کنگره</h3>
+            <span class="nyt-sub-time">۲ دقیقه مطالعه</span>
+        </a>
+    </div>
+</section>
+
 
         <a href="N1/news32.html" class="hero-card">
             <div class="hero-image">
