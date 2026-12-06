@@ -1,0 +1,1400 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#b82525">
+    <title>تحلیل اختصاصی | آینده سیاسی، اقتصادی و امنیتی ایالت لاسونتراس - گل‌های رنگارنگ</title>
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+    <style>
+        @font-face {
+            font-family: 'IRANSans';
+            src: url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Regular.woff2') format('woff2');
+            font-weight: normal; font-style: normal; font-display: swap;
+        }
+        @font-face {
+            font-family: 'IRANSans';
+            src: url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Bold.woff2') format('woff2');
+            font-weight: bold; font-style: normal; font-display: swap;
+        }
+
+        :root {
+            --primary: #b82525;
+            --primary-soft: #fdf4f4;
+            --pine: #145a32;
+            --pine-soft: #f2f8f4;
+            --ink: #161a1d;
+            --text: #2e343b;
+            --muted: #68737d;
+            --bg: #f6f7f9;
+            --surface: #ffffff;
+            --border: #e5e9ef;
+            --border-soft: #eef1f5;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: 'Vazirmatn', 'IRANSans', Tahoma, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            line-height: 1.95;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* نوار پیشرفت مطالعه مینیمال در بالای صفحه */
+        .read-progress {
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 0%;
+            height: 3px;
+            background: linear-gradient(90deg, var(--pine), var(--primary));
+            z-index: 999;
+            transition: width 0.1s linear;
+        }
+
+        /* هدر مینیمال */
+        .site-header {
+            background-color: rgba(255, 255, 255, 0.96);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .header-row {
+            max-width: 860px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 12px 18px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+        }
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .menu-btn {
+            background-color: var(--surface);
+            border: 1.5px solid var(--border);
+            border-radius: 9px;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 4.5px;
+            cursor: pointer;
+            transition: all 0.2s;
+            flex-shrink: 0;
+        }
+        .menu-btn:hover { border-color: var(--primary); background-color: var(--primary-soft); }
+        .menu-btn span {
+            display: block;
+            width: 18px;
+            height: 2px;
+            background-color: var(--ink);
+            border-radius: 2px;
+            transition: all 0.25s;
+        }
+        .menu-btn.active span:nth-child(1) { transform: rotate(45deg) translate(4.5px, 5px); }
+        .menu-btn.active span:nth-child(2) { opacity: 0; }
+        .menu-btn.active span:nth-child(3) { transform: rotate(-45deg) translate(4.5px, -5px); }
+
+        .brand-block {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.25;
+            text-decoration: none;
+        }
+        .brand-title {
+            font-size: 17px;
+            font-weight: 800;
+            color: var(--primary);
+        }
+        .brand-sub {
+            font-size: 11px;
+            color: var(--muted);
+        }
+        .header-badge {
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--primary);
+            background-color: var(--primary-soft);
+            border: 1px solid #f2d4d4;
+            padding: 5px 12px;
+            border-radius: 20px;
+            white-space: nowrap;
+        }
+
+        /* منوی کشویی */
+        .menu-dropdown {
+            max-width: 860px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 0 18px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.35s ease;
+        }
+        .menu-dropdown.open { max-height: 420px; }
+        .menu-inner {
+            background-color: var(--surface);
+            border-radius: 12px;
+            padding: 12px;
+            margin-top: 10px;
+            border: 1px solid var(--border);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+            gap: 6px;
+        }
+        .menu-inner a {
+            display: block;
+            padding: 9px 12px;
+            color: var(--ink);
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            border-radius: 8px;
+            transition: all 0.2s;
+        }
+        .menu-inner a:hover {
+            background-color: var(--primary-soft);
+            color: var(--primary);
+        }
+
+        /* کانتینر مقاله */
+        .container {
+            max-width: 860px;
+            width: 100%;
+            margin: 24px auto 34px auto;
+            padding: 0 18px;
+            flex: 1;
+        }
+
+        .article-shell {
+            background-color: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 4px 24px rgba(15, 23, 42, 0.04);
+        }
+
+        /* سربرگ مقاله: عنوان -> عکس -> نویسندگان و مدت مطالعه */
+        .article-header {
+            padding: 34px 38px 22px 38px;
+        }
+        .agency-kicker {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 14px;
+            letter-spacing: 0;
+        }
+        .agency-kicker::before {
+            content: '';
+            width: 20px;
+            height: 2px;
+            background-color: var(--primary);
+            border-radius: 2px;
+        }
+
+        .article-title {
+            font-size: 27px;
+            font-weight: 800;
+            color: var(--ink);
+            line-height: 1.6;
+            text-align: right;
+            letter-spacing: 0;
+            word-spacing: normal;
+            margin: 0;
+        }
+        .article-title .title-tag {
+            color: var(--primary);
+        }
+        .article-title .title-sep {
+            color: #c2c9d1;
+            font-weight: 400;
+            margin: 0 5px;
+        }
+
+        /* عکس دقیقاً بعد از تیتر */
+        .article-figure {
+            padding: 0 38px;
+            margin-bottom: 22px;
+        }
+        .article-image-frame {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            border-radius: 12px;
+            overflow: hidden;
+            background: linear-gradient(135deg, #162620, #233646);
+            border: 1px solid var(--border-soft);
+        }
+        .article-image-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* ردیف نویسندگان و مدت مطالعه دقیقاً زیر عکس */
+        .article-meta-section {
+            padding: 0 38px 26px 38px;
+            border-bottom: 1px solid var(--border-soft);
+        }
+        .meta-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px 20px;
+            padding: 14px 18px;
+            background-color: #fafbfc;
+            border: 1px solid var(--border-soft);
+            border-radius: 12px;
+            margin-bottom: 16px;
+        }
+        .authors-group {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .authors-avatars {
+            display: flex;
+            align-items: center;
+        }
+        .avatar-dot {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: 700;
+            color: #ffffff;
+            border: 2px solid #ffffff;
+            margin-left: -8px;
+        }
+        .avatar-dot:first-child { margin-left: 0; background-color: var(--primary); }
+        .avatar-dot:nth-child(2) { background-color: #2c3e50; }
+        .avatar-dot:nth-child(3) { background-color: var(--pine); }
+
+        .authors-text {
+            font-size: 13px;
+            color: var(--ink);
+            line-height: 1.5;
+        }
+        .authors-text strong {
+            color: var(--muted);
+            font-weight: 600;
+            margin-left: 4px;
+        }
+        .read-time-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 12.5px;
+            font-weight: 700;
+            color: var(--pine);
+            background-color: var(--pine-soft);
+            border: 1px solid #d7eadf;
+            padding: 6px 13px;
+            border-radius: 20px;
+            white-space: nowrap;
+        }
+        .topic-box {
+            font-size: 14px;
+            color: #46505a;
+            line-height: 1.85;
+            padding: 12px 16px;
+            border-right: 3px solid var(--ink);
+            background-color: #f9fafb;
+            border-radius: 0 8px 8px 0;
+            text-align: right;
+        }
+        .topic-box strong {
+            color: var(--ink);
+        }
+
+        /* بدنه مقاله */
+        .article-body {
+            padding: 32px 38px 38px 38px;
+            font-size: 15.5px;
+            line-height: 2.05;
+            color: var(--text);
+            text-align: right;
+            letter-spacing: 0;
+            word-spacing: normal;
+        }
+        .article-body p {
+            margin-bottom: 18px;
+        }
+        .article-body p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* تیترهای بخش‌ها */
+        .section-heading {
+            font-size: 19px;
+            font-weight: 800;
+            color: var(--ink);
+            line-height: 1.55;
+            margin: 38px 0 16px 0;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-align: right;
+        }
+        .section-heading:first-child {
+            margin-top: 0;
+        }
+        .section-heading::before {
+            content: '';
+            width: 4px;
+            height: 20px;
+            background-color: var(--primary);
+            border-radius: 2px;
+            flex-shrink: 0;
+        }
+
+        .soft-divider {
+            border: none;
+            border-top: 1px solid var(--border);
+            margin: 34px 0;
+        }
+
+        /* ===================================== */
+        /* المان‌ها و شکل‌های تحلیلی مینیمال      */
+        /* ===================================== */
+
+        /* ۱. کارت‌های سه‌محور اجرایی */
+        .pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 14px;
+            margin: 22px 0 24px 0;
+        }
+        .pillar-card {
+            background-color: #fafbfc;
+            border: 1px solid var(--border);
+            border-top: 3px solid var(--ink);
+            border-radius: 12px;
+            padding: 18px 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .pillar-card.accent-red { border-top-color: var(--primary); }
+        .pillar-card.accent-green { border-top-color: var(--pine); }
+        .pillar-num {
+            font-size: 11px;
+            font-weight: 800;
+            color: var(--muted);
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .pillar-card p {
+            font-size: 13.8px;
+            line-height: 1.85;
+            margin: 0;
+            color: var(--text);
+        }
+        .pillar-card strong {
+            color: var(--ink);
+            display: block;
+            margin-bottom: 4px;
+            font-size: 14.5px;
+        }
+
+        /* ۲. پنل تحلیلی بودجه (آمار خلاصه + نمودار میله‌ای + جدول دقیق) */
+        .analytical-panel {
+            background-color: #fafbfc;
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 22px 24px;
+            margin: 24px 0;
+        }
+        .panel-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 18px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--border);
+        }
+        .panel-title {
+            font-size: 15.5px;
+            font-weight: 800;
+            color: var(--ink);
+        }
+        .panel-kpi {
+            font-size: 13px;
+            font-weight: 800;
+            color: var(--primary);
+            background-color: var(--primary-soft);
+            padding: 4px 12px;
+            border-radius: 16px;
+            border: 1px solid #f2d4d4;
+        }
+
+        /* نوار خلاصه سهم بخش‌های کلیدی */
+        .budget-kpi-row {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        .kpi-mini {
+            background-color: #ffffff;
+            border: 1px solid var(--border-soft);
+            border-radius: 10px;
+            padding: 12px;
+            text-align: right;
+        }
+        .kpi-mini-label {
+            font-size: 11.5px;
+            color: var(--muted);
+            display: block;
+            margin-bottom: 4px;
+        }
+        .kpi-mini-value {
+            font-size: 15px;
+            font-weight: 800;
+            color: var(--ink);
+        }
+        .kpi-mini-share {
+            font-size: 11px;
+            color: var(--pine);
+            font-weight: 700;
+            margin-right: 4px;
+        }
+
+        /* نمودار میله‌ای افقی مینیمال */
+        .budget-bars {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-bottom: 24px;
+        }
+        .bar-item {
+            display: grid;
+            grid-template-columns: 185px 1fr 96px;
+            align-items: center;
+            gap: 12px;
+            font-size: 12.5px;
+        }
+        .bar-label {
+            color: var(--ink);
+            font-weight: 600;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .bar-track {
+            width: 100%;
+            height: 8px;
+            background-color: #e9edf2;
+            border-radius: 6px;
+            overflow: hidden;
+        }
+        .bar-fill {
+            height: 100%;
+            border-radius: 6px;
+            background-color: #2c3e50;
+        }
+        .bar-fill.top-1 { background-color: var(--primary); }
+        .bar-fill.top-2 { background-color: var(--pine); }
+        .bar-fill.top-3 { background-color: #364fc7; }
+        .bar-value {
+            text-align: left;
+            font-weight: 700;
+            color: var(--muted);
+            white-space: nowrap;
+        }
+
+        /* جدول بودجه مینیمال */
+        .table-wrap {
+            overflow-x: auto;
+            border-radius: 10px;
+            border: 1px solid var(--border);
+            background-color: #ffffff;
+        }
+        .budget-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+        .budget-table th {
+            background-color: #f3f5f8;
+            color: var(--ink);
+            font-weight: 800;
+            text-align: right;
+            padding: 12px 16px;
+            border-bottom: 1.5px solid var(--border);
+        }
+        .budget-table th:last-child,
+        .budget-table td:last-child {
+            text-align: left;
+        }
+        .budget-table td {
+            padding: 11px 16px;
+            border-bottom: 1px solid var(--border-soft);
+            color: var(--text);
+        }
+        .budget-table tr:last-child td {
+            border-bottom: none;
+            background-color: #fafbfc;
+            font-weight: 800;
+            color: var(--ink);
+        }
+        .budget-table tr:last-child td:last-child {
+            color: var(--primary);
+        }
+
+        /* لیست‌های تمیز تحلیلی */
+        .clean-list {
+            list-style: none;
+            margin: 16px 0 22px 0;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .clean-list li {
+            position: relative;
+            padding: 12px 36px 12px 16px;
+            background-color: #fafbfc;
+            border: 1px solid var(--border-soft);
+            border-radius: 10px;
+            font-size: 14.5px;
+            line-height: 1.85;
+            color: var(--text);
+        }
+        .clean-list li::before {
+            content: '';
+            position: absolute;
+            right: 16px;
+            top: 22px;
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background-color: var(--primary);
+        }
+
+        /* کارت‌های ۲ ستونه (نظام بانکی) */
+        .duo-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            margin: 18px 0 22px 0;
+        }
+        .duo-card {
+            background-color: #fafbfc;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 16px 18px;
+        }
+        .duo-card p {
+            margin: 0;
+            font-size: 14px;
+            line-height: 1.85;
+        }
+        .duo-card strong {
+            color: var(--ink);
+            font-weight: 800;
+        }
+
+        /* شبکه تحلیلی ۶ شهر (حمل‌ونقل) */
+        .cities-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            margin: 18px 0 22px 0;
+        }
+        .city-card {
+            background-color: #ffffff;
+            border: 1px solid var(--border);
+            border-right: 3px solid var(--pine);
+            border-radius: 10px;
+            padding: 14px 16px;
+        }
+        .city-badge {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 800;
+            color: var(--pine);
+            background-color: var(--pine-soft);
+            padding: 2px 9px;
+            border-radius: 12px;
+            margin-bottom: 6px;
+        }
+        .city-card p {
+            font-size: 14px;
+            line-height: 1.85;
+            margin: 0;
+        }
+
+        /* باکس نکته کلیدی مینیمال */
+        .callout-note {
+            background-color: #f9fafb;
+            border: 1px solid var(--border);
+            border-right: 3.5px solid var(--primary);
+            border-radius: 10px;
+            padding: 16px 20px;
+            margin: 20px 0;
+            font-size: 14.8px;
+            line-height: 1.95;
+            color: var(--ink);
+        }
+        .callout-note p { margin: 0; }
+
+        /* تایم‌لاین ۴ فصله نقشه راه سال نخست */
+        .roadmap-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+            margin: 22px 0 10px 0;
+        }
+        .quarter-card {
+            background-color: #fafbfc;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 18px 20px;
+            position: relative;
+        }
+        .quarter-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 12px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--border-soft);
+        }
+        .quarter-title {
+            font-size: 15px;
+            font-weight: 800;
+            color: var(--ink);
+        }
+        .quarter-step {
+            font-size: 11px;
+            font-weight: 800;
+            color: #ffffff;
+            background-color: var(--ink);
+            padding: 2px 9px;
+            border-radius: 12px;
+        }
+        .quarter-card.q1 .quarter-step { background-color: var(--primary); }
+        .quarter-card.q2 .quarter-step { background-color: var(--pine); }
+        .quarter-card.q3 .quarter-step { background-color: #2c3e50; }
+        .quarter-card.q4 .quarter-step { background-color: #7c5c19; }
+
+        .quarter-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .quarter-list li {
+            position: relative;
+            padding-right: 16px;
+            font-size: 13.8px;
+            line-height: 1.8;
+            color: var(--text);
+        }
+        .quarter-list li::before {
+            content: '•';
+            position: absolute;
+            right: 0;
+            top: 0;
+            color: var(--primary);
+            font-weight: 800;
+        }
+
+        /* باکس جمع‌بندی و امضای واحد تحلیل */
+        .conclusion-box {
+            background-color: #fafbfc;
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 24px 26px;
+            margin-top: 10px;
+        }
+        .conclusion-box .section-heading {
+            margin-top: 0;
+        }
+        .editorial-signoff {
+            margin-top: 26px;
+            padding-top: 18px;
+            border-top: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--ink);
+        }
+        .editorial-signoff span.unit {
+            color: var(--primary);
+        }
+
+        /* تگ‌ها */
+        .article-tags {
+            margin-top: 28px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-soft);
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .tag {
+            background-color: #f4f6f8;
+            color: #4a5562;
+            padding: 5px 13px;
+            border-radius: 18px;
+            font-size: 12px;
+            font-weight: 600;
+            border: 1px solid var(--border);
+        }
+
+        /* دکمه بازگشت */
+        .back-btn-wrapper {
+            max-width: 860px;
+            width: 100%;
+            margin: 0 auto 36px auto;
+            padding: 0 18px;
+        }
+        .back-home-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 13px 22px;
+            background-color: var(--surface);
+            color: var(--ink);
+            text-decoration: none;
+            border-radius: 12px;
+            font-size: 14px;
+            font-weight: 700;
+            border: 1px solid var(--border);
+            transition: all 0.25s;
+        }
+        .back-home-btn:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+            background-color: var(--primary-soft);
+        }
+
+        /* فوتر مینیمال هماهنگ با سایت */
+        footer {
+            background: linear-gradient(180deg, #0b1914 0%, #0d111d 100%);
+            padding: 36px 20px 24px 20px;
+            margin-top: auto;
+            border-top: 3px solid rgba(255, 215, 0, 0.35);
+        }
+        .footer-links {
+            max-width: 860px;
+            margin: 0 auto 24px auto;
+        }
+        .footer-row {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 18px 28px;
+        }
+        .footer-row a {
+            color: #b8c6c0;
+            text-decoration: none;
+            font-size: 12.5px;
+            transition: color 0.2s;
+            white-space: nowrap;
+        }
+        .footer-row a:hover { color: #ffffff; }
+        .footer-row a.about-link { font-weight: 700; color: #ffd700; }
+
+        .follow-section {
+            max-width: 860px;
+            margin: 0 auto 22px auto;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+        }
+        .follow-title {
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+        .whatsapp-channel-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background-color: #25D366;
+            color: white;
+            text-decoration: none;
+            padding: 10px 24px;
+            border-radius: 26px;
+            font-size: 13px;
+            font-weight: 700;
+            transition: transform 0.25s, background-color 0.25s;
+        }
+        .whatsapp-channel-btn:hover {
+            background-color: #20b858;
+            transform: translateY(-2px);
+        }
+        .whatsapp-channel-btn svg { width: 18px; height: 18px; fill: white; }
+
+        .footer-copyright {
+            max-width: 860px;
+            margin: 0 auto;
+            text-align: center;
+            padding-top: 18px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #8c9c95;
+            font-size: 11.5px;
+            line-height: 2;
+        }
+        .footer-copyright .network { font-size: 10.5px; color: #6c7d76; }
+
+        /* واکنش‌گرا */
+        @media (max-width: 768px) {
+            .article-header { padding: 24px 20px 18px 20px; }
+            .article-title { font-size: 21px; line-height: 1.55; }
+            .article-figure { padding: 0 20px; margin-bottom: 18px; }
+            .article-meta-section { padding: 0 20px 22px 20px; }
+            .article-body { padding: 24px 20px 28px 20px; font-size: 15px; }
+            .section-heading { font-size: 17.5px; margin: 30px 0 14px 0; }
+
+            .pillars-grid { grid-template-columns: 1fr; }
+            .budget-kpi-row { grid-template-columns: repeat(2, 1fr); }
+            .duo-grid, .cities-grid, .roadmap-grid { grid-template-columns: 1fr; }
+            .analytical-panel { padding: 18px 16px; }
+            .bar-item { grid-template-columns: 120px 1fr 78px; gap: 8px; font-size: 11.5px; }
+            .conclusion-box { padding: 20px 16px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="read-progress" id="readProgress"></div>
+
+    <!-- هدر -->
+    <header class="site-header">
+        <div class="header-row">
+            <div class="header-right">
+                <button class="menu-btn" id="menuBtn" onclick="toggleMenu()" aria-label="منو">
+                    <span></span><span></span><span></span>
+                </button>
+                <a href="../index.html" class="brand-block">
+                    <span class="brand-title">خبرگزاری گل‌های رنگارنگ</span>
+                    <span class="brand-sub">اخبار ایالت لاسونتراس</span>
+                </a>
+            </div>
+            <div class="header-badge">تحلیل اختصاصی</div>
+        </div>
+    </header>
+
+    <!-- منوی کشویی -->
+    <div class="menu-dropdown" id="menuDropdown">
+        <div class="menu-inner">
+            <a href="../index.html">📍 اخبار لاسونتراس</a>
+            <a href="../../index.html">🏠 صفحه اصلی سایت</a>
+            <a href="../../bours.html">📊 تحلیل بورس</a>
+            <a href="../../shop.html">🛍️ فروشگاه</a>
+            <a href="https://chat.whatsapp.com/Ij0qPvO3twGH7AgHeAXwxX?s=cl&p=a&ilr=1" target="_blank" rel="noopener">💬 کانال واتس‌اپ</a>
+            <a href="../../pages/about.html">ℹ️ درباره ما</a>
+        </div>
+    </div>
+
+    <!-- محتوای مقاله -->
+    <main class="container">
+        <article class="article-shell">
+
+            <!-- ۱. تیتر -->
+            <div class="article-header">
+                <div class="agency-kicker">خبرگزاری گل‌های رنگارنگ</div>
+                <h1 class="article-title">
+                    <span class="title-tag">تحلیل اختصاصی</span>
+                    <span class="title-sep">|</span>
+                    آینده سیاسی، اقتصادی و امنیتی ایالت لاسونتراس؛ آزمون بزرگ فرماندار جدید
+                </h1>
+            </div>
+
+            <!-- ۲. عکس دقیقاً بعد از تیتر -->
+            <figure class="article-figure">
+                <div class="article-image-frame">
+                    <img src="../../products/lasventras-future.jpg" alt="آینده سیاسی، اقتصادی و امنیتی ایالت لاسونتراس" onerror="this.style.display='none';">
+                </div>
+            </figure>
+
+            <!-- ۳. نویسندگان، مدت مطالعه و موضوع دقیقاً زیر عکس -->
+            <div class="article-meta-section">
+                <div class="meta-bar">
+                    <div class="authors-group">
+                        <div class="authors-avatars" aria-hidden="true">
+                            <span class="avatar-dot">س</span>
+                            <span class="avatar-dot">ا</span>
+                            <span class="avatar-dot">م</span>
+                        </div>
+                        <div class="authors-text">
+                            <strong>نویسندگان:</strong>
+                            سارا احمدی، الیزابت جانسون و مهدی بهشتی
+                        </div>
+                    </div>
+                    <div class="read-time-pill">⏱ ۵ دقیقه مطالعه</div>
+                </div>
+
+                <div class="topic-box">
+                    <strong>موضوع:</strong> بررسی وضعیت اقتصادی، اجتماعی، سیاسی، نظامی و زیرساختی ایالت لاسونتراس و اولویت‌های دولت جدید
+                </div>
+            </div>
+
+            <!-- ۴. متن کامل مقاله بدون حذف -->
+            <div class="article-body">
+
+                <h2 class="section-heading">مقدمه؛ ایالت در آستانه یک دوره تازه</h2>
+                <p>ایالت لاسونتراس در آستانه ورود به دوره‌ای تازه از مدیریت سیاسی و اقتصادی قرار گرفته است. آغاز فعالیت فرماندار جدید، انتظارات عمومی برای اصلاح ساختارهای اجرایی و بهبود شرایط زندگی شهروندان را افزایش داده است.</p>
+                <p>این ایالت با مجموعه‌ای از شهرهای مهم از جمله لوس سانتوس، سن فیرو، لیبرتی سیتی، وایس سیتی، کارل سیتی و لاس ونتوراس، ظرفیت‌های اقتصادی و اجتماعی متفاوتی دارد. با این حال، تفاوت سطح توسعه میان شهرها، هزینه‌های بالای زندگی، مشکلات مسکن، فشار بر زیرساخت‌ها و نگرانی‌های امنیتی، از جمله موضوعاتی هستند که دولت جدید باید به آن‌ها رسیدگی کند.</p>
+                <p>فرماندار جدید در شرایطی مسئولیت اداره ایالت را برعهده گرفته که شهروندان دیگر صرفاً به وعده‌های انتخاباتی اکتفا نمی‌کنند. آن‌ها انتظار دارند نتایج سیاست‌های دولت را در زندگی روزمره، وضعیت اشتغال، هزینه‌های درمان، حمل‌ونقل و امنیت محله‌های خود مشاهده کنند.</p>
+                <p>در چنین شرایطی، نخستین سال فعالیت دولت جدید می‌تواند نقش تعیین‌کننده‌ای در شکل‌گیری اعتماد عمومی و جایگاه سیاسی فرماندار داشته باشد.</p>
+
+                <!-- بخش ۱ -->
+                <h2 class="section-heading">۱. فرماندار جدید؛ از وعده‌های سیاسی تا عملکرد اجرایی</h2>
+                <p>مهم‌ترین مسئولیت فرماندار جدید، ایجاد هماهنگی میان دستگاه‌های اجرایی و ارائه یک برنامه روشن برای اداره ایالت است.</p>
+                <p>دولت جدید نباید تمام منابع مالی و سیاسی خود را صرف پروژه‌های نمایشی یا طرح‌های کوتاه‌مدت کند. اولویت اصلی باید اصلاح مشکلاتی باشد که مستقیماً با زندگی شهروندان ارتباط دارند.</p>
+                <p>سه محور اصلی برای آغاز فعالیت دولت پیشنهاد می‌شود:</p>
+
+                <!-- شکل تحلیلی سه‌محوره -->
+                <div class="pillars-grid">
+                    <div class="pillar-card accent-red">
+                        <span class="pillar-num">محور ۰۱</span>
+                        <p><strong>اول؛ اصلاح ساختار اقتصادی:</strong> کاهش هزینه‌های غیرضروری دولت، حمایت از کسب‌وکارهای کوچک، ایجاد فرصت‌های شغلی و تسهیل سرمایه‌گذاری در شهرهای کم‌برخوردار.</p>
+                    </div>
+                    <div class="pillar-card accent-green">
+                        <span class="pillar-num">محور ۰۲</span>
+                        <p><strong>دوم؛ بهبود خدمات عمومی:</strong> افزایش دسترسی به خدمات درمانی، اصلاح نظام بیمه، توسعه حمل‌ونقل عمومی و نظارت بر قیمت مسکن و اجاره‌بها.</p>
+                    </div>
+                    <div class="pillar-card">
+                        <span class="pillar-num">محور ۰۳</span>
+                        <p><strong>سوم؛ افزایش اعتماد عمومی:</strong> انتشار گزارش‌های مالی، شفافیت در قراردادهای دولتی، مبارزه با فساد اداری و ارائه گزارش منظم از پیشرفت برنامه‌ها.</p>
+                    </div>
+                </div>
+
+                <div class="callout-note">
+                    <p>فرماندار باید در ماه‌های نخست، یک برنامه صدروزه با اهداف مشخص ارائه کند و هر سه ماه یک‌بار میزان تحقق آن را به اطلاع مردم برساند.</p>
+                </div>
+
+                <!-- بخش ۲ -->
+                <h2 class="section-heading">۲. بودجه سالانه؛ دولت پول خود را کجا هزینه کند؟</h2>
+                <p>بودجه سالانه یکی از مهم‌ترین ابزارهای فرماندار برای اجرای برنامه‌های اقتصادی و اجتماعی است. تصمیم‌های مالی دولت مشخص می‌کند کدام شهرها توسعه پیدا کنند، کدام پروژه‌ها در اولویت قرار بگیرند و چه میزان منابع به امنیت، درمان، آموزش و زیرساخت‌ها اختصاص یابد.</p>
+                <p>پیشنهاد تحریریه برای بودجه سال مالی پیش‌رو، تدوین یک برنامه مالی به ارزش ۲۴۰ میلیارد دلار است.</p>
+                <p>این رقم باید به‌عنوان سقف پیشنهادی برنامه‌ریزی مالی در نظر گرفته شود و اجرای آن به درآمدهای واقعی، وضعیت بدهی‌ها و تصویب نهایی بودجه وابسته باشد.</p>
+
+                <!-- پنل تحلیلی بودجه با نمودار میله‌ای و جدول -->
+                <div class="analytical-panel">
+                    <div class="panel-header">
+                        <div class="panel-title">جدول پیشنهادی بودجه سالانه لاسونتراس</div>
+                        <div class="panel-kpi">سقف کل: ۲۴۰ میلیارد دلار</div>
+                    </div>
+
+                    <!-- خلاصه ۴ اولویت نخست -->
+                    <div class="budget-kpi-row">
+                        <div class="kpi-mini">
+                            <span class="kpi-mini-label">بهداشت و درمان</span>
+                            <span class="kpi-mini-value">۳۸ میلیارد</span>
+                            <span class="kpi-mini-share">(۱۵.۸٪)</span>
+                        </div>
+                        <div class="kpi-mini">
+                            <span class="kpi-mini-label">آموزش و دانشگاه‌ها</span>
+                            <span class="kpi-mini-value">۳۶ میلیارد</span>
+                            <span class="kpi-mini-share">(۱۵٪)</span>
+                        </div>
+                        <div class="kpi-mini">
+                            <span class="kpi-mini-label">حمل‌ونقل و جاده‌ها</span>
+                            <span class="kpi-mini-value">۳۲ میلیارد</span>
+                            <span class="kpi-mini-share">(۱۳.۳٪)</span>
+                        </div>
+                        <div class="kpi-mini">
+                            <span class="kpi-mini-label">امنیت و دفاع (مجموع)</span>
+                            <span class="kpi-mini-value">۴۲ میلیارد</span>
+                            <span class="kpi-mini-share">(۱۷.۵٪)</span>
+                        </div>
+                    </div>
+
+                    <!-- نمودار میله‌ای توزیع بودجه -->
+                    <div class="budget-bars" aria-label="نمودار توزیع بودجه پیشنهادی">
+                        <div class="bar-item">
+                            <span class="bar-label">بهداشت و درمان</span>
+                            <div class="bar-track"><div class="bar-fill top-1" style="width: 100%;"></div></div>
+                            <span class="bar-value">۳۸ میلیارد دلار</span>
+                        </div>
+                        <div class="bar-item">
+                            <span class="bar-label">آموزش و دانشگاه‌ها</span>
+                            <div class="bar-track"><div class="bar-fill top-2" style="width: 94.7%;"></div></div>
+                            <span class="bar-value">۳۶ میلیارد دلار</span>
+                        </div>
+                        <div class="bar-item">
+                            <span class="bar-label">حمل‌ونقل و جاده‌ها</span>
+                            <div class="bar-track"><div class="bar-fill top-3" style="width: 84.2%;"></div></div>
+                            <span class="bar-value">۳۲ میلیارد دلار</span>
+                        </div>
+                        <div class="bar-item">
+                            <span class="bar-label">امنیت و خدمات انتظامی</span>
+                            <div class="bar-track"><div class="bar-fill" style="width: 63.2%;"></div></div>
+                            <span class="bar-value">۲۴ میلیارد دلار</span>
+                        </div>
+                        <div class="bar-item">
+                            <span class="bar-label">بیمه و حمایت اجتماعی</span>
+                            <div class="bar-track"><div class="bar-fill" style="width: 63.2%;"></div></div>
+                            <span class="bar-value">۲۴ میلیارد دلار</span>
+                        </div>
+                        <div class="bar-item">
+                            <span class="bar-label">مسکن و توسعه شهری</span>
+                            <div class="bar-track"><div class="bar-fill" style="width: 57.9%;"></div></div>
+                            <span class="bar-value">۲۲ میلیارد دلار</span>
+                        </div>
+                        <div class="bar-item">
+                            <span class="bar-label">دفاع و آمادگی نظامی</span>
+                            <div class="bar-track"><div class="bar-fill" style="width: 47.4%;"></div></div>
+                            <span class="bar-value">۱۸ میلیارد دلار</span>
+                        </div>
+                        <div class="bar-item">
+                            <span class="bar-label">اقتصاد و اشتغال</span>
+                            <div class="bar-track"><div class="bar-fill" style="width: 39.5%;"></div></div>
+                            <span class="bar-value">۱۵ میلیارد دلار</span>
+                        </div>
+                        <div class="bar-item">
+                            <span class="bar-label">ذخیره احتیاطی دولت</span>
+                            <div class="bar-track"><div class="bar-fill" style="width: 26.3%;"></div></div>
+                            <span class="bar-value">۱۰ میلیارد دلار</span>
+                        </div>
+                        <div class="bar-item">
+                            <span class="bar-label">محیط زیست و منابع آب</span>
+                            <div class="bar-track"><div class="bar-fill" style="width: 23.7%;"></div></div>
+                            <span class="bar-value">۹ میلیارد دلار</span>
+                        </div>
+                        <div class="bar-item">
+                            <span class="bar-label">فناوری و زیرساخت دیجیتال</span>
+                            <div class="bar-track"><div class="bar-fill" style="width: 15.8%;"></div></div>
+                            <span class="bar-value">۶ میلیارد دلار</span>
+                        </div>
+                        <div class="bar-item">
+                            <span class="bar-label">مدیریت بحران و خدمات عمومی</span>
+                            <div class="bar-track"><div class="bar-fill" style="width: 15.8%;"></div></div>
+                            <span class="bar-value">۶ میلیارد دلار</span>
+                        </div>
+                    </div>
+
+                    <!-- جدول دقیق بودجه -->
+                    <div class="table-wrap">
+                        <table class="budget-table">
+                            <thead>
+                                <tr>
+                                    <th>بخش</th>
+                                    <th>بودجه پیشنهادی</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>آموزش و دانشگاه‌ها</td><td>۳۶ میلیارد دلار</td></tr>
+                                <tr><td>بهداشت و درمان</td><td>۳۸ میلیارد دلار</td></tr>
+                                <tr><td>امنیت و خدمات انتظامی</td><td>۲۴ میلیارد دلار</td></tr>
+                                <tr><td>دفاع و آمادگی نظامی</td><td>۱۸ میلیارد دلار</td></tr>
+                                <tr><td>حمل‌ونقل و جاده‌ها</td><td>۳۲ میلیارد دلار</td></tr>
+                                <tr><td>مسکن و توسعه شهری</td><td>۲۲ میلیارد دلار</td></tr>
+                                <tr><td>بیمه و حمایت اجتماعی</td><td>۲۴ میلیارد دلار</td></tr>
+                                <tr><td>اقتصاد و اشتغال</td><td>۱۵ میلیارد دلار</td></tr>
+                                <tr><td>محیط زیست و منابع آب</td><td>۹ میلیارد دلار</td></tr>
+                                <tr><td>فناوری و زیرساخت دیجیتال</td><td>۶ میلیارد دلار</td></tr>
+                                <tr><td>مدیریت بحران و خدمات عمومی</td><td>۶ میلیارد دلار</td></tr>
+                                <tr><td>ذخیره احتیاطی دولت</td><td>۱۰ میلیارد دلار</td></tr>
+                                <tr><td>مجموع</td><td>۲۴۰ میلیارد دلار</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <p>این تقسیم‌بندی باید در طول سال با توجه به درآمدهای واقعی و نیازهای فوری شهرها بازبینی شود. همچنین دولت باید از ایجاد تعهدات مالی بدون منبع درآمد مشخص خودداری کند.</p>
+
+                <!-- بخش ۳ -->
+                <h2 class="section-heading">۳. امنیت و نیروهای نظامی؛ موضع دولت و مسئولیت فرماندار</h2>
+                <p>یکی از موضوعاتی که در هفته‌های اخیر مورد توجه محافل سیاسی قرار گرفته، مسئله امنیت و آمادگی دفاعی ایالت است.</p>
+                <p>رئیس‌جمهور در اظهارات خود بر ضرورت تقویت امنیت ملی، آمادگی نیروهای دفاعی و حفاظت از زیرساخت‌های حیاتی تأکید کرده است. این موضع، بحث درباره نقش دولت ایالتی در همکاری با ساختارهای امنیتی و دفاعی را افزایش داده است.</p>
+                <p>در این میان باید میان مسئولیت‌های دولت فدرال و اختیارات فرماندار تفاوت قائل شد. فرماندار مسئول سیاست‌گذاری مستقل نظامی در سطح ملی نیست، اما می‌تواند در زمینه آمادگی اضطراری، حفاظت از زیرساخت‌های حیاتی، مدیریت بحران و هماهنگی نیروهای ایالتی نقش مهمی داشته باشد.</p>
+                <p>پیشنهاد می‌شود دولت جدید چهار اقدام را در اولویت قرار دهد:</p>
+
+                <ul class="clean-list">
+                    <li>تقویت پلیس محلی و افزایش حضور نیروهای خدماتی در مناطق پرخطر.</li>
+                    <li>توسعه سامانه‌های مدیریت بحران و امدادرسانی.</li>
+                    <li>حفاظت سایبری از شبکه برق، بانک‌ها، بیمارستان‌ها و سامانه‌های حمل‌ونقل.</li>
+                    <li>افزایش هماهنگی میان نهادهای ایالتی و سازمان‌های فدرال در شرایط اضطراری.</li>
+                </ul>
+
+                <p>نکته مهم آن است که افزایش بودجه امنیتی نباید به کاهش بی‌رویه بودجه آموزش، درمان و خدمات اجتماعی منجر شود. امنیت پایدار تنها با افزایش نیرو و تجهیزات حاصل نمی‌شود؛ کاهش فقر، دسترسی به آموزش و ایجاد فرصت‌های اقتصادی نیز بخشی از سیاست امنیت عمومی هستند.</p>
+
+                <!-- بخش ۴ -->
+                <h2 class="section-heading">۴. نظام بانکی، وام‌ها و فشار اقتصادی بر خانوارها</h2>
+                <p>نظام بانکی یکی از بخش‌هایی است که عملکرد آن مستقیماً بر اقتصاد خانوارها و کسب‌وکارها تأثیر می‌گذارد.</p>
+                <p>افزایش هزینه تأمین مالی، سخت‌تر شدن شرایط دریافت وام و نگرانی درباره بازپرداخت بدهی‌ها می‌تواند فعالیت اقتصادی را در شهرهای مختلف محدود کند.</p>
+                <p>دولت جدید باید با همکاری نهادهای مالی، برنامه‌ای برای بهبود دسترسی شهروندان به تسهیلات تدوین کند.</p>
+                <p>اولویت‌های پیشنهادی عبارت‌اند از:</p>
+
+                <div class="duo-grid">
+                    <div class="duo-card">
+                        <p><strong>وام مسکن:</strong> تسهیل دسترسی خانواده‌های دارای درآمد متوسط و پایین به تسهیلات خرید یا اجاره مسکن، همراه با ارزیابی توان بازپرداخت.</p>
+                    </div>
+                    <div class="duo-card">
+                        <p><strong>وام کسب‌وکار:</strong> حمایت مالی از فروشگاه‌های کوچک، شرکت‌های نوپا و واحدهای تولیدی که ظرفیت ایجاد اشتغال دارند.</p>
+                    </div>
+                    <div class="duo-card">
+                        <p><strong>حمایت از جوانان:</strong> طراحی تسهیلات آموزشی و اشتغال‌زایی برای فارغ‌التحصیلان و جوانان جویای کار.</p>
+                    </div>
+                    <div class="duo-card">
+                        <p><strong>نظارت بانکی:</strong> افزایش شفافیت در نرخ سود، هزینه‌های جانبی و شرایط قراردادهای وام.</p>
+                    </div>
+                </div>
+
+                <p>فرماندار باید توجه داشته باشد که وام ارزان بدون منابع مالی پایدار و نظارت بانکی می‌تواند به افزایش بدهی و مشکلات اقتصادی در آینده منجر شود.</p>
+
+                <!-- بخش ۵ -->
+                <h2 class="section-heading">۵. بیمه و هزینه‌های درمان؛ یکی از مطالبات اصلی شهروندان</h2>
+                <p>هزینه‌های درمان و بیمه از جمله مسائلی هستند که می‌توانند فشار قابل‌توجهی بر خانواده‌ها وارد کنند.</p>
+                <p>دولت جدید باید به دنبال افزایش پوشش بیمه‌ای، کاهش هزینه خدمات درمانی و بهبود دسترسی مناطق کم‌برخوردار به بیمارستان‌ها و مراکز درمانی باشد.</p>
+                <p>در برنامه پیشنهادی دولت، چند سیاست اهمیت ویژه‌ای دارند:</p>
+
+                <ul class="clean-list">
+                    <li>حمایت از خانواده‌های کم‌درآمد برای پرداخت حق بیمه.</li>
+                    <li>افزایش پوشش بیمه درمانی برای کارکنان مشاغل کوچک.</li>
+                    <li>نظارت بر هزینه‌های بیمارستان‌ها و مراکز درمانی.</li>
+                    <li>بهبود دسترسی به خدمات اورژانسی در شهرهای دورتر.</li>
+                    <li>افزایش شفافیت در قراردادهای بیمه و شرکت‌های ارائه‌دهنده خدمات درمانی.</li>
+                </ul>
+
+                <p>همچنین دولت باید از ایجاد طرح‌هایی که هزینه‌های بلندمدت و غیرقابل‌تأمین دارند خودداری کند.</p>
+                <div class="callout-note">
+                    <p>هدف نهایی باید این باشد که هیچ خانواده‌ای صرفاً به دلیل مشکلات مالی، از دریافت خدمات درمانی ضروری محروم نشود.</p>
+                </div>
+
+                <!-- بخش ۶ -->
+                <h2 class="section-heading">۶. حمل‌ونقل؛ ارتباط میان شهرها و توسعه اقتصادی</h2>
+                <p>حمل‌ونقل یکی از مهم‌ترین بخش‌های توسعه ایالت لاسونتراس است. فاصله جغرافیایی شهرها و تفاوت امکانات زیرساختی آن‌ها، ضرورت یک برنامه جامع حمل‌ونقل را افزایش داده است.</p>
+
+                <!-- نقشه تحلیلی اولویت ۶ شهر -->
+                <div class="cities-grid">
+                    <div class="city-card">
+                        <span class="city-badge">لوس سانتوس</span>
+                        <p>در لوس سانتوس، ترافیک و ازدحام خودروها باید در اولویت قرار گیرد. توسعه خطوط حمل‌ونقل عمومی و اصلاح مسیرهای پرتردد می‌تواند به کاهش زمان سفر کمک کند.</p>
+                    </div>
+                    <div class="city-card">
+                        <span class="city-badge">سن فیرو</span>
+                        <p>در سن فیرو، توسعه شبکه حمل‌ونقل عمومی و بهبود ارتباط مناطق مرتفع و مرکزی اهمیت دارد.</p>
+                    </div>
+                    <div class="city-card">
+                        <span class="city-badge">لیبرتی سیتی</span>
+                        <p>در لیبرتی سیتی، افزایش ظرفیت مترو، اتوبوس‌رانی و مدیریت ترافیک در مناطق پرتراکم ضروری است.</p>
+                    </div>
+                    <div class="city-card">
+                        <span class="city-badge">وایس سیتی</span>
+                        <p>در وایس سیتی، توجه به حمل‌ونقل ساحلی، توسعه مسیرهای عمومی و مقاوم‌سازی زیرساخت‌ها در برابر طوفان اهمیت دارد.</p>
+                    </div>
+                    <div class="city-card">
+                        <span class="city-badge">کارل سیتی</span>
+                        <p>در کارل سیتی، بازسازی جاده‌های صنعتی و ایجاد ارتباط بهتر میان مراکز تولیدی و مناطق تجاری می‌تواند به احیای اقتصاد کمک کند.</p>
+                    </div>
+                    <div class="city-card">
+                        <span class="city-badge">لاس ونتوراس</span>
+                        <p>در لاس ونتوراس نیز توسعه مسیرهای ارتباطی و مدیریت رفت‌وآمد گردشگران باید مورد توجه قرار گیرد.</p>
+                    </div>
+                </div>
+
+                <p>پیشنهاد می‌شود دولت جدید بخشی از بودجه عمرانی را به یک شبکه حمل‌ونقل یکپارچه میان شهرهای اصلی اختصاص دهد؛ شبکه‌ای که علاوه بر کاهش هزینه سفر، به جابه‌جایی نیروی کار و افزایش مبادلات اقتصادی کمک کند.</p>
+
+                <!-- بخش ۷ -->
+                <h2 class="section-heading">۷. مسکن، اجاره‌بها و هزینه زندگی</h2>
+                <p>یکی از چالش‌های مشترک شهرهای بزرگ ایالت، افزایش هزینه مسکن و فشار اقتصادی بر مستأجران است.</p>
+                <p>در لوس سانتوس و لیبرتی سیتی، تقاضای بالای مسکن و تمرکز فرصت‌های شغلی در مناطق مرکزی می‌تواند هزینه سکونت را افزایش دهد.</p>
+                <p>در وایس سیتی، جذابیت گردشگری و تقاضای سرمایه‌گذاری ملکی ممکن است عرضه مسکن برای ساکنان دائمی را محدود کند.</p>
+                <p>در سن فیرو نیز هزینه بالای زمین و اجاره واحدهای تجاری، فعالیت برخی مشاغل کوچک را دشوار می‌کند.</p>
+                <p>دولت باید به جای مداخله‌های کوتاه‌مدت و غیرپایدار، بر افزایش عرضه مسکن، تسهیل ساخت‌وساز مسئولانه، حمایت هدفمند از مستأجران و توسعه مناطق مسکونی جدید تمرکز کند.</p>
+                <p>همچنین لازم است آمار دقیق قیمت مسکن، نرخ اجاره و میزان واحدهای خالی به‌صورت عمومی منتشر شود.</p>
+
+                <!-- بخش ۸ -->
+                <h2 class="section-heading">۸. توسعه اقتصادی و اشتغال؛ آینده جوانان در اولویت</h2>
+                <p>ایالت لاسونتراس برای حفظ رشد اقتصادی به تنوع‌بخشی به فعالیت‌های تولیدی و خدماتی نیاز دارد.</p>
+                <p>اتکای بیش از حد به گردشگری در لاس ونتوراس و وایس سیتی، یا تمرکز فعالیت‌های اقتصادی در چند منطقه محدود، می‌تواند اقتصاد ایالت را در برابر بحران‌های منطقه‌ای و ملی آسیب‌پذیر کند.</p>
+                <p>در مقابل، سرمایه‌گذاری در فناوری، آموزش مهارت‌های شغلی، صنایع تولیدی و کسب‌وکارهای کوچک می‌تواند فرصت‌های جدیدی ایجاد کند.</p>
+                <div class="callout-note">
+                    <p>پیشنهاد می‌شود دولت جدید صندوق توسعه اشتغال ایالتی را با هدف حمایت از شرکت‌های کوچک و متوسط تأسیس کند.</p>
+                </div>
+                <p>این صندوق باید به پروژه‌هایی اولویت دهد که علاوه بر بازده اقتصادی، فرصت شغلی پایدار ایجاد می‌کنند.</p>
+
+                <!-- بخش ۹ -->
+                <h2 class="section-heading">۹. محیط زیست، انرژی و منابع آب</h2>
+                <p>توسعه اقتصادی بدون مدیریت منابع طبیعی نمی‌تواند در بلندمدت پایدار باشد.</p>
+                <p>وایس سیتی با خطر طوفان‌های ساحلی و سیلاب روبه‌رو است. لاس ونتوراس به دلیل شرایط خشک و مصرف بالای آب در بخش گردشگری، نیازمند مدیریت دقیق منابع آبی است.</p>
+                <p>در لوس سانتوس نیز آلودگی هوا و مصرف انرژی از موضوعات مهم مدیریت شهری به شمار می‌روند.</p>
+                <p>دولت جدید باید برنامه‌ای برای کاهش مصرف آب، توسعه انرژی‌های پاک، بهبود کیفیت هوا و مقاوم‌سازی زیرساخت‌ها در برابر حوادث طبیعی تدوین کند.</p>
+
+                <hr class="soft-divider">
+
+                <!-- بخش ۱۰: نقشه راه تایم‌لاین ۴ فصله -->
+                <h2 class="section-heading">۱۰. نقشه راه فرماندار جدید؛ برنامه اجرایی سال نخست</h2>
+                <p>دولت جدید برای تبدیل وعده‌ها به نتایج قابل‌اندازه‌گیری می‌تواند برنامه زیر را اجرا کند:</p>
+
+                <div class="roadmap-grid">
+                    <div class="quarter-card q1">
+                        <div class="quarter-header">
+                            <span class="quarter-title">سه ماه نخست:</span>
+                            <span class="quarter-step">فصل ۱</span>
+                        </div>
+                        <ul class="quarter-list">
+                            <li>بررسی وضعیت مالی و بدهی‌های ایالت.</li>
+                            <li>انتشار گزارش شفاف از وضعیت اقتصادی شهرها.</li>
+                            <li>تشکیل شورای هماهنگی فرمانداری و شهرداری‌ها.</li>
+                            <li>ارائه برنامه صدروزه اصلاحات.</li>
+                            <li>بررسی وضعیت بیمارستان‌ها، بیمه‌ها و زیرساخت‌های حیاتی.</li>
+                        </ul>
+                    </div>
+
+                    <div class="quarter-card q2">
+                        <div class="quarter-header">
+                            <span class="quarter-title">ماه چهارم تا ششم:</span>
+                            <span class="quarter-step">فصل ۲</span>
+                        </div>
+                        <ul class="quarter-list">
+                            <li>آغاز پروژه‌های اولویت‌دار حمل‌ونقل.</li>
+                            <li>راه‌اندازی برنامه حمایت از کسب‌وکارهای کوچک.</li>
+                            <li>ارائه بسته پیشنهادی مسکن و حمایت از مستأجران.</li>
+                            <li>تقویت سامانه مدیریت بحران.</li>
+                            <li>آغاز اصلاحات در قراردادهای دولتی و خریدهای عمومی.</li>
+                        </ul>
+                    </div>
+
+                    <div class="quarter-card q3">
+                        <div class="quarter-header">
+                            <span class="quarter-title">ماه هفتم تا نهم:</span>
+                            <span class="quarter-step">فصل ۳</span>
+                        </div>
+                        <ul class="quarter-list">
+                            <li>ارزیابی عملکرد دستگاه‌های اجرایی.</li>
+                            <li>بررسی میزان اشتغال ایجادشده.</li>
+                            <li>انتشار گزارش هزینه‌کرد بودجه.</li>
+                            <li>اصلاح طرح‌هایی که از اهداف تعیین‌شده عقب مانده‌اند.</li>
+                        </ul>
+                    </div>
+
+                    <div class="quarter-card q4">
+                        <div class="quarter-header">
+                            <span class="quarter-title">ماه دهم تا دوازدهم:</span>
+                            <span class="quarter-step">فصل ۴</span>
+                        </div>
+                        <ul class="quarter-list">
+                            <li>ارائه گزارش سالانه به شهروندان.</li>
+                            <li>ارزیابی میزان تحقق وعده‌های فرماندار.</li>
+                            <li>تدوین بودجه سال آینده براساس نتایج واقعی.</li>
+                            <li>اعلام اولویت‌های توسعه‌ای دوره بعد.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <hr class="soft-divider">
+
+                <!-- جمع‌بندی نهایی -->
+                <div class="conclusion-box">
+                    <h2 class="section-heading">جمع‌بندی نهایی</h2>
+                    <p>لاسونتراس در شرایطی قرار گرفته که تصمیم‌های دولت جدید می‌تواند مسیر اقتصادی و اجتماعی آن را برای سال‌های آینده تحت تأثیر قرار دهد.</p>
+                    <p>فرماندار جدید با مجموعه‌ای از مسئولیت‌های سنگین روبه‌رو است؛ از کنترل هزینه‌های عمومی و بهبود خدمات درمانی گرفته تا توسعه حمل‌ونقل، حمایت از کسب‌وکارها و افزایش امنیت شهروندان.</p>
+                    <p>با این حال، مهم‌ترین مسئله صرفاً میزان بودجه یا تعداد پروژه‌های عمرانی نیست؛ بلکه نحوه توزیع منابع و میزان تأثیر آن‌ها بر زندگی مردم اهمیت دارد.</p>
+                    <p>اگر دولت جدید بتواند میان توسعه اقتصادی، عدالت اجتماعی، امنیت عمومی و انضباط مالی تعادل برقرار کند، زمینه شکل‌گیری دوره‌ای باثبات‌تر برای ایالت فراهم خواهد شد.</p>
+                    <p>فرماندار جدید اکنون با یک آزمون جدی روبه‌رو است: تبدیل اعتماد سیاسی شهروندان به نتایج ملموس در زندگی روزمره آن‌ها.</p>
+
+                    <div class="editorial-signoff">
+                        <span class="unit">خبرگزاری گل‌های رنگارنگ</span>
+                        <span>واحد تحلیل سیاسی، اقتصادی و اجتماعی</span>
+                    </div>
+                </div>
+
+                <div class="article-tags">
+                    <span class="tag">#لاسونتراس</span>
+                    <span class="tag">#تحلیل_اختصاصی</span>
+                    <span class="tag">#فرماندار_جدید</span>
+                    <span class="tag">#بودجه_ایالتی</span>
+                    <span class="tag">#اقتصاد_و_امنیت</span>
+                </div>
+
+            </div>
+        </article>
+    </main>
+
+    <div class="back-btn-wrapper">
+        <a href="../index.html" class="back-home-btn">← بازگشت به اخبار لاسونتراس</a>
+    </div>
+
+    <!-- فوتر -->
+    <footer>
+        <div class="footer-links">
+            <div class="footer-row">
+                <a href="../../pages/terms.html">Terms of Use</a>
+                <a href="../../pages/privacy.html">Privacy Policy</a>
+                <a href="../../pages/cookies.html">+Manage Cookies</a>
+                <a href="../../pages/adchoices.html">Ad Choices</a>
+                <a href="../../pages/accessibility.html">Accessibility & CC</a>
+                <a href="../../pages/newsletters.html">Newsletters</a>
+                <a href="../../pages/transcripts.html">Transcripts</a>
+                <a href="../../pages/sitemap.html">Sitemap</a>
+                <a href="../../pages/about.html" class="about-link">درباره ما</a>
+            </div>
+        </div>
+
+        <div class="follow-section">
+            <div class="follow-title">📱 ما را دنبال کنید</div>
+            <a href="https://chat.whatsapp.com/Ij0qPvO3twGH7AgHeAXwxX?s=cl&p=a&ilr=1" class="whatsapp-channel-btn" target="_blank" rel="noopener">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                    <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zM223.9 438.2c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+                </svg>
+                کانال واتس‌اپ
+            </a>
+        </div>
+
+        <div class="footer-copyright">
+            <p>© ۲۰۲۶ گلهای رنگارنگ — متعلق به حامد صادقیان و محمد علی‌نیا می‌باشد و حقوق محفوظ است</p>
+            <p class="network">© ۲۰۲۶ شبکه خبر سان آندریاس ۲۰۱۹</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const btn = document.getElementById('menuBtn');
+            const dropdown = document.getElementById('menuDropdown');
+            btn.classList.toggle('active');
+            dropdown.classList.toggle('open');
+        }
+
+        window.addEventListener('scroll', function () {
+            const bar = document.getElementById('readProgress');
+            if (!bar) return;
+            const scrollTop = window.scrollY;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const progress = docHeight > 0 ? Math.min(100, (scrollTop / docHeight) * 100) : 0;
+            bar.style.width = progress + '%';
+        });
+    </script>
+</body>
+</html>
