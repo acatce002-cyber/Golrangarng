@@ -209,106 +209,75 @@
             background: linear-gradient(180deg, #fffbe6 0%, #ffd76a 55%, #e2a225 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
-           <!-- ============================================================ -->
-<!-- پوستر ۱۶:۹ شب ماندگار با قاب نئون رنگی کریسمسی               -->
-<!-- ============================================================ -->
-<style>
-    .top-poster-wrapper {
-        max-width: 1200px;
-        width: 100%;
-        margin: 16px auto 6px auto;
-        padding: 0 16px;
-        position: relative;
-        z-index: 2;
-    }
-    .xmas-neon-frame {
-        position: relative;
-        width: 100%;
-        /* اگر در کامپیوتر ارتفاعش زیاد بود، عدد زیر را مثلاً به 760px تغییر دهید */
-        max-width: 100%;
-        margin: 0 auto;
-        padding: 4px;
-        border-radius: 18px;
-        background: linear-gradient(120deg, #ff1e42, #ffd700, #00e676, #ff1e42, #ffd700, #00e676);
-        background-size: 300% 300%;
-        animation: xmasNeonFlow 5s ease infinite;
-        transition: transform 0.3s ease;
-    }
-    /* هاله نورانی نئون در اطراف قاب */
-    .xmas-neon-frame::before {
-        content: '';
-        position: absolute;
-        inset: 1px;
-        border-radius: 18px;
-        background: linear-gradient(120deg, #ff1e42, #ffd700, #00e676, #ff1e42, #ffd700, #00e676);
-        background-size: 300% 300%;
-        filter: blur(11px);
-        opacity: 0.75;
-        z-index: -1;
-        animation: xmasNeonFlow 5s ease infinite;
-        pointer-events: none;
-    }
-    .xmas-neon-frame:hover {
-        transform: translateY(-2px);
-    }
-    .xmas-neon-frame:hover::before {
-        opacity: 0.95;
-        filter: blur(14px);
-    }
-    @keyframes xmasNeonFlow {
-        0% { background-position: 0% 50%; }
-        50% { background-position: 100% 50%; }
-        100% { background-position: 0% 50%; }
-    }
-    .xmas-poster-link {
-        display: block;
-        width: 100%;
-        aspect-ratio: 16 / 9;
-        border-radius: 14px;
-        overflow: hidden;
-        background-color: #0b1914;
-        position: relative;
-        text-decoration: none;
-    }
-    .xmas-poster-link img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        display: block;
-        transition: transform 0.45s ease;
-    }
-    .xmas-neon-frame:hover .xmas-poster-link img {
-        transform: scale(1.02);
-    }
-    @media (max-width: 600px) {
-        .top-poster-wrapper {
-            margin-top: 12px;
-            padding: 0 14px;
+            filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.7));
         }
-        .xmas-neon-frame {
-            padding: 3.5px;
-            border-radius: 15px;
+        .event-subtitle {
+            font-size: 13.5px;
+            font-weight: bold;
+            color: #eef5f0;
+            text-shadow: 0 2px 6px rgba(0, 0, 0, 0.65);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
         }
-        .xmas-neon-frame::before {
-            border-radius: 15px;
-            filter: blur(9px);
-        }
-        .xmas-poster-link {
+        .event-xmas-tag {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-style: italic;
+            font-size: 11px;
+            color: #ffe28a;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 1px 9px;
             border-radius: 12px;
+            border: 1px solid rgba(255, 215, 0, 0.35);
+            direction: ltr;
         }
-    }
-</style>
-
-<div class="top-poster-wrapper">
-    <div class="xmas-neon-frame">
-        <!-- لینک گروه واتس‌اپ را در href زیر می‌توانید جایگزین کنید -->
-        <a href="https://chat.whatsapp.com/Ij0qPvO3twGH7AgHeAXwxX?s=cl&p=a&ilr=1" target="_blank" rel="noopener" class="xmas-poster-link">
-            <!-- عکس پوستر ۱۶:۹ را با نام shab-mandegar.jpg در پوشه products قرار دهید -->
-            <img src="products/shab-mandegar.jpg" alt="ویژه برنامه شب ماندگار گلهای رنگارنگ">
-        </a>
-    </div>
-</div>
-
+        .event-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-shrink: 0;
+        }
+        .coming-soon-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            background: linear-gradient(135deg, #ffd700 0%, #e59819 100%);
+            color: #24070a;
+            font-size: 13.5px;
+            font-weight: bold;
+            padding: 8px 20px;
+            border-radius: 30px;
+            box-shadow: 0 4px 18px rgba(255, 215, 0, 0.38);
+            white-space: nowrap;
+            animation: softGlow 2.4s ease-in-out infinite;
+        }
+        @keyframes softGlow {
+            0%, 100% { box-shadow: 0 4px 16px rgba(255, 215, 0, 0.35); transform: scale(1); }
+            50% { box-shadow: 0 4px 24px rgba(255, 215, 0, 0.65); transform: scale(1.03); }
+        }
+        .event-cta-hint {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 12px;
+            font-weight: bold;
+            color: #ffffff;
+            background: rgba(37, 211, 102, 0.2);
+            border: 1px solid rgba(37, 211, 102, 0.55);
+            padding: 7px 14px;
+            border-radius: 24px;
+            white-space: nowrap;
+            transition: background 0.25s;
+        }
+        .top-ad:hover .event-cta-hint {
+            background: rgba(37, 211, 102, 0.38);
+        }
+        .event-cta-hint svg {
+            width: 15px;
+            height: 15px;
+            fill: #4ef086;
+        }
         
         /* ============================ */
         /* هدر کریسمسی مدرن             */
@@ -939,669 +908,211 @@
             .footer-row a { font-size: 11px; }
             .pwa-toast { right: 10px; left: 10px; bottom: 10px; max-width: none; padding: 16px; border-radius: 14px; }
         }
-    </style>
-</head>
-<body>
+    
+        /* قفل عرض صفحه برای جلوگیری از بهم‌ریختگی */
+        html, body {
+            max-width: 100%;
+            overflow-x: hidden;
+        }
+        .main-content {
+            min-width: 0;
+        }
 
-    <!-- لایه بارش برف بسیار ملایم و سبک -->
-    <div class="snow-container" id="snowContainer" aria-hidden="true"></div>
+        /* ============================ */
+        /* پوستر ۱۶:۹ شب ماندگار با نئون کریسمسی */
+        /* ============================ */
+        .top-poster-wrapper {
+            max-width: 1200px;
+            width: 100%;
+            margin: 14px auto 4px auto;
+            padding: 0 16px;
+            position: relative;
+            z-index: 2;
+        }
+        .xmas-neon-frame {
+            position: relative;
+            width: 100%;
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 4px;
+            border-radius: 16px;
+            background: linear-gradient(120deg, #ff1e42, #ffd700, #00e676, #ff1e42, #ffd700, #00e676);
+            background-size: 300% 300%;
+            animation: xmasNeonFlow 5s ease infinite;
+            box-shadow: 0 0 16px rgba(255, 30, 66, 0.35), 0 0 22px rgba(0, 230, 118, 0.28);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .xmas-neon-frame:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 22px rgba(255, 215, 0, 0.55), 0 0 28px rgba(255, 30, 66, 0.45);
+        }
+        @keyframes xmasNeonFlow {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .xmas-poster-link {
+            display: block;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            border-radius: 12px;
+            overflow: hidden;
+            background: linear-gradient(125deg, #092017 0%, #123c2a 40%, #6e121a 100%);
+            position: relative;
+            text-decoration: none;
+        }
+        .xmas-poster-link img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.45s ease;
+        }
+        .xmas-neon-frame:hover .xmas-poster-link img {
+            transform: scale(1.02);
+        }
 
-    <!-- ============================================================ -->
-    <!-- بنر ویژه کریسمس《 شب ماندگار 》 - جایگزین تبلیغ بالایی       -->
-    <!-- لینک گروه واتس‌اپ خود را می‌توانید در href زیر جایگزین کنید -->
-    <!-- ============================================================ -->
-    <div class="top-ad-wrapper">
-        <div class="top-ad">
-            <div class="banner-xmas-pattern"></div>
-            <a href="https://chat.whatsapp.com/Ij0qPvO3twGH7AgHeAXwxX?s=cl&p=a&ilr=1" target="_blank" rel="noopener">
-                <div class="event-right">
-                    <div class="event-emblem" aria-hidden="true">
-                        <!-- نماد شیک گوی کریسمس و ستاره -->
-                        <svg width="36" height="36" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <rect x="27" y="6" width="10" height="7" rx="2" fill="#FFD700"/>
-                            <path d="M32 2V6" stroke="#FFD700" stroke-width="2.5" stroke-linecap="round"/>
-                            <circle cx="32" cy="36" r="22" fill="url(#baubleGrad)" stroke="#FFD700" stroke-width="2"/>
-                            <path d="M12 33C20 40 44 40 52 33" stroke="#FFD700" stroke-width="2" stroke-dasharray="4 3" opacity="0.85"/>
-                            <path d="M32 21L34.4 27.6L41.4 27.9L35.9 32.2L37.8 39L32 35.1L26.2 39L28.1 32.2L22.6 27.9L29.6 27.6L32 21Z" fill="#FFF4B8"/>
-                            <defs>
-                                <radialGradient id="baubleGrad" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(24 27) rotate(45) scale(34)">
-                                    <stop stop-color="#E74C3C"/>
-                                    <stop offset="1" stop-color="#6B0F1A"/>
-                                </radialGradient>
-                            </defs>
-                        </svg>
-                    </div>
-                    <div class="event-titles">
-                        <div class="event-main-title">《 شب ماندگار 》</div>
-                        <div class="event-subtitle">
-                            <span>ویژه برنامه گلهای رنگارنگ</span>
-                            <span class="event-xmas-tag">Christmas 2026</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="event-left">
-                    <span class="coming-soon-pill">✨ به زودی</span>
-                    <span class="event-cta-hint">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
-                            <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157z"/>
-                        </svg>
-                        <span>عضویت در واتس‌اپ ←</span>
-                    </span>
-                </div>
-            </a>
-        </div>
-    </div>
+        /* ============================ */
+        /* باکس اختصاصی گلهای رنگارنگ | NYTimes */
+        /* ============================ */
+        .nyt-special-box {
+            background-color: #ffffff;
+            border: 1px solid #e2e8ee;
+            border-top: 4px solid #1a1a1a;
+            border-radius: 16px;
+            padding: 24px 26px;
+            margin: 0 auto 30px auto;
+            box-shadow: 0 6px 24px rgba(15, 35, 30, 0.07);
+        }
+        .nyt-box-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-bottom: 14px;
+            margin-bottom: 18px;
+            border-bottom: 1px solid #e5e5e5;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        .nyt-brand-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13px;
+            font-weight: bold;
+            color: #b82525;
+            font-family: 'IRANSans', 'Vazirmatn', sans-serif;
+        }
+        .nyt-brand-label .nyt-divider {
+            color: #bbb;
+            font-weight: normal;
+        }
+        .nyt-brand-label .nyt-en {
+            font-family: 'Playfair Display', Georgia, serif;
+            color: #121212;
+            font-size: 14px;
+            letter-spacing: 0.4px;
+            direction: ltr;
+        }
+        .nyt-external-hint {
+            font-size: 11px;
+            color: #777;
+            background: #f4f6f8;
+            padding: 3px 10px;
+            border-radius: 12px;
+        }
+        .nyt-main-link {
+            display: block;
+            text-decoration: none;
+            color: inherit;
+        }
+        .nyt-main-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #121212;
+            line-height: 1.55;
+            margin-bottom: 12px;
+            text-align: right;
+            transition: color 0.2s;
+        }
+        .nyt-main-link:hover .nyt-main-title {
+            color: #b82525;
+        }
+        .nyt-main-excerpt {
+            font-size: 14.5px;
+            color: #555555;
+            line-height: 1.85;
+            margin-bottom: 10px;
+        }
+        .nyt-read-time {
+            font-size: 11.5px;
+            color: #767676;
+            font-weight: bold;
+            margin-bottom: 14px;
+            display: inline-block;
+        }
+        .nyt-image-wrap {
+            width: 100%;
+            border-radius: 10px;
+            overflow: hidden;
+            background: linear-gradient(135deg, #132820, #1f3344);
+            margin-bottom: 6px;
+        }
+        .nyt-image-wrap img {
+            width: 100%;
+            max-height: 480px;
+            object-fit: cover;
+            object-position: top center;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+        .nyt-main-link:hover .nyt-image-wrap img {
+            transform: scale(1.03);
+        }
+        .nyt-photo-credit {
+            font-size: 11px;
+            color: #888888;
+            text-align: left;
+            margin-bottom: 18px;
+        }
+        .nyt-sub-list {
+            border-top: 1px solid #dfdfdf;
+        }
+        .nyt-sub-item {
+            display: block;
+            padding: 15px 0;
+            border-bottom: 1px solid #e6e6e6;
+            text-decoration: none;
+            color: inherit;
+            transition: padding-right 0.2s;
+        }
+        .nyt-sub-item:last-child {
+            border-bottom: none;
+            padding-bottom: 4px;
+        }
+        .nyt-sub-item:hover {
+            padding-right: 6px;
+        }
+        .nyt-sub-title {
+            font-size: 16.5px;
+            font-weight: bold;
+            color: #121212;
+            line-height: 1.6;
+            margin-bottom: 5px;
+            transition: color 0.2s;
+        }
+        .nyt-sub-item:hover .nyt-sub-title {
+            color: #b82525;
+        }
+        .nyt-sub-time {
+            font-size: 11px;
+            color: #767676;
+        }
 
-    <!-- هدر کریسمسی -->
-    <header class="main-header">
-        <div class="header-container">
-            <div class="header-brand">
-                <button class="menu-btn" id="menuBtn" onclick="toggleMenu()" aria-label="منو">
-                    <span></span><span></span><span></span>
-                </button>
-                <div class="brand-text">
-                    <div class="brand-title-row">
-                        <div class="brand-title">
-                            <!-- کلاه قرمز کریسمس روی نام سایت -->
-                            <svg class="santa-hat-svg" viewBox="0 0 64 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                                <path d="M12 42C13 22 28 8 46 11C52 12 56 17 55 23C47 19 41 21 38 27C35 32 39 39 42 42H12Z" fill="url(#hatRed)"/>
-                                <rect x="7" y="38" width="40" height="10" rx="5" fill="#FFFFFF" stroke="#E8EDF2" stroke-width="1.5"/>
-                                <circle cx="55" cy="23" r="6" fill="#FFFFFF" stroke="#E8EDF2" stroke-width="1.5"/>
-                                <defs>
-                                    <linearGradient id="hatRed" x1="12" y1="10" x2="52" y2="42" gradientUnits="userSpaceOnUse">
-                                        <stop stop-color="#E53935"/>
-                                        <stop offset="1" stop-color="#8E0E0E"/>
-                                    </linearGradient>
-                                </defs>
-                            </svg>
-                            گلهای رنگارنگ
-                        </div>
-
-                        <!-- درخت کریسمس متحرک، کوچک و مدرن جلوی نوشته -->
-                        <svg class="xmas-tree-svg" viewBox="0 0 48 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                            <!-- تنه درخت -->
-                            <rect x="20.5" y="45" width="7" height="8" rx="2" fill="#7B4B2A"/>
-                            <!-- لایه پایین -->
-                            <path d="M24 23L42 46H6L24 23Z" fill="url(#pine3)"/>
-                            <!-- لایه میانی -->
-                            <path d="M24 15L38 35H10L24 15Z" fill="url(#pine2)"/>
-                            <!-- لایه بالا -->
-                            <path d="M24 8L34 24H14L24 8Z" fill="url(#pine1)"/>
-                            <!-- ستاره طلایی بالا -->
-                            <path class="tree-star" d="M24 1.5L25.7 5.7L30.2 6L26.7 8.8L27.8 13.2L24 10.7L20.2 13.2L21.3 8.8L17.8 6L22.3 5.7L24 1.5Z" fill="#FFD700"/>
-                            <!-- چراغ‌های تزئینی چشمک‌زن -->
-                            <circle class="ornament-1" cx="21" cy="21" r="2" fill="#FF4D4D"/>
-                            <circle class="ornament-2" cx="28" cy="29" r="2.1" fill="#FFD700"/>
-                            <circle class="ornament-3" cx="18" cy="33" r="2" fill="#5CE1E6"/>
-                            <circle class="ornament-4" cx="31" cy="40" r="2.2" fill="#FF4D4D"/>
-                            <circle class="ornament-1" cx="19" cy="41" r="2" fill="#FFD700"/>
-                            <defs>
-                                <linearGradient id="pine1" x1="24" y1="8" x2="24" y2="24" gradientUnits="userSpaceOnUse">
-                                    <stop stop-color="#2ECC71"/>
-                                    <stop offset="1" stop-color="#1E8449"/>
-                                </linearGradient>
-                                <linearGradient id="pine2" x1="24" y1="15" x2="24" y2="35" gradientUnits="userSpaceOnUse">
-                                    <stop stop-color="#27AE60"/>
-                                    <stop offset="1" stop-color="#145A32"/>
-                                </linearGradient>
-                                <linearGradient id="pine3" x1="24" y1="23" x2="24" y2="46" gradientUnits="userSpaceOnUse">
-                                    <stop stop-color="#1E8449"/>
-                                    <stop offset="1" stop-color="#0B3B20"/>
-                                </linearGradient>
-                            </defs>
-                        </svg>
-                    </div>
-                    <div class="brand-subtitle">پایگاه خبری مستقل</div>
-                </div>
-            </div>
-
-            <!-- نشان انگلیسی Christmas 2026 -->
-            <div class="christmas-2026-badge">
-                <span class="c-flake">❄</span>
-                <span class="c-text">Christmas 2026</span>
-                <span class="c-flake">❄</span>
-            </div>
-        </div>
-        <div class="xmas-lights-bar"></div>
-    </header>
-
-    <!-- منو -->
-    <div class="menu-dropdown" id="menuDropdown">
-        <div class="menu-inner">
-            <a href="bours.html">
-                <span class="menu-icon">📊</span>
-                <span>تحلیل بورس</span>
-            </a>
-            <a href="shop.html">
-                <span class="menu-icon">🛍️</span>
-                <span>فروشگاه</span>
-            </a>
-            <a href="LASVENTRAS/index.html">
-                <span class="menu-icon">📍</span>
-                <span>اخبار لاسونتراس</span>
-            </a>
-            <a href="https://chat.whatsapp.com/Ij0qPvO3twGH7AgHeAXwxX?s=cl&p=a&ilr=1" target="_blank">
-                <span class="menu-icon">💬</span>
-                <span>کانال واتس‌اپ</span>
-            </a>
-            <a href="pages/about.html">
-                <span class="menu-icon">ℹ️</span>
-                <span>درباره ما</span>
-            </a>
-        </div>
-    </div>
-
-    <!-- بنر لاسونتراس - جمع‌وجور -->
-    <div class="lasontras-banner-wrap">
-        <a href="LASVENTRAS/index.html" class="lasontras-banner">
-            <div class="lasontras-image">
-                <img src="products/lasontras.jpg" alt="لاسونتراس" onerror="this.style.display='none'; this.parentElement.innerHTML='📍'; this.parentElement.style.fontSize='20px';">
-            </div>
-            <div class="lasontras-content">
-                <span class="lasontras-label">اختصاصی</span>
-                <span class="lasontras-title">ایالت لاسونتراس</span>
-                <span class="lasontras-subtitle">پوشش لحظه‌ای رویدادهای محلی و سیاسی</span>
-            </div>
-            <div class="lasontras-arrow">←</div>
-        </a>
-    </div>
-
-    <!-- محتوای اصلی -->
-    <div class="main-content">
-
-        <!-- ============================ -->
-        <!-- خبر فوری - اسلایدر مدرن     -->
-        <!-- ============================ -->
-        <div class="urgent-news-section">
-            <div class="urgent-news-card">
-                <div class="urgent-header">
-                    <div class="urgent-badge">فوری</div>
-                    <div class="urgent-title-header">اخبار لحظه‌ای</div>
-                    <div class="urgent-nav">
-                        <button class="urgent-nav-btn" onclick="urgentPrev()">‹</button>
-                        <span class="urgent-counter"><span id="urgentCurrent">1</span>/7</span>
-                        <button class="urgent-nav-btn" onclick="urgentNext()">›</button>
-                    </div>
-                </div>
-                <div class="urgent-list" id="urgentList">
-                    <div class="urgent-item active">
-                        <div class="urgent-item-content">
-                            <div class="urgent-item-title">فوری/پنتاگون اعلام کرد که موشک‌های زمین به هوای جمهوری اسلامی عامل سرنگونی جنگنده اف-۱۶ آمریکا اس</div>
-                            <div class="urgent-item-meta"><span class="urgent-item-source">سیاسی</span></div>
-                        </div>
-                    </div>
-                    <div class="urgent-item">
-                        <div class="urgent-item-content">
-                            <div class="urgent-item-title">وای نت: هر لحظه ممکن است اسرائیل بطور ناگهانی به ایران حمله کند</div>
-                            <div class="urgent-item-meta"><span class="urgent-item-source">سیاسی</span></div>
-                        </div>
-                    </div>
-                    <div class="urgent-item">
-                        <div class="urgent-item-content">
-                            <div class="urgent-item-title">احتمال حمله گسترده امریکا به ایران تا آخر سال 2026 در سایت شرط بندی پلی مارکت به 9 درصد کاهش یافت</div>
-                            <div class="urgent-item-meta"><span class="urgent-item-source">سیاسی</span></div>
-                        </div>
-                    </div>
-                    <div class="urgent-item">
-                        <div class="urgent-item-content">
-                            <div class="urgent-item-title">هم اکنون گزارش ها از وقوع انفجار های بزرگ در لنگرگاه بندر فجیره، امارات</div>
-                            <div class="urgent-item-meta"><span class="urgent-item-source">نظامی</span></div>
-                        </div>
-                    </div>
-                    <div class="urgent-item">
-                        <div class="urgent-item-content">
-                            <div class="urgent-item-title">فوری/شلیک موشک به سوی تنگه</div>
-                            <div class="urgent-item-meta"><span class="urgent-item-source">خاورمیانه</span></div>
-                        </div>
-                    </div>
-                    <div class="urgent-item">
-                        <div class="urgent-item-content">
-                            <div class="urgent-item-title">ترامپ:به توافق طولانی مدت با ایران نرسیم عملیات نظامی رو از سر میگیریم</div>
-                            <div class="urgent-item-meta"><span class="urgent-item-source">سیاسی</span></div>
-                        </div>
-                    </div>
-                    <div class="urgent-item">
-                        <div class="urgent-item-content">
-                            <div class="urgent-item-title">نیویورک تایمز: خلبان آمریکایی کمتر از یک ساعت در آب شناور بود و بعد نجات پیدا کرد</div>
-                            <div class="urgent-item-meta"><span class="urgent-item-source">سیاسی</span></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="urgent-dots" id="urgentDots">
-                    <span class="urgent-dot active" onclick="urgentGo(0)"></span>
-                    <span class="urgent-dot" onclick="urgentGo(1)"></span>
-                    <span class="urgent-dot" onclick="urgentGo(2)"></span>
-                    <span class="urgent-dot" onclick="urgentGo(3)"></span>
-                    <span class="urgent-dot" onclick="urgentGo(4)"></span>
-                    <span class="urgent-dot" onclick="urgentGo(5)"></span>
-                    <span class="urgent-dot" onclick="urgentGo(6)"></span>
-                </div>
-            </div>
-        </div>
-
-        <!-- ==================================== -->
-        <!-- بخش ۱: تحلیل ویژه                   -->
-        <!-- ==================================== -->
-        <div class="section-header">
-            <h2 class="section-title">تحلیل ویژه</h2>
-        </div>
-        <!-- ========================================== -->
-<!-- باکس اختصاصی گلهای رنگارنگ | NYTimes       -->
-<!-- ========================================== -->
-<style>
-    .nyt-special-box {
-        background-color: #ffffff;
-        border: 1px solid #e2e8ee;
-        border-top: 4px solid #1a1a1a;
-        border-radius: 16px;
-        padding: 24px 26px;
-        margin: 0 auto 32px auto;
-        box-shadow: 0 6px 24px rgba(15, 35, 30, 0.07);
-    }
-    .nyt-box-header {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        padding-bottom: 14px;
-        margin-bottom: 18px;
-        border-bottom: 1px solid #e5e5e5;
-        gap: 10px;
-        flex-wrap: wrap;
-    }
-    .nyt-brand-label {
-        display: inline-flex;
-        align-items: center;
-        gap: 8px;
-        font-size: 13px;
-        font-weight: bold;
-        color: #b82525;
-        font-family: 'IRANSans', 'Vazirmatn', sans-serif;
-    }
-    .nyt-brand-label .nyt-divider {
-        color: #bbb;
-        font-weight: normal;
-    }
-    .nyt-brand-label .nyt-en {
-        font-family: 'Playfair Display', Georgia, serif;
-        color: #121212;
-        font-size: 14px;
-        letter-spacing: 0.4px;
-        direction: ltr;
-    }
-    .nyt-external-hint {
-        font-size: 11px;
-        color: #777;
-        background: #f4f6f8;
-        padding: 3px 10px;
-        border-radius: 12px;
-    }
-    .nyt-main-link {
-        display: block;
-        text-decoration: none;
-        color: inherit;
-    }
-    .nyt-main-title {
-        font-size: 25px;
-        font-weight: bold;
-        color: #121212;
-        line-height: 1.5;
-        margin-bottom: 12px;
-        transition: color 0.2s;
-    }
-    .nyt-main-link:hover .nyt-main-title {
-        color: #b82525;
-    }
-    .nyt-main-excerpt {
-        font-size: 15px;
-        color: #555555;
-        line-height: 1.85;
-        margin-bottom: 10px;
-    }
-    .nyt-read-time {
-        font-size: 11.5px;
-        color: #767676;
-        font-weight: bold;
-        margin-bottom: 16px;
-        display: inline-block;
-    }
-    .nyt-image-wrap {
-        width: 100%;
-        border-radius: 10px;
-        overflow: hidden;
-        background: linear-gradient(135deg, #132820, #1f3344);
-        margin-bottom: 6px;
-    }
-    .nyt-image-wrap img {
-        width: 100%;
-        max-height: 520px;
-        object-fit: cover;
-        object-position: top center;
-        display: block;
-        transition: transform 0.5s ease;
-    }
-    .nyt-main-link:hover .nyt-image-wrap img {
-        transform: scale(1.03);
-    }
-    .nyt-photo-credit {
-        font-size: 11px;
-        color: #888888;
-        text-align: left;
-        margin-bottom: 18px;
-    }
-    .nyt-sub-list {
-        border-top: 1px solid #dfdfdf;
-    }
-    .nyt-sub-item {
-        display: block;
-        padding: 16px 0;
-        border-bottom: 1px solid #e6e6e6;
-        text-decoration: none;
-        color: inherit;
-        transition: background-color 0.2s, padding-right 0.2s;
-    }
-    .nyt-sub-item:last-child {
-        border-bottom: none;
-        padding-bottom: 4px;
-    }
-    .nyt-sub-item:hover {
-        padding-right: 6px;
-    }
-    .nyt-sub-title {
-        font-size: 17px;
-        font-weight: bold;
-        color: #121212;
-        line-height: 1.6;
-        margin-bottom: 6px;
-        transition: color 0.2s;
-    }
-    .nyt-sub-item:hover .nyt-sub-title {
-        color: #b82525;
-    }
-    .nyt-sub-time {
-        font-size: 11px;
-        color: #767676;
-    }
-    @media (max-width: 600px) {
-        .nyt-special-box { padding: 18px 16px; }
-        .nyt-main-title { font-size: 20px; }
-        .nyt-main-excerpt { font-size: 13.5px; }
-        .nyt-sub-title { font-size: 15px; }
-        .nyt-image-wrap img { max-height: 360px; }
-    }
-</style>
-
-<section class="nyt-special-box">
-    <!-- نوار عنوان بالایی -->
-    <div class="nyt-box-header">
-        <div class="nyt-brand-label">
-            <span>اختصاصی گلهای رنگارنگ</span>
-            <span class="nyt-divider">|</span>
-            <span class="nyt-en">nytimes</span>
-        </div>
-        <span class="nyt-external-hint">گزارش ویژه بین‌الملل ↗</span>
-    </div>
-
-    <!-- خبر اصلی (لینک اول) -->
-    <a href="https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html" target="_blank" rel="noopener noreferrer" class="nyt-main-link">
-        <h2 class="nyt-main-title">مدیرعامل انویدیا در مصاحبه با قانون‌گذاران ۱۳۸ بار گفت «به یاد نمی‌آورم»</h2>
-        <p class="nyt-main-excerpt">جنسن هوانگ همچنین به اعضای مجلس نمایندگان گفت پس از همراهی رئیس‌جمهور ترامپ در سفر ماه مه به چین، با زنی مرتبط با دستگاه اطلاعاتی چین دیدار کرده است.</p>
-        <span class="nyt-read-time">۵ دقیقه مطالعه</span>
-
-        <div class="nyt-image-wrap">
-            <!-- عکس را با نام jensen-huang-congress.jpg در پوشه products قرار دهید -->
-            <img src="products/jensen-huang-congress.jpg" alt="جنسن هوانگ مدیرعامل انویدیا در کنگره" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.style.height='260px';this.removeAttribute('src');">
-        </div>
-        <div class="nyt-photo-credit">عکس: کنی هالستون / نیویورک تایمز</div>
-    </a>
-
-    <!-- خبرهای مرتبط زیر عکس (لینک دوم تا چهارم) -->
-    <div class="nyt-sub-list">
-        <a href="https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html" target="_blank" rel="noopener noreferrer" class="nyt-sub-item">
-            <h3 class="nyt-sub-title">۵ نکته کلیدی از شهادت پشت درهای بسته هوانگ در کنگره</h3>
-            <span class="nyt-sub-time">۴ دقیقه مطالعه</span>
-        </a>
-
-        <a href="https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html" target="_blank" rel="noopener noreferrer" class="nyt-sub-item">
-            <h3 class="nyt-sub-title">رقابت هوش مصنوعی آمریکا و چین، جهانی از تماشاگران نگران ساخته است</h3>
-            <span class="nyt-sub-time">۶ دقیقه مطالعه</span>
-        </a>
-
-        <a href="https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html" target="_blank" rel="noopener noreferrer" class="nyt-sub-item">
-            <h3 class="nyt-sub-title">همدردی و خشم در چین پس از بازجویی هوانگ در کنگره</h3>
-            <span class="nyt-sub-time">۲ دقیقه مطالعه</span>
-        </a>
-    </div>
-</section>
-
-
-        <a href="N1/news32.html" class="hero-card">
-            <div class="hero-image">
-                <div class="hero-badge">فناوری جهانی</div>
-                <img src="products/microsoft-outage.jpg" alt="قطعی مایکروسافت" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
-            </div>
-            <div class="hero-content">
-                <div class="hero-category">تکنولوژی و امنیت</div>
-                <h2 class="hero-title">تلاش بی‌وقفه مایکروسافت برای رفع مشکل؛ قطعی گسترده به دومین روز خود کشیده شد</h2>
-                <p class="hero-excerpt">
-                    بحران در سیستم‌های ابری و سرورهای مایکروسافت وارد دومین روز خود شد. مهندسان این شرکت در سراسر جهان در حال مسابقه با زمان هستند تا این اختلال بی‌سابقه را برطرف کنند.
-                </p>
-                <div class="hero-meta">
-                    <span>✍️ سرویس فناوری</span>
-                    <span>📅 ۱۳ نوامبر ۲۰۲۶</span>
-                    <span>🕐 ۱۴:۱۵ بعدازظهر</span>
-                </div>
-            </div>
-        </a>
-
-        <div class="featured-grid">
-            <a href="N1/news33.html" class="featured-card">
-                <div class="featured-topic">| تحلیل ویژه</div>
-                <img src="products/air-traffic.jpg" alt="سیستم ترافیک هوایی" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
-                <div class="featured-overlay">
-                    <span class="featured-label">تحلیل ویژه</span>
-                    <div class="featured-title">توقف سراسری پروازها، ضعف‌های مزمن سیستم ترافیک هوایی را نمایان کرد</div>
-                </div>
-            </a>
-            <a href="N1/news24.html" class="featured-card">
-                <div class="featured-topic">| تکنولوژی</div>
-                <img src="products/ai-stress.jpg" alt="استرس هوش مصنوعی در آمریکا و چین" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
-                <div class="featured-overlay">
-                    <span class="featured-label">تحلیل</span>
-                    <div class="featured-title">هوش مصنوعی در حال ایجاد سطوح کاملاً متفاوتی از استرس در آمریکا و چین است</div>
-                </div>
-            </a>
-            <a href="N1/news20.html" class="featured-card">
-                <div class="featured-topic">| تحلیل</div>
-                <img src="products/china-ai.jpg" alt="چین در مسابقه هوش مصنوعی" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
-                <div class="featured-overlay">
-                    <span class="featured-label">تحلیل</span>
-                    <div class="featured-title">چین در مسابقه هوش مصنوعی به پیش می‌رود؛ صنعت جهانی در آستانه نقطه عطف</div>
-                </div>
-            </a>
-            <a href="N1/news-nvidia.html" class="featured-card">
-                <div class="featured-topic">| تکنولوژی</div>
-                <img src="products/nvidia.jpg" alt="انویدیا" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
-                <div class="featured-overlay">
-                    <span class="featured-label">خبر ویژه</span>
-                    <div class="featured-title">احتمال ثبت یکی از بزرگ‌ترین طلاق‌های تاریخ فناوری برای مدیرعامل مستعفی انویدیا</div>
-                </div>
-            </a>
-            <a href="N1/news19.html" class="featured-card">
-                <div class="featured-topic">| سیاسی</div>
-                <img src="products/doj-news.jpg" alt="وزارت دادگستری" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
-                <div class="featured-overlay">
-                    <span class="featured-label">اختصاصی GRG</span>
-                    <div class="featured-title">تماس تلفنی پرتنش و استعفا، تحقیقات وزارت دادگستری درباره دشمنان اصلی ترامپ را به هم ریخت</div>
-                </div>
-            </a>
-        </div>
-
-        <!-- ==================================== -->
-        <!-- بخش ۲: اخبار سیاسی                   -->
-        <!-- ==================================== -->
-        <div class="section-header">
-            <h2 class="section-title">اخبار سیاسی</h2>
-        </div>
-
-        <div class="news-grid">
-            <a href="N1/news-senator.html" class="news-card">
-                <div class="news-card-image">
-                    <div class="news-card-badge">| سیاسی</div>
-                    <img src="products/senator.jpg" alt="کریس ون هولن" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
-                </div>
-                <div class="news-card-content">
-                    <div class="news-card-category">سیاسی</div>
-                    <h3 class="news-card-title">کریس ون هولن: آمریکا باید از تمام ابزارها برای پایان جنگ استفاده کند</h3>
-                    <div class="news-card-meta">
-                        <span>✍️ سرویس بین‌الملل</span>
-                        <span>📅 ۱۳ نوامبر</span>
-                    </div>
-                </div>
-            </a>
-            <a href="N1/news15.html" class="news-card">
-                <div class="news-card-image">
-                    <div class="news-card-badge">| سیاسی</div>
-                    <img src="products/ai-news.jpg" alt="هشدار غول‌های هوش مصنوعی" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
-                </div>
-                <div class="news-card-content">
-                    <div class="news-card-category">سیاسی</div>
-                    <h3 class="news-card-title">هشدارهای غول‌های هوش مصنوعی مانند یک نقطه عطف سیاسی به نظر می‌رسد</h3>
-                    <div class="news-card-meta">
-                        <span>✍️ تحریریه</span>
-                        <span>📅 ۱۵ سپتامبر</span>
-                    </div>
-                </div>
-            </a>
-            <a href="N1/news16.html" class="news-card">
-                <div class="news-card-image">
-                    <div class="news-card-badge">تحلیل</div>
-                    <img src="products/china-ai.jpg" alt="تحلیل ترامپ و چین" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
-                </div>
-                <div class="news-card-content">
-                    <div class="news-card-category">تحلیل سیاسی</div>
-                    <h3 class="news-card-title">ترامپ ترمز هوش مصنوعی را نمی‌کشد چون می‌خواهد چین را شکست دهد</h3>
-                    <div class="news-card-meta">
-                        <span>✍️ آناهیتا بهرامی</span>
-                        <span>📅 ۱۵ سپتامبر</span>
-                    </div>
-                </div>
-            </a>
-        </div>
-
-        <!-- ==================================== -->
-        <!-- بخش ۳: آخرین اخبار                   -->
-        <!-- ==================================== -->
-        <div class="section-header">
-            <h2 class="section-title">آخرین اخبار</h2>
-        </div>
-        <!-- ========================================== -->
-<!-- لیست آخرین اخبار | اختصاصی گلهای رنگارنگ و NYTimes -->
-<!-- ========================================== -->
-<section class="nyt-special-box" style="margin-bottom: 24px;">
-    <div class="nyt-box-header">
-        <div class="nyt-brand-label">
-            <span>اختصاصی گلهای رنگارنگ</span>
-            <span class="nyt-divider">|</span>
-            <span class="nyt-en">nytimes</span>
-        </div>
-        <span class="nyt-external-hint">تازه‌ترین خبرهای جهان ↗</span>
-    </div>
-
-    <div class="nyt-sub-list" style="border-top: none;">
-        <a href="https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html" target="_blank" rel="noopener noreferrer" class="nyt-sub-item" style="padding-top: 4px;">
-            <h3 class="nyt-sub-title">رهبر حزب‌الله از رویارویی تازه با دولت لبنان خبر داد</h3>
-            <span class="nyt-sub-time">۳ دقیقه مطالعه</span>
-        </a>
-
-        <a href="https://www.nytimes.com/2026/12/05/business/uncrustables-smuckers-shortage.html" target="_blank" rel="noopener noreferrer" class="nyt-sub-item">
-            <h3 class="nyt-sub-title">هشدار درباره احتمال کمبود ساندویچ‌های آنکراستابلز؛ موج نگرانی در میان مصرف‌کنندگان</h3>
-            <span class="nyt-sub-time">۴ دقیقه مطالعه</span>
-        </a>
-
-        <a href="https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html" target="_blank" rel="noopener noreferrer" class="nyt-sub-item">
-            <h3 class="nyt-sub-title">رئیس دستگاه اطلاعاتی بریتانیا: درگیری‌های جهانی در حال درهم‌آمیختن هستند و پایان‌دادن به آن‌ها دشوارتر شده است</h3>
-            <span class="nyt-sub-time">۴ دقیقه مطالعه</span>
-        </a>
-
-        <a href="https://www.nytimes.com/2026/12/04/us/chi-mcbride-dead.html" target="_blank" rel="noopener noreferrer" class="nyt-sub-item">
-            <h3 class="nyt-sub-title">چی مک‌براید، بازیگر توانمند سینما و تلویزیون، در ۶۵ سالگی درگذشت</h3>
-            <span class="nyt-sub-time">۳ دقیقه مطالعه</span>
-        </a>
-
-        <a href="https://www.nytimes.com/2026/12/04/world/europe/uk-college-student-murder-sentencing-dexter.html" target="_blank" rel="noopener noreferrer" class="nyt-sub-item">
-            <h3 class="nyt-sub-title">دانشجوی پزشکی قانونی شیفته سریال «دکستر» به جرم قتل به ۲۵ سال زندان محکوم شد</h3>
-            <span class="nyt-sub-time">۳ دقیقه مطالعه</span>
-        </a>
-
-        <a href="https://www.nytimes.com/2026/12/04/us/gamestop-ebay-game-informer-auction-vault.html" target="_blank" rel="noopener noreferrer" class="nyt-sub-item">
-            <h3 class="nyt-sub-title">وقتی حراج پرسر‌وصدای بازی‌های ویدیویی به ۱۰۰ میلیون دلار رسید، ای‌بی آن را متوقف کرد</h3>
-            <span class="nyt-sub-time">۴ دقیقه مطالعه</span>
-        </a>
-
-        <a href="https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html" target="_blank" rel="noopener noreferrer" class="nyt-sub-item">
-            <h3 class="nyt-sub-title">مقامات پاکستان: شورشیان به یک پروژه بزرگ معدنی حمله کرده و تعدادی را گروگان گرفتند</h3>
-            <span class="nyt-sub-time">۳ دقیقه مطالعه</span>
-        </a>
-
-        <a href="https://www.nytimes.com/2026/12/04/science/gaia-data-proxima-c.html" target="_blank" rel="noopener noreferrer" class="nyt-sub-item">
-            <h3 class="nyt-sub-title">یک تلسکوپ ازکارافتاده ممکن است سیاره‌ای بحث‌برانگیز را رصد کرده باشد</h3>
-            <span class="nyt-sub-time">۴ دقیقه مطالعه</span>
-        </a>
-
-        <!-- لینک خبر سقوط F-16 در لیست ارسالی نبود؛ هر وقت لینک را داشتی جای # بگذار -->
-        <a href="#" target="_blank" rel="noopener noreferrer" class="nyt-sub-item">
-            <h3 class="nyt-sub-title">خلبان نیروی هوایی پس از سقوط جنگنده F-16 در تنگه هرمز نجات یافت</h3>
-            <span class="nyt-sub-time">۳ دقیقه مطالعه</span>
-        </a>
-    </div>
-</section>
-
-
-        <div class="quick-news-grid">
-            <a href="N1/news26.html" class="quick-news-item">
-                <span class="quick-news-topic">| سیاسی</span>
-                <div class="quick-news-title">رفع ممنوعیت پروازهای ایرانی به فرودگاه نجف</div>
-                <div class="quick-news-desc">پس از هفته‌ها توقف، پروازهای ایرانی به فرودگاه نجف از سر گرفته شد.</div>
-            </a>
-            <a href="N1/news27.html" class="quick-news-item">
-                <span class="quick-news-topic">| سیاسی</span>
-                <div class="quick-news-title">ادعای کشته شدن ۴ کارشناس ایرانی در یمن</div>
-                <div class="quick-news-desc">منابع ناشناس مدعی شدند ۴ کارشناس ایرانی در یمن کشته شده‌اند.</div>
-            </a>
-            <a href="N1/news28.html" class="quick-news-item">
-                <span class="quick-news-topic">| سیاسی</span>
-                <div class="quick-news-title">بررسی نقش احتمالی تهران در طرح بمب‌گذاری</div>
-                <div class="quick-news-desc">گزارش‌ها از بررسی نقش احتمالی تهران در یک طرح بمب‌گذاری خبر می‌دهند.</div>
-            </a>
-            <a href="N1/news17.html" class="quick-news-item">
-                <span class="quick-news-topic">| تکنولوژی</span>
-                <div class="quick-news-title">سقوط سهام مرتبط با هوش مصنوعی پس از درخواست مدیران ارشد صنعت</div>
-                <div class="quick-news-desc">سهام شرکت‌های مرتبط با هوش مصنوعی با افت شدیدی روبرو شدند.</div>
-            </a>
-            <a href="N1/news18.html" class="quick-news-item">
-                <span class="quick-news-topic">| تکنولوژی</span>
-                <div class="quick-news-title">شرکت‌های پیشرو هوش مصنوعی درباره ایجاد نهاد استانداردسازی گفتگو کرده‌اند</div>
-                <div class="quick-news-desc">غول‌های تکنولوژی به دنبال ایجاد استانداردهای جدید هستند.</div>
-            </a>
-            <a href="N1/news21.html" class="quick-news-item">
-                <span class="quick-news-topic">| بین‌الملل</span>
-                <div class="quick-news-title">هشدار چین به آمریکا درباره فضا؛ با رقابت تسلیحاتی مخالفیم</div>
-                <div class="quick-news-desc">پکن نسبت به جنگی شدن فضا به واشنگتن هشدار داد.</div>
-            </a>
-            <a href="N1/news22.html" class="quick-news-item">
-                <span class="quick-news-topic">| بین‌الملل</span>
-                <div class="quick-news-title">محبوبیت ترامپ افزایش یافت؛ حمایت از رئیس‌جمهور آمریکا به ۳۵ درصد رسید</div>
-                <div class="quick-news-desc">آخرین نظرسنجی‌ها از رشد محبوبیت دونالد ترامپ خبر می‌دهند.</div>
-            </a>
-        </div>
-
-    </div>
-
-    <!-- ============================================================ -->
-<!-- بخش جدید: آخر هفته چی بپزیم؟ | گلهای رنگارنگ و NYTimes        -->
-<!-- این کد را دقیقاً پایین بخش «آخرین اخبار» (قبل از پایان main-content) قرار دهید -->
-<!-- ============================================================ -->
-<style>
+        /* ============================ */
+        /* بخش آشپزی آخر هفته           */
+        /* ============================ */
+        
     .cooking-section-wrap {
         background-color: #ffffff;
         border: 1px solid #e2e8ee;
@@ -1746,9 +1257,676 @@
             font-size: 10.5px;
         }
     }
-</style>
 
-<section class="cooking-section-wrap">
+
+        /* ============================ */
+        /* بخش هواشناسی اسلایدی جمع‌وجور */
+        /* ============================ */
+        .weather-section-wrap {
+            width: 100%;
+            max-width: 100%;
+            min-width: 0;
+            margin: 12px auto 26px auto;
+            overflow: hidden;
+        }
+        .weather-top-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            gap: 8px;
+        }
+        .weather-heading {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            font-size: 15.5px;
+            font-weight: bold;
+            color: #14221c;
+            font-family: 'IRANSans', 'Vazirmatn', sans-serif;
+        }
+        .weather-heading::before {
+            content: '';
+            width: 4px;
+            height: 18px;
+            background: linear-gradient(180deg, #b82525, #145a32);
+            border-radius: 3px;
+        }
+        .weather-nav-controls {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            flex-shrink: 0;
+        }
+        .weather-arrow-btn {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            border: 1px solid #d8dee4;
+            background-color: #ffffff;
+            color: #1a1a1a;
+            font-size: 15px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s ease;
+        }
+        .weather-arrow-btn:hover {
+            background-color: #121212;
+            border-color: #121212;
+            color: #ffffff;
+        }
+        .weather-track {
+            display: flex;
+            flex-wrap: nowrap;
+            gap: 10px;
+            width: 100%;
+            max-width: 100%;
+            overflow-x: auto;
+            overflow-y: hidden;
+            scroll-snap-type: x mandatory;
+            scroll-behavior: smooth;
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: none;
+            padding: 2px 0 6px 0;
+        }
+        .weather-track::-webkit-scrollbar {
+            display: none;
+        }
+        .weather-card {
+            flex: 0 0 82%;
+            width: 82%;
+            max-width: 310px;
+            scroll-snap-align: start;
+            background-color: #ffffff;
+            border: 1px solid #dfe3e8;
+            border-radius: 10px;
+            padding: 14px 16px 12px 16px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .weather-card-top {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 10px;
+            margin-bottom: 8px;
+        }
+        .weather-title-area {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            min-width: 0;
+        }
+        .weather-city-line {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 13px;
+            line-height: 1.3;
+            white-space: nowrap;
+        }
+        .weather-label-bold {
+            font-weight: bold;
+            color: #121212;
+        }
+        .weather-city-name {
+            color: #555555;
+        }
+        .weather-chevron {
+            color: #888888;
+            font-size: 13px;
+        }
+        .weather-temp {
+            font-family: 'IRANSans', 'Vazirmatn', Georgia, serif;
+            font-size: 30px;
+            font-weight: bold;
+            color: #121212;
+            line-height: 1.1;
+        }
+        .weather-icon-box {
+            width: 42px;
+            height: 42px;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .weather-icon-box svg {
+            width: 40px;
+            height: 40px;
+        }
+        .weather-analysis {
+            font-size: 12px;
+            color: #2c2c2c;
+            line-height: 1.65;
+            margin-bottom: 10px;
+        }
+        .weather-analysis strong {
+            color: #121212;
+        }
+        .weather-footer-meta {
+            font-size: 10.5px;
+            color: #7c858e;
+        }
+        .weather-dots {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 7px;
+            margin-top: 8px;
+        }
+        .weather-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background-color: #cfd5dc;
+            border: none;
+            padding: 0;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .weather-dot.active {
+            width: 8px;
+            height: 8px;
+            background-color: #121212;
+        }
+
+        @media (max-width: 600px) {
+            .top-poster-wrapper {
+                margin-top: 10px;
+                padding: 0 14px;
+            }
+            .xmas-neon-frame {
+                padding: 3.5px;
+                border-radius: 14px;
+            }
+            .xmas-poster-link {
+                border-radius: 11px;
+            }
+            .nyt-special-box {
+                padding: 18px 16px;
+            }
+            .nyt-main-title {
+                font-size: 19.5px;
+            }
+            .nyt-main-excerpt {
+                font-size: 13.5px;
+            }
+            .nyt-sub-title {
+                font-size: 15px;
+            }
+            .nyt-image-wrap img {
+                max-height: 340px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- لایه بارش برف بسیار ملایم و سبک -->
+    <div class="snow-container" id="snowContainer" aria-hidden="true"></div>
+
+    <!-- ============================================================ -->
+    <!-- پوستر ۱۶:۹ شب ماندگار با قاب نئون رنگی کریسمسی               -->
+    <!-- ============================================================ -->
+    <div class="top-poster-wrapper">
+        <div class="xmas-neon-frame">
+            <a href="https://chat.whatsapp.com/Ij0qPvO3twGH7AgHeAXwxX?s=cl&p=a&ilr=1" target="_blank" rel="noopener" class="xmas-poster-link">
+                <img src="products/shab-mandegar.jpg" alt="ویژه برنامه شب ماندگار گلهای رنگارنگ">
+            </a>
+        </div>
+    </div>
+
+    <!-- هدر کریسمسی -->
+    <header class="main-header">
+        <div class="header-container">
+            <div class="header-brand">
+                <button class="menu-btn" id="menuBtn" onclick="toggleMenu()" aria-label="منو">
+                    <span></span><span></span><span></span>
+                </button>
+                <div class="brand-text">
+                    <div class="brand-title-row">
+                        <div class="brand-title">
+                            <!-- کلاه قرمز کریسمس روی نام سایت -->
+                            <svg class="santa-hat-svg" viewBox="0 0 64 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path d="M12 42C13 22 28 8 46 11C52 12 56 17 55 23C47 19 41 21 38 27C35 32 39 39 42 42H12Z" fill="url(#hatRed)"/>
+                                <rect x="7" y="38" width="40" height="10" rx="5" fill="#FFFFFF" stroke="#E8EDF2" stroke-width="1.5"/>
+                                <circle cx="55" cy="23" r="6" fill="#FFFFFF" stroke="#E8EDF2" stroke-width="1.5"/>
+                                <defs>
+                                    <linearGradient id="hatRed" x1="12" y1="10" x2="52" y2="42" gradientUnits="userSpaceOnUse">
+                                        <stop stop-color="#E53935"/>
+                                        <stop offset="1" stop-color="#8E0E0E"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                            گلهای رنگارنگ
+                        </div>
+
+                        <!-- درخت کریسمس متحرک، کوچک و مدرن جلوی نوشته -->
+                        <svg class="xmas-tree-svg" viewBox="0 0 48 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <!-- تنه درخت -->
+                            <rect x="20.5" y="45" width="7" height="8" rx="2" fill="#7B4B2A"/>
+                            <!-- لایه پایین -->
+                            <path d="M24 23L42 46H6L24 23Z" fill="url(#pine3)"/>
+                            <!-- لایه میانی -->
+                            <path d="M24 15L38 35H10L24 15Z" fill="url(#pine2)"/>
+                            <!-- لایه بالا -->
+                            <path d="M24 8L34 24H14L24 8Z" fill="url(#pine1)"/>
+                            <!-- ستاره طلایی بالا -->
+                            <path class="tree-star" d="M24 1.5L25.7 5.7L30.2 6L26.7 8.8L27.8 13.2L24 10.7L20.2 13.2L21.3 8.8L17.8 6L22.3 5.7L24 1.5Z" fill="#FFD700"/>
+                            <!-- چراغ‌های تزئینی چشمک‌زن -->
+                            <circle class="ornament-1" cx="21" cy="21" r="2" fill="#FF4D4D"/>
+                            <circle class="ornament-2" cx="28" cy="29" r="2.1" fill="#FFD700"/>
+                            <circle class="ornament-3" cx="18" cy="33" r="2" fill="#5CE1E6"/>
+                            <circle class="ornament-4" cx="31" cy="40" r="2.2" fill="#FF4D4D"/>
+                            <circle class="ornament-1" cx="19" cy="41" r="2" fill="#FFD700"/>
+                            <defs>
+                                <linearGradient id="pine1" x1="24" y1="8" x2="24" y2="24" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#2ECC71"/>
+                                    <stop offset="1" stop-color="#1E8449"/>
+                                </linearGradient>
+                                <linearGradient id="pine2" x1="24" y1="15" x2="24" y2="35" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#27AE60"/>
+                                    <stop offset="1" stop-color="#145A32"/>
+                                </linearGradient>
+                                <linearGradient id="pine3" x1="24" y1="23" x2="24" y2="46" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#1E8449"/>
+                                    <stop offset="1" stop-color="#0B3B20"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="brand-subtitle">پایگاه خبری مستقل</div>
+                </div>
+            </div>
+
+            <!-- نشان انگلیسی Christmas 2026 -->
+            <div class="christmas-2026-badge">
+                <span class="c-flake">❄</span>
+                <span class="c-text">Christmas 2026</span>
+                <span class="c-flake">❄</span>
+            </div>
+        </div>
+        <div class="xmas-lights-bar"></div>
+    </header>
+
+    <!-- منو -->
+    <div class="menu-dropdown" id="menuDropdown">
+        <div class="menu-inner">
+            <a href="bours.html">
+                <span class="menu-icon">📊</span>
+                <span>تحلیل بورس</span>
+            </a>
+            <a href="shop.html">
+                <span class="menu-icon">🛍️</span>
+                <span>فروشگاه</span>
+            </a>
+            <a href="LASVENTRAS/index.html">
+                <span class="menu-icon">📍</span>
+                <span>اخبار لاسونتراس</span>
+            </a>
+            <a href="https://chat.whatsapp.com/Ij0qPvO3twGH7AgHeAXwxX?s=cl&p=a&ilr=1" target="_blank">
+                <span class="menu-icon">💬</span>
+                <span>کانال واتس‌اپ</span>
+            </a>
+            <a href="pages/about.html">
+                <span class="menu-icon">ℹ️</span>
+                <span>درباره ما</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- بنر لاسونتراس - جمع‌وجور -->
+    <div class="lasontras-banner-wrap">
+        <a href="LASVENTRAS/index.html" class="lasontras-banner">
+            <div class="lasontras-image">
+                <img src="products/lasontras.jpg" alt="لاسونتراس" onerror="this.style.display='none'; this.parentElement.innerHTML='📍'; this.parentElement.style.fontSize='20px';">
+            </div>
+            <div class="lasontras-content">
+                <span class="lasontras-label">اختصاصی</span>
+                <span class="lasontras-title">ایالت لاسونتراس</span>
+                <span class="lasontras-subtitle">پوشش لحظه‌ای رویدادهای محلی و سیاسی</span>
+            </div>
+            <div class="lasontras-arrow">←</div>
+        </a>
+    </div>
+
+    <!-- محتوای اصلی -->
+    <div class="main-content">
+
+        <!-- ============================ -->
+        <!-- خبر فوری - اسلایدر مدرن     -->
+        <!-- ============================ -->
+        <div class="urgent-news-section">
+            <div class="urgent-news-card">
+                <div class="urgent-header">
+                    <div class="urgent-badge">فوری</div>
+                    <div class="urgent-title-header">اخبار لحظه‌ای</div>
+                    <div class="urgent-nav">
+                        <button class="urgent-nav-btn" onclick="urgentPrev()">‹</button>
+                        <span class="urgent-counter"><span id="urgentCurrent">1</span>/7</span>
+                        <button class="urgent-nav-btn" onclick="urgentNext()">›</button>
+                    </div>
+                </div>
+                <div class="urgent-list" id="urgentList">
+                    <div class="urgent-item active">
+                        <div class="urgent-item-content">
+                            <div class="urgent-item-title">قیمت نفت برنت هم اکنون بیش از 96 دلار است</div>
+                            <div class="urgent-item-meta"><span class="urgent-item-source">اقتصادی</span></div>
+                        </div>
+                    </div>
+                    <div class="urgent-item">
+                        <div class="urgent-item-content">
+                            <div class="urgent-item-title">ترامپ: می‌خواهم قبل از ترک کاخ سفید، پرونده کوبا را ببندم</div>
+                            <div class="urgent-item-meta"><span class="urgent-item-source">بین‌الملل</span></div>
+                        </div>
+                    </div>
+                    <div class="urgent-item">
+                        <div class="urgent-item-content">
+                            <div class="urgent-item-title">احتمال حمله گسترده امریکا به ایران تا آخر سال 2026 در سایت شرط بندی پلی مارکت به 9 درصد کاهش یافت</div>
+                            <div class="urgent-item-meta"><span class="urgent-item-source">سیاسی</span></div>
+                        </div>
+                    </div>
+                    <div class="urgent-item">
+                        <div class="urgent-item-content">
+                            <div class="urgent-item-title">وزارت دفاع روسیه: یک کشتی باری در دریای سیاه، جنوب غربی اودیسا، مورد هدف قرار گرفت</div>
+                            <div class="urgent-item-meta"><span class="urgent-item-source">نظامی</span></div>
+                        </div>
+                    </div>
+                    <div class="urgent-item">
+                        <div class="urgent-item-content">
+                            <div class="urgent-item-title">اسرائیل جنوب لبنان را گلوله‌باران کرد؛ منابع محلی بامداد امروز از گلوله‌باران مناطقی در جنوب لبنان خبر دادند</div>
+                            <div class="urgent-item-meta"><span class="urgent-item-source">خاورمیانه</span></div>
+                        </div>
+                    </div>
+                    <div class="urgent-item">
+                        <div class="urgent-item-content">
+                            <div class="urgent-item-title">ان بی سی: مذاکرات به بن بست محکمی خورده</div>
+                            <div class="urgent-item-meta"><span class="urgent-item-source">سیاسی</span></div>
+                        </div>
+                    </div>
+                    <div class="urgent-item">
+                        <div class="urgent-item-content">
+                            <div class="urgent-item-title">ترامپ، روبیو رو مسئول مذاکرات با ایران کرد</div>
+                            <div class="urgent-item-meta"><span class="urgent-item-source">سیاسی</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="urgent-dots" id="urgentDots">
+                    <span class="urgent-dot active" onclick="urgentGo(0)"></span>
+                    <span class="urgent-dot" onclick="urgentGo(1)"></span>
+                    <span class="urgent-dot" onclick="urgentGo(2)"></span>
+                    <span class="urgent-dot" onclick="urgentGo(3)"></span>
+                    <span class="urgent-dot" onclick="urgentGo(4)"></span>
+                    <span class="urgent-dot" onclick="urgentGo(5)"></span>
+                    <span class="urgent-dot" onclick="urgentGo(6)"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- باکس اختصاصی گلهای رنگارنگ | NYTimes       -->
+        <!-- ========================================== -->
+        <section class="nyt-special-box">
+            <div class="nyt-box-header">
+                <div class="nyt-brand-label">
+                    <span>اختصاصی گلهای رنگارنگ</span>
+                    <span class="nyt-divider">|</span>
+                    <span class="nyt-en">nytimes</span>
+                </div>
+                <span class="nyt-external-hint">گزارش ویژه بین‌الملل ↗</span>
+            </div>
+
+            <a href="https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html" target="_blank" rel="noopener noreferrer" class="nyt-main-link">
+                <h2 class="nyt-main-title">مدیرعامل انویدیا در مصاحبه با قانون‌گذاران ۱۳۸ بار گفت «به یاد نمی‌آورم»</h2>
+                <p class="nyt-main-excerpt">جنسن هوانگ همچنین به اعضای مجلس نمایندگان گفت پس از همراهی رئیس‌جمهور ترامپ در سفر ماه مه به چین، با زنی مرتبط با دستگاه اطلاعاتی چین دیدار کرده است.</p>
+                <span class="nyt-read-time">۵ دقیقه مطالعه</span>
+
+                <div class="nyt-image-wrap">
+                    <img src="products/jensen-huang-congress.jpg" alt="جنسن هوانگ مدیرعامل انویدیا در کنگره" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.style.height='240px';this.removeAttribute('src');">
+                </div>
+                <div class="nyt-photo-credit">عکس: کنی هالستون / نیویورک تایمز</div>
+            </a>
+
+            <div class="nyt-sub-list">
+                <a href="https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html" target="_blank" rel="noopener noreferrer" class="nyt-sub-item">
+                    <h3 class="nyt-sub-title">۵ نکته کلیدی از شهادت پشت درهای بسته هوانگ در کنگره</h3>
+                    <span class="nyt-sub-time">۴ دقیقه مطالعه</span>
+                </a>
+                <a href="https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html" target="_blank" rel="noopener noreferrer" class="nyt-sub-item">
+                    <h3 class="nyt-sub-title">رقابت هوش مصنوعی آمریکا و چین، جهانی از تماشاگران نگران ساخته است</h3>
+                    <span class="nyt-sub-time">۶ دقیقه مطالعه</span>
+                </a>
+                <a href="https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html" target="_blank" rel="noopener noreferrer" class="nyt-sub-item">
+                    <h3 class="nyt-sub-title">همدردی و خشم در چین پس از بازجویی هوانگ در کنگره</h3>
+                    <span class="nyt-sub-time">۲ دقیقه مطالعه</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- ==================================== -->
+        <!-- بخش ۱: تحلیل ویژه                   -->
+        <!-- ==================================== -->
+        <div class="section-header">
+            <h2 class="section-title">تحلیل ویژه</h2>
+        </div>
+
+        <a href="N1/news32.html" class="hero-card">
+            <div class="hero-image">
+                <div class="hero-badge">فناوری جهانی</div>
+                <img src="products/microsoft-outage.jpg" alt="قطعی مایکروسافت" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
+            </div>
+            <div class="hero-content">
+                <div class="hero-category">تکنولوژی و امنیت</div>
+                <h2 class="hero-title">تلاش بی‌وقفه مایکروسافت برای رفع مشکل؛ قطعی گسترده به دومین روز خود کشیده شد</h2>
+                <p class="hero-excerpt">
+                    بحران در سیستم‌های ابری و سرورهای مایکروسافت وارد دومین روز خود شد. مهندسان این شرکت در سراسر جهان در حال مسابقه با زمان هستند تا این اختلال بی‌سابقه را برطرف کنند.
+                </p>
+                <div class="hero-meta">
+                    <span>✍️ سرویس فناوری</span>
+                    <span>📅 ۱۳ نوامبر ۲۰۲۶</span>
+                    <span>🕐 ۱۴:۱۵ بعدازظهر</span>
+                </div>
+            </div>
+        </a>
+
+        <div class="featured-grid">
+            <a href="N1/news33.html" class="featured-card">
+                <div class="featured-topic">| تحلیل ویژه</div>
+                <img src="products/air-traffic.jpg" alt="سیستم ترافیک هوایی" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
+                <div class="featured-overlay">
+                    <span class="featured-label">تحلیل ویژه</span>
+                    <div class="featured-title">توقف سراسری پروازها، ضعف‌های مزمن سیستم ترافیک هوایی را نمایان کرد</div>
+                </div>
+            </a>
+            <a href="N1/news24.html" class="featured-card">
+                <div class="featured-topic">| تکنولوژی</div>
+                <img src="products/ai-stress.jpg" alt="استرس هوش مصنوعی در آمریکا و چین" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
+                <div class="featured-overlay">
+                    <span class="featured-label">تحلیل</span>
+                    <div class="featured-title">هوش مصنوعی در حال ایجاد سطوح کاملاً متفاوتی از استرس در آمریکا و چین است</div>
+                </div>
+            </a>
+            <a href="N1/news20.html" class="featured-card">
+                <div class="featured-topic">| تحلیل</div>
+                <img src="products/china-ai.jpg" alt="چین در مسابقه هوش مصنوعی" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
+                <div class="featured-overlay">
+                    <span class="featured-label">تحلیل</span>
+                    <div class="featured-title">چین در مسابقه هوش مصنوعی به پیش می‌رود؛ صنعت جهانی در آستانه نقطه عطف</div>
+                </div>
+            </a>
+            <a href="N1/news-nvidia.html" class="featured-card">
+                <div class="featured-topic">| تکنولوژی</div>
+                <img src="products/nvidia.jpg" alt="انویدیا" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
+                <div class="featured-overlay">
+                    <span class="featured-label">خبر ویژه</span>
+                    <div class="featured-title">احتمال ثبت یکی از بزرگ‌ترین طلاق‌های تاریخ فناوری برای مدیرعامل مستعفی انویدیا</div>
+                </div>
+            </a>
+            <a href="N1/news19.html" class="featured-card">
+                <div class="featured-topic">| سیاسی</div>
+                <img src="products/doj-news.jpg" alt="وزارت دادگستری" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
+                <div class="featured-overlay">
+                    <span class="featured-label">اختصاصی GRG</span>
+                    <div class="featured-title">تماس تلفنی پرتنش و استعفا، تحقیقات وزارت دادگستری درباره دشمنان اصلی ترامپ را به هم ریخت</div>
+                </div>
+            </a>
+        </div>
+
+        <!-- ==================================== -->
+        <!-- بخش ۲: اخبار سیاسی                   -->
+        <!-- ==================================== -->
+        <div class="section-header">
+            <h2 class="section-title">اخبار سیاسی</h2>
+        </div>
+
+        <div class="news-grid">
+            <a href="N1/news-senator.html" class="news-card">
+                <div class="news-card-image">
+                    <div class="news-card-badge">| سیاسی</div>
+                    <img src="products/senator.jpg" alt="کریس ون هولن" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
+                </div>
+                <div class="news-card-content">
+                    <div class="news-card-category">سیاسی</div>
+                    <h3 class="news-card-title">کریس ون هولن: آمریکا باید از تمام ابزارها برای پایان جنگ استفاده کند</h3>
+                    <div class="news-card-meta">
+                        <span>✍️ سرویس بین‌الملل</span>
+                        <span>📅 ۱۳ نوامبر</span>
+                    </div>
+                </div>
+            </a>
+            <a href="N1/news15.html" class="news-card">
+                <div class="news-card-image">
+                    <div class="news-card-badge">| سیاسی</div>
+                    <img src="products/ai-news.jpg" alt="هشدار غول‌های هوش مصنوعی" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
+                </div>
+                <div class="news-card-content">
+                    <div class="news-card-category">سیاسی</div>
+                    <h3 class="news-card-title">هشدارهای غول‌های هوش مصنوعی مانند یک نقطه عطف سیاسی به نظر می‌رسد</h3>
+                    <div class="news-card-meta">
+                        <span>✍️ تحریریه</span>
+                        <span>📅 ۱۵ سپتامبر</span>
+                    </div>
+                </div>
+            </a>
+            <a href="N1/news16.html" class="news-card">
+                <div class="news-card-image">
+                    <div class="news-card-badge">تحلیل</div>
+                    <img src="products/china-ai.jpg" alt="تحلیل ترامپ و چین" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
+                </div>
+                <div class="news-card-content">
+                    <div class="news-card-category">تحلیل سیاسی</div>
+                    <h3 class="news-card-title">ترامپ ترمز هوش مصنوعی را نمی‌کشد چون می‌خواهد چین را شکست دهد</h3>
+                    <div class="news-card-meta">
+                        <span>✍️ آناهیتا بهرامی</span>
+                        <span>📅 ۱۵ سپتامبر</span>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <!-- ==================================== -->
+        <!-- بخش ۳: آخرین اخبار                   -->
+        <!-- ==================================== -->
+        <div class="section-header">
+            <h2 class="section-title">آخرین اخبار</h2>
+        </div>
+
+        <section class="nyt-special-box" style="margin-bottom: 24px;">
+            <div class="nyt-box-header">
+                <div class="nyt-brand-label">
+                    <span>اختصاصی گلهای رنگارنگ</span>
+                    <span class="nyt-divider">|</span>
+                    <span class="nyt-en">nytimes</span>
+                </div>
+                <span class="nyt-external-hint">تازه‌ترین خبرهای جهان ↗</span>
+            </div>
+
+            <div class="nyt-sub-list" style="border-top: none;">
+                <a href="https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html" target="_blank" rel="noopener noreferrer" class="nyt-sub-item" style="padding-top: 4px;">
+                    <h3 class="nyt-sub-title">رهبر حزب‌الله از رویارویی تازه با دولت لبنان خبر داد</h3>
+                    <span class="nyt-sub-time">۳ دقیقه مطالعه</span>
+                </a>
+                <a href="https://www.nytimes.com/2026/12/05/business/uncrustables-smuckers-shortage.html" target="_blank" rel="noopener noreferrer" class="nyt-sub-item">
+                    <h3 class="nyt-sub-title">هشدار درباره احتمال کمبود ساندویچ‌های آنکراستابلز؛ موج نگرانی در میان مصرف‌کنندگان</h3>
+                    <span class="nyt-sub-time">۴ دقیقه مطالعه</span>
+                </a>
+                <a href="https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html" target="_blank" rel="noopener noreferrer" class="nyt-sub-item">
+                    <h3 class="nyt-sub-title">رئیس دستگاه اطلاعاتی بریتانیا: درگیری‌های جهانی در حال درهم‌آمیختن هستند و پایان‌دادن به آن‌ها دشوارتر شده است</h3>
+                    <span class="nyt-sub-time">۴ دقیقه مطالعه</span>
+                </a>
+                <a href="https://www.nytimes.com/2026/12/04/us/chi-mcbride-dead.html" target="_blank" rel="noopener noreferrer" class="nyt-sub-item">
+                    <h3 class="nyt-sub-title">چی مک‌براید، بازیگر توانمند سینما و تلویزیون، در ۶۵ سالگی درگذشت</h3>
+                    <span class="nyt-sub-time">۳ دقیقه مطالعه</span>
+                </a>
+                <a href="https://www.nytimes.com/2026/12/04/world/europe/uk-college-student-murder-sentencing-dexter.html" target="_blank" rel="noopener noreferrer" class="nyt-sub-item">
+                    <h3 class="nyt-sub-title">دانشجوی پزشکی قانونی شیفته سریال «دکستر» به جرم قتل به ۲۵ سال زندان محکوم شد</h3>
+                    <span class="nyt-sub-time">۳ دقیقه مطالعه</span>
+                </a>
+                <a href="https://www.nytimes.com/2026/12/04/us/gamestop-ebay-game-informer-auction-vault.html" target="_blank" rel="noopener noreferrer" class="nyt-sub-item">
+                    <h3 class="nyt-sub-title">وقتی حراج پرسر‌وصدای بازی‌های ویدیویی به ۱۰۰ میلیون دلار رسید، ای‌بی آن را متوقف کرد</h3>
+                    <span class="nyt-sub-time">۴ دقیقه مطالعه</span>
+                </a>
+                <a href="https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html" target="_blank" rel="noopener noreferrer" class="nyt-sub-item">
+                    <h3 class="nyt-sub-title">مقامات پاکستان: شورشیان به یک پروژه بزرگ معدنی حمله کرده و تعدادی را گروگان گرفتند</h3>
+                    <span class="nyt-sub-time">۳ دقیقه مطالعه</span>
+                </a>
+                <a href="https://www.nytimes.com/2026/12/04/science/gaia-data-proxima-c.html" target="_blank" rel="noopener noreferrer" class="nyt-sub-item">
+                    <h3 class="nyt-sub-title">یک تلسکوپ ازکارافتاده ممکن است سیاره‌ای بحث‌برانگیز را رصد کرده باشد</h3>
+                    <span class="nyt-sub-time">۴ دقیقه مطالعه</span>
+                </a>
+                <a href="#" target="_blank" rel="noopener noreferrer" class="nyt-sub-item">
+                    <h3 class="nyt-sub-title">خلبان نیروی هوایی پس از سقوط جنگنده F-16 در تنگه هرمز نجات یافت</h3>
+                    <span class="nyt-sub-time">۳ دقیقه مطالعه</span>
+                </a>
+            </div>
+        </section>
+
+        <div class="quick-news-grid">
+            <a href="N1/news26.html" class="quick-news-item">
+                <span class="quick-news-topic">| سیاسی</span>
+                <div class="quick-news-title">رفع ممنوعیت پروازهای ایرانی به فرودگاه نجف</div>
+                <div class="quick-news-desc">پس از هفته‌ها توقف، پروازهای ایرانی به فرودگاه نجف از سر گرفته شد.</div>
+            </a>
+            <a href="N1/news27.html" class="quick-news-item">
+                <span class="quick-news-topic">| سیاسی</span>
+                <div class="quick-news-title">ادعای کشته شدن ۴ کارشناس ایرانی در یمن</div>
+                <div class="quick-news-desc">منابع ناشناس مدعی شدند ۴ کارشناس ایرانی در یمن کشته شده‌اند.</div>
+            </a>
+            <a href="N1/news28.html" class="quick-news-item">
+                <span class="quick-news-topic">| سیاسی</span>
+                <div class="quick-news-title">بررسی نقش احتمالی تهران در طرح بمب‌گذاری</div>
+                <div class="quick-news-desc">گزارش‌ها از بررسی نقش احتمالی تهران در یک طرح بمب‌گذاری خبر می‌دهند.</div>
+            </a>
+            <a href="N1/news17.html" class="quick-news-item">
+                <span class="quick-news-topic">| تکنولوژی</span>
+                <div class="quick-news-title">سقوط سهام مرتبط با هوش مصنوعی پس از درخواست مدیران ارشد صنعت</div>
+                <div class="quick-news-desc">سهام شرکت‌های مرتبط با هوش مصنوعی با افت شدیدی روبرو شدند.</div>
+            </a>
+            <a href="N1/news18.html" class="quick-news-item">
+                <span class="quick-news-topic">| تکنولوژی</span>
+                <div class="quick-news-title">شرکت‌های پیشرو هوش مصنوعی درباره ایجاد نهاد استانداردسازی گفتگو کرده‌اند</div>
+                <div class="quick-news-desc">غول‌های تکنولوژی به دنبال ایجاد استانداردهای جدید هستند.</div>
+            </a>
+            <a href="N1/news21.html" class="quick-news-item">
+                <span class="quick-news-topic">| بین‌الملل</span>
+                <div class="quick-news-title">هشدار چین به آمریکا درباره فضا؛ با رقابت تسلیحاتی مخالفیم</div>
+                <div class="quick-news-desc">پکن نسبت به جنگی شدن فضا به واشنگتن هشدار داد.</div>
+            </a>
+            <a href="N1/news22.html" class="quick-news-item">
+                <span class="quick-news-topic">| بین‌الملل</span>
+                <div class="quick-news-title">محبوبیت ترامپ افزایش یافت؛ حمایت از رئیس‌جمهور آمریکا به ۳۵ درصد رسید</div>
+                <div class="quick-news-desc">آخرین نظرسنجی‌ها از رشد محبوبیت دونالد ترامپ خبر می‌دهند.</div>
+            </a>
+        </div>
+
+
+        <section class="cooking-section-wrap">
     <div class="cooking-header">
         <div class="cooking-title-group">
             <h2 class="cooking-title-fa">آخر هفته چی بپزیم؟</h2>
@@ -1799,847 +1977,176 @@
         </a>
     </div>
 </section>
-    <!-- ============================================================ -->
-<!-- بخش جدید: اسلایدر هواشناسی تحلیلی (۵ دسامبر ۲۰۲۶)            -->
-<!-- این کد را دقیقاً بعد از </section> بخش غذا قرار دهید         -->
-<!-- ============================================================ -->
-<style>
-    .weather-section-wrap {
-        margin: 10px auto 34px auto;
-    }
-    .weather-top-bar {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        margin-bottom: 14px;
-        gap: 10px;
-        flex-wrap: wrap;
-    }
-    .weather-heading {
-        display: flex;
-        align-items: center;
-        gap: 8px;
-        font-size: 18px;
-        font-weight: bold;
-        color: #14221c;
-        font-family: 'IRANSans', 'Vazirmatn', sans-serif;
-    }
-    .weather-heading::before {
-        content: '';
-        width: 5px;
-        height: 21px;
-        background: linear-gradient(180deg, #b82525, #145a32);
-        border-radius: 3px;
-    }
-    .weather-nav-controls {
-        display: flex;
-        align-items: center;
-        gap: 6px;
-    }
-    .weather-arrow-btn {
-        width: 32px;
-        height: 32px;
-        border-radius: 50%;
-        border: 1px solid #dce2e8;
-        background-color: #ffffff;
-        color: #1a1a1a;
-        font-size: 16px;
-        cursor: pointer;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        transition: all 0.2s ease;
-    }
-    .weather-arrow-btn:hover {
-        border-color: #1a1a1a;
-        background-color: #1a1a1a;
-        color: #ffffff;
-    }
 
-    /* ترک اسلایدر افقی با نمای کارت بعدی */
-    .weather-track {
-        display: flex;
-        gap: 14px;
-        overflow-x: auto;
-        scroll-snap-type: x mandatory;
-        scroll-behavior: smooth;
-        -webkit-overflow-scrolling: touch;
-        scrollbar-width: none;
-        padding: 4px 2px 10px 2px;
-    }
-    .weather-track::-webkit-scrollbar {
-        display: none;
-    }
+        <!-- ============================================================ -->
+        <!-- بخش هواشناسی اسلایدی تحلیلی (۵ دسامبر ۲۰۲۶)                  -->
+        <!-- ============================================================ -->
+        <section class="weather-section-wrap" aria-label="هواشناسی امروز">
+            <div class="weather-top-bar">
+                <h2 class="weather-heading">هواشناسی امروز، ۵ دسامبر ۲۰۲۶ 🇺🇸</h2>
+                <div class="weather-nav-controls">
+                    <button type="button" class="weather-arrow-btn" onclick="weatherStep(-1)" aria-label="شهر قبلی">›</button>
+                    <button type="button" class="weather-arrow-btn" onclick="weatherStep(1)" aria-label="شهر بعدی">‹</button>
+                </div>
+            </div>
 
-    /* کارت مینیمال مشابه نمونه */
-    .weather-card {
-        flex: 0 0 84%;
-        max-width: 440px;
-        scroll-snap-align: start;
-        background-color: #ffffff;
-        border: 1px solid #e0e4e8;
-        border-radius: 14px;
-        padding: 20px 22px 18px 22px;
-        box-shadow: 0 3px 14px rgba(15, 35, 30, 0.05);
-        display: flex;
-        flex-direction: column;
-        justify-content: space-between;
-        transition: border-color 0.25s, box-shadow 0.25s;
-    }
-    .weather-card:hover {
-        border-color: #c8d1da;
-        box-shadow: 0 8px 22px rgba(15, 35, 30, 0.08);
-    }
+            <div class="weather-track" id="weatherTrack">
+                <article class="weather-card" data-windex="0">
+                    <div>
+                        <div class="weather-card-top">
+                            <div class="weather-title-area">
+                                <div class="weather-city-line">
+                                    <span class="weather-label-bold">هواشناسی</span>
+                                    <span class="weather-city-name">لوس سانتوس</span>
+                                    <span class="weather-chevron">‹</span>
+                                </div>
+                                <div class="weather-temp">۱۴°</div>
+                            </div>
+                            <div class="weather-icon-box" aria-hidden="true">
+                                <svg viewBox="0 0 64 64" fill="none">
+                                    <circle cx="32" cy="32" r="24" stroke="#F4C400" stroke-width="1.5" opacity="0.55"/>
+                                    <circle cx="32" cy="32" r="20" stroke="#F4C400" stroke-width="1.5" opacity="0.8"/>
+                                    <circle cx="32" cy="32" r="15" fill="#F4C400"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <p class="weather-analysis">آفتابی همراه با نسیم ملایم ساحلی. <strong>بیشینه ۱۶°</strong> در ساعت ۱۳.</p>
+                    </div>
+                    <div class="weather-footer-meta">منبع: هواشناسی گلهای رنگارنگ</div>
+                </article>
 
-    .weather-card-top {
-        display: flex;
-        align-items: flex-start;
-        justify-content: space-between;
-        gap: 12px;
-        margin-bottom: 12px;
-    }
-    .weather-title-area {
-        display: flex;
-        flex-direction: column;
-        gap: 6px;
-    }
-    .weather-city-line {
-        display: flex;
-        align-items: center;
-        gap: 7px;
-        font-size: 14px;
-        line-height: 1.4;
-    }
-    .weather-label-bold {
-        font-weight: bold;
-        color: #121212;
-    }
-    .weather-city-name {
-        color: #555555;
-        font-weight: normal;
-    }
-    .weather-chevron {
-        color: #888888;
-        font-size: 14px;
-    }
-    .weather-temp {
-        font-family: 'IRANSans', 'Vazirmatn', Georgia, serif;
-        font-size: 40px;
-        font-weight: bold;
-        color: #121212;
-        line-height: 1.1;
-        letter-spacing: -1px;
-    }
-    .weather-icon-box {
-        width: 58px;
-        height: 58px;
-        flex-shrink: 0;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-    }
-    .weather-icon-box svg {
-        width: 54px;
-        height: 54px;
-    }
+                <article class="weather-card" data-windex="1">
+                    <div>
+                        <div class="weather-card-top">
+                            <div class="weather-title-area">
+                                <div class="weather-city-line">
+                                    <span class="weather-label-bold">هواشناسی</span>
+                                    <span class="weather-city-name">سن فیرو</span>
+                                    <span class="weather-chevron">‹</span>
+                                </div>
+                                <div class="weather-temp">۹°</div>
+                            </div>
+                            <div class="weather-icon-box" aria-hidden="true">
+                                <svg viewBox="0 0 64 64" fill="none">
+                                    <circle cx="24" cy="24" r="11" fill="#F4C400"/>
+                                    <circle cx="24" cy="24" r="15" stroke="#F4C400" stroke-width="1.5" opacity="0.5"/>
+                                    <path d="M21 46H45C50.5 46 55 41.8 55 36.5C55 31.6 51.2 27.6 46.3 27.1C44.8 21.8 40 18 34.2 18C27.4 18 21.8 23.4 21.6 30.2C17.2 31.1 14 35 14 39.6C14 43.2 17.1 46 21 46Z" fill="#DFE6ED" stroke="#9AA8B6" stroke-width="1.5"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <p class="weather-analysis">خنک و نیمه‌ابری با مه رقیق بندری. <strong>بیشینه ۱۱°</strong> و افت دما در عصر.</p>
+                    </div>
+                    <div class="weather-footer-meta">منبع: هواشناسی گلهای رنگارنگ</div>
+                </article>
 
-    .weather-analysis {
-        font-size: 13.5px;
-        color: #2b2b2b;
-        line-height: 1.8;
-        margin-bottom: 16px;
-    }
-    .weather-analysis strong {
-        color: #121212;
-    }
-    .weather-footer-meta {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        font-size: 11px;
-        color: #767676;
-        padding-top: 10px;
-        border-top: 1px solid #f2f4f7;
-        gap: 8px;
-    }
+                <article class="weather-card" data-windex="2">
+                    <div>
+                        <div class="weather-card-top">
+                            <div class="weather-title-area">
+                                <div class="weather-city-line">
+                                    <span class="weather-label-bold">هواشناسی</span>
+                                    <span class="weather-city-name">لیبرتی سیتی</span>
+                                    <span class="weather-chevron">‹</span>
+                                </div>
+                                <div class="weather-temp">۱۷°</div>
+                            </div>
+                            <div class="weather-icon-box" aria-hidden="true">
+                                <svg viewBox="0 0 64 64" fill="none">
+                                    <circle cx="42" cy="21" r="8.5" fill="#F4C400" opacity="0.9"/>
+                                    <path d="M18 46H44C49.8 46 54.5 41.5 54.5 36C54.5 31 50.6 26.8 45.6 26.2C43.9 20.5 38.7 16.5 32.5 16.5C25.2 16.5 19.3 22.1 19 29.3C14.1 30.2 10.5 34.4 10.5 39.4C10.5 43.1 13.8 46 18 46Z" fill="#CBD5DF" stroke="#8595A5" stroke-width="1.5"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <p class="weather-analysis">عمدتاً ابری با نسیم معتدل شهری. <strong>بیشینه ۱۸°</strong> در بعدازظهر.</p>
+                    </div>
+                    <div class="weather-footer-meta">منبع: هواشناسی گلهای رنگارنگ</div>
+                </article>
 
-    /* نقطه‌های پایین اسلایدر */
-    .weather-dots {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        gap: 8px;
-        margin-top: 12px;
-    }
-    .weather-dot {
-        width: 7px;
-        height: 7px;
-        border-radius: 50%;
-        background-color: #cfd5dc;
-        border: none;
-        padding: 0;
-        cursor: pointer;
-        transition: all 0.25s ease;
-    }
-    .weather-dot.active {
-        width: 9px;
-        height: 9px;
-        background-color: #121212;
-    }
+                <article class="weather-card" data-windex="3">
+                    <div>
+                        <div class="weather-card-top">
+                            <div class="weather-title-area">
+                                <div class="weather-city-line">
+                                    <span class="weather-label-bold">هواشناسی</span>
+                                    <span class="weather-city-name">وای سیتی</span>
+                                    <span class="weather-chevron">‹</span>
+                                </div>
+                                <div class="weather-temp">۲۸°</div>
+                            </div>
+                            <div class="weather-icon-box" aria-hidden="true">
+                                <svg viewBox="0 0 64 64" fill="none">
+                                    <circle cx="32" cy="32" r="24" stroke="#F59E0B" stroke-width="1.5" opacity="0.5"/>
+                                    <circle cx="32" cy="32" r="20" stroke="#F59E0B" stroke-width="1.5" opacity="0.8"/>
+                                    <circle cx="32" cy="32" r="15" fill="#F59E0B"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <p class="weather-analysis">آفتابی و گرم با رطوبت ساحلی. <strong>بیشینه ۲۹°</strong> در میانه روز.</p>
+                    </div>
+                    <div class="weather-footer-meta">منبع: هواشناسی گلهای رنگارنگ</div>
+                </article>
 
-    @media (max-width: 600px) {
-        .weather-heading { font-size: 16px; }
-        .weather-card {
-            flex: 0 0 86%;
-            padding: 18px 18px 15px 18px;
-        }
-        .weather-temp { font-size: 36px; }
-        .weather-icon-box { width: 50px; height: 50px; }
-        .weather-icon-box svg { width: 48px; height: 48px; }
-        .weather-analysis { font-size: 13px; }
-    }
-</style>
+                <article class="weather-card" data-windex="4">
+                    <div>
+                        <div class="weather-card-top">
+                            <div class="weather-title-area">
+                                <div class="weather-city-line">
+                                    <span class="weather-label-bold">هواشناسی</span>
+                                    <span class="weather-city-name">کارل سیتی</span>
+                                    <span class="weather-chevron">‹</span>
+                                </div>
+                                <div class="weather-temp">۱۰°</div>
+                            </div>
+                            <div class="weather-icon-box" aria-hidden="true">
+                                <svg viewBox="0 0 64 64" fill="none">
+                                    <path d="M18 39H45C50.2 39 54.5 34.9 54.5 29.8C54.5 25.1 50.9 21.2 46.2 20.6C44.6 15.4 39.7 11.5 33.8 11.5C26.9 11.5 21.3 16.8 21 23.5C16.5 24.3 13 28.1 13 32.8C13 36.2 15.2 39 18 39Z" fill="#C7D3DF" stroke="#7A8B9B" stroke-width="1.5"/>
+                                    <line x1="24" y1="44" x2="21" y2="53" stroke="#2D8CFF" stroke-width="2.4" stroke-linecap="round"/>
+                                    <line x1="34" y1="44" x2="31" y2="53" stroke="#2D8CFF" stroke-width="2.4" stroke-linecap="round"/>
+                                    <line x1="44" y1="44" x2="41" y2="53" stroke="#2D8CFF" stroke-width="2.4" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <p class="weather-analysis">بارانی و تمام‌ابری با لغزندگی معابر. <strong>بیشینه ۱۲°</strong> در طول روز.</p>
+                    </div>
+                    <div class="weather-footer-meta">منبع: هواشناسی گلهای رنگارنگ</div>
+                </article>
 
-<section class="weather-section-wrap" aria-label="هواشناسی امروز">
-    <div class="weather-top-bar">
-        <h2 class="weather-heading">هواشناسی امروز، ۵ دسامبر ۲۰۲۶ 🇺🇸</h2>
-        <div class="weather-nav-controls">
-            <button type="button" class="weather-arrow-btn" onclick="weatherStep(-1)" aria-label="شهر قبلی">›</button>
-            <button type="button" class="weather-arrow-btn" onclick="weatherStep(1)" aria-label="شهر بعدی">‹</button>
-        </div>
+                <article class="weather-card" data-windex="5">
+                    <div>
+                        <div class="weather-card-top">
+                            <div class="weather-title-area">
+                                <div class="weather-city-line">
+                                    <span class="weather-label-bold">هواشناسی</span>
+                                    <span class="weather-city-name">لاسونتراس</span>
+                                    <span class="weather-chevron">‹</span>
+                                </div>
+                                <div class="weather-temp">۱۲°</div>
+                            </div>
+                            <div class="weather-icon-box" aria-hidden="true">
+                                <svg viewBox="0 0 64 64" fill="none">
+                                    <circle cx="32" cy="32" r="24" stroke="#F4C400" stroke-width="1.5" opacity="0.55"/>
+                                    <circle cx="32" cy="32" r="20" stroke="#F4C400" stroke-width="1.5" opacity="0.8"/>
+                                    <circle cx="32" cy="32" r="15" fill="#F4C400"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <p class="weather-analysis">صاف و خنک با هوای خشک ایالتی. <strong>بیشینه ۱۴°</strong> و شب سرد.</p>
+                    </div>
+                    <div class="weather-footer-meta">منبع: هواشناسی گلهای رنگارنگ</div>
+                </article>
+            </div>
+
+            <div class="weather-dots" id="weatherDots" role="tablist" aria-label="انتخاب شهر">
+                <button type="button" class="weather-dot active" onclick="weatherGo(0)" aria-label="لوس سانتوس"></button>
+                <button type="button" class="weather-dot" onclick="weatherGo(1)" aria-label="سن فیرو"></button>
+                <button type="button" class="weather-dot" onclick="weatherGo(2)" aria-label="لیبرتی سیتی"></button>
+                <button type="button" class="weather-dot" onclick="weatherGo(3)" aria-label="وای سیتی"></button>
+                <button type="button" class="weather-dot" onclick="weatherGo(4)" aria-label="کارل سیتی"></button>
+                <button type="button" class="weather-dot" onclick="weatherGo(5)" aria-label="لاسونتراس"></button>
+            </div>
+        </section>
+
     </div>
-
-    <div class="weather-track" id="weatherTrack">
-        <!-- ۱. لوس سانتوس -->
-        <article class="weather-card" data-windex="0">
-            <div>
-                <div class="weather-card-top">
-                    <div class="weather-title-area">
-                        <div class="weather-city-line">
-                            <span class="weather-label-bold">هواشناسی</span>
-                            <span class="weather-city-name">لوس سانتوس</span>
-                            <span class="weather-chevron">‹</span>
-                        </div>
-                        <div class="weather-temp">۱۴°</div>
-                    </div>
-                    <div class="weather-icon-box" aria-hidden="true">
-                        <!-- آیکون آفتابی -->
-                        <svg viewBox="0 0 64 64" fill="none">
-                            <circle cx="32" cy="32" r="24" stroke="#F4C400" stroke-width="1.5" opacity="0.55"/>
-                            <circle cx="32" cy="32" r="20" stroke="#F4C400" stroke-width="1.5" opacity="0.8"/>
-                            <circle cx="32" cy="32" r="15" fill="#F4C400"/>
-                        </svg>
-                    </div>
-                </div>
-                <p class="weather-analysis">
-                    آسمان صاف و آفتابی همراه با نسیم ملایم ساحلی. <strong>بیشینه دما ۱۶°</strong> در ساعت ۱۳ پیش‌بینی می‌شود و شرایط برای تردد شهری کاملاً مساعد است.
-                </p>
-            </div>
-            <div class="weather-footer-meta">
-                <span>منبع: هواشناسی گلهای رنگارنگ</span>
-                <span>۵ دسامبر ۲۰۲۶</span>
-            </div>
-        </article>
-
-        <!-- ۲. سن فیرو -->
-        <article class="weather-card" data-windex="1">
-            <div>
-                <div class="weather-card-top">
-                    <div class="weather-title-area">
-                        <div class="weather-city-line">
-                            <span class="weather-label-bold">هواشناسی</span>
-                            <span class="weather-city-name">سن فیرو</span>
-                            <span class="weather-chevron">‹</span>
-                        </div>
-                        <div class="weather-temp">۹°</div>
-                    </div>
-                    <div class="weather-icon-box" aria-hidden="true">
-                        <!-- آیکون نیمه‌ابری -->
-                        <svg viewBox="0 0 64 64" fill="none">
-                            <circle cx="24" cy="24" r="11" fill="#F4C400"/>
-                            <circle cx="24" cy="24" r="15" stroke="#F4C400" stroke-width="1.5" opacity="0.5"/>
-                            <path d="M21 46H45C50.5 46 55 41.8 55 36.5C55 31.6 51.2 27.6 46.3 27.1C44.8 21.8 40 18 34.2 18C27.4 18 21.8 23.4 21.6 30.2C17.2 31.1 14 35 14 39.6C14 43.2 17.1 46 21 46Z" fill="#DFE6ED" stroke="#9AA8B6" stroke-width="1.5"/>
-                        </svg>
-                    </div>
-                </div>
-                <p class="weather-analysis">
-                    هوای خنک و نیمه‌ابری همراه با رطوبت نسبی و مه رقیق در نواحی بندری. <strong>بیشینه امروز ۱۱°</strong> و افت محسوس دما در ساعات عصر.
-                </p>
-            </div>
-            <div class="weather-footer-meta">
-                <span>منبع: هواشناسی گلهای رنگارنگ</span>
-                <span>۵ دسامبر ۲۰۲۶</span>
-            </div>
-        </article>
-
-        <!-- ۳. لیبرتی سیتی -->
-        <article class="weather-card" data-windex="2">
-            <div>
-                <div class="weather-card-top">
-                    <div class="weather-title-area">
-                        <div class="weather-city-line">
-                            <span class="weather-label-bold">هواشناسی</span>
-                            <span class="weather-city-name">لیبرتی سیتی</span>
-                            <span class="weather-chevron">‹</span>
-                        </div>
-                        <div class="weather-temp">۱۷°</div>
-                    </div>
-                    <div class="weather-icon-box" aria-hidden="true">
-                        <!-- آیکون عمدتاً ابری -->
-                        <svg viewBox="0 0 64 64" fill="none">
-                            <circle cx="42" cy="21" r="8.5" fill="#F4C400" opacity="0.9"/>
-                            <path d="M18 46H44C49.8 46 54.5 41.5 54.5 36C54.5 31 50.6 26.8 45.6 26.2C43.9 20.5 38.7 16.5 32.5 16.5C25.2 16.5 19.3 22.1 19 29.3C14.1 30.2 10.5 34.4 10.5 39.4C10.5 43.1 13.8 46 18 46Z" fill="#CBD5DF" stroke="#8595A5" stroke-width="1.5"/>
-                        </svg>
-                    </div>
-                </div>
-                <p class="weather-analysis">
-                    آسمان عمدتاً ابری با وزش نسیم معتدل در مناطق مرکزی. <strong>بیشینه دما ۱۸°</strong> در اوایل بعدازظهر و احتمال بارش ناچیز است.
-                </p>
-            </div>
-            <div class="weather-footer-meta">
-                <span>منبع: هواشناسی گلهای رنگارنگ</span>
-                <span>۵ دسامبر ۲۰۲۶</span>
-            </div>
-        </article>
-
-        <!-- ۴. وای سیتی -->
-        <article class="weather-card" data-windex="3">
-            <div>
-                <div class="weather-card-top">
-                    <div class="weather-title-area">
-                        <div class="weather-city-line">
-                            <span class="weather-label-bold">هواشناسی</span>
-                            <span class="weather-city-name">وای سیتی</span>
-                            <span class="weather-chevron">‹</span>
-                        </div>
-                        <div class="weather-temp">۲۸°</div>
-                    </div>
-                    <div class="weather-icon-box" aria-hidden="true">
-                        <!-- آیکون آفتابی گرم -->
-                        <svg viewBox="0 0 64 64" fill="none">
-                            <circle cx="32" cy="32" r="24" stroke="#F59E0B" stroke-width="1.5" opacity="0.5"/>
-                            <circle cx="32" cy="32" r="20" stroke="#F59E0B" stroke-width="1.5" opacity="0.8"/>
-                            <circle cx="32" cy="32" r="15" fill="#F59E0B"/>
-                        </svg>
-                    </div>
-                </div>
-                <p class="weather-analysis">
-                    گرم‌ترین شهر امروز با تابش مستقیم آفتاب و رطوبت ساحلی. <strong>بیشینه دما ۲۹°</strong> در میانه روز؛ از غروب نسیم خنک دریایی می‌وزد.
-                </p>
-            </div>
-            <div class="weather-footer-meta">
-                <span>منبع: هواشناسی گلهای رنگارنگ</span>
-                <span>۵ دسامبر ۲۰۲۶</span>
-            </div>
-        </article>
-
-        <!-- ۵. کارل سیتی -->
-        <article class="weather-card" data-windex="4">
-            <div>
-                <div class="weather-card-top">
-                    <div class="weather-title-area">
-                        <div class="weather-city-line">
-                            <span class="weather-label-bold">هواشناسی</span>
-                            <span class="weather-city-name">کارل سیتی</span>
-                            <span class="weather-chevron">‹</span>
-                        </div>
-                        <div class="weather-temp">۱۰°</div>
-                    </div>
-                    <div class="weather-icon-box" aria-hidden="true">
-                        <!-- آیکون بارانی -->
-                        <svg viewBox="0 0 64 64" fill="none">
-                            <path d="M18 39H45C50.2 39 54.5 34.9 54.5 29.8C54.5 25.1 50.9 21.2 46.2 20.6C44.6 15.4 39.7 11.5 33.8 11.5C26.9 11.5 21.3 16.8 21 23.5C16.5 24.3 13 28.1 13 32.8C13 36.2 15.2 39 18 39Z" fill="#C7D3DF" stroke="#7A8B9B" stroke-width="1.5"/>
-                            <line x1="24" y1="44" x2="21" y2="53" stroke="#2D8CFF" stroke-width="2.4" stroke-linecap="round"/>
-                            <line x1="34" y1="44" x2="31" y2="53" stroke="#2D8CFF" stroke-width="2.4" stroke-linecap="round"/>
-                            <line x1="44" y1="44" x2="41" y2="53" stroke="#2D8CFF" stroke-width="2.4" stroke-linecap="round"/>
-                        </svg>
-                    </div>
-                </div>
-                <p class="weather-analysis">
-                    بارش پیوسته باران و آسمان تمام‌ابری در بیشتر ساعات روز. <strong>بیشینه دما ۱۲°</strong> همراه با لغزندگی معابر و کاهش نسبی دید افقی.
-                </p>
-            </div>
-            <div class="weather-footer-meta">
-                <span>منبع: هواشناسی گلهای رنگارنگ</span>
-                <span>۵ دسامبر ۲۰۲۶</span>
-            </div>
-        </article>
-
-        <!-- ۶. لاسونتراس -->
-        <article class="weather-card" data-windex="5">
-            <div>
-                <div class="weather-card-top">
-                    <div class="weather-title-area">
-                        <div class="weather-city-line">
-                            <span class="weather-label-bold">هواشناسی</span>
-                            <span class="weather-city-name">لاسونتراس</span>
-                            <span class="weather-chevron">‹</span>
-                        </div>
-                        <div class="weather-temp">۱۲°</div>
-                    </div>
-                    <div class="weather-icon-box" aria-hidden="true">
-                        <!-- آیکون آفتابی -->
-                        <svg viewBox="0 0 64 64" fill="none">
-                            <circle cx="32" cy="32" r="24" stroke="#F4C400" stroke-width="1.5" opacity="0.55"/>
-<!-- ============================================================ -->
-<!-- بخش هواشناسی اسلایدی و جمع‌وجور (اصلاح‌شده بدون به‌هم‌ریختگی) -->
-<!-- ============================================================ -->
-<style>
-    html, body {
-        max-width: 100% !important;
-        overflow-x: hidden !important;
-    }
-    .main-content {
-        min-width: 0;
-        overflow-x: hidden;
-    }
-
-    .weather-section-wrap {
-        width: 100%;
-        max-width: min(100%, 1168px);
-        min-width: 0;
-        margin: 14px auto 26px auto;
-        overflow: hidden;
-        box-sizing: border-box;
-    }
-    .weather-top-bar {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        margin-bottom: 10px;
-        gap: 8px;
-    }
-    .weather-heading {
-        display: flex;
-        align-items: center;
-        gap: 7px;
-        font-size: 15px;
-        font-weight: bold;
-        color: #14221c;
-        font-family: 'IRANSans', 'Vazirmatn', sans-serif;
-    }
-    .weather-heading::before {
-        content: '';
-        width: 4px;
-        height: 18px;
-        background: linear-gradient(180deg, #b82525, #145a32);
-        border-radius: 3px;
-    }
-    .weather-nav-controls {
-        display: flex;
-        align-items: center;
-        gap: 5px;
-        flex-shrink: 0;
-    }
-    .weather-arrow-btn {
-        width: 28px;
-        height: 28px;
-        border-radius: 50%;
-        border: 1px solid #d8dee4;
-        background-color: #ffffff;
-        color: #1a1a1a;
-        font-size: 15px;
-        cursor: pointer;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        transition: all 0.2s ease;
-    }
-    .weather-arrow-btn:hover {
-        background-color: #121212;
-        border-color: #121212;
-        color: #ffffff;
-    }
-
-    /* ترک اسلایدر کاملاً مهار شده داخل عرض سایت */
-    .weather-track {
-        display: flex;
-        flex-wrap: nowrap;
-        gap: 10px;
-        width: 100%;
-        max-width: 100%;
-        overflow-x: auto;
-        overflow-y: hidden;
-        scroll-snap-type: x mandatory;
-        scroll-behavior: smooth;
-        -webkit-overflow-scrolling: touch;
-        scrollbar-width: none;
-        padding: 2px 0 6px 0;
-        box-sizing: border-box;
-    }
-    .weather-track::-webkit-scrollbar {
-        display: none;
-    }
-
-    /* کارت جمع‌وجور دقیقاً در ابعاد نمونه */
-    .weather-card {
-        flex: 0 0 82%;
-        width: 82%;
-        max-width: 310px;
-        scroll-snap-align: start;
-        background-color: #ffffff;
-        border: 1px solid #dfe3e8;
-        border-radius: 10px;
-        padding: 14px 16px 12px 16px;
-        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
-        display: flex;
-        flex-direction: column;
-        justify-content: space-between;
-        box-sizing: border-box;
-    }
-    .weather-card-top {
-        display: flex;
-        align-items: flex-start;
-        justify-content: space-between;
-        gap: 10px;
-        margin-bottom: 8px;
-    }
-    .weather-title-area {
-        display: flex;
-        flex-direction: column;
-        gap: 4px;
-        min-width: 0;
-    }
-    .weather-city-line {
-        display: flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 13px;
-        line-height: 1.3;
-        white-space: nowrap;
-    }
-    .weather-label-bold {
-        font-weight: bold;
-        color: #121212;
-    }
-    .weather-city-name {
-        color: #555555;
-    }
-    .weather-chevron {
-        color: #888888;
-        font-size: 13px;
-    }
-    .weather-temp {
-        font-family: 'IRANSans', 'Vazirmatn', Georgia, serif;
-        font-size: 30px;
-        font-weight: bold;
-        color: #121212;
-        line-height: 1.1;
-    }
-    .weather-icon-box {
-        width: 42px;
-        height: 42px;
-        flex-shrink: 0;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-    }
-    .weather-icon-box svg {
-        width: 40px;
-        height: 40px;
-    }
-    .weather-analysis {
-        font-size: 12px;
-        color: #2c2c2c;
-        line-height: 1.65;
-        margin-bottom: 10px;
-    }
-    .weather-analysis strong {
-        color: #121212;
-    }
-    .weather-footer-meta {
-        font-size: 10.5px;
-        color: #7c858e;
-    }
-
-    /* نقطه‌های راهنمای پایین */
-    .weather-dots {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        gap: 7px;
-        margin-top: 8px;
-    }
-    .weather-dot {
-        width: 6px;
-        height: 6px;
-        border-radius: 50%;
-        background-color: #cfd5dc;
-        border: none;
-        padding: 0;
-        cursor: pointer;
-        transition: all 0.2s ease;
-    }
-    .weather-dot.active {
-        width: 8px;
-        height: 8px;
-        background-color: #121212;
-    }
-</style>
-
-<section class="weather-section-wrap" aria-label="هواشناسی امروز">
-    <div class="weather-top-bar">
-        <h2 class="weather-heading">هواشناسی امروز، ۵ دسامبر ۲۰۲۶ 🇺🇸</h2>
-        <div class="weather-nav-controls">
-            <button type="button" class="weather-arrow-btn" onclick="weatherStep(-1)" aria-label="شهر قبلی">›</button>
-            <button type="button" class="weather-arrow-btn" onclick="weatherStep(1)" aria-label="شهر بعدی">‹</button>
-        </div>
-    </div>
-
-    <div class="weather-track" id="weatherTrack">
-        <!-- ۱. لوس سانتوس -->
-        <article class="weather-card" data-windex="0">
-            <div>
-                <div class="weather-card-top">
-                    <div class="weather-title-area">
-                        <div class="weather-city-line">
-                            <span class="weather-label-bold">هواشناسی</span>
-                            <span class="weather-city-name">لوس سانتوس</span>
-                            <span class="weather-chevron">‹</span>
-                        </div>
-                        <div class="weather-temp">۱۴°</div>
-                    </div>
-                    <div class="weather-icon-box" aria-hidden="true">
-                        <svg viewBox="0 0 64 64" fill="none">
-                            <circle cx="32" cy="32" r="24" stroke="#F4C400" stroke-width="1.5" opacity="0.55"/>
-                            <circle cx="32" cy="32" r="20" stroke="#F4C400" stroke-width="1.5" opacity="0.8"/>
-                            <circle cx="32" cy="32" r="15" fill="#F4C400"/>
-                        </svg>
-                    </div>
-                </div>
-                <p class="weather-analysis">آفتابی همراه با نسیم ملایم ساحلی. <strong>بیشینه ۱۶°</strong> در ساعت ۱۳.</p>
-            </div>
-            <div class="weather-footer-meta">منبع: هواشناسی گلهای رنگارنگ</div>
-        </article>
-
-        <!-- ۲. سن فیرو -->
-        <article class="weather-card" data-windex="1">
-            <div>
-                <div class="weather-card-top">
-                    <div class="weather-title-area">
-                        <div class="weather-city-line">
-                            <span class="weather-label-bold">هواشناسی</span>
-                            <span class="weather-city-name">سن فیرو</span>
-                            <span class="weather-chevron">‹</span>
-                        </div>
-                        <div class="weather-temp">۹°</div>
-                    </div>
-                    <div class="weather-icon-box" aria-hidden="true">
-                        <svg viewBox="0 0 64 64" fill="none">
-                            <circle cx="24" cy="24" r="11" fill="#F4C400"/>
-                            <circle cx="24" cy="24" r="15" stroke="#F4C400" stroke-width="1.5" opacity="0.5"/>
-                            <path d="M21 46H45C50.5 46 55 41.8 55 36.5C55 31.6 51.2 27.6 46.3 27.1C44.8 21.8 40 18 34.2 18C27.4 18 21.8 23.4 21.6 30.2C17.2 31.1 14 35 14 39.6C14 43.2 17.1 46 21 46Z" fill="#DFE6ED" stroke="#9AA8B6" stroke-width="1.5"/>
-                        </svg>
-                    </div>
-                </div>
-                <p class="weather-analysis">خنک و نیمه‌ابری با مه رقیق بندری. <strong>بیشینه ۱۱°</strong> و افت دما در عصر.</p>
-            </div>
-            <div class="weather-footer-meta">منبع: هواشناسی گلهای رنگارنگ</div>
-        </article>
-
-        <!-- ۳. لیبرتی سیتی -->
-        <article class="weather-card" data-windex="2">
-            <div>
-                <div class="weather-card-top">
-                    <div class="weather-title-area">
-                        <div class="weather-city-line">
-                            <span class="weather-label-bold">هواشناسی</span>
-                            <span class="weather-city-name">لیبرتی سیتی</span>
-                            <span class="weather-chevron">‹</span>
-                        </div>
-                        <div class="weather-temp">۱۷°</div>
-                    </div>
-                    <div class="weather-icon-box" aria-hidden="true">
-                        <svg viewBox="0 0 64 64" fill="none">
-                            <circle cx="42" cy="21" r="8.5" fill="#F4C400" opacity="0.9"/>
-                            <path d="M18 46H44C49.8 46 54.5 41.5 54.5 36C54.5 31 50.6 26.8 45.6 26.2C43.9 20.5 38.7 16.5 32.5 16.5C25.2 16.5 19.3 22.1 19 29.3C14.1 30.2 10.5 34.4 10.5 39.4C10.5 43.1 13.8 46 18 46Z" fill="#CBD5DF" stroke="#8595A5" stroke-width="1.5"/>
-                        </svg>
-                    </div>
-                </div>
-                <p class="weather-analysis">عمدتاً ابری با نسیم معتدل شهری. <strong>بیشینه ۱۸°</strong> در بعدازظهر.</p>
-            </div>
-            <div class="weather-footer-meta">منبع: هواشناسی گلهای رنگارنگ</div>
-        </article>
-
-        <!-- ۴. وای سیتی -->
-        <article class="weather-card" data-windex="3">
-            <div>
-                <div class="weather-card-top">
-                    <div class="weather-title-area">
-                        <div class="weather-city-line">
-                            <span class="weather-label-bold">هواشناسی</span>
-                            <span class="weather-city-name">وای سیتی</span>
-                            <span class="weather-chevron">‹</span>
-                        </div>
-                        <div class="weather-temp">۲۸°</div>
-                    </div>
-                    <div class="weather-icon-box" aria-hidden="true">
-                        <svg viewBox="0 0 64 64" fill="none">
-                            <circle cx="32" cy="32" r="24" stroke="#F59E0B" stroke-width="1.5" opacity="0.5"/>
-                            <circle cx="32" cy="32" r="20" stroke="#F59E0B" stroke-width="1.5" opacity="0.8"/>
-                            <circle cx="32" cy="32" r="15" fill="#F59E0B"/>
-                        </svg>
-                    </div>
-                </div>
-                <p class="weather-analysis">آفتابی و گرم با رطوبت ساحلی. <strong>بیشینه ۲۹°</strong> در میانه روز.</p>
-            </div>
-            <div class="weather-footer-meta">منبع: هواشناسی گلهای رنگارنگ</div>
-        </article>
-
-        <!-- ۵. کارل سیتی -->
-        <article class="weather-card" data-windex="4">
-            <div>
-                <div class="weather-card-top">
-                    <div class="weather-title-area">
-                        <div class="weather-city-line">
-                            <span class="weather-label-bold">هواشناسی</span>
-                            <span class="weather-city-name">کارل سیتی</span>
-                            <span class="weather-chevron">‹</span>
-                        </div>
-                        <div class="weather-temp">۱۰°</div>
-                    </div>
-                    <div class="weather-icon-box" aria-hidden="true">
-                        <svg viewBox="0 0 64 64" fill="none">
-                            <path d="M18 39H45C50.2 39 54.5 34.9 54.5 29.8C54.5 25.1 50.9 21.2 46.2 20.6C44.6 15.4 39.7 11.5 33.8 11.5C26.9 11.5 21.3 16.8 21 23.5C16.5 24.3 13 28.1 13 32.8C13 36.2 15.2 39 18 39Z" fill="#C7D3DF" stroke="#7A8B9B" stroke-width="1.5"/>
-                            <line x1="24" y1="44" x2="21" y2="53" stroke="#2D8CFF" stroke-width="2.4" stroke-linecap="round"/>
-                            <line x1="34" y1="44" x2="31" y2="53" stroke="#2D8CFF" stroke-width="2.4" stroke-linecap="round"/>
-                            <line x1="44" y1="44" x2="41" y2="53" stroke="#2D8CFF" stroke-width="2.4" stroke-linecap="round"/>
-                        </svg>
-                    </div>
-                </div>
-                <p class="weather-analysis">بارانی و تمام‌ابری با لغزندگی معابر. <strong>بیشینه ۱۲°</strong> در طول روز.</p>
-            </div>
-            <div class="weather-footer-meta">منبع: هواشناسی گلهای رنگارنگ</div>
-        </article>
-
-        <!-- ۶. لاسونتراس -->
-        <article class="weather-card" data-windex="5">
-            <div>
-                <div class="weather-card-top">
-                    <div class="weather-title-area">
-                        <div class="weather-city-line">
-                            <span class="weather-label-bold">هواشناسی</span>
-                            <span class="weather-city-name">لاسونتراس</span>
-                            <span class="weather-chevron">‹</span>
-                        </div>
-                        <div class="weather-temp">۱۲°</div>
-                    </div>
-                    <div class="weather-icon-box" aria-hidden="true">
-                        <svg viewBox="0 0 64 64" fill="none">
-                            <circle cx="32" cy="32" r="24" stroke="#F4C400" stroke-width="1.5" opacity="0.55"/>
-                            <circle cx="32" cy="32" r="20" stroke="#F4C400" stroke-width="1.5" opacity="0.8"/>
-                            <circle cx="32" cy="32" r="15" fill="#F4C400"/>
-                        </svg>
-                    </div>
-                </div>
-                <p class="weather-analysis">صاف و خنک با هوای خشک ایالتی. <strong>بیشینه ۱۴°</strong> و شب سرد.</p>
-            </div>
-            <div class="weather-footer-meta">منبع: هواشناسی گلهای رنگارنگ</div>
-        </article>
-    </div>
-
-    <div class="weather-dots" id="weatherDots" role="tablist" aria-label="انتخاب شهر">
-        <button type="button" class="weather-dot active" onclick="weatherGo(0)" aria-label="لوس سانتوس"></button>
-        <button type="button" class="weather-dot" onclick="weatherGo(1)" aria-label="سن فیرو"></button>
-        <button type="button" class="weather-dot" onclick="weatherGo(2)" aria-label="لیبرتی سیتی"></button>
-        <button type="button" class="weather-dot" onclick="weatherGo(3)" aria-label="وای سیتی"></button>
-        <button type="button" class="weather-dot" onclick="weatherGo(4)" aria-label="کارل سیتی"></button>
-        <button type="button" class="weather-dot" onclick="weatherGo(5)" aria-label="لاسونتراس"></button>
-    </div>
-</section>
-
-<script>
-    (function initWeatherSlider() {
-        const track = document.getElementById('weatherTrack');
-        if (!track) return;
-        const cards = track.querySelectorAll('.weather-card');
-        const dots = document.querySelectorAll('#weatherDots .weather-dot');
-        let activeIdx = 0;
-
-        function setDot(idx) {
-            activeIdx = idx;
-            dots.forEach((d, i) => d.classList.toggle('active', i === idx));
-        }
-
-        window.weatherGo = function(idx) {
-            const safeIdx = Math.max(0, Math.min(cards.length - 1, idx));
-            const target = cards[safeIdx];
-            const delta = target.getBoundingClientRect().right - track.getBoundingClientRect().right;
-            track.scrollBy({ left: delta, behavior: 'smooth' });
-            setDot(safeIdx);
-        };
-
-        window.weatherStep = function(dir) {
-            const next = (activeIdx + dir + cards.length) % cards.length;
-            window.weatherGo(next);
-        };
-
-        if ('IntersectionObserver' in window) {
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach((entry) => {
-                    if (entry.isIntersecting) {
-                        const idx = parseInt(entry.target.getAttribute('data-windex'), 10);
-                        if (!isNaN(idx)) setDot(idx);
-                    }
-                });
-            }, { root: track, threshold: 0.6 });
-            cards.forEach((c) => observer.observe(c));
-        }
-    })();
-</script>
-
-
-    <!-- نقطه‌های راهنمای اسلایدر -->
-    <div class="weather-dots" id="weatherDots" role="tablist" aria-label="انتخاب شهر">
-        <button type="button" class="weather-dot active" onclick="weatherGo(0)" aria-label="لوس سانتوس"></button>
-        <button type="button" class="weather-dot" onclick="weatherGo(1)" aria-label="سن فیرو"></button>
-        <button type="button" class="weather-dot" onclick="weatherGo(2)" aria-label="لیبرتی سیتی"></button>
-        <button type="button" class="weather-dot" onclick="weatherGo(3)" aria-label="وای سیتی"></button>
-        <button type="button" class="weather-dot" onclick="weatherGo(4)" aria-label="کارل سیتی"></button>
-        <button type="button" class="weather-dot" onclick="weatherGo(5)" aria-label="لاسونتراس"></button>
-    </div>
-</section>
-
-<script>
-    (function initWeatherSlider() {
-        const track = document.getElementById('weatherTrack');
-        if (!track) return;
-        const cards = track.querySelectorAll('.weather-card');
-        const dots = document.querySelectorAll('#weatherDots .weather-dot');
-        let activeIdx = 0;
-
-        function setDot(idx) {
-            activeIdx = idx;
-            dots.forEach((d, i) => d.classList.toggle('active', i === idx));
-        }
-
-        window.weatherGo = function(idx) {
-            const safeIdx = Math.max(0, Math.min(cards.length - 1, idx));
-            const target = cards[safeIdx];
-            const delta = target.getBoundingClientRect().right - track.getBoundingClientRect().right;
-            track.scrollBy({ left: delta, behavior: 'smooth' });
-            setDot(safeIdx);
-        };
-
-        window.weatherStep = function(dir) {
-            const next = (activeIdx + dir + cards.length) % cards.length;
-            window.weatherGo(next);
-        };
-
-        if ('IntersectionObserver' in window) {
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach((entry) => {
-                    if (entry.isIntersecting) {
-                        const idx = parseInt(entry.target.getAttribute('data-windex'), 10);
-                        if (!isNaN(idx)) setDot(idx);
-                    }
-                });
-            }, { root: track, threshold: 0.6 });
-            cards.forEach((c) => observer.observe(c));
-        }
-    })();
-</script>
-
 
     <!-- صفحه‌بندی -->
     <div class="pagination">
@@ -2831,5 +2338,44 @@
             urgentCard.addEventListener('mouseleave', resetTimer);
         }
     </script>
+    <script>
+        (function initWeatherSlider() {
+            const track = document.getElementById('weatherTrack');
+            if (!track) return;
+            const cards = track.querySelectorAll('.weather-card');
+            const dots = document.querySelectorAll('#weatherDots .weather-dot');
+            let activeIdx = 0;
+
+            function setDot(idx) {
+                activeIdx = idx;
+                dots.forEach((d, i) => d.classList.toggle('active', i === idx));
+            }
+
+            window.weatherGo = function(idx) {
+                const safeIdx = Math.max(0, Math.min(cards.length - 1, idx));
+                const target = cards[safeIdx];
+                const delta = target.getBoundingClientRect().right - track.getBoundingClientRect().right;
+                track.scrollBy({ left: delta, behavior: 'smooth' });
+                setDot(safeIdx);
+            };
+
+            window.weatherStep = function(dir) {
+                const next = (activeIdx + dir + cards.length) % cards.length;
+                window.weatherGo(next);
+            };
+
+            if ('IntersectionObserver' in window) {
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach((entry) => {
+                        if (entry.isIntersecting) {
+                            const idx = parseInt(entry.target.getAttribute('data-windex'), 10);
+                            if (!isNaN(idx)) setDot(idx);
+                        }
+                    });
+                }, { root: track, threshold: 0.6 });
+                cards.forEach((c) => observer.observe(c));
+            }
+        })();
+    </script>
 </body>
-</html>
+                    </html>
