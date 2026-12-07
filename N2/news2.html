@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="چین چگونه از یک خلأ قانونی برای دسترسی به تراشه‌های انویدیا و سرمایه آمریکایی بهره برد - گُـلـهاےِ رَنگـارَنـگـــ">
+
+    <link rel="icon" type="image/png" href="../products/Icon-512.png?v=2">
+    <link rel="apple-touch-icon" href="../products/Icon-512.png?v=2">
+    <link rel="manifest" href="../manifest.json?v=2">
+
+    <title>چین چگونه از یک خلأ قانونی برای دسترسی به تراشه‌های انویدیا و سرمایه آمریکایی بهره برد | گُـلـهاےِ رَنگـارَنـگـــ</title>
+
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+
+    <style>
+        @font-face {
+            font-family: 'IRANSans';
+            src: url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Regular.woff2') format('woff2');
+            font-weight: normal; font-style: normal; font-display: swap;
+        }
+        @font-face {
+            font-family: 'IRANSans';
+            src: url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Bold.woff2') format('woff2');
+            font-weight: bold; font-style: normal; font-display: swap;
+        }
+
+        :root {
+            --ink: #121212;
+            --text: #2b2b2b;
+            --muted: #5a5a5a;
+            --light-muted: #767676;
+            --bg: #ffffff;
+            --border: #e2e2e2;
+            --border-dark: #121212;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            max-width: 100%;
+            overflow-x: hidden;
+            background-color: var(--bg);
+            color: var(--ink);
+            font-family: 'Vazirmatn', 'IRANSans', Tahoma, Arial, sans-serif;
+            line-height: 1.85;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* ========================================== */
+        /* سربرگ مینیمال با الگو از نیویورک تایمز     */
+        /* ========================================== */
+        .nyt-header {
+            background-color: #ffffff;
+            width: 100%;
+            position: sticky;
+            top: 0;
+            z-index: 120;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .nyt-header-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+
+        .masthead-row {
+            display: grid;
+            grid-template-columns: 44px 1fr 44px;
+            align-items: center;
+            padding: 13px 0 11px 0;
+            gap: 8px;
+        }
+
+        .menu-trigger {
+            width: 40px;
+            height: 40px;
+            border: none;
+            background: transparent;
+            border-radius: 6px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+            justify-self: start;
+        }
+        .menu-trigger:hover {
+            background-color: #f3f3f3;
+        }
+        .menu-trigger span {
+            display: block;
+            width: 22px;
+            height: 2.2px;
+            background-color: #000000;
+            border-radius: 2px;
+            transition: transform 0.25s ease, opacity 0.2s ease;
+        }
+        .menu-trigger.active span:nth-child(1) { transform: translateY(7.2px) rotate(45deg); }
+        .menu-trigger.active span:nth-child(2) { opacity: 0; }
+        .menu-trigger.active span:nth-child(3) { transform: translateY(-7.2px) rotate(-45deg); }
+
+        .masthead-center {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            justify-self: center;
+            text-align: center;
+            min-width: 0;
+        }
+        .masthead-logo {
+            width: 38px;
+            height: 38px;
+            object-fit: contain;
+            border-radius: 6px;
+            flex-shrink: 0;
+            display: block;
+        }
+        .masthead-title {
+            font-size: 27px;
+            font-weight: 900;
+            color: #000000;
+            line-height: 1.25;
+            white-space: nowrap;
+        }
+
+        .subbar-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 8px 0 10px 0;
+            border-top: 1px solid #ececec;
+            gap: 12px;
+        }
+        .back-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 12px;
+            font-weight: 700;
+            color: #121212;
+            padding: 4px 10px;
+            border: 1px solid #d8d8d8;
+            border-radius: 4px;
+            transition: background-color 0.2s, border-color 0.2s;
+            white-space: nowrap;
+        }
+        .back-pill:hover {
+            background-color: #f4f4f4;
+            border-color: #121212;
+        }
+        .nyt-live-date {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+            font-size: 12px;
+            font-weight: 600;
+            color: #222222;
+            direction: ltr;
+            text-align: left;
+            white-space: nowrap;
+        }
+
+        .nyt-double-rule {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+        .nyt-double-rule::after {
+            content: '';
+            display: block;
+            height: 3px;
+            border-top: 1px solid #121212;
+            border-bottom: 1px solid #121212;
+        }
+
+        /* منوی کشویی سمت راست */
+        .drawer-backdrop {
+            position: fixed;
+            inset: 0;
+            background-color: rgba(0, 0, 0, 0.42);
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.28s ease, visibility 0.28s ease;
+            z-index: 200;
+        }
+        .drawer-backdrop.open { opacity: 1; visibility: visible; }
+
+        .nav-drawer {
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 330px;
+            max-width: 88vw;
+            height: 100vh;
+            background-color: #ffffff;
+            z-index: 210;
+            transform: translateX(100%);
+            transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+            display: flex;
+            flex-direction: column;
+            box-shadow: -8px 0 30px rgba(0, 0, 0, 0.14);
+        }
+        .nav-drawer.open { transform: translateX(0); }
+
+        .drawer-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 18px;
+            border-bottom: 1px solid var(--border);
+            flex-shrink: 0;
+            gap: 10px;
+        }
+        .drawer-brand-wrap {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            min-width: 0;
+        }
+        .drawer-logo {
+            width: 32px;
+            height: 32px;
+            object-fit: contain;
+            border-radius: 5px;
+            flex-shrink: 0;
+            display: block;
+        }
+        .drawer-brand {
+            font-size: 16px;
+            font-weight: 800;
+            color: #000000;
+            white-space: nowrap;
+        }
+        .drawer-close {
+            width: 34px;
+            height: 34px;
+            border: 1px solid var(--border);
+            background: #ffffff;
+            border-radius: 6px;
+            font-size: 20px;
+            line-height: 1;
+            color: var(--ink);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .drawer-scroll { flex: 1; overflow-y: auto; padding: 6px 0 28px 0; }
+        .nav-acc-item { border-bottom: 1px solid #efefef; }
+        .nav-acc-btn {
+            width: 100%;
+            background: transparent;
+            border: none;
+            padding: 14px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            cursor: pointer;
+            text-align: right;
+            font-family: 'Vazirmatn', 'IRANSans', sans-serif;
+        }
+        .nav-acc-btn:hover { background-color: #f8f8f8; }
+        .nav-acc-title { font-size: 14.5px; font-weight: 700; color: var(--ink); }
+        .nav-acc-chevron {
+            width: 18px;
+            height: 18px;
+            flex-shrink: 0;
+            color: #444444;
+            transition: transform 0.25s ease;
+        }
+        .nav-acc-item.expanded .nav-acc-chevron { transform: rotate(180deg); color: #000000; }
+        .nav-acc-panel { max-height: 0; overflow: hidden; transition: max-height 0.28s ease; background-color: #fafafa; }
+        .nav-acc-item.expanded .nav-acc-panel { max-height: 380px; }
+        .nav-sub-links { padding: 6px 26px 12px 20px; display: flex; flex-direction: column; gap: 2px; }
+        .nav-sub-links a {
+            display: block;
+            padding: 8px 10px;
+            font-size: 13px;
+            font-weight: 500;
+            color: #2f2f2f;
+            border-radius: 6px;
+        }
+        .nav-sub-links a:hover { background-color: #ededed; color: #000000; }
+        .nav-sub-links a.active-link { font-weight: 700; color: #000000; }
+
+        /* ========================================== */
+        /* بدنه اختصاصی مقاله (سبک مینیمال NYT)       */
+        /* ========================================== */
+        .article-container {
+            max-width: 720px;
+            width: 100%;
+            margin: 30px auto 52px auto;
+            padding: 0 18px;
+            flex: 1;
+        }
+
+        .article-kicker {
+            font-size: 12px;
+            font-weight: 800;
+            color: var(--muted);
+            margin-bottom: 10px;
+            letter-spacing: 0;
+        }
+
+        .article-headline {
+            font-size: 31px;
+            font-weight: 900;
+            color: #121212;
+            line-height: 1.42;
+            margin-bottom: 14px;
+        }
+
+        .article-summary {
+            font-size: 17px;
+            font-weight: 400;
+            color: #4a4a4a;
+            line-height: 1.8;
+            margin-bottom: 22px;
+        }
+
+        .article-figure {
+            margin: 0 0 22px 0;
+        }
+        .article-figure img {
+            width: 100%;
+            height: auto;
+            display: block;
+            background-color: #f3f3f3;
+        }
+        .article-caption {
+            margin-top: 9px;
+            font-size: 12.5px;
+            color: #666666;
+            line-height: 1.75;
+        }
+        .article-credit {
+            display: inline-block;
+            color: #888888;
+            font-size: 11.5px;
+            margin-right: 4px;
+        }
+
+        
+        /* اینفوگرافیک اختصاصی مسیر تراشه‌های انویدیا */
+        .article-diagram-box {
+            margin: 0 0 24px 0;
+            padding: 18px 16px 14px 16px;
+            border: 1px solid #e6e6e6;
+            background-color: #ffffff;
+        }
+        .nyt-diagram-svg {
+            width: 100%;
+            max-width: 480px;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+            font-family: 'Vazirmatn', 'IRANSans', Tahoma, Arial, sans-serif;
+        }
+        .nyt-diagram-credit {
+            font-size: 11px;
+            color: #888888;
+            text-align: left;
+            margin-top: 8px;
+        }
+
+        .article-meta {
+            padding: 14px 0;
+            margin-bottom: 24px;
+            border-top: 1px solid #e6e6e6;
+            border-bottom: 1px solid #e6e6e6;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        .article-author {
+            font-size: 14px;
+            font-weight: 800;
+            color: #121212;
+        }
+        .article-date {
+            font-size: 12px;
+            color: var(--light-muted);
+        }
+
+        .article-body {
+            font-size: 16.5px;
+            color: var(--text);
+            line-height: 2.05;
+        }
+        .article-body p {
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+        .article-body p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* فوتر مینیمال سفید */
+        footer {
+            background-color: #ffffff;
+            border-top: 3px double #d5d5d5;
+            padding: 28px 16px 24px 16px;
+            margin-top: auto;
+        }
+        .footer-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .footer-brand {
+            text-align: center;
+            font-size: 19px;
+            font-weight: 900;
+            color: #000000;
+            margin-bottom: 16px;
+        }
+        .footer-row {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 14px 24px;
+            margin-bottom: 18px;
+        }
+        .footer-row a {
+            color: #555555;
+            font-size: 12px;
+            white-space: nowrap;
+        }
+        .footer-row a:hover {
+            color: #000000;
+            text-decoration: underline;
+        }
+        .footer-row a.about-link {
+            font-weight: 700;
+            color: var(--ink);
+        }
+        .footer-copyright {
+            text-align: center;
+            color: var(--light-muted);
+            font-size: 11px;
+            line-height: 2;
+            padding-top: 14px;
+            border-top: 1px solid #ececec;
+        }
+
+        @media (max-width: 600px) {
+            .masthead-row {
+                grid-template-columns: 38px 1fr 38px;
+                padding: 10px 0 9px 0;
+            }
+            .masthead-logo {
+                width: 32px;
+                height: 32px;
+            }
+            .masthead-title {
+                font-size: 20px;
+            }
+            .article-container {
+                margin: 22px auto 40px auto;
+                padding: 0 16px;
+            }
+            .article-headline {
+                font-size: 24px;
+            }
+            .article-summary {
+                font-size: 15px;
+            }
+            .article-body {
+                font-size: 15.5px;
+                line-height: 1.98;
+            }
+            .article-body p {
+                text-align: right;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- هدر سایت -->
+    <header class="nyt-header">
+        <div class="nyt-header-inner">
+            <div class="masthead-row">
+                <button type="button" class="menu-trigger" id="menuBtn" onclick="openDrawer()" aria-label="باز کردن منو">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <a href="../index.html" class="masthead-center">
+                    <img src="../products/logo.png" alt="لوگو گلهای رنگارنگ" class="masthead-logo" onerror="this.style.display='none';">
+                    <span class="masthead-title">گُـلـهاےِ رَنگـارَنـگـــ</span>
+                </a>
+
+                <div aria-hidden="true"></div>
+            </div>
+
+            <div class="subbar-row">
+                <a href="../index.html" class="back-pill">← صفحه اصلی</a>
+                <div class="nyt-live-date" id="nytLiveDate" dir="ltr">Monday, December 7, 2026</div>
+            </div>
+        </div>
+    </header>
+    <div class="nyt-double-rule" aria-hidden="true"></div>
+
+    <!-- منوی کشویی سمت راست -->
+    <div class="drawer-backdrop" id="drawerBackdrop" onclick="closeDrawer()"></div>
+    <aside class="nav-drawer" id="navDrawer" aria-label="منوی بخش‌ها">
+        <div class="drawer-head">
+            <div class="drawer-brand-wrap">
+                <img src="../products/logo.png" alt="لوگو گلهای رنگارنگ" class="drawer-logo" onerror="this.style.display='none';">
+                <span class="drawer-brand">گُـلـهاےِ رَنگـارَنـگـــ</span>
+            </div>
+            <button type="button" class="drawer-close" onclick="closeDrawer()" aria-label="بستن منو">×</button>
+        </div>
+
+        <div class="drawer-scroll">
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">آمریکا</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/us-news.html">اخبار آمریکا</a>
+                        <a href="../sections/government.html">دولت</a>
+                        <a href="../sections/elections.html">انتخابات</a>
+                        <a href="../sections/society.html">جامعه</a>
+                        <a href="../LASVENTRAS/index.html" class="active-link">اخبار ایالت لاسونتراس</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">جهان</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/world-news.html">اخبار کشورهای جهان</a>
+                        <a href="../sections/international.html">روابط بین‌الملل</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">اقتصاد و تجارت</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/economy.html">اقتصاد</a>
+                        <a href="../sections/markets.html">بازارهای مالی</a>
+                        <a href="../sections/companies.html">شرکت‌ها</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">هنر</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/arts.html">هنر</a>
+                        <a href="../sections/cinema.html">سینما</a>
+                        <a href="../sections/music.html">موسیقی</a>
+                        <a href="../sections/culture.html">فرهنگ</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">سبک زندگی</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/lifestyle.html">سبک زندگی</a>
+                        <a href="../sections/travel.html">سفر</a>
+                        <a href="../sections/fashion.html">مد</a>
+                        <a href="../sections/health.html">سلامت</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">دیدگاه‌ها</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/opinion.html">دیدگاه‌ها</a>
+                        <a href="../sections/notes.html">یادداشت‌ها</a>
+                        <a href="../sections/editorials.html">سرمقاله‌ها</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">برنامه‌ها</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/video-shows.html">برنامه‌های ویدیویی</a>
+                        <a href="../sections/interviews.html">مصاحبه‌ها</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">بازی و سرگرمی</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/games.html">بازی‌ها</a>
+                        <a href="../sections/entertainment.html">سرگرمی</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">آشپزی</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/food.html">غذا</a>
+                        <a href="../sections/cooking.html">آشپزی</a>
+                        <a href="../sections/recipes.html">دستور پخت</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">بررسی محصولات</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/reviews.html">بررسی محصولات</a>
+                        <a href="../sections/products-guide.html">معرفی محصولات</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">ورزش</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/sports.html">ورزش</a>
+                        <a href="../sections/matches.html">پوشش مسابقات</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- بدنه اصلی خبر -->
+    <main class="article-container">
+        <article>
+            <div class="article-kicker">فناوری و اقتصاد جهانی</div>
+
+            <h1 class="article-headline">چین چگونه از یک خلأ قانونی برای دسترسی به تراشه‌های انویدیا و سرمایه آمریکایی بهره برد</h1>
+
+            <p class="article-summary">بررسی‌های تایمز نشان می‌دهد ده‌ها پروژه مرکز داده در جنوب شرق آسیا پیوندهای عمیقی با چین دارند؛ از جمله بسیاری از آن‌ها که با میلیاردها دلار سرمایه‌گذاری آمریکایی پشتیبانی می‌شوند.</p>
+
+            <!-- اینفوگرافیک صفحه اصلی -->
+            <figure class="article-diagram-box">
+                <svg class="nyt-diagram-svg" viewBox="0 0 420 436" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="نمودار چگونگی دسترسی شرکت‌های چینی به تراشه‌های انویدیا و سرمایه آمریکایی از طریق مراکز داده در جنوب شرق آسیا">
+                            <defs>
+                                <linearGradient id="usGlow" x1="0" y1="0" x2="0" y2="1">
+                                    <stop offset="0%" stop-color="#f7fbfe" stop-opacity="0.25"/>
+                                    <stop offset="70%" stop-color="#e3f1fa" stop-opacity="0.85"/>
+                                    <stop offset="100%" stop-color="#cbe5f6" stop-opacity="1"/>
+                                </linearGradient>
+                                <linearGradient id="cnGlow" x1="0" y1="0" x2="0" y2="1">
+                                    <stop offset="0%" stop-color="#f8d7ce" stop-opacity="1"/>
+                                    <stop offset="35%" stop-color="#fbe9e4" stop-opacity="0.85"/>
+                                    <stop offset="100%" stop-color="#ffffff" stop-opacity="0.2"/>
+                                </linearGradient>
+                                <marker id="arrowBlack" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+                                    <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#121212"/>
+                                </marker>
+                                <marker id="arrowGray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+                                    <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#9a9a9a"/>
+                                </marker>
+                            </defs>
+
+                            <!-- کادر بالایی: ایالات متحده -->
+                            <rect x="12" y="12" width="396" height="146" rx="22" fill="url(#usGlow)" stroke="#c7e1f2" stroke-width="1.2"/>
+                            <text x="375" y="72" text-anchor="middle" fill="#88a8bd" font-size="12" font-weight="700">ایالات</text>
+                            <text x="375" y="90" text-anchor="middle" fill="#88a8bd" font-size="12" font-weight="700">متحده</text>
+
+                            <!-- انویدیا -->
+                            <text x="288" y="40" text-anchor="middle" fill="#121212" font-size="15.5" font-weight="800">انویدیا</text>
+                            <text x="288" y="59" text-anchor="middle" fill="#444444" font-size="12" font-weight="500">تراشه‌ساز آمریکایی</text>
+
+                            <!-- فلش خاکستری رو به بالا: پیوندهای مالی -->
+                            <line x1="220" y1="114" x2="220" y2="68" stroke="#9a9a9a" stroke-width="1.6" marker-end="url(#arrowGray)"/>
+                            <text x="168" y="96" text-anchor="middle" fill="#777777" font-size="11.5" font-weight="600">پیوندهای مالی</text>
+
+                            <!-- سرمایه‌گذاران آمریکایی -->
+                            <text x="195" y="133" text-anchor="middle" fill="#666666" font-size="13.5" font-weight="700">سرمایه‌گذاران آمریکایی</text>
+
+                            <!-- فلش خاکستری رو به پایین: وام‌ها و تأمین مالی -->
+                            <line x1="220" y1="144" x2="220" y2="214" stroke="#9a9a9a" stroke-width="1.6" marker-end="url(#arrowGray)"/>
+                            <text x="160" y="186" text-anchor="middle" fill="#777777" font-size="11.5" font-weight="600">وام‌ها و تأمین مالی</text>
+
+                            <!-- فلش مشکی اصلی: فروش تراشه -->
+                            <line x1="295" y1="68" x2="295" y2="214" stroke="#121212" stroke-width="2" marker-end="url(#arrowBlack)"/>
+                            <text x="345" y="133" text-anchor="middle" fill="#121212" font-size="12" font-weight="700">فروش تراشه</text>
+
+                            <!-- خط چین ممنوعیت فروش مستقیم به چین -->
+                            <path d="M 228 55 L 76 55 Q 52 55 52 79 L 52 340" fill="none" stroke="#333333" stroke-width="1.4" stroke-dasharray="3.5,3.5"/>
+                            <text x="132" y="296" text-anchor="middle" fill="#222222" font-size="11" font-weight="600">تراشه‌های پیشرفته</text>
+                            <text x="132" y="314" text-anchor="middle" fill="#222222" font-size="11" font-weight="600">قابل فروش به چین نیستند</text>
+
+                            <!-- بخش میانی: مراکز داده در جنوب شرق آسیا -->
+                            <text x="255" y="236" text-anchor="middle" fill="#121212" font-size="14.5" font-weight="800">مراکز داده در</text>
+                            <text x="255" y="256" text-anchor="middle" fill="#121212" font-size="14.5" font-weight="800">جنوب شرق آسیا</text>
+
+                            <!-- فلش مشکی پایینی: قدرت پردازش هوش مصنوعی -->
+                            <line x1="295" y1="266" x2="295" y2="354" stroke="#121212" stroke-width="2" marker-end="url(#arrowBlack)"/>
+                            <text x="350" y="300" text-anchor="middle" fill="#121212" font-size="11.5" font-weight="700">قدرت پردازش</text>
+                            <text x="350" y="318" text-anchor="middle" fill="#121212" font-size="11.5" font-weight="700">هوش مصنوعی</text>
+
+                            <!-- کادر پایینی: چین -->
+                            <rect x="12" y="340" width="396" height="82" rx="20" fill="url(#cnGlow)" stroke="#f0c7bc" stroke-width="1.2"/>
+                            <text x="72" y="387" text-anchor="middle" fill="#c98d7d" font-size="13" font-weight="700">چین</text>
+
+                            <!-- علامت ضربدر روی مرز چین -->
+                            <circle cx="52" cy="340" r="8.5" fill="#121212"/>
+                            <path d="M 48.5 336.5 L 55.5 343.5 M 55.5 336.5 L 48.5 343.5" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
+
+                            <!-- شرکت‌های چینی -->
+                            <text x="295" y="379" text-anchor="middle" fill="#121212" font-size="14.5" font-weight="800">شرکت‌های</text>
+                            <text x="295" y="399" text-anchor="middle" fill="#121212" font-size="14.5" font-weight="800">چینی</text>
+                        </svg>
+                <figcaption class="nyt-diagram-credit">نیویورک تایمز | گلهای رنگارنگ</figcaption>
+            </figure>
+
+            <div class="article-meta">
+                <div class="article-author">نویسنده: سارا تهماسبی</div>
+                <div class="article-date">۷ دسامبر ۲۰۲۶</div>
+            </div>
+
+            <div class="article-body">
+                <p>سال‌هاست که ایالات متحده فروش تراشه‌های قدرتمند هوش مصنوعی به چین را مسدود کرده است، به این امید که روند توسعه هوش مصنوعی پیشرفته در این کشور را کند کند.</p>
+
+                <p>اما در تلاش برای مهار پکن، این محدودیت‌ها بخش‌هایی از جنوب شرق آسیا را به یک قطب پردازشی غول‌پیکر برای بزرگ‌ترین شرکت‌های فناوری چین — از جمله شرکت‌هایی که با ارتش این کشور در ارتباط هستند — تبدیل کرد. این قطب که مشمول همان کنترل‌های صادراتی آمریکا برای جلوگیری از ورود تراشه‌ها به چین نیست، با میلیاردها دلار سرمایه از سوی سرمایه‌گذاران آمریکایی مشتاق برای سود بردن از این رونق پشتیبانی شده است.</p>
+
+                <p>بر اساس تحلیل نیویورک تایمز از اسناد سرمایه‌گذاری، سوابق تجاری و داده‌های پژوهشی این صنعت، دست‌کم ۲۹ مورد از ۸۵ مرکز داده بزرگ‌مقیاسی که در مالزی، سنگاپور، اندونزی و تایلند احداث شده‌اند، توسط شرکت‌هایی ساخته شده‌اند که دست‌کم بخشی از مالکیت آن‌ها چینی است یا مشتریان چینی دارند.</p>
+
+                <p>این تحلیل نشان می‌دهد نزدیک به نیمی از پروژه‌های مراکز داده دارای پیوند با چین، به شکلی از اشکال سرمایه‌گذاری آمریکایی دریافت کرده‌اند.</p>
+
+                <p>طبق بررسی‌های تایمز، تا پایان ماه سپتامبر، بانک‌های وال‌استریت، صندوق‌های پوشش ریسک در کنتیکت و مدیران صندوق‌های بازنشستگی ایالتی نزدیک به ۷.۵ میلیارد دلار به شرکت‌های مرتبط با چین که در جنوب شرق آسیا به ساخت، تأمین تجهیزات و بهره‌برداری از مراکز داده مشغول هستند، تزریق کرده‌اند.</p>
+
+                <p>در میان مشتریان این تأسیسات نام شرکت بایت‌دنس، سازنده تیک‌تاک، و شرکت علی‌بابا به چشم می‌خورد؛ شرکتی که یکی از بنیان‌گذاران یک آزمایشگاه هوش مصنوعی مرتبط با ارتش چین بوده است که پژوهشگران آن روی خودکارسازی حملات سایبری و شبیه‌سازی بازی‌های جنگی کار کرده‌اند. این شرکت‌ها توانسته‌اند با بهره‌گیری از راه دور از توان پردازشی برای آموزش مدل‌های هوش مصنوعی خود، مقررات ایالات متحده را دور بزنند.</p>
+
+                <p>بحران در حال گسترش انویدیا توجهات را به این رونق در جنوب شرق آسیا معطوف کرده است. جنسن هوانگ، هم‌بنیان‌گذار این شرکت، پس از افشاگری‌هایی درباره روابط متعددش — از جمله با آلیس هوانگ، مدیر اجرایی پیشین یک شرکت رایانش ابری در سنگاپور که با دستگاه اطلاعاتی چین مرتبط دانسته شده است — برای مدت کوتاهی از سمت مدیرعاملی کناره‌گیری کرد.</p>
+
+                <p>شرکت خانم هوانگ، مگاسپید، تنها یک قطعه از زیست‌بومی در حال گسترش است که شامل سایر شرکت‌های رایانش ابری، سازندگان مراکز داده و دلالان تراشه مستقر در سراسر منطقه می‌شود. سهام برخی از این شرکت‌ها در بازار بورس ایالات متحده معامله می‌شود و بسیاری از آن‌ها همچنان با دلارهای آمریکایی تأمین مالی می‌شوند.</p>
+
+                <p>بررسی‌های تایمز نشان داده است که اکنون بیش از ۳۰۰ مؤسسه مالی مختلف در شرکت‌های مرتبط با چین در این زیست‌بوم سهم دارند.</p>
+
+                <p>تحلیل تایمز احتمالاً تنها بخش کوچکی از کل منابع مالی را در بر می‌گیرد. این منطقه سرمایه‌گذاری‌های کلانی از نقاط دیگر جهان، از جمله از سافت‌بانک ژاپن و دیگران، جذب کرده است. بسیاری از این سرمایه‌گذاری‌ها خصوصی هستند و الزامی به افشای آن‌ها وجود ندارد؛ موضوعی که باعث می‌شود میزان واقعی نقش شرکت‌های آمریکایی در پشت پرده این گسترش در جنوب شرق آسیا پنهان بماند.</p>
+
+                <p>مؤسسه پژوهشی هوش مصنوعی و نیمه‌رسانا «سمی آنالیسیس» برآورد می‌کند که صنعت مراکز داده در این منطقه حدود ۵۰ میلیارد دلار سرمایه خارجی جذب کرده است.</p>
+
+                <p>به گفته تحلیلگران این صنعت و بر اساس اسناد و یک فایل ارائه‌ای که به رؤیت تایمز رسیده است، این تأمین مالی کاملاً قانونی است؛ حتی در شرایطی که برخی از شرکت‌های دریافت‌کننده این پول به‌طور علنی مشارکت‌های چینی خود را تبلیغ می‌کنند.</p>
+
+                <p>این سرمایه‌گذاری‌ها بسیاری از مستمری‌ها و حساب‌های بازنشستگی شهروندان آمریکایی را به یک مدل کسب‌وکار گره زده است که برای دور زدن کنترل‌های صادراتی آمریکا ایجاد شده است.</p>
+
+                <p>با تبدیل شدن رقابت برای تسلط بر هوش مصنوعی به یک نبرد ژئوپلیتیکی میان ایالات متحده و چین، منافع تجاری وال‌استریت و سیلیکون‌ولی به‌طور فزاینده‌ای در تقابل با اولویت‌های امنیت ملی واشنگتن قرار گرفته است.</p>
+
+                <p>بر اساس برآورد «مرکز فناوری و کشورداری»، یک اندیشکده غیرحزبی در واشنگتن، شرکت‌های چینی اکنون حدود ۶۰ درصد از کل توان پردازشی جنوب شرق آسیا را مصرف می‌کنند. ده‌ها مرکز داده دیگر نیز در این منطقه در دست برنامه‌ریزی یا ساخت هستند و بخش‌های وسیعی از زمین‌های کشاورزی یا مزارع پیشین نخل را به کارگاه‌های ساختمانی غول‌پیکر تبدیل کرده‌اند.</p>
+
+                <p>اما اکنون این زیست‌بوم ممکن است در معرض خطر قرار گرفته باشد.</p>
+            </div>
+        </article>
+    </main>
+
+    <!-- فوتر مینیمال سفید -->
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-brand">گُـلـهاےِ رَنگـارَنـگـــ</div>
+            <div class="footer-row">
+                <a href="../pages/terms.html">Terms of Use</a>
+                <a href="../pages/privacy.html">Privacy Policy</a>
+                <a href="../pages/cookies.html">+Manage Cookies</a>
+                <a href="../pages/adchoices.html">Ad Choices</a>
+                <a href="../pages/accessibility.html">Accessibility & CC</a>
+                <a href="../pages/newsletters.html">Newsletters</a>
+                <a href="../pages/transcripts.html">Transcripts</a>
+                <a href="../pages/sitemap.html">Sitemap</a>
+                <a href="../pages/about.html" class="about-link">درباره ما</a>
+            </div>
+            <div class="footer-copyright">
+                <p dir="ltr">© 2026 Golhaye Rangarang Company</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        (function updateEnglishDate() {
+            const el = document.getElementById('nytLiveDate');
+            if (!el) return;
+            function renderDate() {
+                const now = new Date();
+                el.textContent = new Intl.DateTimeFormat('en-US', {
+                    weekday: 'long', month: 'long', day: 'numeric', year: 'numeric'
+                }).format(now);
+            }
+            renderDate();
+            setInterval(renderDate, 60000);
+        })();
+
+        function openDrawer() {
+            const drawer = document.getElementById('navDrawer');
+            const backdrop = document.getElementById('drawerBackdrop');
+            const btn = document.getElementById('menuBtn');
+            if (drawer.classList.contains('open')) {
+                closeDrawer();
+            } else {
+                drawer.classList.add('open');
+                backdrop.classList.add('open');
+                btn.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        function closeDrawer() {
+            document.getElementById('navDrawer').classList.remove('open');
+            document.getElementById('drawerBackdrop').classList.remove('open');
+            document.getElementById('menuBtn').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        function toggleAcc(button) {
+            const item = button.closest('.nav-acc-item');
+            const wasExpanded = item.classList.contains('expanded');
+            document.querySelectorAll('.nav-acc-item.expanded').forEach((openItem) => {
+                openItem.classList.remove('expanded');
+            });
+            if (!wasExpanded) item.classList.add('expanded');
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeDrawer();
+        });
+    </script>
+</body>
+</html>
