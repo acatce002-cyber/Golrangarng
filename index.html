@@ -209,75 +209,106 @@
             background: linear-gradient(180deg, #fffbe6 0%, #ffd76a 55%, #e2a225 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
-            filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.7));
+           <!-- ============================================================ -->
+<!-- پوستر ۱۶:۹ شب ماندگار با قاب نئون رنگی کریسمسی               -->
+<!-- ============================================================ -->
+<style>
+    .top-poster-wrapper {
+        max-width: 1200px;
+        width: 100%;
+        margin: 16px auto 6px auto;
+        padding: 0 16px;
+        position: relative;
+        z-index: 2;
+    }
+    .xmas-neon-frame {
+        position: relative;
+        width: 100%;
+        /* اگر در کامپیوتر ارتفاعش زیاد بود، عدد زیر را مثلاً به 760px تغییر دهید */
+        max-width: 100%;
+        margin: 0 auto;
+        padding: 4px;
+        border-radius: 18px;
+        background: linear-gradient(120deg, #ff1e42, #ffd700, #00e676, #ff1e42, #ffd700, #00e676);
+        background-size: 300% 300%;
+        animation: xmasNeonFlow 5s ease infinite;
+        transition: transform 0.3s ease;
+    }
+    /* هاله نورانی نئون در اطراف قاب */
+    .xmas-neon-frame::before {
+        content: '';
+        position: absolute;
+        inset: 1px;
+        border-radius: 18px;
+        background: linear-gradient(120deg, #ff1e42, #ffd700, #00e676, #ff1e42, #ffd700, #00e676);
+        background-size: 300% 300%;
+        filter: blur(11px);
+        opacity: 0.75;
+        z-index: -1;
+        animation: xmasNeonFlow 5s ease infinite;
+        pointer-events: none;
+    }
+    .xmas-neon-frame:hover {
+        transform: translateY(-2px);
+    }
+    .xmas-neon-frame:hover::before {
+        opacity: 0.95;
+        filter: blur(14px);
+    }
+    @keyframes xmasNeonFlow {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+    }
+    .xmas-poster-link {
+        display: block;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        border-radius: 14px;
+        overflow: hidden;
+        background-color: #0b1914;
+        position: relative;
+        text-decoration: none;
+    }
+    .xmas-poster-link img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        transition: transform 0.45s ease;
+    }
+    .xmas-neon-frame:hover .xmas-poster-link img {
+        transform: scale(1.02);
+    }
+    @media (max-width: 600px) {
+        .top-poster-wrapper {
+            margin-top: 12px;
+            padding: 0 14px;
         }
-        .event-subtitle {
-            font-size: 13.5px;
-            font-weight: bold;
-            color: #eef5f0;
-            text-shadow: 0 2px 6px rgba(0, 0, 0, 0.65);
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            flex-wrap: wrap;
+        .xmas-neon-frame {
+            padding: 3.5px;
+            border-radius: 15px;
         }
-        .event-xmas-tag {
-            font-family: 'Playfair Display', Georgia, serif;
-            font-style: italic;
-            font-size: 11px;
-            color: #ffe28a;
-            background: rgba(255, 255, 255, 0.1);
-            padding: 1px 9px;
+        .xmas-neon-frame::before {
+            border-radius: 15px;
+            filter: blur(9px);
+        }
+        .xmas-poster-link {
             border-radius: 12px;
-            border: 1px solid rgba(255, 215, 0, 0.35);
-            direction: ltr;
         }
-        .event-left {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            flex-shrink: 0;
-        }
-        .coming-soon-pill {
-            display: inline-flex;
-            align-items: center;
-            gap: 7px;
-            background: linear-gradient(135deg, #ffd700 0%, #e59819 100%);
-            color: #24070a;
-            font-size: 13.5px;
-            font-weight: bold;
-            padding: 8px 20px;
-            border-radius: 30px;
-            box-shadow: 0 4px 18px rgba(255, 215, 0, 0.38);
-            white-space: nowrap;
-            animation: softGlow 2.4s ease-in-out infinite;
-        }
-        @keyframes softGlow {
-            0%, 100% { box-shadow: 0 4px 16px rgba(255, 215, 0, 0.35); transform: scale(1); }
-            50% { box-shadow: 0 4px 24px rgba(255, 215, 0, 0.65); transform: scale(1.03); }
-        }
-        .event-cta-hint {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            font-size: 12px;
-            font-weight: bold;
-            color: #ffffff;
-            background: rgba(37, 211, 102, 0.2);
-            border: 1px solid rgba(37, 211, 102, 0.55);
-            padding: 7px 14px;
-            border-radius: 24px;
-            white-space: nowrap;
-            transition: background 0.25s;
-        }
-        .top-ad:hover .event-cta-hint {
-            background: rgba(37, 211, 102, 0.38);
-        }
-        .event-cta-hint svg {
-            width: 15px;
-            height: 15px;
-            fill: #4ef086;
-        }
+    }
+</style>
+
+<div class="top-poster-wrapper">
+    <div class="xmas-neon-frame">
+        <!-- لینک گروه واتس‌اپ را در href زیر می‌توانید جایگزین کنید -->
+        <a href="https://chat.whatsapp.com/Ij0qPvO3twGH7AgHeAXwxX?s=cl&p=a&ilr=1" target="_blank" rel="noopener" class="xmas-poster-link">
+            <!-- عکس پوستر ۱۶:۹ را با نام shab-mandegar.jpg در پوشه products قرار دهید -->
+            <img src="products/shab-mandegar.jpg" alt="ویژه برنامه شب ماندگار گلهای رنگارنگ">
+        </a>
+    </div>
+</div>
+
         
         /* ============================ */
         /* هدر کریسمسی مدرن             */
