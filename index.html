@@ -536,82 +536,114 @@
             border-radius: 3px;
         }
 
+        
         /* ========================================== */
-        /* ساختار آماده و مرتب دسته‌بندی اخبار (سبک NYT) */
+        /* باکس گزارش‌های برگزیده (الگوی NYT)         */
         /* ========================================== */
-        .section-header {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            margin: 30px 0 16px 0;
-            padding-top: 12px;
-            border-top: 1.5px solid var(--border-dark);
+        .nyt-feed-card {
+            max-width: 740px;
+            margin: 0 auto 36px auto;
+            background-color: #ffffff;
+            border: 1px solid #dfdfdf;
+            padding: 20px 22px 24px 22px;
         }
-        .section-header:first-of-type {
-            margin-top: 6px;
+        .nyt-free-banner {
+            text-align: center;
+            font-size: 13.5px;
+            color: #121212;
+            padding-bottom: 12px;
+            margin-bottom: 22px;
+            position: relative;
         }
-        .section-title {
-            font-size: 16px;
-            font-weight: 800;
-            color: var(--ink);
+        .nyt-free-banner::after {
+            content: '';
+            display: block;
+            width: 58px;
+            height: 2px;
+            background-color: #567b95;
+            margin: 10px auto 0 auto;
         }
-        .section-sub {
-            font-size: 11.5px;
-            color: var(--muted);
+        .nyt-story-item {
+            display: block;
+            text-align: right;
+            transition: opacity 0.2s ease;
         }
-
-        /* استایل‌های آماده برای درج خبرهای آینده */
-        .hero-card {
-            display: grid;
-            grid-template-columns: 1fr 1.25fr;
-            gap: 26px;
-            padding-bottom: 24px;
-            margin-bottom: 24px;
-            border-bottom: 1px solid var(--border);
-            align-items: start;
+        .nyt-story-item:hover .nyt-story-title {
+            opacity: 0.72;
         }
-        .hero-content { display: flex; flex-direction: column; }
-        .hero-category { font-size: 11.5px; font-weight: 800; color: var(--accent); margin-bottom: 8px; }
-        .hero-title { font-size: 24px; font-weight: 800; color: var(--ink); line-height: 1.5; margin-bottom: 12px; }
-        .hero-excerpt { font-size: 14px; color: #555555; line-height: 1.85; margin-bottom: 12px; }
-        .hero-meta { display: flex; align-items: center; gap: 10px; font-size: 11px; color: var(--light-muted); flex-wrap: wrap; }
-        .hero-image { width: 100%; aspect-ratio: 16 / 10; overflow: hidden; background-color: #f0f0f0; }
-        .hero-image img { width: 100%; height: 100%; object-fit: cover; display: block; }
-
-        .news-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 22px;
-            margin-bottom: 24px;
+        .nyt-story-title {
+            font-family: 'Vazirmatn', 'IRANSans', Georgia, serif;
+            font-weight: 900;
+            color: #121212;
+            line-height: 1.48;
+            margin-bottom: 10px;
+            transition: opacity 0.2s ease;
         }
-        .news-card {
-            display: flex;
-            flex-direction: column;
-            border-bottom: 1px solid #ececec;
-            padding-bottom: 16px;
+        .nyt-story-title.lead {
+            font-size: 26px;
         }
-        .news-card-image {
-            width: 100%;
-            aspect-ratio: 16 / 10;
-            overflow: hidden;
-            background-color: #f0f0f0;
+        .nyt-story-title.secondary {
+            font-size: 21px;
+        }
+        .nyt-story-excerpt {
+            font-size: 14.5px;
+            color: #5a5a5a;
+            line-height: 1.85;
             margin-bottom: 12px;
         }
-        .news-card-image img { width: 100%; height: 100%; object-fit: cover; display: block; }
-        .news-card-category { font-size: 11px; font-weight: 700; color: var(--muted); margin-bottom: 5px; }
-        .news-card-title { font-size: 15.5px; font-weight: 700; color: var(--ink); line-height: 1.6; margin-bottom: 10px; }
-        .news-card-meta { margin-top: auto; display: flex; align-items: center; justify-content: space-between; font-size: 11px; color: var(--light-muted); }
+        .nyt-comment-meta {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 12px;
+            color: #767676;
+            font-weight: 600;
+        }
+        .nyt-comment-meta svg {
+            width: 15px;
+            height: 15px;
+            stroke: #666666;
+            fill: none;
+            stroke-width: 1.7;
+        }
+        .nyt-story-divider {
+            border: none;
+            border-top: 1px solid #e2e2e2;
+            margin: 22px 0;
+        }
 
-        /* باکس خلوت و مرتب برای بخش‌های خالی تا زمان درج خبرها */
-        .empty-slot {
-            padding: 26px 18px;
-            border: 1px dashed #d8d8d8;
-            border-radius: 6px;
-            background-color: #fcfcfc;
-            text-align: center;
-            color: var(--light-muted);
-            font-size: 13px;
-            margin-bottom: 18px;
+        /* اینفوگرافیک اختصاصی مسیر تراشه‌های انویدیا */
+        .nyt-diagram-wrap {
+            margin-top: 18px;
+            width: 100%;
+            overflow: hidden;
+        }
+        .nyt-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Vazirmatn', 'IRANSans', Tahoma, Arial, sans-serif;
+        }
+        .nyt-diagram-credit {
+            font-size: 11px;
+            color: #888888;
+            text-align: left;
+            margin-top: 6px;
+        }
+
+        @media (max-width: 600px) {
+            .nyt-feed-card {
+                padding: 18px 16px 20px 16px;
+            }
+            .nyt-story-title.lead {
+                font-size: 22px;
+            }
+            .nyt-story-title.secondary {
+                font-size: 18.5px;
+            }
+            .nyt-story-excerpt {
+                font-size: 13.5px;
+            }
         }
 
         /* فوتر مینیمال سفید */
@@ -1066,47 +1098,117 @@
         </div>
 
         <!-- ========================================== -->
-        <!-- بخش ۱: برگزیده و تحلیل ویژه (آماده درج خبر) -->
+        <!-- گزارش‌های برگزیده جدید (الگوی نیویورک تایمز) -->
         <!-- ========================================== -->
-        <section id="featured-section">
-            <div class="section-header">
-                <h2 class="section-title">برگزیده و تحلیل ویژه</h2>
-                <span class="section-sub">آماده انتشار</span>
+        <section class="nyt-feed-card" aria-label="گزارش‌های برگزیده">
+            <div class="nyt-free-banner">
+                این گزارش‌های برگزیده <strong>به‌صورت رایگان</strong> قابل مطالعه هستند.
             </div>
-            <div class="empty-slot">خبرهای اصلی و تحلیل‌های ویژه در این بخش قرار می‌گیرند.</div>
-        </section>
 
-        <!-- ========================================== -->
-        <!-- بخش ۲: جهان و روابط بین‌الملل               -->
-        <!-- ========================================== -->
-        <section id="world-section">
-            <div class="section-header">
-                <h2 class="section-title">جهان و روابط بین‌الملل</h2>
-                <span class="section-sub">آماده انتشار</span>
-            </div>
-            <div class="empty-slot">اخبار جهان، خاورمیانه و تحولات بین‌المللی در این بخش قرار می‌گیرند.</div>
-        </section>
+            <!-- خبر اول -->
+            <article>
+                <a href="news1.html" class="nyt-story-item">
+                    <h1 class="nyt-story-title lead">ترفندهای فرار مالیاتی جنسن هوانگ همگام با افزایش ثروتش بزرگ‌تر شده‌اند</h1>
+                    <p class="nyt-story-excerpt">مدیرعامل انویدیا سهامی به ارزش ده‌ها میلیارد دلار را در ساختارهایی پنهان کرده که برای دور زدن مالیات بر ارث طراحی شده‌اند.</p>
+                    <div class="nyt-comment-meta" aria-label="تعداد دیدگاه‌ها">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H9l-5 4v-4H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z" stroke-linejoin="round"/>
+                        </svg>
+                        <span>۱۵۴</span>
+                    </div>
+                </a>
+            </article>
 
-        <!-- ========================================== -->
-        <!-- بخش ۳: اقتصاد و بازارهای مالی               -->
-        <!-- ========================================== -->
-        <section id="business-section">
-            <div class="section-header">
-                <h2 class="section-title">اقتصاد و بازارهای مالی</h2>
-                <span class="section-sub">آماده انتشار</span>
-            </div>
-            <div class="empty-slot">اخبار اقتصادی، انرژی و شرکت‌ها در این بخش قرار می‌گیرند.</div>
-        </section>
+            <hr class="nyt-story-divider">
 
-        <!-- ========================================== -->
-        <!-- بخش ۴: آخرین اخبار                         -->
-        <!-- ========================================== -->
-        <section id="latest-section">
-            <div class="section-header">
-                <h2 class="section-title">آخرین اخبار</h2>
-                <span class="section-sub">آماده انتشار</span>
-            </div>
-            <div class="empty-slot">تازه‌ترین خبرهای کوتاه و گزارش‌های روز در این بخش قرار می‌گیرند.</div>
+            <!-- خبر دوم همراه با اینفوگرافیک -->
+            <article>
+                <a href="news2.html" class="nyt-story-item">
+                    <h2 class="nyt-story-title secondary">چین چگونه از یک خلأ قانونی برای دسترسی به تراشه‌های انویدیا و سرمایه آمریکایی بهره برد</h2>
+                    <p class="nyt-story-excerpt">بررسی‌های تایمز نشان می‌دهد ده‌ها پروژه مرکز داده در جنوب شرق آسیا پیوندهای عمیقی با چین دارند؛ از جمله بسیاری از آن‌ها که با میلیاردها دلار سرمایه‌گذاری آمریکایی پشتیبانی می‌شوند.</p>
+                    <div class="nyt-comment-meta" aria-label="تعداد دیدگاه‌ها">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H9l-5 4v-4H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z" stroke-linejoin="round"/>
+                        </svg>
+                        <span>۲۳۲</span>
+                    </div>
+
+                    <!-- اینفوگرافیک مسیر انتقال تراشه‌ها و سرمایه -->
+                    <div class="nyt-diagram-wrap">
+                        <svg class="nyt-diagram-svg" viewBox="0 0 420 436" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="نمودار چگونگی دسترسی شرکت‌های چینی به تراشه‌های انویدیا و سرمایه آمریکایی از طریق مراکز داده در جنوب شرق آسیا">
+                            <defs>
+                                <linearGradient id="usGlow" x1="0" y1="0" x2="0" y2="1">
+                                    <stop offset="0%" stop-color="#f7fbfe" stop-opacity="0.25"/>
+                                    <stop offset="70%" stop-color="#e3f1fa" stop-opacity="0.85"/>
+                                    <stop offset="100%" stop-color="#cbe5f6" stop-opacity="1"/>
+                                </linearGradient>
+                                <linearGradient id="cnGlow" x1="0" y1="0" x2="0" y2="1">
+                                    <stop offset="0%" stop-color="#f8d7ce" stop-opacity="1"/>
+                                    <stop offset="35%" stop-color="#fbe9e4" stop-opacity="0.85"/>
+                                    <stop offset="100%" stop-color="#ffffff" stop-opacity="0.2"/>
+                                </linearGradient>
+                                <marker id="arrowBlack" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+                                    <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#121212"/>
+                                </marker>
+                                <marker id="arrowGray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+                                    <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#9a9a9a"/>
+                                </marker>
+                            </defs>
+
+                            <!-- کادر بالایی: ایالات متحده -->
+                            <rect x="12" y="12" width="396" height="146" rx="22" fill="url(#usGlow)" stroke="#c7e1f2" stroke-width="1.2"/>
+                            <text x="375" y="72" text-anchor="middle" fill="#88a8bd" font-size="12" font-weight="700">ایالات</text>
+                            <text x="375" y="90" text-anchor="middle" fill="#88a8bd" font-size="12" font-weight="700">متحده</text>
+
+                            <!-- انویدیا -->
+                            <text x="288" y="40" text-anchor="middle" fill="#121212" font-size="15.5" font-weight="800">انویدیا</text>
+                            <text x="288" y="59" text-anchor="middle" fill="#444444" font-size="12" font-weight="500">تراشه‌ساز آمریکایی</text>
+
+                            <!-- فلش خاکستری رو به بالا: پیوندهای مالی -->
+                            <line x1="220" y1="114" x2="220" y2="68" stroke="#9a9a9a" stroke-width="1.6" marker-end="url(#arrowGray)"/>
+                            <text x="168" y="96" text-anchor="middle" fill="#777777" font-size="11.5" font-weight="600">پیوندهای مالی</text>
+
+                            <!-- سرمایه‌گذاران آمریکایی -->
+                            <text x="195" y="133" text-anchor="middle" fill="#666666" font-size="13.5" font-weight="700">سرمایه‌گذاران آمریکایی</text>
+
+                            <!-- فلش خاکستری رو به پایین: وام‌ها و تأمین مالی -->
+                            <line x1="220" y1="144" x2="220" y2="214" stroke="#9a9a9a" stroke-width="1.6" marker-end="url(#arrowGray)"/>
+                            <text x="160" y="186" text-anchor="middle" fill="#777777" font-size="11.5" font-weight="600">وام‌ها و تأمین مالی</text>
+
+                            <!-- فلش مشکی اصلی: فروش تراشه -->
+                            <line x1="295" y1="68" x2="295" y2="214" stroke="#121212" stroke-width="2" marker-end="url(#arrowBlack)"/>
+                            <text x="345" y="133" text-anchor="middle" fill="#121212" font-size="12" font-weight="700">فروش تراشه</text>
+
+                            <!-- خط چین ممنوعیت فروش مستقیم به چین -->
+                            <path d="M 228 55 L 76 55 Q 52 55 52 79 L 52 340" fill="none" stroke="#333333" stroke-width="1.4" stroke-dasharray="3.5,3.5"/>
+                            <text x="132" y="296" text-anchor="middle" fill="#222222" font-size="11" font-weight="600">تراشه‌های پیشرفته</text>
+                            <text x="132" y="314" text-anchor="middle" fill="#222222" font-size="11" font-weight="600">قابل فروش به چین نیستند</text>
+
+                            <!-- بخش میانی: مراکز داده در جنوب شرق آسیا -->
+                            <text x="255" y="236" text-anchor="middle" fill="#121212" font-size="14.5" font-weight="800">مراکز داده در</text>
+                            <text x="255" y="256" text-anchor="middle" fill="#121212" font-size="14.5" font-weight="800">جنوب شرق آسیا</text>
+
+                            <!-- فلش مشکی پایینی: قدرت پردازش هوش مصنوعی -->
+                            <line x1="295" y1="266" x2="295" y2="354" stroke="#121212" stroke-width="2" marker-end="url(#arrowBlack)"/>
+                            <text x="350" y="300" text-anchor="middle" fill="#121212" font-size="11.5" font-weight="700">قدرت پردازش</text>
+                            <text x="350" y="318" text-anchor="middle" fill="#121212" font-size="11.5" font-weight="700">هوش مصنوعی</text>
+
+                            <!-- کادر پایینی: چین -->
+                            <rect x="12" y="340" width="396" height="82" rx="20" fill="url(#cnGlow)" stroke="#f0c7bc" stroke-width="1.2"/>
+                            <text x="72" y="387" text-anchor="middle" fill="#c98d7d" font-size="13" font-weight="700">چین</text>
+
+                            <!-- علامت ضربدر روی مرز چین -->
+                            <circle cx="52" cy="340" r="8.5" fill="#121212"/>
+                            <path d="M 48.5 336.5 L 55.5 343.5 M 55.5 336.5 L 48.5 343.5" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
+
+                            <!-- شرکت‌های چینی -->
+                            <text x="295" y="379" text-anchor="middle" fill="#121212" font-size="14.5" font-weight="800">شرکت‌های</text>
+                            <text x="295" y="399" text-anchor="middle" fill="#121212" font-size="14.5" font-weight="800">چینی</text>
+                        </svg>
+                        <div class="nyt-diagram-credit">نیویورک تایمز | گلهای رنگارنگ</div>
+                    </div>
+                </a>
+            </article>
         </section>
 
     </main>
