@@ -589,7 +589,22 @@
             font-size: 14.5px;
             color: #5a5a5a;
             line-height: 1.85;
-            margin-bottom: 0;
+            margin-bottom: 12px;
+        }
+        .nyt-comment-meta {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 12px;
+            color: #767676;
+            font-weight: 600;
+        }
+        .nyt-comment-meta svg {
+            width: 15px;
+            height: 15px;
+            stroke: #666666;
+            fill: none;
+            stroke-width: 1.7;
         }
         .nyt-story-divider {
             border: none;
@@ -628,6 +643,98 @@
             }
             .nyt-story-excerpt {
                 font-size: 13.5px;
+            }
+        }
+
+
+        /* ========================================== */
+        /* باکس خبر ویژه جدید (سبک نیویورک تایمز)     */
+        /* ========================================== */
+        .nyt-lead-package {
+            max-width: 740px;
+            margin: 0 auto 28px auto;
+            background-color: #ffffff;
+            border-top: 2px solid #121212;
+            border-bottom: 1px solid #dfdfdf;
+            padding: 18px 4px 20px 4px;
+            text-align: right;
+        }
+        .nyt-read-meta {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 700;
+            color: #767676;
+            letter-spacing: 0.2px;
+            margin-top: 2px;
+        }
+        .nyt-lead-figure {
+            margin: 16px 0 0 0;
+        }
+        .nyt-lead-photo-box {
+            width: 100%;
+            overflow: hidden;
+            background-color: #f2f2f2;
+        }
+        .nyt-lead-photo-box img {
+            width: 100%;
+            height: auto;
+            max-height: 480px;
+            object-fit: cover;
+            display: block;
+            transition: opacity 0.25s ease;
+        }
+        .nyt-story-item:hover .nyt-lead-photo-box img {
+            opacity: 0.93;
+        }
+        .nyt-lead-caption {
+            margin-top: 9px;
+            font-size: 12.5px;
+            color: #555555;
+            line-height: 1.75;
+            text-align: right;
+        }
+        .nyt-lead-caption strong {
+            color: #121212;
+            font-weight: 800;
+        }
+        .nyt-lead-credit {
+            display: block;
+            margin-top: 3px;
+            font-size: 11px;
+            color: #888888;
+        }
+        .nyt-substory-list {
+            margin-top: 20px;
+            border-top: 1px solid #e2e2e2;
+        }
+        .nyt-substory-item {
+            display: block;
+            padding: 16px 0;
+            border-bottom: 1px solid #ececec;
+            text-align: right;
+            transition: opacity 0.2s ease;
+        }
+        .nyt-substory-item:last-child {
+            border-bottom: none;
+            padding-bottom: 4px;
+        }
+        .nyt-substory-item:hover {
+            opacity: 0.72;
+        }
+        .nyt-substory-title {
+            font-family: 'Vazirmatn', 'IRANSans', Georgia, serif;
+            font-size: 19px;
+            font-weight: 800;
+            color: #121212;
+            line-height: 1.55;
+            margin-bottom: 4px;
+        }
+        @media (max-width: 600px) {
+            .nyt-lead-package {
+                padding: 16px 2px 18px 2px;
+            }
+            .nyt-substory-title {
+                font-size: 17px;
             }
         }
 
@@ -827,7 +934,7 @@
                     <span>دانلود اپلیکیشن</span>
                 </button>
 
-                <div class="nyt-live-date" id="nytLiveDate" dir="ltr">Monday, December 7, 2026</div>
+                <div class="nyt-live-date" id="nytLiveDate" dir="ltr">Tuesday, December 8, 2026</div>
             </div>
         </div>
     </header>
@@ -1083,17 +1190,58 @@
         </div>
 
         <!-- ========================================== -->
+        <!-- بسته خبری ویژه آلمان (۳ خبر - الگوی NYT)   -->
+        <!-- ========================================== -->
+        <section class="nyt-lead-package" aria-label="خبر ویژه آلمان">
+            <!-- خبر اول (اصلی با تصویر) -->
+            <article>
+                <a href="N1/news3.html" class="nyt-story-item">
+                    <h1 class="nyt-story-title lead">حزب راست افراطی برای نخستین بار پس از جنگ جهانی دوم در یکی از ایالت‌های آلمان به قدرت رسید</h1>
+                    <p class="nyt-story-excerpt">حزب «آلترناتیو برای آلمان» نخست‌وزیری ایالت زاکسن-آنهالت را به دست آورد و به هشت دهه سلطه احزاب میانه‌رو بر سیاست ایالتی و فدرال پایان داد.</p>
+                    <span class="nyt-read-meta">۴ دقیقه مطالعه</span>
+
+                    <!-- عکس را با نام afd-germany.jpg در پوشه products قرار دهید -->
+                    <figure class="nyt-lead-figure">
+                        <div class="nyt-lead-photo-box">
+                            <img src="products/afd-germany.jpg" alt="اولریش زیگموند از حزب آلترناتیو برای آلمان در پارلمان ایالتی" onerror="this.parentElement.style.display='none';">
+                        </div>
+                        <figcaption class="nyt-lead-caption">
+                            <strong>ماگدبورگ، آلمان</strong> — قانون‌گذاران اولریش زیگموند از حزب راست افراطی «آلترناتیو برای آلمان» را تشویق می‌کنند.
+                            <span class="nyt-lead-credit">عکس: مارکوس شرایبر</span>
+                        </figcaption>
+                    </figure>
+                </a>
+            </article>
+
+            <!-- دو خبر مرتبط زیر خبر اصلی -->
+            <div class="nyt-substory-list">
+                <article>
+                    <a href="N1/news4.html" class="nyt-substory-item">
+                        <h2 class="nyt-substory-title">حزب «آلترناتیو برای آلمان» در زاکسن-آنهالت به قدرت رسید؛ برنامه آن‌ها چیست؟</h2>
+                    </a>
+                </article>
+
+                <article>
+                    <a href="N1/news5.html" class="nyt-substory-item">
+                        <h2 class="nyt-substory-title">فروشنده سابقی که راست افراطی را در آلمان به قدرت رساند</h2>
+                        <span class="nyt-read-meta">۶ دقیقه مطالعه</span>
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
         <!-- گزارش‌های برگزیده جدید (الگوی نیویورک تایمز) -->
         <!-- ========================================== -->
         <section class="nyt-feed-card" aria-label="گزارش‌های برگزیده">
             <div class="nyt-free-banner">
-                <strong>اختصاصی</strong>
+                این گزارش‌های برگزیده <strong>به‌صورت رایگان</strong> قابل مطالعه هستند.
             </div>
 
             <!-- خبر اول -->
             <article>
                 <a href="N1/news1.html" class="nyt-story-item">
-                    <h1 class="nyt-story-title lead">ترفندهای فرار مالیاتی جنسن هوانگ همگام با افزایش ثروتش بزرگ‌تر شده‌اند</h1>
+                    <h2 class="nyt-story-title lead">ترفندهای فرار مالیاتی جنسن هوانگ همگام با افزایش ثروتش بزرگ‌تر شده‌اند</h2>
                     <p class="nyt-story-excerpt">مدیرعامل انویدیا سهامی به ارزش ده‌ها میلیارد دلار را در ساختارهایی پنهان کرده که برای دور زدن مالیات بر ارث طراحی شده‌اند.</p>
                 </a>
             </article>
@@ -1178,7 +1326,7 @@
                             <text x="295" y="379" text-anchor="middle" fill="#121212" font-size="14.5" font-weight="800">شرکت‌های</text>
                             <text x="295" y="399" text-anchor="middle" fill="#121212" font-size="14.5" font-weight="800">چینی</text>
                         </svg>
-                        <div class="nyt-diagram-credit">گلهای رنگارنگ</div>
+                        <div class="nyt-diagram-credit">نیویورک تایمز | گلهای رنگارنگ</div>
                     </div>
                 </a>
             </article>
@@ -1367,4 +1515,4 @@
         }
     </script>
 </body>
-</html>
+    </html>
