@@ -76,7 +76,7 @@
         }
 
         /* ========================================== */
-        /* سربرگ مینیمال با الگو از نیویورک تایمز     */
+        /* سربرگ مینیمال مینیمال و روزنامه‌ای     */
         /* ========================================== */
         .nyt-header {
             background-color: #ffffff;
@@ -217,7 +217,7 @@
             white-space: nowrap;
         }
 
-        /* خط دوتایی امضای نیویورک تایمز زیر هدر */
+        /* خط دوتایی روزنامه‌ای زیر هدر */
         .nyt-double-rule {
             max-width: 1200px;
             margin: 0 auto;
@@ -538,7 +538,7 @@
 
         
         /* ========================================== */
-        /* باکس گزارش‌های برگزیده (الگوی NYT)         */
+        /* باکس گزارش‌های برگزیده (سبک روزنامه‌ای)         */
         /* ========================================== */
         .nyt-feed-card {
             max-width: 740px;
@@ -648,7 +648,7 @@
 
 
         /* ========================================== */
-        /* باکس خبر ویژه جدید (سبک نیویورک تایمز)     */
+        /* باکس خبر ویژه جدید (سبک روزنامه‌ای)     */
         /* ========================================== */
         .nyt-lead-package {
             max-width: 740px;
@@ -705,18 +705,19 @@
         }
         .nyt-substory-list {
             margin-top: 20px;
-            border-top: 1px solid #e2e2e2;
+            border-top: 1px solid #d8d8d8;
+        }
+        .nyt-substory-list article {
+            border-bottom: 1px solid #d8d8d8;
+        }
+        .nyt-substory-list article:last-child {
+            border-bottom: none;
         }
         .nyt-substory-item {
             display: block;
             padding: 16px 0;
-            border-bottom: 1px solid #ececec;
             text-align: right;
             transition: opacity 0.2s ease;
-        }
-        .nyt-substory-item:last-child {
-            border-bottom: none;
-            padding-bottom: 4px;
         }
         .nyt-substory-item:hover {
             opacity: 0.72;
@@ -735,6 +736,295 @@
             }
             .nyt-substory-title {
                 font-size: 17px;
+            }
+        }
+
+
+        /* ========================================== */
+        /* باکس اخبار امنیت ملی و هوش مصنوعی (NSA)     */
+        /* ========================================== */
+        .nyt-feature-package {
+            max-width: 740px;
+            margin: 0 auto 30px auto;
+            background-color: #ffffff;
+            border-top: 2px solid #121212;
+            border-bottom: 1px solid #dfdfdf;
+            padding: 20px 4px 22px 4px;
+            text-align: right;
+        }
+        .nyt-feature-figure {
+            margin: 16px 0 0 0;
+        }
+        .nyt-feature-photo-box {
+            width: 100%;
+            overflow: hidden;
+            background-color: #f2f2f2;
+        }
+        .nyt-feature-photo-box img {
+            width: 100%;
+            height: auto;
+            max-height: 460px;
+            object-fit: cover;
+            display: block;
+            transition: opacity 0.25s ease;
+        }
+        .nyt-story-item:hover .nyt-feature-photo-box img {
+            opacity: 0.93;
+        }
+        .nyt-feature-credit {
+            margin-top: 6px;
+            font-size: 11px;
+            color: #888888;
+            text-align: left;
+        }
+
+        /* ========================================== */
+        /* بخش مرور هفته (ورزشی کوتاه و اتفاقات جهان)  */
+        /* ========================================== */
+        .editorial-band {
+            max-width: 740px;
+            margin: 0 auto 30px auto;
+            padding-top: 16px;
+            border-top: 2px solid #121212;
+            text-align: right;
+        }
+        .editorial-band-head {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 10px;
+            margin-bottom: 18px;
+            flex-wrap: wrap;
+        }
+        .editorial-band-title {
+            font-size: 18px;
+            font-weight: 900;
+            color: #121212;
+        }
+        .editorial-band-sub {
+            font-size: 12.5px;
+            color: #666666;
+            font-weight: 600;
+        }
+        .editorial-two-col {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+        .editorial-card {
+            display: flex;
+            flex-direction: column;
+            border-bottom: 1px solid #e6e6e6;
+            padding-bottom: 16px;
+            transition: opacity 0.2s ease;
+        }
+        .editorial-card:hover {
+            opacity: 0.84;
+        }
+        .editorial-card-kicker {
+            font-size: 11px;
+            font-weight: 800;
+            color: #567b95;
+            margin-bottom: 6px;
+        }
+        .editorial-card-heading {
+            font-size: 17px;
+            font-weight: 800;
+            color: #121212;
+            line-height: 1.5;
+            margin-bottom: 10px;
+        }
+        .editorial-card-media {
+            width: 100%;
+            aspect-ratio: 16 / 10;
+            overflow: hidden;
+            background-color: #f3f3f3;
+            border: 1px solid #eaeaea;
+            margin-bottom: 12px;
+            position: relative;
+        }
+        .editorial-card-media img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .editorial-card-text {
+            font-size: 13.5px;
+            color: #555555;
+            line-height: 1.8;
+        }
+
+        /* ========================================== */
+        /* بخش هواشناسی اسلایدی (۶ شهر)               */
+        /* ========================================== */
+        .weather-section-wrap {
+            max-width: 740px;
+            width: 100%;
+            min-width: 0;
+            border-top: 2px solid #121212;
+            padding-top: 18px;
+            margin: 6px auto 28px auto;
+            overflow: hidden;
+        }
+        .weather-top-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 12px;
+            gap: 8px;
+        }
+        .weather-heading {
+            font-size: 15.5px;
+            font-weight: 800;
+            color: var(--ink);
+        }
+        .weather-nav-controls {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            flex-shrink: 0;
+        }
+        .weather-arrow-btn {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            border: 1px solid #d8d8d8;
+            background-color: #ffffff;
+            color: var(--ink);
+            font-size: 15px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s ease;
+        }
+        .weather-arrow-btn:hover {
+            background-color: #121212;
+            border-color: #121212;
+            color: #ffffff;
+        }
+        .weather-track {
+            display: flex;
+            flex-wrap: nowrap;
+            gap: 10px;
+            width: 100%;
+            max-width: 100%;
+            overflow-x: auto;
+            overflow-y: hidden;
+            scroll-snap-type: x mandatory;
+            scroll-behavior: smooth;
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: none;
+            padding: 2px 0 6px 0;
+        }
+        .weather-track::-webkit-scrollbar {
+            display: none;
+        }
+        .weather-card {
+            flex: 0 0 82%;
+            width: 82%;
+            max-width: 310px;
+            scroll-snap-align: start;
+            background-color: #ffffff;
+            border: 1px solid #dfdfdf;
+            border-radius: 10px;
+            padding: 14px 16px 12px 16px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .weather-card-top {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 10px;
+            margin-bottom: 8px;
+        }
+        .weather-title-area {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            min-width: 0;
+        }
+        .weather-city-line {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 13px;
+            white-space: nowrap;
+        }
+        .weather-label-bold {
+            font-weight: 700;
+            color: var(--ink);
+        }
+        .weather-city-name {
+            color: #555555;
+        }
+        .weather-chevron {
+            color: #888888;
+        }
+        .weather-temp {
+            font-size: 30px;
+            font-weight: 800;
+            color: var(--ink);
+            line-height: 1.1;
+        }
+        .weather-icon-box {
+            width: 42px;
+            height: 42px;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .weather-icon-box svg {
+            width: 40px;
+            height: 40px;
+        }
+        .weather-analysis {
+            font-size: 12px;
+            color: #333333;
+            line-height: 1.65;
+            margin-bottom: 10px;
+        }
+        .weather-footer-meta {
+            font-size: 10.5px;
+            color: var(--light-muted);
+        }
+        .weather-dots {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 7px;
+            margin-top: 8px;
+        }
+        .weather-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background-color: #d0d0d0;
+            border: none;
+            padding: 0;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .weather-dot.active {
+            width: 8px;
+            height: 8px;
+            background-color: #121212;
+        }
+
+        @media (max-width: 650px) {
+            .editorial-two-col {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .editorial-band-title {
+                font-size: 17px;
+            }
+            .editorial-card-heading {
+                font-size: 16px;
             }
         }
 
@@ -904,7 +1194,7 @@
 <body>
 
     <!-- ========================================== -->
-    <!-- هدر اصلی به سبک نیویورک تایمز              -->
+    <!-- هدر اصلی به سبک روزنامه‌ای              -->
     <!-- ========================================== -->
     <header class="nyt-header">
         <div class="nyt-header-inner">
@@ -1190,7 +1480,7 @@
         </div>
 
         <!-- ========================================== -->
-        <!-- بسته خبری ویژه آلمان (۳ خبر - الگوی NYT)   -->
+        <!-- بسته خبری ویژه آلمان (۳ خبر - سبک روزنامه‌ای)   -->
         <!-- ========================================== -->
         <section class="nyt-lead-package" aria-label="خبر ویژه آلمان">
             <!-- خبر اول (اصلی با تصویر) -->
@@ -1231,11 +1521,11 @@
         </section>
 
         <!-- ========================================== -->
-        <!-- گزارش‌های برگزیده جدید (الگوی نیویورک تایمز) -->
+        <!-- گزارش‌های برگزیده جدید (الگوی روزنامه‌ای) -->
         <!-- ========================================== -->
-        <section class="nyt-feed-card" aria-label="گزارش‌های برگزیده">
+        <section class="nyt-feed-card" aria-label="اختصاصی گلهای رنگارنگ">
             <div class="nyt-free-banner">
-                این گزارش‌های برگزیده <strong>به‌صورت رایگان</strong> قابل مطالعه هستند.
+                <strong>اختصاصی گلهای رنگارنگ</strong>
             </div>
 
             <!-- خبر اول -->
@@ -1252,7 +1542,7 @@
             <article>
                 <a href="N1/news2.html" class="nyt-story-item">
                     <h2 class="nyt-story-title secondary">چین چگونه از یک خلأ قانونی برای دسترسی به تراشه‌های انویدیا و سرمایه آمریکایی بهره برد</h2>
-                    <p class="nyt-story-excerpt">بررسی‌های تایمز نشان می‌دهد ده‌ها پروژه مرکز داده در جنوب شرق آسیا پیوندهای عمیقی با چین دارند؛ از جمله بسیاری از آن‌ها که با میلیاردها دلار سرمایه‌گذاری آمریکایی پشتیبانی می‌شوند.</p>
+                    <p class="nyt-story-excerpt">بررسی‌ها نشان می‌دهد ده‌ها پروژه مرکز داده در جنوب شرق آسیا پیوندهای عمیقی با چین دارند؛ از جمله بسیاری از آن‌ها که با میلیاردها دلار سرمایه‌گذاری آمریکایی پشتیبانی می‌شوند.</p>
 
                     <!-- اینفوگرافیک مسیر انتقال تراشه‌ها و سرمایه -->
                     <div class="nyt-diagram-wrap">
@@ -1326,10 +1616,284 @@
                             <text x="295" y="379" text-anchor="middle" fill="#121212" font-size="14.5" font-weight="800">شرکت‌های</text>
                             <text x="295" y="399" text-anchor="middle" fill="#121212" font-size="14.5" font-weight="800">چینی</text>
                         </svg>
-                        <div class="nyt-diagram-credit">نیویورک تایمز | گلهای رنگارنگ</div>
+                        <div class="nyt-diagram-credit">گلهای رنگارنگ</div>
                     </div>
                 </a>
             </article>
+        </section>
+
+
+        <!-- ========================================== -->
+        <!-- خبر جدید زیر انویدیا: آژانس امنیت ملی (NSA) و OpenAI -->
+        <!-- ========================================== -->
+        <section class="nyt-feature-package" aria-label="اخبار امنیت دیجیتال و هوش مصنوعی">
+            <article>
+                <a href="N1/news6.html" class="nyt-story-item">
+                    <h2 class="nyt-story-title lead">آژانس امنیت ملی آمریکا (NSA) نگران است که هوش مصنوعی می‌تواند ابزار حیاتی امنیت دیجیتال را تهدید کند</h2>
+                    <p class="nyt-story-excerpt">اکتشافات اخیر شرکت‌های Anthropic و OpenAI در مورد یک استاندارد رمزگذاری مشترک در اینترنت، نگرانی‌هایی را در دولت ترامپ ایجاد کرده است.</p>
+
+                    <!-- عکس را با نام nsa-ai.jpg در پوشه products قرار دهید -->
+                    <figure class="nyt-feature-figure">
+                        <div class="nyt-feature-photo-box">
+                            <img src="products/nsa-ai.jpg" alt="ساختمان آژانس امنیت ملی آمریکا (NSA)" onerror="this.parentElement.style.display='none';">
+                        </div>
+                        <figcaption class="nyt-feature-credit">جاشوا رابرتز / رویترز</figcaption>
+                    </figure>
+                </a>
+            </article>
+
+            <hr class="nyt-story-divider">
+
+            <article>
+                <a href="N1/news7.html" class="nyt-story-item">
+                    <h2 class="nyt-story-title secondary">درون مسابقه‌ی OpenAI برای جلوگیری از سرکشی عوامل هوش مصنوعی</h2>
+                    <p class="nyt-story-excerpt">این شرکت در تلاش است تا آنچه را که در داخل یک مدل هوش مصنوعی اتفاق می‌افتد بهتر درک کند و روش‌های جدیدی برای نظارت و کنترل این سیستم‌ها در طول آموزش ایجاد کند.</p>
+                </a>
+            </article>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- مرور هفته: اخبار ورزشی کوتاه و اتفاقات جهان -->
+        <!-- ========================================== -->
+        <section class="editorial-band" aria-label="مرور هفته در ورزش و جهان">
+            <div class="editorial-band-head">
+                <h2 class="editorial-band-title">مرور هفته</h2>
+                <span class="editorial-band-sub">ورزش و جهان در یک نگاه</span>
+            </div>
+
+            <div class="editorial-two-col">
+                <!-- اخبار ورزشی کوتاه این هفته -->
+                <article>
+                    <a href="sections/sports.html" class="editorial-card">
+                        <span class="editorial-card-kicker">ورزش</span>
+                        <h3 class="editorial-card-heading">اخبار ورزشی کوتاه این هفته</h3>
+                        <!-- عکس را با نام weekly-sports.jpg در پوشه products قرار دهید -->
+                        <div class="editorial-card-media">
+                            <img src="products/weekly-sports.jpg" alt="اخبار ورزشی کوتاه این هفته" onerror="this.style.opacity='0';">
+                        </div>
+                        <p class="editorial-card-text">مهم‌ترین نتایج، حواشی و اتفاقات کوتاه ورزشی هفته در رقابت‌های داخلی و بین‌المللی را در این بخش مرور کنید.</p>
+                    </a>
+                </article>
+
+                <!-- اتفاقات هفته در جهان -->
+                <article>
+                    <a href="sections/world-news.html" class="editorial-card">
+                        <span class="editorial-card-kicker">جهان</span>
+                        <h3 class="editorial-card-heading">اتفاقات هفته در جهان</h3>
+                        <!-- عکس را با نام weekly-world.jpg در پوشه products قرار دهید -->
+                        <div class="editorial-card-media">
+                            <img src="products/weekly-world.jpg" alt="اتفاقات هفته در جهان" onerror="this.style.opacity='0';">
+                        </div>
+                        <p class="editorial-card-text">گزیده‌ای از مهم‌ترین تحولات سیاسی، دیپلماتیک و رویدادهای اثرگذار هفته در سراسر جهان.</p>
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- معرفی فیلم و سریال (با خط جداکننده)        -->
+        <!-- ========================================== -->
+        <section class="editorial-band" aria-label="معرفی فیلم و سریال">
+            <div class="editorial-band-head">
+                <h2 class="editorial-band-title">معرفی فیلم و سریال</h2>
+                <span class="editorial-band-sub">این هفته چی ببینم؟</span>
+            </div>
+
+            <div class="editorial-two-col">
+                <!-- این هفته چی ببینم؟ -->
+                <article>
+                    <a href="sections/cinema.html" class="editorial-card">
+                        <span class="editorial-card-kicker">سینما و نمایش خانگی</span>
+                        <h3 class="editorial-card-heading">این هفته چی ببینم؟</h3>
+                        <!-- عکس را با نام watch-this-week.jpg در پوشه products قرار دهید -->
+                        <div class="editorial-card-media">
+                            <img src="products/watch-this-week.jpg" alt="این هفته چی ببینم؟" onerror="this.style.opacity='0';">
+                        </div>
+                        <p class="editorial-card-text">تازه‌ترین فیلم‌ها و سریال‌های دیدنی هفته برای تماشا در پایان هفته و اوقات فراغت.</p>
+                    </a>
+                </article>
+
+                <!-- پیشنهادی گلهای رنگارنگ (تیتر بالا، عکس زیرش) -->
+                <article>
+                    <a href="sections/cinema.html" class="editorial-card">
+                        <span class="editorial-card-kicker">انتخاب تحریریه</span>
+                        <h3 class="editorial-card-heading">پیشنهادی گلهای رنگارنگ</h3>
+                        <!-- عکس را با نام golha-pick.jpg در پوشه products قرار دهید -->
+                        <div class="editorial-card-media">
+                            <img src="products/golha-pick.jpg" alt="پیشنهادی گلهای رنگارنگ" onerror="this.style.opacity='0';">
+                        </div>
+                        <p class="editorial-card-text">پیشنهاد ویژه تحریریه گلهای رنگارنگ از میان بهترین آثار سینمایی و سریال‌های روز.</p>
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- بخش هواشناسی امروز (۸ دسامبر ۲۰۲۶ - ۶ شهر) -->
+        <!-- ========================================== -->
+        <section class="weather-section-wrap" id="weather-section" aria-label="هواشناسی امروز">
+            <div class="weather-top-bar">
+                <h2 class="weather-heading">هواشناسی امروز، ۸ دسامبر ۲۰۲۶ 🇺🇸</h2>
+                <div class="weather-nav-controls">
+                    <button type="button" class="weather-arrow-btn" onclick="weatherStep(-1)" aria-label="شهر قبلی">›</button>
+                    <button type="button" class="weather-arrow-btn" onclick="weatherStep(1)" aria-label="شهر بعدی">‹</button>
+                </div>
+            </div>
+
+            <div class="weather-track" id="weatherTrack">
+                <article class="weather-card" data-windex="0">
+                    <div>
+                        <div class="weather-card-top">
+                            <div class="weather-title-area">
+                                <div class="weather-city-line">
+                                    <span class="weather-label-bold">هواشناسی</span>
+                                    <span class="weather-city-name">لوس سانتوس</span>
+                                    <span class="weather-chevron">‹</span>
+                                </div>
+                                <div class="weather-temp">۱۵°</div>
+                            </div>
+                            <div class="weather-icon-box" aria-hidden="true">
+                                <svg viewBox="0 0 64 64" fill="none">
+                                    <circle cx="32" cy="32" r="24" stroke="#F4C400" stroke-width="1.5" opacity="0.55"/>
+                                    <circle cx="32" cy="32" r="20" stroke="#F4C400" stroke-width="1.5" opacity="0.8"/>
+                                    <circle cx="32" cy="32" r="15" fill="#F4C400"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <p class="weather-analysis">آفتابی و صاف همراه با نسیم آرام ساحلی. <strong>بیشینه ۱۷°</strong> در ساعت ۱۴.</p>
+                    </div>
+                    <div class="weather-footer-meta">منبع: هواشناسی گلهای رنگارنگ</div>
+                </article>
+
+                <article class="weather-card" data-windex="1">
+                    <div>
+                        <div class="weather-card-top">
+                            <div class="weather-title-area">
+                                <div class="weather-city-line">
+                                    <span class="weather-label-bold">هواشناسی</span>
+                                    <span class="weather-city-name">سن فیرو</span>
+                                    <span class="weather-chevron">‹</span>
+                                </div>
+                                <div class="weather-temp">۱۰°</div>
+                            </div>
+                            <div class="weather-icon-box" aria-hidden="true">
+                                <svg viewBox="0 0 64 64" fill="none">
+                                    <circle cx="24" cy="24" r="11" fill="#F4C400"/>
+                                    <circle cx="24" cy="24" r="15" stroke="#F4C400" stroke-width="1.5" opacity="0.5"/>
+                                    <path d="M21 46H45C50.5 46 55 41.8 55 36.5C55 31.6 51.2 27.6 46.3 27.1C44.8 21.8 40 18 34.2 18C27.4 18 21.8 23.4 21.6 30.2C17.2 31.1 14 35 14 39.6C14 43.2 17.1 46 21 46Z" fill="#DFE6ED" stroke="#9AA8B6" stroke-width="1.5"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <p class="weather-analysis">نیمه‌ابری و خنک با مه صبحگاهی در نواحی بندری. <strong>بیشینه ۱۲°</strong> در میانه روز.</p>
+                    </div>
+                    <div class="weather-footer-meta">منبع: هواشناسی گلهای رنگارنگ</div>
+                </article>
+
+                <article class="weather-card" data-windex="2">
+                    <div>
+                        <div class="weather-card-top">
+                            <div class="weather-title-area">
+                                <div class="weather-city-line">
+                                    <span class="weather-label-bold">هواشناسی</span>
+                                    <span class="weather-city-name">لیبرتی سیتی</span>
+                                    <span class="weather-chevron">‹</span>
+                                </div>
+                                <div class="weather-temp">۱۵°</div>
+                            </div>
+                            <div class="weather-icon-box" aria-hidden="true">
+                                <svg viewBox="0 0 64 64" fill="none">
+                                    <circle cx="42" cy="21" r="8.5" fill="#F4C400" opacity="0.9"/>
+                                    <path d="M18 46H44C49.8 46 54.5 41.5 54.5 36C54.5 31 50.6 26.8 45.6 26.2C43.9 20.5 38.7 16.5 32.5 16.5C25.2 16.5 19.3 22.1 19 29.3C14.1 30.2 10.5 34.4 10.5 39.4C10.5 43.1 13.8 46 18 46Z" fill="#CBD5DF" stroke="#8595A5" stroke-width="1.5"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <p class="weather-analysis">ابری با وزش باد ملایم شهری. <strong>بیشینه ۱۶°</strong> در ساعات بعدازظهر.</p>
+                    </div>
+                    <div class="weather-footer-meta">منبع: هواشناسی گلهای رنگارنگ</div>
+                </article>
+
+                <article class="weather-card" data-windex="3">
+                    <div>
+                        <div class="weather-card-top">
+                            <div class="weather-title-area">
+                                <div class="weather-city-line">
+                                    <span class="weather-label-bold">هواشناسی</span>
+                                    <span class="weather-city-name">وای سیتی</span>
+                                    <span class="weather-chevron">‹</span>
+                                </div>
+                                <div class="weather-temp">۲۷°</div>
+                            </div>
+                            <div class="weather-icon-box" aria-hidden="true">
+                                <svg viewBox="0 0 64 64" fill="none">
+                                    <circle cx="32" cy="32" r="24" stroke="#F59E0B" stroke-width="1.5" opacity="0.5"/>
+                                    <circle cx="32" cy="32" r="20" stroke="#F59E0B" stroke-width="1.5" opacity="0.8"/>
+                                    <circle cx="32" cy="32" r="15" fill="#F59E0B"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <p class="weather-analysis">آفتابی و گرم با رطوبت ساحلی. <strong>بیشینه ۲۹°</strong> در ساعات ظهر.</p>
+                    </div>
+                    <div class="weather-footer-meta">منبع: هواشناسی گلهای رنگارنگ</div>
+                </article>
+
+                <article class="weather-card" data-windex="4">
+                    <div>
+                        <div class="weather-card-top">
+                            <div class="weather-title-area">
+                                <div class="weather-city-line">
+                                    <span class="weather-label-bold">هواشناسی</span>
+                                    <span class="weather-city-name">کارل سیتی</span>
+                                    <span class="weather-chevron">‹</span>
+                                </div>
+                                <div class="weather-temp">۸°</div>
+                            </div>
+                            <div class="weather-icon-box" aria-hidden="true">
+                                <svg viewBox="0 0 64 64" fill="none">
+                                    <path d="M18 39H45C50.2 39 54.5 34.9 54.5 29.8C54.5 25.1 50.9 21.2 46.2 20.6C44.6 15.4 39.7 11.5 33.8 11.5C26.9 11.5 21.3 16.8 21 23.5C16.5 24.3 13 28.1 13 32.8C13 36.2 15.2 39 18 39Z" fill="#C7D3DF" stroke="#7A8B9B" stroke-width="1.5"/>
+                                    <line x1="24" y1="44" x2="21" y2="53" stroke="#2D8CFF" stroke-width="2.4" stroke-linecap="round"/>
+                                    <line x1="34" y1="44" x2="31" y2="53" stroke="#2D8CFF" stroke-width="2.4" stroke-linecap="round"/>
+                                    <line x1="44" y1="44" x2="41" y2="53" stroke="#2D8CFF" stroke-width="2.4" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <p class="weather-analysis">بارانی و سرد با رگبار پراکنده. <strong>بیشینه ۱۱°</strong> در طول روز.</p>
+                    </div>
+                    <div class="weather-footer-meta">منبع: هواشناسی گلهای رنگارنگ</div>
+                </article>
+
+                <article class="weather-card" data-windex="5">
+                    <div>
+                        <div class="weather-card-top">
+                            <div class="weather-title-area">
+                                <div class="weather-city-line">
+                                    <span class="weather-label-bold">هواشناسی</span>
+                                    <span class="weather-city-name">لاسونتراس</span>
+                                    <span class="weather-chevron">‹</span>
+                                </div>
+                                <div class="weather-temp">۱۱°</div>
+                            </div>
+                            <div class="weather-icon-box" aria-hidden="true">
+                                <svg viewBox="0 0 64 64" fill="none">
+                                    <circle cx="32" cy="32" r="24" stroke="#F4C400" stroke-width="1.5" opacity="0.55"/>
+                                    <circle cx="32" cy="32" r="20" stroke="#F4C400" stroke-width="1.5" opacity="0.8"/>
+                                    <circle cx="32" cy="32" r="15" fill="#F4C400"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <p class="weather-analysis">صاف و خنک با هوای خشک ایالتی. <strong>بیشینه ۱۳°</strong> و کاهش دما در شب.</p>
+                    </div>
+                    <div class="weather-footer-meta">منبع: هواشناسی گلهای رنگارنگ</div>
+                </article>
+            </div>
+
+            <div class="weather-dots" id="weatherDots" role="tablist" aria-label="انتخاب شهر">
+                <button type="button" class="weather-dot active" onclick="weatherGo(0)" aria-label="لوس سانتوس"></button>
+                <button type="button" class="weather-dot" onclick="weatherGo(1)" aria-label="سن فیرو"></button>
+                <button type="button" class="weather-dot" onclick="weatherGo(2)" aria-label="لیبرتی سیتی"></button>
+                <button type="button" class="weather-dot" onclick="weatherGo(3)" aria-label="وای سیتی"></button>
+                <button type="button" class="weather-dot" onclick="weatherGo(4)" aria-label="کارل سیتی"></button>
+                <button type="button" class="weather-dot" onclick="weatherGo(5)" aria-label="لاسونتراس"></button>
+            </div>
         </section>
 
     </main>
@@ -1513,6 +2077,45 @@
             urgentCard.addEventListener('mouseenter', () => clearInterval(urgentTimer));
             urgentCard.addEventListener('mouseleave', resetUrgentTimer);
         }
+
+        /* ۵. اسلایدر هواشناسی */
+        (function initWeatherSlider() {
+            const track = document.getElementById('weatherTrack');
+            if (!track) return;
+            const cards = track.querySelectorAll('.weather-card');
+            const dots = document.querySelectorAll('#weatherDots .weather-dot');
+            let activeIdx = 0;
+
+            function setDot(idx) {
+                activeIdx = idx;
+                dots.forEach((d, i) => d.classList.toggle('active', i === idx));
+            }
+
+            window.weatherGo = function(idx) {
+                const safeIdx = Math.max(0, Math.min(cards.length - 1, idx));
+                const target = cards[safeIdx];
+                const delta = target.getBoundingClientRect().right - track.getBoundingClientRect().right;
+                track.scrollBy({ left: delta, behavior: 'smooth' });
+                setDot(safeIdx);
+            };
+
+            window.weatherStep = function(dir) {
+                const next = (activeIdx + dir + cards.length) % cards.length;
+                window.weatherGo(next);
+            };
+
+            if ('IntersectionObserver' in window) {
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach((entry) => {
+                        if (entry.isIntersecting) {
+                            const idx = parseInt(entry.target.getAttribute('data-windex'), 10);
+                            if (!isNaN(idx)) setDot(idx);
+                        }
+                    });
+                }, { root: track, threshold: 0.6 });
+                cards.forEach((c) => observer.observe(c));
+            }
+        })();
     </script>
 </body>
     </html>
