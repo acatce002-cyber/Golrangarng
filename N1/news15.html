@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="گزارش ویژه درباره بحران مالی و مبارزه ارکسترهای سمفونیک آمریکا برای بقا - نویسنده: احمد رحمانی پور - گُـلـهاےِ رَنگـارَنـگـــ">
+
+    <link rel="icon" type="image/png" href="../products/icon-512.png?v=2">
+    <link rel="apple-touch-icon" href="../products/icon-512.png?v=2">
+    <link rel="manifest" href="../manifest.json?v=2">
+
+    <title>برای بسیاری از ارکسترهای آمریکایی، مبارزه برای ادامه حیات | گُـلـهاےِ رَنگـارَنـگـــ</title>
+
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+
+    <style>
+        @font-face {
+            font-family: 'IRANSans';
+            src: url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Regular.woff2') format('woff2');
+            font-weight: normal; font-style: normal; font-display: swap;
+        }
+        @font-face {
+            font-family: 'IRANSans';
+            src: url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Bold.woff2') format('woff2');
+            font-weight: bold; font-style: normal; font-display: swap;
+        }
+
+        :root {
+            --ink: #121212;
+            --text: #2b2b2b;
+            --muted: #5a5a5a;
+            --light-muted: #767676;
+            --bg: #ffffff;
+            --border: #e2e2e2;
+            --border-dark: #121212;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            max-width: 100%;
+            overflow-x: hidden;
+            background-color: var(--bg);
+            color: var(--ink);
+            font-family: 'Vazirmatn', 'IRANSans', Tahoma, Arial, sans-serif;
+            line-height: 1.85;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* ========================================== */
+        /* سربرگ مینیمال مینیمال و روزنامه‌ای     */
+        /* ========================================== */
+        .nyt-header {
+            background-color: #ffffff;
+            width: 100%;
+            position: sticky;
+            top: 0;
+            z-index: 120;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .nyt-header-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+
+        .masthead-row {
+            display: grid;
+            grid-template-columns: 44px 1fr 44px;
+            align-items: center;
+            padding: 13px 0 11px 0;
+            gap: 8px;
+        }
+
+        .menu-trigger {
+            width: 40px;
+            height: 40px;
+            border: none;
+            background: transparent;
+            border-radius: 6px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+            justify-self: start;
+        }
+        .menu-trigger:hover {
+            background-color: #f3f3f3;
+        }
+        .menu-trigger span {
+            display: block;
+            width: 22px;
+            height: 2.2px;
+            background-color: #000000;
+            border-radius: 2px;
+            transition: transform 0.25s ease, opacity 0.2s ease;
+        }
+        .menu-trigger.active span:nth-child(1) { transform: translateY(7.2px) rotate(45deg); }
+        .menu-trigger.active span:nth-child(2) { opacity: 0; }
+        .menu-trigger.active span:nth-child(3) { transform: translateY(-7.2px) rotate(-45deg); }
+
+        .masthead-center {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            justify-self: center;
+            text-align: center;
+            min-width: 0;
+        }
+        .masthead-logo {
+            width: 38px;
+            height: 38px;
+            object-fit: contain;
+            border-radius: 6px;
+            flex-shrink: 0;
+            display: block;
+        }
+        .masthead-title {
+            font-size: 27px;
+            font-weight: 900;
+            color: #000000;
+            line-height: 1.25;
+            white-space: nowrap;
+        }
+
+        .subbar-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 8px 0 10px 0;
+            border-top: 1px solid #ececec;
+            gap: 12px;
+        }
+        .back-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 12px;
+            font-weight: 700;
+            color: #121212;
+            padding: 4px 10px;
+            border: 1px solid #d8d8d8;
+            border-radius: 4px;
+            transition: background-color 0.2s, border-color 0.2s;
+            white-space: nowrap;
+        }
+        .back-pill:hover {
+            background-color: #f4f4f4;
+            border-color: #121212;
+        }
+        .nyt-live-date {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+            font-size: 12px;
+            font-weight: 600;
+            color: #222222;
+            direction: ltr;
+            text-align: left;
+            white-space: nowrap;
+        }
+
+        .nyt-double-rule {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+        .nyt-double-rule::after {
+            content: '';
+            display: block;
+            height: 3px;
+            border-top: 1px solid #121212;
+            border-bottom: 1px solid #121212;
+        }
+
+        /* منوی کشویی سمت راست */
+        .drawer-backdrop {
+            position: fixed;
+            inset: 0;
+            background-color: rgba(0, 0, 0, 0.42);
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.28s ease, visibility 0.28s ease;
+            z-index: 200;
+        }
+        .drawer-backdrop.open { opacity: 1; visibility: visible; }
+
+        .nav-drawer {
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 330px;
+            max-width: 88vw;
+            height: 100vh;
+            background-color: #ffffff;
+            z-index: 210;
+            transform: translateX(100%);
+            transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+            display: flex;
+            flex-direction: column;
+            box-shadow: -8px 0 30px rgba(0, 0, 0, 0.14);
+        }
+        .nav-drawer.open { transform: translateX(0); }
+
+        .drawer-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 18px;
+            border-bottom: 1px solid var(--border);
+            flex-shrink: 0;
+            gap: 10px;
+        }
+        .drawer-brand-wrap {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            min-width: 0;
+        }
+        .drawer-logo {
+            width: 32px;
+            height: 32px;
+            object-fit: contain;
+            border-radius: 5px;
+            flex-shrink: 0;
+            display: block;
+        }
+        .drawer-brand {
+            font-size: 16px;
+            font-weight: 800;
+            color: #000000;
+            white-space: nowrap;
+        }
+        .drawer-close {
+            width: 34px;
+            height: 34px;
+            border: 1px solid var(--border);
+            background: #ffffff;
+            border-radius: 6px;
+            font-size: 20px;
+            line-height: 1;
+            color: var(--ink);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .drawer-scroll { flex: 1; overflow-y: auto; padding: 6px 0 28px 0; }
+        .nav-acc-item { border-bottom: 1px solid #efefef; }
+        .nav-acc-btn {
+            width: 100%;
+            background: transparent;
+            border: none;
+            padding: 14px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            cursor: pointer;
+            text-align: right;
+            font-family: 'Vazirmatn', 'IRANSans', sans-serif;
+        }
+        .nav-acc-btn:hover { background-color: #f8f8f8; }
+        .nav-acc-title { font-size: 14.5px; font-weight: 700; color: var(--ink); }
+        .nav-acc-chevron {
+            width: 18px;
+            height: 18px;
+            flex-shrink: 0;
+            color: #444444;
+            transition: transform 0.25s ease;
+        }
+        .nav-acc-item.expanded .nav-acc-chevron { transform: rotate(180deg); color: #000000; }
+        .nav-acc-panel { max-height: 0; overflow: hidden; transition: max-height 0.28s ease; background-color: #fafafa; }
+        .nav-acc-item.expanded .nav-acc-panel { max-height: 380px; }
+        .nav-sub-links { padding: 6px 26px 12px 20px; display: flex; flex-direction: column; gap: 2px; }
+        .nav-sub-links a {
+            display: block;
+            padding: 8px 10px;
+            font-size: 13px;
+            font-weight: 500;
+            color: #2f2f2f;
+            border-radius: 6px;
+        }
+        .nav-sub-links a:hover { background-color: #ededed; color: #000000; }
+        .nav-sub-links a.active-link { font-weight: 700; color: #000000; }
+
+        /* ========================================== */
+        /* بدنه اختصاصی مقاله (سبک مینیمال روزنامه‌ای)       */
+        /* ========================================== */
+        .article-container {
+            max-width: 720px;
+            width: 100%;
+            margin: 30px auto 52px auto;
+            padding: 0 18px;
+            flex: 1;
+        }
+
+        .article-kicker {
+            font-size: 12px;
+            font-weight: 800;
+            color: var(--muted);
+            margin-bottom: 10px;
+            letter-spacing: 0;
+        }
+
+        .article-headline {
+            font-size: 31px;
+            font-weight: 900;
+            color: #121212;
+            line-height: 1.42;
+            margin-bottom: 14px;
+        }
+
+        .article-summary {
+            font-size: 17px;
+            font-weight: 400;
+            color: #4a4a4a;
+            line-height: 1.8;
+            margin-bottom: 22px;
+        }
+
+        .article-figure {
+            margin: 0 0 22px 0;
+        }
+        .article-figure img {
+            width: 100%;
+            height: auto;
+            display: block;
+            background-color: #f3f3f3;
+        }
+        .article-caption {
+            margin-top: 9px;
+            font-size: 12.5px;
+            color: #666666;
+            line-height: 1.75;
+        }
+        .article-credit {
+            display: inline-block;
+            color: #888888;
+            font-size: 11.5px;
+            margin-right: 4px;
+        }
+
+        .article-meta {
+            padding: 14px 0;
+            margin-bottom: 24px;
+            border-top: 1px solid #e6e6e6;
+            border-bottom: 1px solid #e6e6e6;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        .article-author {
+            font-size: 14px;
+            font-weight: 800;
+            color: #121212;
+        }
+        .article-date {
+            font-size: 12px;
+            color: var(--light-muted);
+        }
+
+        .article-body {
+            font-size: 16.5px;
+            color: var(--text);
+            line-height: 2.05;
+        }
+        .article-body p {
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+        .article-body p:last-child {
+            margin-bottom: 0;
+        }
+
+
+
+        .article-body h2 {
+            font-size: 21px;
+            font-weight: 900;
+            color: #121212;
+            line-height: 1.5;
+            margin: 30px 0 14px 0;
+            padding-top: 8px;
+            border-top: 1px solid #ececec;
+        }
+        .article-read-time {
+            display: inline-block;
+            font-size: 11.5px;
+            font-weight: 700;
+            color: #767676;
+            margin-bottom: 16px;
+        }
+
+        .article-inline-figure {
+            margin: 26px 0;
+        }
+        .article-inline-figure img {
+            width: 100%;
+            height: auto;
+            display: block;
+            background-color: #f3f3f3;
+        }
+        .article-contributors {
+            margin-top: 28px;
+            padding-top: 16px;
+            border-top: 1px solid #e6e6e6;
+            font-size: 13px;
+            color: #666666;
+            line-height: 1.85;
+        }
+
+
+        /* ========================================== */
+        /* کارت تیتر داخل عکس (ویژه فرهنگ و سبک زندگی) */
+        /* ========================================== */
+        .feature-hero-figure {
+            margin: 0 0 22px 0;
+        }
+        .feature-hero-box {
+            position: relative;
+            width: 100%;
+            min-height: 360px;
+            background-color: #1c2228;
+            overflow: hidden;
+            display: flex;
+            align-items: flex-end;
+        }
+        .feature-hero-box img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .feature-hero-scrim {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            padding: 72px 24px 24px 24px;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.86) 0%, rgba(0, 0, 0, 0.52) 55%, rgba(0, 0, 0, 0) 100%);
+            text-align: right;
+        }
+        .feature-hero-kicker {
+            display: inline-block;
+            font-size: 11.5px;
+            font-weight: 800;
+            color: #f0f0f0;
+            background-color: rgba(255, 255, 255, 0.16);
+            border: 1px solid rgba(255, 255, 255, 0.28);
+            padding: 2px 10px;
+            border-radius: 3px;
+            margin-bottom: 10px;
+        }
+        .feature-hero-title {
+            font-size: 28px;
+            font-weight: 900;
+            color: #ffffff;
+            line-height: 1.48;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+        }
+        .article-exclusive-tag {
+            font-size: 12px;
+            font-weight: 800;
+            color: #567b95;
+            margin-top: 2px;
+        }
+        @media (max-width: 600px) {
+            .feature-hero-box {
+                min-height: 290px;
+            }
+            .feature-hero-scrim {
+                padding: 54px 16px 18px 16px;
+            }
+            .feature-hero-title {
+                font-size: 21px;
+            }
+        }
+
+
+        .stat-strip {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            margin: 8px 0 26px 0;
+        }
+        .stat-box {
+            background-color: #fafafa;
+            border: 1px solid #e2e2e2;
+            border-top: 2px solid #121212;
+            padding: 14px 12px;
+            text-align: center;
+        }
+        .stat-val {
+            display: block;
+            font-size: 20px;
+            font-weight: 900;
+            color: #121212;
+            margin-bottom: 4px;
+        }
+        .stat-lbl {
+            font-size: 12px;
+            color: #5a5a5a;
+            line-height: 1.6;
+        }
+        .pull-quote {
+            margin: 26px 0;
+            padding: 16px 20px;
+            border-right: 3px solid #567b95;
+            background-color: #f9fafb;
+            font-size: 17px;
+            font-weight: 700;
+            color: #121212;
+            line-height: 1.9;
+        }
+        @media (max-width: 600px) {
+            .stat-strip { grid-template-columns: 1fr; gap: 10px; }
+        }
+
+        /* فوتر مینیمال سفید */
+        footer {
+            background-color: #ffffff;
+            border-top: 3px double #d5d5d5;
+            padding: 28px 16px 24px 16px;
+            margin-top: auto;
+        }
+        .footer-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .footer-brand {
+            text-align: center;
+            font-size: 19px;
+            font-weight: 900;
+            color: #000000;
+            margin-bottom: 16px;
+        }
+        .footer-row {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 14px 24px;
+            margin-bottom: 18px;
+        }
+        .footer-row a {
+            color: #555555;
+            font-size: 12px;
+            white-space: nowrap;
+        }
+        .footer-row a:hover {
+            color: #000000;
+            text-decoration: underline;
+        }
+        .footer-row a.about-link {
+            font-weight: 700;
+            color: var(--ink);
+        }
+        .footer-copyright {
+            text-align: center;
+            color: var(--light-muted);
+            font-size: 11px;
+            line-height: 2;
+            padding-top: 14px;
+            border-top: 1px solid #ececec;
+        }
+
+        @media (max-width: 600px) {
+            .masthead-row {
+                grid-template-columns: 38px 1fr 38px;
+                padding: 10px 0 9px 0;
+            }
+            .masthead-logo {
+                width: 32px;
+                height: 32px;
+            }
+            .masthead-title {
+                font-size: 20px;
+            }
+            .article-container {
+                margin: 22px auto 40px auto;
+                padding: 0 16px;
+            }
+            .article-headline {
+                font-size: 24px;
+            }
+            .article-summary {
+                font-size: 15px;
+            }
+            .article-body {
+                font-size: 15.5px;
+                line-height: 1.98;
+            }
+            .article-body p {
+                text-align: right;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- هدر سایت -->
+    <header class="nyt-header">
+        <div class="nyt-header-inner">
+            <div class="masthead-row">
+                <button type="button" class="menu-trigger" id="menuBtn" onclick="openDrawer()" aria-label="باز کردن منو">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <a href="../index.html" class="masthead-center">
+                    <img src="../products/logo.png" alt="لوگو گلهای رنگارنگ" class="masthead-logo" onerror="this.style.display='none';">
+                    <span class="masthead-title">گُـلـهاےِ رَنگـارَنـگـــ</span>
+                </a>
+
+                <div aria-hidden="true"></div>
+            </div>
+
+            <div class="subbar-row">
+                <a href="../index.html" class="back-pill">← صفحه اصلی</a>
+                <div class="nyt-live-date" id="nytLiveDate" dir="ltr">Wednesday, December 9, 2026</div>
+            </div>
+        </div>
+    </header>
+    <div class="nyt-double-rule" aria-hidden="true"></div>
+
+    <!-- منوی کشویی سمت راست -->
+    <div class="drawer-backdrop" id="drawerBackdrop" onclick="closeDrawer()"></div>
+    <aside class="nav-drawer" id="navDrawer" aria-label="منوی بخش‌ها">
+        <div class="drawer-head">
+            <div class="drawer-brand-wrap">
+                <img src="../products/logo.png" alt="لوگو گلهای رنگارنگ" class="drawer-logo" onerror="this.style.display='none';">
+                <span class="drawer-brand">گُـلـهاےِ رَنگـارَنـگـــ</span>
+            </div>
+            <button type="button" class="drawer-close" onclick="closeDrawer()" aria-label="بستن منو">×</button>
+        </div>
+
+        <div class="drawer-scroll">
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">آمریکا</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/us-news.html">اخبار آمریکا</a>
+                        <a href="../sections/government.html">دولت</a>
+                        <a href="../sections/elections.html">انتخابات</a>
+                        <a href="../sections/society.html">جامعه</a>
+                        <a href="../LASVENTRAS/index.html" class="active-link">اخبار ایالت لاسونتراس</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">جهان</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/world-news.html">اخبار کشورهای جهان</a>
+                        <a href="../sections/international.html">روابط بین‌الملل</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">اقتصاد و تجارت</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/economy.html">اقتصاد</a>
+                        <a href="../sections/markets.html">بازارهای مالی</a>
+                        <a href="../sections/companies.html">شرکت‌ها</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">هنر</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/arts.html">هنر</a>
+                        <a href="../sections/cinema.html">سینما</a>
+                        <a href="../sections/music.html">موسیقی</a>
+                        <a href="../sections/culture.html">فرهنگ</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">سبک زندگی</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/lifestyle.html">سبک زندگی</a>
+                        <a href="../sections/travel.html">سفر</a>
+                        <a href="../sections/fashion.html">مد</a>
+                        <a href="../sections/health.html">سلامت</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">دیدگاه‌ها</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/opinion.html">دیدگاه‌ها</a>
+                        <a href="../sections/notes.html">یادداشت‌ها</a>
+                        <a href="../sections/editorials.html">سرمقاله‌ها</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">برنامه‌ها</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/video-shows.html">برنامه‌های ویدیویی</a>
+                        <a href="../sections/interviews.html">مصاحبه‌ها</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">بازی و سرگرمی</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/games.html">بازی‌ها</a>
+                        <a href="../sections/entertainment.html">سرگرمی</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">آشپزی</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/food.html">غذا</a>
+                        <a href="../sections/cooking.html">آشپزی</a>
+                        <a href="../sections/recipes.html">دستور پخت</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">بررسی محصولات</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/reviews.html">بررسی محصولات</a>
+                        <a href="../sections/products-guide.html">معرفی محصولات</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">ورزش</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/sports.html">ورزش</a>
+                        <a href="../sections/matches.html">پوشش مسابقات</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- بدنه اصلی خبر -->
+    <main class="article-container">
+        <article>
+            <div class="article-kicker">فرهنگ و سبک زندگی • موسیقی و هنر</div>
+
+            <h1 class="article-headline">برای بسیاری از ارکسترهای آمریکایی، مبارزه برای ادامه حیات</h1>
+
+            <p class="article-summary">در شهرهای سراسر ایالات متحده، از تالارهای تاریخی غرب میانه تا سالن‌های پرزرق‌وبرق سواحل شرقی و غربی، ارکسترهای سمفونیک در میانه کسری بودجه‌های مزمن، افت فروش بلیت‌های فصلی و تغییر نسل حامیان مالی، خود را در موقعیتی متزلزل می‌بینند.</p>
+
+            <!-- عکس اصلی: orchestra.jpg در پوشه products (با پشتیبانی خودکار از american-orchestras.jpg) -->
+            <figure class="article-figure">
+                <img src="../products/orchestra.jpg" data-base="orchestra" data-alt-bases="american-orchestras,music" data-dir="../products/" alt="تجمع نوازندگان و حامیان ارکسترهای آمریکایی برای جلوگیری از کاهش بودجه و کنسرت‌ها" onerror="tryNextImg(this)">
+                <figcaption class="article-caption">
+                    در بسیاری از شهرهای آمریکا، نوازندگان با پلاکاردهایی در حمایت از برگزاری کنسرت‌های بیشتر و توقف کاهش بودجه فرهنگی، نگرانی خود را از آینده ارکسترهای شهری فریاد می‌زنند.
+                    <span class="article-credit">فریبا مسعودی / گلهای رنگارنگ</span>
+                </figcaption>
+            </figure>
+
+            <div class="article-meta">
+                <div class="article-author">نویسنده: احمد رحمانی پور</div>
+                <div class="article-date">۹ دسامبر ۲۰۲۶ • آخرین به‌روزرسانی: ۲۰:۲۲ به وقت شرق آمریکا</div>
+                <div class="article-exclusive-tag">گزارش ویژه گلهای رنگارنگ</div>
+            </div>
+
+            <div class="stat-strip" aria-label="نمای کلی چالش مالی ارکسترهای آمریکا">
+                <div class="stat-box">
+                    <span class="stat-val">کمتر از ۴۰٪</span>
+                    <span class="stat-lbl">سهم میانگین فروش بلیت از کل هزینه‌های سالانه یک ارکستر سمفونیک</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-val">۷۰ تا ۱۰۰ نفر</span>
+                    <span class="stat-lbl">تعداد نوازندگان حرفه‌ای مورد نیاز روی صحنه برای اجرای رپرتوار کلاسیک</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-val">۲۵ تا ۳۵٪</span>
+                    <span class="stat-lbl">افت میانگین اشتراک‌های فصلی در بسیاری از ارکسترهای منطقه‌ای نسبت به دهه گذشته</span>
+                </div>
+            </div>
+
+            <div class="article-body">
+                <p>در یک عصر سرد پاییزی در مقابل یکی از تالارهای سمفونیک قدیمی در غرب میانه آمریکا، تماشاگرانی که برای شنیدن سمفونی شماره پنج مالر آمده‌اند، پیش از رسیدن به درهای چوبی سالن با صحنه‌ای غیرمنتظره روبه‌رو می‌شوند: گروهی از نوازندگان همان ارکستر که به جای پوشیدن لباس رسمی اجرا، با پالتوهای ضخیم در پیاده‌رو ایستاده‌اند و پلاکاردهایی در دست دارند که روی آن‌ها نوشته شده است: «کنسرت بیشتر، کاهش بودجه کمتر». این تصویر که زمانی پدیده‌ای نادر و استثنایی تلقی می‌شد، اکنون در حال تبدیل شدن به چهره آشنای زندگی فرهنگی در ده‌ها شهر ایالات متحده است.</p>
+
+                <p>از ارکسترهای متوسط در شهرهای صنعتی گرفته تا برخی نهادهای باسابقه با بیش از یک قرن قدمت، بحرانی خاموش اما عمیق در جریان است. مدیران اجرایی، اعضای هیئت‌امنا و اتحادیه‌های نوازندگان پشت درهای بسته و گاه در رسانه‌ها بر سر یک پرسش تلخ با هم درگیرند: آیا الگوی مالی ارکستر سمفونیک آمریکایی — که در قرن بیستم ساخته شد — هنوز در قرن بیست‌ویکم توان بقا دارد؟</p>
+
+                <p>پاسخ بسیاری از اقتصاددانان هنر، نگران‌کننده است. برخلاف بسیاری از کشورها در اروپا که ارکسترهای ملی و شهری بخش بزرگی از بودجه خود را به‌طور مستقیم از دولت مرکزی و شهرداری‌ها دریافت می‌کنند، ارکسترهای آمریکایی تقریباً به‌طور کامل بر دو ستون تکیه دارند: فروش بلیت و کمک‌های مالی خیرین خصوصی و بنیادها. اکنون هر دوی این ستون‌ها هم‌زمان زیر فشار شدید قرار گرفته‌اند.</p>
+
+                <h2>اقتصاد بی‌رحم تالار کنسرت؛ چرا بهره‌وری در موسیقی کلاسیک معنا ندارد؟</h2>
+
+                <p>اقتصاددانان از دهه‌ها پیش به پدیده‌ای به نام «بیماری هزینه» در هنرهای نمایشی اشاره کرده‌اند. یک کارخانه خودروسازی یا یک شرکت فناوری می‌تواند با استفاده از ماشین‌آلات جدید و هوش مصنوعی، همان محصول را با نیروی کار کمتر و هزینه پایین‌تر تولید کند؛ اما اجرای یک کوارتت زهی از موتسارت امروز دقیقاً به همان چهار نوازنده و همان ۳۰ دقیقه زمان نیاز دارد که در سال ۱۷۸۵ نیاز داشت. هیچ الگوریتمی نمی‌تواند یک سمفونی ۸۰ نفره بتهوون را در زمان کمتر یا با نیمی از ویولنیست‌ها اجرا کند بدون آنکه روح اثر را نابود سازد.</p>
+
+                <p>در عین حال، هزینه‌های نگهداری تالارهای عظیم تاریخی، قبوض انرژی، بیمه درمانی نوازندگان تمام‌وقت، هزینه‌های تبلیغات و دستمزد سولیست‌ها و رهبران مهمان طی سال‌های اخیر همگام با تورم به‌شدت افزایش یافته است. در اغلب ارکسترهای آمریکایی، حتی اگر تمام صندلی‌های سالن در تمام شب‌های فصل به فروش برسد، درآمد بلیت‌ها به‌زحمت ۳۵ تا ۴۰ درصد از هزینه‌های کل را پوشش می‌دهد. مابقی بودجه — یعنی میلیون‌ها دلار در هر سال — باید از محل کمک‌های مردمی، حامیان شرکتی و سود صندوق‌های وقفی (Endowment) تأمین شود.</p>
+
+                <p>همه‌گیری کرونا این شکاف ساختاری را عمیق‌تر کرد. اگرچه کمک‌های اضطراری فدرال در سال‌های نخست پس از بازگشایی مانند مسکنی موقت عمل کرد و مانع از ورشکستگی فوری بسیاری از ارکسترها شد، اما اکنون آن منابع به پایان رسیده است. در مقابل، عادت‌های فرهنگی مخاطبان به‌شدت تغییر کرده است: بسیاری از مشترکین قدیمی که دهه‌ها بلیت کل فصل را یکجا می‌خریدند، دیگر بازنگشته‌اند و خریداران جدید ترجیح می‌دهند به جای تعهد به ۱۲ کنسرت در سال، تنها شب قبل و به‌صورت تک‌بلیت برای یک اجرای خاص تصمیم بگیرند.</p>
+
+                <h2>تغییر نسل حامیان مالی و افول حامیان شرکتی محلی</h2>
+
+                <p>در گذشته، هر شهر بزرگ یا متوسط آمریکایی چندین بانک منطقه‌ای، شرکت بیمه و کارخانه بزرگ داشت که دفتر مرکزی آن‌ها در همان شهر بود. مدیران این شرکت‌ها حضور در هیئت‌امنای ارکستر سمفونیک شهر را بخشی از هویت مدنی و اعتبار اجتماعی خود می‌دانستند و چک‌های میلیون‌دلاری برای زنده نگه داشتن فصل کنسرت‌ها امضا می‌کردند. اما موج ادغام شرکت‌ها طی دو دهه گذشته بسیاری از این دفاتر مرکزی را به چند کلان‌شهر محدود منتقل کرده و پیوند عاطفی سرمایه‌های بزرگ با نهادهای فرهنگی محلی را سست کرده است.</p>
+
+                <p>هم‌زمان، الگوی نیکوکاری در میان نسل جدید ثروتمندان آمریکایی نیز دگرگون شده است. بسیاری از کارآفرینان و خیرین جوان‌تر که ثروتشان را در بخش فناوری یا سرمایه‌گذاری مالی به دست آورده‌اند، ترجیح می‌دهند کمک‌های خود را صرف پروژه‌هایی با «نتایج قابل اندازه‌گیری سریع» کنند — از مبارزه با تغییرات اقلیمی و پژوهش‌های پزشکی گرفته تا استارتاپ‌های آموزشی. در مقایسه با چنین حوزه‌هایی، متقاعد کردن یک خیر جوان برای اختصاص چند میلیون دلار به حفظ یک ارکستر سمفونیک سنتی، به چالشی بسیار دشوار تبدیل شده است.</p>
+
+                <blockquote class="pull-quote">
+                    «وقتی یک شهر ارکستر سمفونیک خود را از دست می‌دهد، فقط چند ده نوازنده شغلشان را از دست نمی‌دهند؛ مدارس آن شهر معلمان موسیقی خود را از دست می‌دهند و بخش بزرگی از حافظه زنده و هویت فرهنگی جامعه خاموش می‌شود.»
+                </blockquote>
+
+                <h2>دوراهی هویت: بتهوون یا موسیقی متن فیلم‌های هالیوودی؟</h2>
+
+                <p>برای پر کردن صندلی‌های خالی و جذب مخاطبان زیر ۴۰ سال، بسیاری از ارکسترهای آمریکایی در سال‌های اخیر تغییر مسیر محسوسی در برنامه‌ریزی خود داده‌اند. نگاهی به تقویم کنسرت‌های این فصل در شهرهای مختلف نشان می‌دهد که در کنار آثار کلاسیک باخ، برامس و چایکوفسکی، بخش فزاینده‌ای از برنامه به اجراهای زنده موسیقی متن فیلم‌های محبوب — از «جنگ ستارگان» و «هری پاتر» تا «ارباب حلقه‌ها» — یا کنسرت‌های سمفونیک موسیقی بازی‌های ویدیویی و همکاری با خوانندگان پاپ اختصاص یافته است.</p>
+
+                <!-- عکس اختیاری میانی: orchestra2.jpg در پوشه products (اگر آپلود نشود خودکار مخفی می‌شود) -->
+                <figure class="article-inline-figure">
+                    <img src="../products/orchestra2.jpg" data-base="orchestra2" data-dir="../products/" alt="اجرای ارکستر سمفونیک روی صحنه تالار کنسرت" onerror="this.closest('figure').style.display='none';">
+                    <figcaption class="article-caption">
+                        مدیران ارکسترها می‌کوشند توازنی ظریف میان حفظ رپرتوار اصیل کلاسیک و جذب نسل جدید تماشاگران برقرار کنند.
+                    </figcaption>
+                </figure>
+
+                <p>از نظر مالی، این راهبرد اغلب موفق است؛ بلیت چنین شب‌هایی ظرف چند روز به فروش می‌رسد و تماشاگرانی را به تالار می‌آورد که شاید برای نخستین بار صدای زنده یک ارکستر ۸۰ نفره را می‌شنوند. اما در درون جامعه موسیقی کلاسیک، این روند بحثی داغ و گاه تلخ برانگیخته است. گروهی از منتقدان و نوازندگان هشدار می‌دهند که تبدیل شدن ارکسترها به «ماشین پخش زنده موسیقی فیلم» اگرچه ممکن است ترازنامه امسال را نجات دهد، اما در بلندمدت هویت هنری ارکستر را فرسوده می‌کند و جایگاهی برای آثار پیچیده کلاسیک و آهنگسازان معاصر باقی نمی‌گذارد.</p>
+
+                <p>در مقابل، مدافعان این تغییر می‌گویند سخت‌گیری و اشرافی‌گری تاریخی پیرامون تالارهای کنسرت — از قواعد نانوشته پوشش گرفته تا ممنوعیت کف زدن میان موومان‌ها — خود عامل اصلی فاصله گرفتن مردم عادی از موسیقی سمفونیک بوده است. از دید آن‌ها، اگر یک نوجوان امروز برای شنیدن موسیقی بازی ویدیویی محبوبش پایش به تالار سمفونیک باز شود و جادوی صدای زنده سازهای زهی و بادی را تجربه کند، شانس بسیار بیشتری وجود دارد که فردا به شنونده کنجکاو شوستاکوویچ یا استراوینسکی تبدیل شود.</p>
+
+                <h2>فشار بر نوازندگان و جست‌وجوی راه‌های تازه برای بقا</h2>
+
+                <p>در خط مقدم این بحران، خود نوازندگان قرار دارند؛ هنرمندانی که سال‌ها در کنسرواتوارها تمرین کرده‌اند تا به یکی از معدود کرسی‌های حرفه‌ای ارکسترهای آمریکا دست یابند. بسیاری از آن‌ها طی سال‌های اخیر با پیشنهادهای مدیریت برای کاهش تعداد هفته‌های کاری در فصل، فریز کردن دستمزدها یا جایگزینی قراردادهای تمام‌وقت با همکاری‌های پروژه‌ای و موقت روبه‌رو شده‌اند. برخی ارکسترهای منطقه‌ای ناچار به کوچک کردن اندازه ترکیب خود شده‌اند و برخی دیگر تنها با دخالت لحظه آخری خیرین محلی یا توافق‌های سخت اتحادیه‌ای از تعطیلی کامل گریخته‌اند.</p>
+
+                <p>با این حال، تصویر سراسر ناامیدکننده نیست. در چند شهر آمریکایی، ارکسترهایی که توانسته‌اند از پوسته سنتی خود بیرون بیایند، نشانه‌هایی از احیای تازه را نشان می‌دهند. برخی مجموعه‌ها با تقسیم شدن به آنسامبل‌های کوچک‌تر، موسیقی را به کتابخانه‌های محلی، بیمارستان‌ها، پارک‌های شهری و حتی کافه‌ها و فضاهای صنعتی بازسازی‌شده برده‌اند تا فاصله میان صحنه و مخاطب را از میان بردارند. برخی دیگر برنامه‌های آموزش رایگان موسیقی برای کودکان محله‌های کم‌برخوردار را در قلب مأموریت خود قرار داده‌اند؛ اقدامی که هم حمایت خیرین تازه‌نفس را جلب کرده و هم پیوند ارکستر با شهر را عمیق‌تر ساخته است.</p>
+
+                <p>سرنوشت ارکسترهای آمریکایی در سال‌های پیش رو، آزمونی بزرگ برای جایگاه فرهنگ زنده در عصر دیجیتال خواهد بود. در دنیایی که هر قطعه‌ای را می‌توان با یک لمس روی گوشی هوشمند و با کیفیت بالا شنید، هیچ چیز نمی‌تواند جای لرزش هوا در یک تالار کنسرت را بگیرد، هنگامی که صد انسان هم‌زمان نفس می‌کشند تا یک نت واحد را خلق کنند. مبارزه امروز این ارکسترها تنها بر سر بودجه و ترازنامه نیست؛ مبارزه‌ای است برای آنکه این تجربه جمعیِ بی‌جایگزین، از نقشه شهرهای آمریکا محو نشود.</p>
+            </div>
+        </article>
+    </main>
+
+    <!-- فوتر مینیمال سفید -->
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-brand">گُـلـهاےِ رَنگـارَنـگـــ</div>
+            <div class="footer-row">
+                <a href="../pages/terms.html">Terms of Use</a>
+                <a href="../pages/privacy.html">Privacy Policy</a>
+                <a href="../pages/cookies.html">+Manage Cookies</a>
+                <a href="../pages/adchoices.html">Ad Choices</a>
+                <a href="../pages/accessibility.html">Accessibility & CC</a>
+                <a href="../pages/newsletters.html">Newsletters</a>
+                <a href="../pages/transcripts.html">Transcripts</a>
+                <a href="../pages/sitemap.html">Sitemap</a>
+                <a href="../pages/about.html" class="about-link">درباره ما</a>
+            </div>
+            <div class="footer-copyright">
+                <p dir="ltr">© 2026 Golhaye Rangarang Company</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        (function updateEnglishDate() {
+            const el = document.getElementById('nytLiveDate');
+            if (!el) return;
+            function renderDate() {
+                const now = new Date();
+                el.textContent = new Intl.DateTimeFormat('en-US', {
+                    weekday: 'long', month: 'long', day: 'numeric', year: 'numeric'
+                }).format(now);
+            }
+            renderDate();
+            setInterval(renderDate, 60000);
+        })();
+
+        function openDrawer() {
+            const drawer = document.getElementById('navDrawer');
+            const backdrop = document.getElementById('drawerBackdrop');
+            const btn = document.getElementById('menuBtn');
+            if (drawer.classList.contains('open')) {
+                closeDrawer();
+            } else {
+                drawer.classList.add('open');
+                backdrop.classList.add('open');
+                btn.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        function closeDrawer() {
+            document.getElementById('navDrawer').classList.remove('open');
+            document.getElementById('drawerBackdrop').classList.remove('open');
+            document.getElementById('menuBtn').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        function toggleAcc(button) {
+            const item = button.closest('.nav-acc-item');
+            const wasExpanded = item.classList.contains('expanded');
+            document.querySelectorAll('.nav-acc-item.expanded').forEach((openItem) => {
+                openItem.classList.remove('expanded');
+            });
+            if (!wasExpanded) item.classList.add('expanded');
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeDrawer();
+        });
+
+        function tryNextImg(img) {
+            const base = img.getAttribute('data-base');
+            const dir = img.getAttribute('data-dir') || '../products/';
+            const altBases = (img.getAttribute('data-alt-bases') || '').split(',').map(s => s.trim()).filter(Boolean);
+            if (!base) { img.style.display = 'none'; return; }
+            const exts = ['.jpeg', '.png', '.webp', '.JPG', '.JPEG', '.PNG'];
+            const candidates = [];
+            exts.forEach(ext => candidates.push(dir + base + ext));
+            altBases.forEach(ab => {
+                ['.jpg', '.jpeg', '.png', '.webp', '.JPG'].forEach(ext => candidates.push(dir + ab + ext));
+            });
+            ['.jpg', '.jpeg', '.png'].forEach(ext => candidates.push('../' + base + ext));
+            let step = parseInt(img.getAttribute('data-try') || '0', 10);
+            if (step < candidates.length) {
+                img.setAttribute('data-try', String(step + 1));
+                img.src = candidates[step];
+            } else {
+                img.onerror = null;
+                img.style.display = 'none';
+            }
+        }
+    </script>
+</body>
+</html>
