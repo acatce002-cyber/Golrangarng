@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="ترامپ مستقیماً به مقامات فدرال رزرو نامه نوشت تا برای کاهش نرخ بهره فشار بیاورند - گُـلـهاےِ رَنگـارَنـگـــ">
+
+    <link rel="icon" type="image/png" href="../products/Icon-512.png?v=2">
+    <link rel="apple-touch-icon" href="../products/Icon-512.png?v=2">
+    <link rel="manifest" href="../manifest.json?v=2">
+
+    <title>ترامپ مستقیماً به مقامات فدرال رزرو نامه نوشت تا برای کاهش نرخ بهره فشار بیاورند | گُـلـهاےِ رَنگـارَنـگـــ</title>
+
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+
+    <style>
+        @font-face {
+            font-family: 'IRANSans';
+            src: url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Regular.woff2') format('woff2');
+            font-weight: normal; font-style: normal; font-display: swap;
+        }
+        @font-face {
+            font-family: 'IRANSans';
+            src: url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Bold.woff2') format('woff2');
+            font-weight: bold; font-style: normal; font-display: swap;
+        }
+
+        :root {
+            --ink: #121212;
+            --text: #2b2b2b;
+            --muted: #5a5a5a;
+            --light-muted: #767676;
+            --bg: #ffffff;
+            --border: #e2e2e2;
+            --border-dark: #121212;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            max-width: 100%;
+            overflow-x: hidden;
+            background-color: var(--bg);
+            color: var(--ink);
+            font-family: 'Vazirmatn', 'IRANSans', Tahoma, Arial, sans-serif;
+            line-height: 1.85;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* ========================================== */
+        /* سربرگ مینیمال مینیمال و روزنامه‌ای     */
+        /* ========================================== */
+        .nyt-header {
+            background-color: #ffffff;
+            width: 100%;
+            position: sticky;
+            top: 0;
+            z-index: 120;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .nyt-header-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+
+        .masthead-row {
+            display: grid;
+            grid-template-columns: 44px 1fr 44px;
+            align-items: center;
+            padding: 13px 0 11px 0;
+            gap: 8px;
+        }
+
+        .menu-trigger {
+            width: 40px;
+            height: 40px;
+            border: none;
+            background: transparent;
+            border-radius: 6px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+            justify-self: start;
+        }
+        .menu-trigger:hover {
+            background-color: #f3f3f3;
+        }
+        .menu-trigger span {
+            display: block;
+            width: 22px;
+            height: 2.2px;
+            background-color: #000000;
+            border-radius: 2px;
+            transition: transform 0.25s ease, opacity 0.2s ease;
+        }
+        .menu-trigger.active span:nth-child(1) { transform: translateY(7.2px) rotate(45deg); }
+        .menu-trigger.active span:nth-child(2) { opacity: 0; }
+        .menu-trigger.active span:nth-child(3) { transform: translateY(-7.2px) rotate(-45deg); }
+
+        .masthead-center {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            justify-self: center;
+            text-align: center;
+            min-width: 0;
+        }
+        .masthead-logo {
+            width: 38px;
+            height: 38px;
+            object-fit: contain;
+            border-radius: 6px;
+            flex-shrink: 0;
+            display: block;
+        }
+        .masthead-title {
+            font-size: 27px;
+            font-weight: 900;
+            color: #000000;
+            line-height: 1.25;
+            white-space: nowrap;
+        }
+
+        .subbar-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 8px 0 10px 0;
+            border-top: 1px solid #ececec;
+            gap: 12px;
+        }
+        .back-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 12px;
+            font-weight: 700;
+            color: #121212;
+            padding: 4px 10px;
+            border: 1px solid #d8d8d8;
+            border-radius: 4px;
+            transition: background-color 0.2s, border-color 0.2s;
+            white-space: nowrap;
+        }
+        .back-pill:hover {
+            background-color: #f4f4f4;
+            border-color: #121212;
+        }
+        .nyt-live-date {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+            font-size: 12px;
+            font-weight: 600;
+            color: #222222;
+            direction: ltr;
+            text-align: left;
+            white-space: nowrap;
+        }
+
+        .nyt-double-rule {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+        .nyt-double-rule::after {
+            content: '';
+            display: block;
+            height: 3px;
+            border-top: 1px solid #121212;
+            border-bottom: 1px solid #121212;
+        }
+
+        /* منوی کشویی سمت راست */
+        .drawer-backdrop {
+            position: fixed;
+            inset: 0;
+            background-color: rgba(0, 0, 0, 0.42);
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.28s ease, visibility 0.28s ease;
+            z-index: 200;
+        }
+        .drawer-backdrop.open { opacity: 1; visibility: visible; }
+
+        .nav-drawer {
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 330px;
+            max-width: 88vw;
+            height: 100vh;
+            background-color: #ffffff;
+            z-index: 210;
+            transform: translateX(100%);
+            transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+            display: flex;
+            flex-direction: column;
+            box-shadow: -8px 0 30px rgba(0, 0, 0, 0.14);
+        }
+        .nav-drawer.open { transform: translateX(0); }
+
+        .drawer-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 18px;
+            border-bottom: 1px solid var(--border);
+            flex-shrink: 0;
+            gap: 10px;
+        }
+        .drawer-brand-wrap {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            min-width: 0;
+        }
+        .drawer-logo {
+            width: 32px;
+            height: 32px;
+            object-fit: contain;
+            border-radius: 5px;
+            flex-shrink: 0;
+            display: block;
+        }
+        .drawer-brand {
+            font-size: 16px;
+            font-weight: 800;
+            color: #000000;
+            white-space: nowrap;
+        }
+        .drawer-close {
+            width: 34px;
+            height: 34px;
+            border: 1px solid var(--border);
+            background: #ffffff;
+            border-radius: 6px;
+            font-size: 20px;
+            line-height: 1;
+            color: var(--ink);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .drawer-scroll { flex: 1; overflow-y: auto; padding: 6px 0 28px 0; }
+        .nav-acc-item { border-bottom: 1px solid #efefef; }
+        .nav-acc-btn {
+            width: 100%;
+            background: transparent;
+            border: none;
+            padding: 14px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            cursor: pointer;
+            text-align: right;
+            font-family: 'Vazirmatn', 'IRANSans', sans-serif;
+        }
+        .nav-acc-btn:hover { background-color: #f8f8f8; }
+        .nav-acc-title { font-size: 14.5px; font-weight: 700; color: var(--ink); }
+        .nav-acc-chevron {
+            width: 18px;
+            height: 18px;
+            flex-shrink: 0;
+            color: #444444;
+            transition: transform 0.25s ease;
+        }
+        .nav-acc-item.expanded .nav-acc-chevron { transform: rotate(180deg); color: #000000; }
+        .nav-acc-panel { max-height: 0; overflow: hidden; transition: max-height 0.28s ease; background-color: #fafafa; }
+        .nav-acc-item.expanded .nav-acc-panel { max-height: 380px; }
+        .nav-sub-links { padding: 6px 26px 12px 20px; display: flex; flex-direction: column; gap: 2px; }
+        .nav-sub-links a {
+            display: block;
+            padding: 8px 10px;
+            font-size: 13px;
+            font-weight: 500;
+            color: #2f2f2f;
+            border-radius: 6px;
+        }
+        .nav-sub-links a:hover { background-color: #ededed; color: #000000; }
+        .nav-sub-links a.active-link { font-weight: 700; color: #000000; }
+
+        /* ========================================== */
+        /* بدنه اختصاصی مقاله (سبک مینیمال روزنامه‌ای)       */
+        /* ========================================== */
+        .article-container {
+            max-width: 720px;
+            width: 100%;
+            margin: 30px auto 52px auto;
+            padding: 0 18px;
+            flex: 1;
+        }
+
+        .article-kicker {
+            font-size: 12px;
+            font-weight: 800;
+            color: var(--muted);
+            margin-bottom: 10px;
+            letter-spacing: 0;
+        }
+
+        .article-headline {
+            font-size: 31px;
+            font-weight: 900;
+            color: #121212;
+            line-height: 1.42;
+            margin-bottom: 14px;
+        }
+
+        .article-summary {
+            font-size: 17px;
+            font-weight: 400;
+            color: #4a4a4a;
+            line-height: 1.8;
+            margin-bottom: 22px;
+        }
+
+        .article-figure {
+            margin: 0 0 22px 0;
+        }
+        .article-figure img {
+            width: 100%;
+            height: auto;
+            display: block;
+            background-color: #f3f3f3;
+        }
+        .article-caption {
+            margin-top: 9px;
+            font-size: 12.5px;
+            color: #666666;
+            line-height: 1.75;
+        }
+        .article-credit {
+            display: inline-block;
+            color: #888888;
+            font-size: 11.5px;
+            margin-right: 4px;
+        }
+
+        .article-meta {
+            padding: 14px 0;
+            margin-bottom: 24px;
+            border-top: 1px solid #e6e6e6;
+            border-bottom: 1px solid #e6e6e6;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        .article-author {
+            font-size: 14px;
+            font-weight: 800;
+            color: #121212;
+        }
+        .article-date {
+            font-size: 12px;
+            color: var(--light-muted);
+        }
+
+        .article-body {
+            font-size: 16.5px;
+            color: var(--text);
+            line-height: 2.05;
+        }
+        .article-body p {
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+        .article-body p:last-child {
+            margin-bottom: 0;
+        }
+
+
+
+        .article-body h2 {
+            font-size: 21px;
+            font-weight: 900;
+            color: #121212;
+            line-height: 1.5;
+            margin: 30px 0 14px 0;
+            padding-top: 8px;
+            border-top: 1px solid #ececec;
+        }
+        .article-read-time {
+            display: inline-block;
+            font-size: 11.5px;
+            font-weight: 700;
+            color: #767676;
+            margin-bottom: 16px;
+        }
+
+        .article-inline-figure {
+            margin: 26px 0;
+        }
+        .article-inline-figure img {
+            width: 100%;
+            height: auto;
+            display: block;
+            background-color: #f3f3f3;
+        }
+        .article-contributors {
+            margin-top: 28px;
+            padding-top: 16px;
+            border-top: 1px solid #e6e6e6;
+            font-size: 13px;
+            color: #666666;
+            line-height: 1.85;
+        }
+
+        /* فوتر مینیمال سفید */
+        footer {
+            background-color: #ffffff;
+            border-top: 3px double #d5d5d5;
+            padding: 28px 16px 24px 16px;
+            margin-top: auto;
+        }
+        .footer-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .footer-brand {
+            text-align: center;
+            font-size: 19px;
+            font-weight: 900;
+            color: #000000;
+            margin-bottom: 16px;
+        }
+        .footer-row {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 14px 24px;
+            margin-bottom: 18px;
+        }
+        .footer-row a {
+            color: #555555;
+            font-size: 12px;
+            white-space: nowrap;
+        }
+        .footer-row a:hover {
+            color: #000000;
+            text-decoration: underline;
+        }
+        .footer-row a.about-link {
+            font-weight: 700;
+            color: var(--ink);
+        }
+        .footer-copyright {
+            text-align: center;
+            color: var(--light-muted);
+            font-size: 11px;
+            line-height: 2;
+            padding-top: 14px;
+            border-top: 1px solid #ececec;
+        }
+
+        @media (max-width: 600px) {
+            .masthead-row {
+                grid-template-columns: 38px 1fr 38px;
+                padding: 10px 0 9px 0;
+            }
+            .masthead-logo {
+                width: 32px;
+                height: 32px;
+            }
+            .masthead-title {
+                font-size: 20px;
+            }
+            .article-container {
+                margin: 22px auto 40px auto;
+                padding: 0 16px;
+            }
+            .article-headline {
+                font-size: 24px;
+            }
+            .article-summary {
+                font-size: 15px;
+            }
+            .article-body {
+                font-size: 15.5px;
+                line-height: 1.98;
+            }
+            .article-body p {
+                text-align: right;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- هدر سایت -->
+    <header class="nyt-header">
+        <div class="nyt-header-inner">
+            <div class="masthead-row">
+                <button type="button" class="menu-trigger" id="menuBtn" onclick="openDrawer()" aria-label="باز کردن منو">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <a href="../index.html" class="masthead-center">
+                    <img src="../products/logo.png" alt="لوگو گلهای رنگارنگ" class="masthead-logo" onerror="this.style.display='none';">
+                    <span class="masthead-title">گُـلـهاےِ رَنگـارَنـگـــ</span>
+                </a>
+
+                <div aria-hidden="true"></div>
+            </div>
+
+            <div class="subbar-row">
+                <a href="../index.html" class="back-pill">← صفحه اصلی</a>
+                <div class="nyt-live-date" id="nytLiveDate" dir="ltr">Wednesday, December 9, 2026</div>
+            </div>
+        </div>
+    </header>
+    <div class="nyt-double-rule" aria-hidden="true"></div>
+
+    <!-- منوی کشویی سمت راست -->
+    <div class="drawer-backdrop" id="drawerBackdrop" onclick="closeDrawer()"></div>
+    <aside class="nav-drawer" id="navDrawer" aria-label="منوی بخش‌ها">
+        <div class="drawer-head">
+            <div class="drawer-brand-wrap">
+                <img src="../products/logo.png" alt="لوگو گلهای رنگارنگ" class="drawer-logo" onerror="this.style.display='none';">
+                <span class="drawer-brand">گُـلـهاےِ رَنگـارَنـگـــ</span>
+            </div>
+            <button type="button" class="drawer-close" onclick="closeDrawer()" aria-label="بستن منو">×</button>
+        </div>
+
+        <div class="drawer-scroll">
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">آمریکا</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/us-news.html">اخبار آمریکا</a>
+                        <a href="../sections/government.html">دولت</a>
+                        <a href="../sections/elections.html">انتخابات</a>
+                        <a href="../sections/society.html">جامعه</a>
+                        <a href="../LASVENTRAS/index.html" class="active-link">اخبار ایالت لاسونتراس</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">جهان</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/world-news.html">اخبار کشورهای جهان</a>
+                        <a href="../sections/international.html">روابط بین‌الملل</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">اقتصاد و تجارت</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/economy.html">اقتصاد</a>
+                        <a href="../sections/markets.html">بازارهای مالی</a>
+                        <a href="../sections/companies.html">شرکت‌ها</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">هنر</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/arts.html">هنر</a>
+                        <a href="../sections/cinema.html">سینما</a>
+                        <a href="../sections/music.html">موسیقی</a>
+                        <a href="../sections/culture.html">فرهنگ</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">سبک زندگی</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/lifestyle.html">سبک زندگی</a>
+                        <a href="../sections/travel.html">سفر</a>
+                        <a href="../sections/fashion.html">مد</a>
+                        <a href="../sections/health.html">سلامت</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">دیدگاه‌ها</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/opinion.html">دیدگاه‌ها</a>
+                        <a href="../sections/notes.html">یادداشت‌ها</a>
+                        <a href="../sections/editorials.html">سرمقاله‌ها</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">برنامه‌ها</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/video-shows.html">برنامه‌های ویدیویی</a>
+                        <a href="../sections/interviews.html">مصاحبه‌ها</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">بازی و سرگرمی</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/games.html">بازی‌ها</a>
+                        <a href="../sections/entertainment.html">سرگرمی</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">آشپزی</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/food.html">غذا</a>
+                        <a href="../sections/cooking.html">آشپزی</a>
+                        <a href="../sections/recipes.html">دستور پخت</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">بررسی محصولات</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/reviews.html">بررسی محصولات</a>
+                        <a href="../sections/products-guide.html">معرفی محصولات</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">ورزش</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/sports.html">ورزش</a>
+                        <a href="../sections/matches.html">پوشش مسابقات</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- بدنه اصلی خبر -->
+    <main class="article-container">
+        <article>
+            <div class="article-kicker">اقتصاد و تجارت • آمریکا</div>
+
+            <h1 class="article-headline">ترامپ مستقیماً به مقامات فدرال رزرو نامه نوشت تا برای کاهش نرخ بهره فشار بیاورند</h1>
+
+            <p class="article-summary">به گفته افراد آگاه به موضوع، رئیس‌جمهور ترامپ شامگاه شنبه با اعضای هیئت مدیره فدرال رزرو تماس گرفت.</p>
+            <div class="article-read-time">۳ دقیقه مطالعه</div>
+            <figure class="article-figure">
+                <img src="../products/trump-fed-rates.jpg" alt="دونالد ترامپ در حال سخنرانی" onerror="this.style.display='none';">
+                <figcaption class="article-caption">
+                    رئیس‌جمهور ترامپ نگرانی‌ها درباره افزایش قیمت‌ها را رد کرده و همچنان به فدرال رزرو برای کاهش هزینه‌های استقراض فشار می‌آورد.
+                    <span class="article-credit">فریبا مسعودی / گلهای رنگارنگ</span>
+                </figcaption>
+            </figure>
+
+            <div class="article-meta">
+                <div class="article-author">نویسندگان: رضا ملکی، آناهیتا بهرامی</div>
+                <div class="article-date">۹ دسامبر ۲۰۲۶ • آخرین به‌روزرسانی: ۱۴:۱۱ به وقت شرق آمریکا • گزارشی از واشنگتن</div>
+            </div>
+
+            <div class="article-body">
+                <p>به گفته افراد آگاه به موضوع، رئیس‌جمهور ترامپ پیش از نشست سیاست‌گذاری این هفته بانک مرکزی، به‌طور مستقیم به اعضای هیئت مدیره فدرال رزرو نامه نوشت تا گلایه‌های خود را درباره بی‌میلی این نهاد برای کاهش نرخ بهره مطرح کند.</p>
+
+                <p>اعضای هیئت مدیره فدرال رزرو — که اعضای دائم کمیته تعیین سیاست‌های بانک مرکزی و مسئول تصمیم‌گیری درباره هزینه‌های استقراض هستند — شامگاه شنبه ایمیلی از آقای ترامپ دریافت کردند که از طریق ناتالی هارپ، یکی از دستیاران رئیس‌جمهور، ارسال شده بود.</p>
+
+                <p>در این ایمیل، آقای ترامپ بار دیگر بر دیدگاه دیرینه خود تأکید کرد که ایالات متحده باید پایین‌ترین نرخ بهره در جهان را بپردازد. او همچنین مدعی شد که هیچ تورمی وجود ندارد. محتوای این پیام دقیقاً کلمه‌به‌کلمه با متنی مطابقت داشت که آقای ترامپ سه‌شنبه شب در شبکه‌های اجتماعی منتشر کرد؛ حدود یک ساعت پس از آنکه درخواست اظهار نظر درباره این تماس مستقیم از طریق ایمیل به کاخ سفید ارسال شده بود.</p>
+
+                <p>کاخ سفید از اظهار نظر درباره این پیام‌های خصوصی و ارسال آن‌ها توسط خانم هارپ خودداری کرد. یک مقام کاخ سفید تنها در گفت‌وگویی غیررسمی بسنده کرد به اینکه فدرال رزرو «کاملاً سیاسی» است و اعضای آن به «واقعیت‌ها» نیاز دارند. سخنگوی فدرال رزرو نیز از اظهار نظر خودداری کرد.</p>
+
+                <p>انتظار می‌رود فدرال رزرو که نشست دو روزه سیاست‌گذاری خود را روز سه‌شنبه آغاز کرد، روز چهارشنبه نرخ بهره را یک‌چهارم درصد افزایش دهد. این اقدام هزینه‌های استقراض را به بازه جدید ۴ تا ۴.۲۵ درصد می‌رساند. مقامات بانک مرکزی برای مهار تورم بالا که نزدیک به شش سال است بالاتر از هدف ۲ درصدی این بانک مانده، نرخ بهره را افزایش می‌دهند.</p>
+
+                <p>کوین ام. وارش، که خود آقای ترامپ او را برای ریاست فدرال رزرو برگزید، دستیابی به آن هدف تورمی را نخستین اولویت دوره ریاست خود قرار داده است؛ دوره‌ای که از ماه مه آغاز شد.</p>
+
+                <p>در چند ماه گذشته، تورم بیش از پیش از سطح ۲ درصد فاصله گرفته است که بخش بزرگی از آن ناشی از شوک انرژی برآمده از جنگ با ایران بوده است.</p>
+
+                <p>به نظر می‌رسد هزینه‌ها در طیف گسترده‌تری از کالاها و خدمات، از جمله در بخش فناوری، در حال افزایش است، چرا که هزینه‌کردهای مرتبط با هوش مصنوعی به‌شدت اوج گرفته است. همین موضوع مقامات بانک مرکزی را بر آن داشته تا سرعت بخشیدن به روند افزایش نرخ بهره را بررسی کنند.</p>
+
+                <p>آقای ترامپ این نگرانی‌ها را رد کرده و در عوض همچنان به فشار برای کاهش هزینه‌های استقراض ادامه داده است.</p>
+
+                <p>آقای ترامپ روز شنبه خطاب به «اعضای هیئت مدیره فدرال رزرو» نوشت: «هر بار که آمارهای خوبی اعلام می‌کنیم و ثروت می‌آفرینیم، آن ثروت بلافاصله با افزایش نرخ بهره پس گرفته می‌شود. باید برعکس باشد. وقتی عملکرد خوبی داریم، اعتبار بهتری به دست می‌آوریم و نرخ‌ها باید پایین بیاید، نه بالا برود.»</p>
+
+                <p>به گفته افراد مطلع از موضوع، آقای ترامپ همچنین نگرانی خود را درباره افزایش پرداخت‌های بهره مربوط به بدهی ملی آمریکا — که در سال‌های اخیر به‌شدت متورم شده — به مقامات فدرال رزرو گوشزد کرده است.</p>
+
+                <p>او نوشت: «هر یک درصد نرخ بهره ۶۶۰ میلیارد دلار هزینه دارد؛ بنابراین هزینه ۲، ۳ یا ۴ درصد نرخ بهره، تفاوت میان نقدینگی و فاجعه است — و فاجعه نباید گزینه‌ای روی میز باشد.»</p>
+
+                <p>آقای ترامپ تاکتیک‌های گوناگونی را برای اعمال فشار بر فدرال رزرو جهت کاهش نرخ‌ها آزموده است. او تاکنون خشم خود را عمدتاً متوجه مقاماتی غیر از آقای وارش کرده است؛ کسی که ظاهراً رابطه‌ای مثبت با رئیس‌جمهور حفظ کرده است. هفته گذشته، آقای ترامپ گفت آقای وارش با او تماس گرفته تا قدرت اقتصاد را تحسین کند؛ موضوعی که رئیس‌جمهور آن را مقدمه‌ای برای افزایش نرخ بهره توسط فدرال رزرو در روز چهارشنبه دانست.</p>
+
+                <p>رابطه آقای ترامپ با سایر اعضای هیئت مدیره فدرال رزرو بسیار تقابلی‌تر بوده است. رئیس‌جمهور علاوه بر انتقاد علنی از دیگر مقامات، نبردی حقوقی را علیه یکی از اعضای هیئت مدیره، لیزا دی. کوک، به راه انداخته و بیش از یک سال است که تلاش می‌کند او را از سمتش برکنار کند.</p>
+
+                <p>با وجود مواجهه با چندین ناکامی، از جمله در دیوان عالی، کاخ سفید قصد دارد روز دوشنبه جلسه‌ای حضوری برگزار کند تا اتهامات اثبات‌نشده‌ای را بررسی کند مبنی بر اینکه خانم کوک پیش از پیوستن به فدرال رزرو مرتکب تقلب در وام مسکن شده است. وکلای خانم کوک ماه گذشته اعلام کردند که او بدون تغییرات اساسی در روندی که آن را «نمایشی» خواندند، در این جلسه شرکت نخواهد کرد.</p>
+
+                <p>وزارت دادگستری آمریکا همچنین تحقیقات کیفری را علیه جروم اچ. پاول آغاز کرده است؛ کسی که پس از پایان دوره ریاستش در ماه مه از ریاست فدرال رزرو کناره‌گیری کرد. آقای پاول به عنوان عضو هیئت مدیره در فدرال رزرو باقی مانده است؛ سمتی که می‌تواند تا ژانویه ۲۰۲۸ در اختیار داشته باشد.</p>
+
+                <p>رئیس‌جمهور در اقدامات خود علیه آقای پاول و خانم کوک از سوی بیل پالته، رئیس سازمان تأمین مالی مسکن در دولت، تشویق شده است. به گفته چند فرد آگاه از ماجرا، آقای پالته سال گذشته پشت پرده تهیه پیش‌نویس آزمایشی نامه‌ای از سوی رئیس‌جمهور برای اخراج آقای پاول بوده است.</p>
+
+                <p>برخی از مشاوران ارشد آقای ترامپ در آن زمان که نگران تلاطم احتمالی حملات او به فدرال رزرو در بازارهای مالی بودند، کوشیدند او را از ادامه حملات علیه آقای پاول منصرف کنند. اگرچه او هرگز از این حملات دست نکشید، اما برای مدتی بسامد آن‌ها را کاهش داد.</p>
+            </div>
+            <div class="article-contributors">
+                مهدی بهشتی در این گزارش مشارکت داشته است.
+            </div>
+        </article>
+    </main>
+
+    <!-- فوتر مینیمال سفید -->
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-brand">گُـلـهاےِ رَنگـارَنـگـــ</div>
+            <div class="footer-row">
+                <a href="../pages/terms.html">Terms of Use</a>
+                <a href="../pages/privacy.html">Privacy Policy</a>
+                <a href="../pages/cookies.html">+Manage Cookies</a>
+                <a href="../pages/adchoices.html">Ad Choices</a>
+                <a href="../pages/accessibility.html">Accessibility & CC</a>
+                <a href="../pages/newsletters.html">Newsletters</a>
+                <a href="../pages/transcripts.html">Transcripts</a>
+                <a href="../pages/sitemap.html">Sitemap</a>
+                <a href="../pages/about.html" class="about-link">درباره ما</a>
+            </div>
+            <div class="footer-copyright">
+                <p dir="ltr">© 2026 Golhaye Rangarang Company</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        (function updateEnglishDate() {
+            const el = document.getElementById('nytLiveDate');
+            if (!el) return;
+            function renderDate() {
+                const now = new Date();
+                el.textContent = new Intl.DateTimeFormat('en-US', {
+                    weekday: 'long', month: 'long', day: 'numeric', year: 'numeric'
+                }).format(now);
+            }
+            renderDate();
+            setInterval(renderDate, 60000);
+        })();
+
+        function openDrawer() {
+            const drawer = document.getElementById('navDrawer');
+            const backdrop = document.getElementById('drawerBackdrop');
+            const btn = document.getElementById('menuBtn');
+            if (drawer.classList.contains('open')) {
+                closeDrawer();
+            } else {
+                drawer.classList.add('open');
+                backdrop.classList.add('open');
+                btn.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        function closeDrawer() {
+            document.getElementById('navDrawer').classList.remove('open');
+            document.getElementById('drawerBackdrop').classList.remove('open');
+            document.getElementById('menuBtn').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        function toggleAcc(button) {
+            const item = button.closest('.nav-acc-item');
+            const wasExpanded = item.classList.contains('expanded');
+            document.querySelectorAll('.nav-acc-item.expanded').forEach((openItem) => {
+                openItem.classList.remove('expanded');
+            });
+            if (!wasExpanded) item.classList.add('expanded');
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeDrawer();
+        });
+    </script>
+</body>
+</html>
