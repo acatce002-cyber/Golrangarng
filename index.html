@@ -405,41 +405,124 @@
         }
 
         /* ========================================== */
-        /* فوری | اخبار لحظه‌ای (ارتفاع خودکار بدون برش متن) */
+        /* شیار نئونی متحرک برنامه شب ماندگار         */
+        /* ========================================== */
+        .shab-promo-wrap {
+            max-width: 740px;
+            margin: 0 auto 12px auto;
+        }
+        .shab-promo-link {
+            display: block;
+            padding: 2px;
+            border-radius: 10px;
+            background: linear-gradient(90deg, #ff00cc, #00f0ff, #ffe600, #8b5cf6, #00ff9d, #ff00cc);
+            background-size: 300% 100%;
+            animation: shabNeonBorder 3.6s linear infinite;
+            box-shadow: 0 0 10px rgba(0, 240, 255, 0.28), 0 0 16px rgba(255, 0, 204, 0.2);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .shab-promo-link:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 0 14px rgba(0, 240, 255, 0.45), 0 0 22px rgba(255, 0, 204, 0.32);
+        }
+        .shab-promo-inner {
+            background: linear-gradient(135deg, #0b0d14 0%, #141826 100%);
+            border-radius: 8px;
+            height: 40px;
+            padding: 0 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+        .shab-w {
+            color: #ffffff;
+            font-size: 13.5px;
+            font-weight: 700;
+            line-height: 1;
+            opacity: 0;
+            display: inline-block;
+            will-change: opacity, transform;
+        }
+        .shab-w.w2 {
+            font-weight: 900;
+            text-shadow: 0 0 8px rgba(255, 255, 255, 0.55);
+        }
+        .shab-w.w3 {
+            font-weight: 800;
+        }
+        .shab-w.w4 {
+            font-weight: 700;
+        }
+        .shab-w.w1 { animation: shabWord1 5.2s ease-in-out infinite; }
+        .shab-w.w2 { animation: shabWord2 5.2s ease-in-out infinite; }
+        .shab-w.w3 { animation: shabWord3 5.2s ease-in-out infinite; }
+        .shab-w.w4 { animation: shabWord4 5.2s ease-in-out infinite; }
+
+        @keyframes shabNeonBorder {
+            0%   { background-position: 0% 50%; }
+            100% { background-position: 300% 50%; }
+        }
+        @keyframes shabWord1 {
+            0%, 4%   { opacity: 0; transform: translateY(6px); }
+            12%, 86% { opacity: 1; transform: translateY(0); }
+            94%, 100%{ opacity: 0; transform: translateY(-4px); }
+        }
+        @keyframes shabWord2 {
+            0%, 18%  { opacity: 0; transform: translateY(6px); }
+            26%, 86% { opacity: 1; transform: translateY(0); }
+            94%, 100%{ opacity: 0; transform: translateY(-4px); }
+        }
+        @keyframes shabWord3 {
+            0%, 34%  { opacity: 0; transform: translateY(6px); }
+            42%, 86% { opacity: 1; transform: translateY(0); }
+            94%, 100%{ opacity: 0; transform: translateY(-4px); }
+        }
+        @keyframes shabWord4 {
+            0%, 50%  { opacity: 0; transform: translateY(6px); }
+            58%, 86% { opacity: 1; transform: translateY(0); }
+            94%, 100%{ opacity: 0; transform: translateY(-4px); }
+        }
+
+        /* ========================================== */
+        /* فوری | اخبار لحظه‌ای (جمع‌وجور با ارتفاع ثابت) */
         /* ========================================== */
         .urgent-news-section {
-            margin: 0 auto 28px auto;
+            max-width: 740px;
+            margin: 0 auto 20px auto;
         }
         .urgent-news-card {
             background-color: #ffffff;
             border-top: 1px solid var(--border);
             border-bottom: 1px solid var(--border);
-            padding: 12px 0;
+            padding: 8px 0 9px 0;
         }
         .urgent-header {
             display: flex;
             align-items: center;
-            justify-content: space-between;
-            gap: 10px;
-            margin-bottom: 8px;
+            justify-content: flex-start;
+            gap: 8px;
+            margin-bottom: 4px;
         }
         .urgent-label-group {
             display: flex;
             align-items: center;
-            gap: 8px;
+            gap: 7px;
         }
         .urgent-badge {
             display: inline-flex;
             align-items: center;
             gap: 5px;
             color: var(--accent);
-            font-size: 12px;
+            font-size: 11.5px;
             font-weight: 800;
         }
         .urgent-badge::before {
             content: '';
-            width: 7px;
-            height: 7px;
+            width: 6.5px;
+            height: 6.5px;
             border-radius: 50%;
             background-color: var(--accent);
             animation: livePulse 1.6s infinite;
@@ -449,82 +532,53 @@
             50% { opacity: 0.25; }
         }
         .urgent-title-header {
-            font-size: 12px;
-            color: var(--muted);
-            font-weight: 600;
-        }
-        .urgent-nav {
-            display: flex;
-            align-items: center;
-            gap: 6px;
-        }
-        .urgent-nav-btn {
-            width: 26px;
-            height: 26px;
-            border-radius: 50%;
-            border: 1px solid #d8d8d8;
-            background: #ffffff;
-            color: var(--ink);
-            cursor: pointer;
-            font-size: 15px;
-            line-height: 1;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            transition: background-color 0.2s, color 0.2s;
-        }
-        .urgent-nav-btn:hover {
-            background-color: #121212;
-            border-color: #121212;
-            color: #ffffff;
-        }
-        .urgent-counter {
             font-size: 11.5px;
             color: var(--muted);
-            min-width: 34px;
-            text-align: center;
-            direction: ltr;
+            font-weight: 600;
         }
         .urgent-list {
-            min-height: 62px;
+            position: relative;
+            height: 48px;
+            overflow: hidden;
         }
         .urgent-item {
-            display: none;
-            animation: urgentFade 0.35s ease;
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(4px);
+            transition: opacity 0.35s ease, transform 0.35s ease, visibility 0.35s ease;
+            pointer-events: none;
         }
         .urgent-item.active {
-            display: block;
-        }
-        @keyframes urgentFade {
-            from { opacity: 0; transform: translateY(5px); }
-            to { opacity: 1; transform: translateY(0); }
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+            pointer-events: auto;
         }
         .urgent-item-title {
-            font-size: 14.5px;
+            font-size: 13.5px;
             font-weight: 700;
             color: var(--ink);
-            line-height: 1.7;
-            margin-bottom: 5px;
-        }
-        .urgent-item-source {
-            display: inline-block;
-            font-size: 11px;
-            color: var(--muted);
-            font-weight: 600;
-            background-color: #f4f4f4;
-            padding: 1px 9px;
-            border-radius: 10px;
+            line-height: 1.6;
+            margin: 0;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
         }
         .urgent-dots {
             display: flex;
             justify-content: center;
-            gap: 6px;
-            margin-top: 12px;
-            flex-wrap: wrap;
+            gap: 5px;
+            margin-top: 7px;
+            flex-wrap: nowrap;
         }
         .urgent-dot {
-            width: 6px;
-            height: 6px;
+            width: 5.5px;
+            height: 5.5px;
             border-radius: 50%;
             background: #d5d5d5;
             cursor: pointer;
@@ -532,8 +586,25 @@
         }
         .urgent-dot.active {
             background: #121212;
-            width: 16px;
+            width: 14px;
             border-radius: 3px;
+        }
+        @media (max-width: 600px) {
+            .shab-promo-inner {
+                height: 36px;
+                padding: 0 8px;
+                gap: 5px;
+            }
+            .shab-w {
+                font-size: 12px;
+            }
+            .urgent-list {
+                height: 46px;
+            }
+            .urgent-item-title {
+                font-size: 12.5px;
+                line-height: 1.58;
+            }
         }
 
         
@@ -1382,14 +1453,48 @@
             .nyt-live-date {
                 font-size: 11px;
             }
-            .urgent-item-title {
-                font-size: 13.5px;
-            }
+
             .news-grid {
                 grid-template-columns: 1fr;
             }
         }
     </style>
+    <script>
+        /* تشخیص خودکار پسوند و نام‌های جایگزین عکس‌ها (اجرا قبل از بارگذاری بدنه) */
+        function tryNextImg(img) {
+            const base = img.getAttribute('data-base');
+            const dir = img.getAttribute('data-dir') || 'products/';
+            const altBases = (img.getAttribute('data-alt-bases') || '').split(',').map(s => s.trim()).filter(Boolean);
+            if (!base) { img.style.opacity = '0'; return; }
+            const exts = ['.jpg', '.jpeg', '.png', '.webp', '.JPG', '.JPEG', '.PNG'];
+            const capBase = base.charAt(0).toUpperCase() + base.slice(1);
+            const candidates = [];
+            exts.slice(1).forEach(ext => candidates.push(dir + base + ext));
+            candidates.push(dir + capBase + '.jpg', dir + capBase + '.jpeg', dir + capBase + '.png');
+            altBases.forEach((ab) => {
+                const capAb = ab.charAt(0).toUpperCase() + ab.slice(1);
+                exts.forEach(ext => candidates.push(dir + ab + ext));
+                candidates.push(dir + capAb + '.jpg', dir + capAb + '.jpeg', dir + capAb + '.png');
+            });
+            candidates.push(base + '.jpg', base + '.jpeg', base + '.png');
+            let step = parseInt(img.getAttribute('data-try') || '0', 10);
+            if (step < candidates.length) {
+                img.setAttribute('data-try', String(step + 1));
+                img.style.opacity = '1';
+                img.src = candidates[step];
+            } else {
+                img.onerror = null;
+                img.style.opacity = '0';
+            }
+        }
+        window.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('img[data-base]').forEach(function(img) {
+                if (img.complete && img.naturalWidth === 0) {
+                    tryNextImg(img);
+                }
+            });
+        });
+    </script>
 </head>
 <body>
 
@@ -1605,7 +1710,21 @@
     <main class="main-content">
 
         <!-- ========================================== -->
-        <!-- فوری | اخبار لحظه‌ای (۱۰ خبر جدید)          -->
+        <!-- شیار نئونی متحرک برنامه شب ماندگار         -->
+        <!-- ========================================== -->
+        <div class="shab-promo-wrap">
+            <a href="https://chat.whatsapp.com/Ij0qPvO3twGH7AgHeAXwxX?s=cl&p=a&ilr=1" class="shab-promo-link" target="_blank" rel="noopener" aria-label="برنامه شب ماندگار قسمت دوم به زودی - کانال واتس‌اپ">
+                <div class="shab-promo-inner">
+                    <span class="shab-w w1">برنامه</span>
+                    <span class="shab-w w2">شب ماندگار</span>
+                    <span class="shab-w w3">"قسمت دوم"</span>
+                    <span class="shab-w w4">به زودی</span>
+                </div>
+            </a>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- فوری | اخبار لحظه‌ای (جمع‌وجور و ارتفاع ثابت) -->
         <!-- ========================================== -->
         <div class="urgent-news-section">
             <div class="urgent-news-card">
@@ -1614,53 +1733,38 @@
                         <span class="urgent-badge">فوری</span>
                         <span class="urgent-title-header">اخبار لحظه‌ای</span>
                     </div>
-                    <div class="urgent-nav">
-                        <button type="button" class="urgent-nav-btn" onclick="urgentPrev()" aria-label="خبر قبلی">›</button>
-                        <span class="urgent-counter"><span id="urgentCurrent">1</span>/10</span>
-                        <button type="button" class="urgent-nav-btn" onclick="urgentNext()" aria-label="خبر بعدی">‹</button>
-                    </div>
                 </div>
 
                 <div class="urgent-list" id="urgentList">
                     <div class="urgent-item active">
                         <div class="urgent-item-title">کره شمالی چند موشک بالستیک به سمت دریا شلیک کرد.</div>
-                        <span class="urgent-item-source">نظامی</span>
                     </div>
                     <div class="urgent-item">
                         <div class="urgent-item-title">افغانستان و پاکستان پس از درگیری‌های مرزی، حملات متقابل گزارش کردند.</div>
-                        <span class="urgent-item-source">نظامی</span>
                     </div>
                     <div class="urgent-item">
                         <div class="urgent-item-title">سازمان ملل خواستار نظارت بیشتر بر هوش مصنوعی شد.</div>
-                        <span class="urgent-item-source">فناوری</span>
                     </div>
                     <div class="urgent-item">
                         <div class="urgent-item-title">کنگره آمریکا برای جلوگیری از تعطیلی بخشی از دولت تلاش می‌کند.</div>
-                        <span class="urgent-item-source">آمریکا</span>
                     </div>
                     <div class="urgent-item">
                         <div class="urgent-item-title">سنای آمریکا با طرح جلوگیری از همکاری هسته‌ای غیرنظامی با عربستان مخالفت کرد.</div>
-                        <span class="urgent-item-source">سیاسی</span>
                     </div>
                     <div class="urgent-item">
                         <div class="urgent-item-title">الکساندریا اوکاسیو-کورتز نامزدی مجلس سنای آمریکا را انتخاب کرد.</div>
-                        <span class="urgent-item-source">انتخابات</span>
                     </div>
                     <div class="urgent-item">
                         <div class="urgent-item-title">حمله‌ای در ریاض باعث زخمی شدن چندین نفر و خسارت به یک ساختمان شد.</div>
-                        <span class="urgent-item-source">خاورمیانه</span>
                     </div>
                     <div class="urgent-item">
                         <div class="urgent-item-title">اعتراضات حامیان حزب‌الله در بیروت و چند مسیر اصلی ادامه دارد.</div>
-                        <span class="urgent-item-source">خاورمیانه</span>
                     </div>
                     <div class="urgent-item">
                         <div class="urgent-item-title">گادی آیزنکوت قرار است برای تشکیل دولت جدید در اسرائیل تلاش کند.</div>
-                        <span class="urgent-item-source">سیاسی</span>
                     </div>
                     <div class="urgent-item">
                         <div class="urgent-item-title">آمریکا محدودیت‌های صادراتی مشخصی علیه سوریه را کاهش داد.</div>
-                        <span class="urgent-item-source">اقتصادی</span>
                     </div>
                 </div>
 
@@ -1989,7 +2093,7 @@
                     <!-- عکس را با نام sophie-nelisse-montreal.jpg در پوشه products قرار دهید -->
                     <figure class="nyt-lead-figure">
                         <div class="culture-lead-photo">
-                            <img src="products/sophie-nelisse-montreal.jpg" data-base="sophie-nelisse-montreal" data-dir="products/" alt="۵ مکان مورد علاقه بازیگر سوفی نلیس در مونترال" onerror="tryNextImg(this)">
+                            <img src="products/sophie.jpg" data-base="sophie" data-alt-bases="sophie-nelisse-montreal,montreal" data-dir="products/" alt="۵ مکان مورد علاقه بازیگر سوفی نلیس در مونترال" onerror="tryNextImg(this)">
                         </div>
                         <figcaption class="nyt-photo-credit">الکسی هابز / گلهای رنگارنگ</figcaption>
                     </figure>
@@ -2006,7 +2110,7 @@
                         </div>
                         <!-- عکس را با نام detective-quiz.jpg در پوشه products قرار دهید -->
                         <div class="culture-row-thumb">
-                            <img src="products/detective-quiz.jpg" data-base="detective-quiz" data-dir="products/" alt="آزمون شهرهای کارآگاهان" onerror="tryNextImg(this)">
+                            <img src="products/quiz.jpg" data-base="quiz" data-alt-bases="detective-quiz,detective" data-dir="products/" alt="آزمون شهرهای کارآگاهان" onerror="tryNextImg(this)">
                         </div>
                     </a>
                 </article>
@@ -2021,7 +2125,7 @@
                         </div>
                         <!-- عکس را با نام american-spying-book.jpg در پوشه products قرار دهید -->
                         <div class="culture-row-thumb">
-                            <img src="products/american-spying-book.jpg" data-base="american-spying-book" data-dir="products/" alt="نقد کتاب عصر آماتورها" onerror="tryNextImg(this)">
+                            <img src="products/book.jpg" data-base="book" data-alt-bases="american-spying-book,spy" data-dir="products/" alt="نقد کتاب عصر آماتورها" onerror="tryNextImg(this)">
                         </div>
                     </a>
                 </article>
@@ -2035,7 +2139,7 @@
                         </div>
                         <!-- عکس را با نام american-orchestras.jpg در پوشه products قرار دهید -->
                         <div class="culture-row-thumb">
-                            <img src="products/american-orchestras.jpg" data-base="american-orchestras" data-dir="products/" alt="ارکسترهای آمریکایی" onerror="tryNextImg(this)">
+                            <img src="products/orchestra.jpg" data-base="orchestra" data-alt-bases="american-orchestras,music" data-dir="products/" alt="ارکسترهای آمریکایی" onerror="tryNextImg(this)">
                         </div>
                     </a>
                 </article>
@@ -2054,7 +2158,7 @@
             <div class="cooking-grid">
                 <!-- ۱. چیزبرگر آمریکایی -->
                 <article>
-                    <a href="sections/recipes.html#cheeseburger" class="cooking-card">
+                    <a href="sections/recipes.html?dish=cheeseburger#cheeseburger" class="cooking-card">
                         <!-- عکس را با نام burger.jpg در پوشه products قرار دهید -->
                         <div class="cooking-photo-box">
                             <img src="products/burger.jpg" data-base="burger" data-dir="products/" alt="چیزبرگر آمریکایی" onerror="tryNextImg(this)">
@@ -2068,7 +2172,7 @@
 
                 <!-- ۲. بال مرغ بوفالو -->
                 <article>
-                    <a href="sections/recipes.html#wings" class="cooking-card">
+                    <a href="sections/recipes.html?dish=wings#wings" class="cooking-card">
                         <!-- عکس را با نام wings.jpg در پوشه products قرار دهید -->
                         <div class="cooking-photo-box">
                             <img src="products/wings.jpg" data-base="wings" data-dir="products/" alt="بال مرغ بوفالو" onerror="tryNextImg(this)">
@@ -2082,7 +2186,7 @@
 
                 <!-- ۳. چیزکیک نیویورکی -->
                 <article>
-                    <a href="sections/recipes.html#cake" class="cooking-card">
+                    <a href="sections/recipes.html?dish=cake#cake" class="cooking-card">
                         <!-- عکس را با نام cake.jpg در پوشه products قرار دهید -->
                         <div class="cooking-photo-box">
                             <img src="products/cake.jpg" data-base="cake" data-dir="products/" alt="چیزکیک نیویورکی" onerror="tryNextImg(this)">
@@ -2096,7 +2200,7 @@
 
                 <!-- ۴. کوکی شکلاتی آمریکایی -->
                 <article>
-                    <a href="sections/recipes.html#cookie" class="cooking-card">
+                    <a href="sections/recipes.html?dish=cookie#cookie" class="cooking-card">
                         <!-- عکس را با نام cookie.jpg در پوشه products قرار دهید -->
                         <div class="cooking-photo-box">
                             <img src="products/cookie.jpg" data-base="cookie" data-dir="products/" alt="کوکی شکلاتی آمریکایی" onerror="tryNextImg(this)">
@@ -2431,18 +2535,16 @@
             if (btn) btn.style.display = 'none';
         }
 
-        /* ۴. اسلایدر اخبار فوری (۱۰ خبر) */
+        /* ۴. اسلایدر اخبار فوری (۱۰ خبر - ارتفاع ثابت بدون فلش و عدد) */
         let urgentIndex = 0;
         const urgentItems = document.querySelectorAll('.urgent-item');
         const urgentDots = document.querySelectorAll('.urgent-dot');
-        const urgentCurrent = document.getElementById('urgentCurrent');
         const urgentTotal = urgentItems.length;
         let urgentTimer;
 
         function urgentShow(index) {
             urgentItems.forEach((item, i) => item.classList.toggle('active', i === index));
             urgentDots.forEach((dot, i) => dot.classList.toggle('active', i === index));
-            urgentCurrent.textContent = index + 1;
             urgentIndex = index;
         }
         function urgentNext() { urgentShow((urgentIndex + 1) % urgentTotal); }
@@ -2458,6 +2560,17 @@
         if (urgentCard) {
             urgentCard.addEventListener('mouseenter', () => clearInterval(urgentTimer));
             urgentCard.addEventListener('mouseleave', resetUrgentTimer);
+            let touchStartX = 0;
+            urgentCard.addEventListener('touchstart', (e) => {
+                touchStartX = e.changedTouches[0].clientX;
+            }, { passive: true });
+            urgentCard.addEventListener('touchend', (e) => {
+                const diff = e.changedTouches[0].clientX - touchStartX;
+                if (Math.abs(diff) > 40) {
+                    if (diff > 0) urgentNext(); else urgentPrev();
+                    resetUrgentTimer();
+                }
+            }, { passive: true });
         }
 
         /* ۵. اسلایدر هواشناسی */
@@ -2498,36 +2611,6 @@
                 cards.forEach((c) => observer.observe(c));
             }
         })();
-
-        /* ۶. تشخیص خودکار پسوند عکس‌ها (jpg / jpeg / png / webp / حروف بزرگ) */
-        function tryNextImg(img) {
-            const base = img.getAttribute('data-base');
-            const dir = img.getAttribute('data-dir') || 'products/';
-            if (!base) { img.style.opacity = '0'; return; }
-            const capBase = base.charAt(0).toUpperCase() + base.slice(1);
-            const candidates = [
-                dir + base + '.jpeg',
-                dir + base + '.png',
-                dir + base + '.webp',
-                dir + base + '.JPG',
-                dir + base + '.JPEG',
-                dir + base + '.PNG',
-                dir + capBase + '.jpg',
-                dir + capBase + '.jpeg',
-                dir + capBase + '.png',
-                base + '.jpg',
-                base + '.jpeg',
-                base + '.png'
-            ];
-            let step = parseInt(img.getAttribute('data-try') || '0', 10);
-            if (step < candidates.length) {
-                img.setAttribute('data-try', String(step + 1));
-                img.src = candidates[step];
-            } else {
-                img.onerror = null;
-                img.style.opacity = '0';
-            }
-        }
     </script>
 </body>
-    </html>
+                                    </html>
