@@ -4,13 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#ffffff">
-    <meta name="description" content="دستور پخت - گُـلـهاےِ رَنگـارَنـگـــ">
+    <meta name="description" content="این هفته چی بپزیم؟ دستور پخت ۴ غذای کلاسیک آمریکایی - نویسنده: نیلوفر داوودی - گُـلـهاےِ رَنگـارَنـگـــ">
 
     <link rel="icon" type="image/png" href="../products/Icon-512.png?v=2">
     <link rel="apple-touch-icon" href="../products/Icon-512.png?v=2">
     <link rel="manifest" href="../manifest.json?v=2">
 
-    <title>دستور پخت | گُـلـهاےِ رَنگـارَنـگـــ</title>
+    <title>این هفته چی بپزیم؟ | دستور پخت | گُـلـهاےِ رَنگـارَنـگـــ</title>
 
     <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
 
@@ -28,24 +28,26 @@
 
         :root {
             --ink: #121212;
-            --text: #2c2c2c;
-            --muted: #666666;
+            --text: #2b2b2b;
+            --muted: #5a5a5a;
             --light-muted: #767676;
             --bg: #ffffff;
+            --surface: #fafafa;
             --border: #e2e2e2;
             --border-dark: #121212;
-            --accent: #c02828;
+            --accent: #567b95;
         }
 
         * { box-sizing: border-box; margin: 0; padding: 0; }
 
+        html { scroll-behavior: smooth; }
         html, body {
             max-width: 100%;
             overflow-x: hidden;
             background-color: var(--bg);
             color: var(--ink);
             font-family: 'Vazirmatn', 'IRANSans', Tahoma, Arial, sans-serif;
-            line-height: 1.75;
+            line-height: 1.85;
             -webkit-font-smoothing: antialiased;
         }
 
@@ -57,7 +59,7 @@
 
         a { color: inherit; text-decoration: none; }
 
-        /* هدر مینیمال سبک نیویورک تایمز */
+        /* هدر مینیمال روزنامه‌ای */
         .nyt-header {
             background-color: #ffffff;
             width: 100%;
@@ -289,74 +291,214 @@
         .nav-sub-links a:hover { background-color: #ededed; color: #000000; }
         .nav-sub-links a.active-link { font-weight: 700; color: #000000; }
 
-        /* بدنه صفحه بخش */
-        .main-content {
-            max-width: 1200px;
+        /* بدنه اصلی صفحه */
+        .article-container {
+            max-width: 780px;
             width: 100%;
-            margin: 26px auto 40px auto;
-            padding: 0 16px;
+            margin: 26px auto 52px auto;
+            padding: 0 18px;
             flex: 1;
         }
         .breadcrumb {
             font-size: 12px;
             color: var(--muted);
-            margin-bottom: 10px;
+            margin-bottom: 12px;
             display: flex;
             align-items: center;
             gap: 6px;
             flex-wrap: wrap;
         }
         .breadcrumb a:hover { text-decoration: underline; color: var(--ink); }
-        .section-page-head {
-            padding-bottom: 18px;
-            margin-bottom: 26px;
-            border-bottom: 2px solid var(--border-dark);
-        }
-        .section-page-title {
+
+        .page-headline {
             font-size: 30px;
             font-weight: 900;
-            color: var(--ink);
-            line-height: 1.4;
-            margin-bottom: 6px;
+            color: #121212;
+            line-height: 1.42;
+            margin-bottom: 10px;
         }
-        .section-page-desc {
+        .page-subtitle {
+            font-size: 15.5px;
+            color: #4a4a4a;
+            line-height: 1.85;
+            margin-bottom: 18px;
+        }
+        .hero-figure {
+            margin: 0 0 20px 0;
+        }
+        .hero-figure img {
+            width: 100%;
+            max-height: 440px;
+            object-fit: cover;
+            display: block;
+            background-color: #f3f3f3;
+            border: 1px solid #eaeaea;
+        }
+        .article-meta {
+            padding: 13px 0;
+            margin-bottom: 26px;
+            border-top: 1px solid #e4e4e4;
+            border-bottom: 1px solid #e4e4e4;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px 16px;
+        }
+        .article-author {
             font-size: 14px;
-            color: var(--muted);
+            font-weight: 800;
+            color: #121212;
+        }
+        .article-update {
+            font-size: 12px;
+            color: var(--light-muted);
+            font-weight: 600;
         }
 
-        /* گرید آماده برای اخبار این بخش */
-        .news-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 22px;
-            margin-bottom: 24px;
-        }
-        .news-card {
+        
+        
+        .recipe-toc {
             display: flex;
-            flex-direction: column;
-            border-bottom: 1px solid #ececec;
-            padding-bottom: 16px;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 0 0 28px 0;
+            padding-bottom: 18px;
+            border-bottom: 1px solid #e4e4e4;
         }
-        .news-card-image {
+        .recipe-toc a {
+            display: inline-block;
+            padding: 6px 12px;
+            font-size: 13px;
+            font-weight: 700;
+            color: #121212;
+            background-color: #f6f6f6;
+            border: 1px solid #e0e0e0;
+            border-radius: 20px;
+            transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+        }
+        .recipe-toc a:hover {
+            background-color: #121212;
+            color: #ffffff;
+            border-color: #121212;
+        }
+        .recipe-section {
+            padding: 28px 0 34px 0;
+            border-bottom: 2px solid #121212;
+            scroll-margin-top: 118px;
+        }
+        .recipe-section:first-of-type {
+            padding-top: 6px;
+        }
+        .recipe-section:last-of-type {
+            border-bottom: none;
+        }
+        .recipe-head {
+            margin-bottom: 14px;
+        }
+        .recipe-title {
+            font-size: 24px;
+            font-weight: 900;
+            color: #121212;
+            line-height: 1.45;
+            margin-bottom: 3px;
+        }
+        .recipe-title-en {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+            font-size: 13px;
+            font-weight: 600;
+            color: #767676;
+            direction: ltr;
+            text-align: right;
+            display: block;
+        }
+        .recipe-photo-figure {
+            margin: 0 0 18px 0;
+        }
+        .recipe-photo-box {
             width: 100%;
             aspect-ratio: 16 / 10;
+            max-height: 430px;
             overflow: hidden;
-            background-color: #f0f0f0;
-            margin-bottom: 12px;
+            background-color: #f3f3f3;
+            border: 1px solid #eaeaea;
         }
-        .news-card-image img { width: 100%; height: 100%; object-fit: cover; display: block; }
-        .news-card-title { font-size: 15.5px; font-weight: 700; color: var(--ink); line-height: 1.6; margin-bottom: 8px; }
-        .news-card-meta { margin-top: auto; font-size: 11px; color: var(--light-muted); display: flex; justify-content: space-between; }
-
-        .empty-slot {
-            padding: 36px 20px;
-            border: 1px dashed #d8d8d8;
+        .recipe-photo-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .recipe-info-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 14px;
+            padding: 12px 14px;
+            margin-bottom: 20px;
+            background-color: #fafafa;
+            border: 1px solid #e6e6e6;
             border-radius: 6px;
-            background-color: #fcfcfc;
-            text-align: center;
-            color: var(--light-muted);
-            font-size: 13.5px;
+            font-size: 13px;
+            color: #333333;
         }
+        .recipe-info-item strong {
+            color: #121212;
+            font-weight: 800;
+        }
+        .recipe-subhead {
+            font-size: 16.5px;
+            font-weight: 800;
+            color: #121212;
+            margin: 20px 0 10px 0;
+            padding-right: 10px;
+            border-right: 3px solid #121212;
+        }
+        .recipe-subhead.secondary {
+            font-size: 15px;
+            border-right-color: #567b95;
+            color: #2b2b2b;
+        }
+        .recipe-list {
+            list-style: disc;
+            padding-right: 22px;
+            margin-bottom: 14px;
+        }
+        .recipe-list li {
+            font-size: 15px;
+            color: var(--text);
+            line-height: 1.9;
+            margin-bottom: 6px;
+        }
+        .recipe-steps {
+            list-style: decimal;
+            padding-right: 22px;
+            margin-bottom: 16px;
+        }
+        .recipe-steps li {
+            font-size: 15.5px;
+            color: var(--text);
+            line-height: 1.95;
+            margin-bottom: 10px;
+        }
+        .recipe-note {
+            margin-top: 18px;
+            padding: 14px 16px;
+            background-color: #fafafa;
+            border: 1px solid #e2e2e2;
+            border-right: 3px solid #567b95;
+            font-size: 14.5px;
+            color: #333333;
+            line-height: 1.9;
+        }
+        .recipe-note strong {
+            color: #121212;
+        }
+        @media (max-width: 600px) {
+            .recipe-title { font-size: 20px; }
+            .recipe-list li, .recipe-steps li { font-size: 14.5px; }
+            .recipe-info-bar { font-size: 12.5px; padding: 10px 12px; }
+        }
+
 
         /* فوتر مینیمال سفید */
         footer {
@@ -373,15 +515,13 @@
         .footer-row a.about-link { font-weight: 700; color: var(--ink); }
         .footer-copyright { text-align: center; color: var(--light-muted); font-size: 11px; line-height: 2; padding-top: 14px; border-top: 1px solid #ececec; }
 
-        @media (max-width: 900px) {
-            .news-grid { grid-template-columns: repeat(2, 1fr); }
-        }
         @media (max-width: 600px) {
             .masthead-row { grid-template-columns: 38px 1fr 38px; padding: 10px 0 9px 0; }
             .masthead-logo { width: 32px; height: 32px; }
             .masthead-title { font-size: 20px; }
-            .section-page-title { font-size: 23px; }
-            .news-grid { grid-template-columns: 1fr; }
+            .article-container { margin: 20px auto 40px auto; padding: 0 15px; }
+            .page-headline { font-size: 23px; }
+            .page-subtitle { font-size: 14.5px; }
         }
     </style>
 </head>
@@ -406,7 +546,7 @@
 
             <div class="subbar-row">
                 <a href="../index.html" class="back-pill">← صفحه اصلی</a>
-                <div class="nyt-live-date" id="nytLiveDate" dir="ltr">Monday, December 7, 2026</div>
+                <div class="nyt-live-date" id="nytLiveDate" dir="ltr">Wednesday, December 9, 2026</div>
             </div>
         </div>
     </header>
@@ -578,24 +718,267 @@
         </div>
     </aside>
 
-    <main class="main-content">
+    <main class="article-container">
         <nav class="breadcrumb" aria-label="مسیر صفحه">
             <a href="../index.html">صفحه اصلی</a>
             <span>/</span>
             <span>آشپزی</span>
             <span>/</span>
-            <strong>دستور پخت</strong>
+            <strong>این هفته چی بپزیم؟</strong>
         </nav>
 
-        <div class="section-page-head">
-            <h1 class="section-page-title">دستور پخت</h1>
-            <p class="section-page-desc">دستور پخت‌های منتخب و آزمایش‌شده</p>
-        </div>
+        <article>
+            <h1 class="page-headline">این هفته چی بپزیم؟</h1>
+            <p class="page-subtitle">چهار دستور پخت محبوب و کلاسیک آمریکایی با مواد لازم، مراحل کامل و نکات طلایی آشپزی</p>
 
-        <!-- خبرهای این بخش در اینجا قرار می‌گیرند -->
-        <div class="empty-slot">
-            بخش <strong>دستور پخت</strong> آماده انتشار اخبار جدید است.
-        </div>
+            <div class="article-meta">
+                <div class="article-author">نویسنده: نیلوفر داوودی</div>
+                <div class="article-update">هر هفته به‌روزرسانی می‌شود</div>
+            </div>
+
+            <!-- دسترسی سریع به هر چهار غذا -->
+            <nav class="recipe-toc" aria-label="فهرست دستور پخت‌های این هفته">
+                <a href="#cheeseburger">۱. چیزبرگر آمریکایی</a>
+                <a href="#buffalo-wings">۲. بال مرغ بوفالو</a>
+                <a href="#ny-cheesecake">۳. چیزکیک نیویورکی</a>
+                <a href="#chocolate-chip-cookies">۴. کوکی شکلاتی آمریکایی</a>
+            </nav>
+
+            <!-- ========================================== -->
+            <!-- ۱. چیزبرگر آمریکایی                         -->
+            <!-- ========================================== -->
+            <section class="recipe-section" id="cheeseburger">
+                <div class="recipe-head">
+                    <h2 class="recipe-title">۱. چیزبرگر آمریکایی</h2>
+                    <span class="recipe-title-en">Classic Cheeseburger</span>
+                </div>
+
+                <!-- عکس غذا: classic-cheeseburger.jpg در پوشه products -->
+                <figure class="recipe-photo-figure">
+                    <div class="recipe-photo-box">
+                        <img src="../products/classic-cheeseburger.jpg" data-base="classic-cheeseburger" data-dir="../products/" alt="چیزبرگر آمریکایی" onerror="tryNextImg(this)">
+                    </div>
+                </figure>
+
+                <div class="recipe-info-bar">
+                    <span class="recipe-info-item"><strong>زمان آماده‌سازی:</strong> ۱۵ دقیقه</span>
+                    <span class="recipe-info-item"><strong>زمان پخت:</strong> ۱۵ دقیقه</span>
+                    <span class="recipe-info-item"><strong>مناسب برای:</strong> ۲ نفر</span>
+                </div>
+
+                <h3 class="recipe-subhead">مواد لازم</h3>
+                <ul class="recipe-list">
+                    <li>گوشت چرخ‌کرده: ۳۰۰ گرم</li>
+                    <li>نان همبرگر: ۲ عدد</li>
+                    <li>پنیر چدار: ۲ ورقه</li>
+                    <li>کاهو: ۲ برگ</li>
+                    <li>گوجه‌فرنگی: ۱ عدد</li>
+                    <li>خیارشور: ۲ عدد</li>
+                    <li>پیاز: نصف عدد</li>
+                    <li>نمک و فلفل سیاه: به مقدار لازم</li>
+                    <li>روغن یا کره: کمی</li>
+                </ul>
+
+                <h3 class="recipe-subhead secondary">مواد لازم برای سس مخصوص</h3>
+                <ul class="recipe-list">
+                    <li>مایونز: ۲ قاشق غذاخوری</li>
+                    <li>کچاپ: ۱ قاشق غذاخوری</li>
+                    <li>خردل: ۱ قاشق چای‌خوری</li>
+                    <li>خیارشور خردشده: ۱ قاشق غذاخوری</li>
+                </ul>
+
+                <h3 class="recipe-subhead">طرز تهیه</h3>
+                <ol class="recipe-steps">
+                    <li>ابتدا گوشت چرخ‌کرده را به دو قسمت تقسیم کنید و هر قسمت را به شکل یک دایره پهن درآورید.</li>
+                    <li>دو طرف گوشت را با نمک و فلفل سیاه مزه‌دار کنید.</li>
+                    <li>یک تابه را روی حرارت متوسط رو به بالا قرار دهید و کمی روغن اضافه کنید.</li>
+                    <li>گوشت‌ها را داخل تابه قرار دهید و هر طرف را حدود ۳ تا ۵ دقیقه بپزید تا کاملاً مغزپخت شوند.</li>
+                    <li>در دقایق پایانی، یک ورقه پنیر چدار روی هر همبرگر قرار دهید تا با حرارت گوشت آب شود.</li>
+                    <li>برای تهیه سس، مایونز، کچاپ، خردل و خیارشور خردشده را با یکدیگر مخلوط کنید.</li>
+                    <li>نان‌های همبرگر را از وسط برش دهید و قسمت داخلی آن‌ها را با کمی کره در تابه برشته کنید.</li>
+                    <li>در نهایت سس را روی نان بمالید و کاهو، گوشت، پنیر، گوجه‌فرنگی، پیاز و خیارشور را روی آن قرار دهید.</li>
+                </ol>
+
+                <div class="recipe-note">
+                    <strong>نکته آشپزی:</strong> استفاده از پنیر چدار و نان برشته‌شده با کره، طعم این همبرگر را به نسخه کلاسیک آمریکایی نزدیک‌تر می‌کند. دمای داخلی گوشت چرخ‌کرده باید به ۷۱ درجه سانتی‌گراد برسد.
+                </div>
+            </section>
+
+            <!-- ========================================== -->
+            <!-- ۲. بال مرغ بوفالو                           -->
+            <!-- ========================================== -->
+            <section class="recipe-section" id="buffalo-wings">
+                <div class="recipe-head">
+                    <h2 class="recipe-title">۲. بال مرغ بوفالو</h2>
+                    <span class="recipe-title-en">Buffalo Wings</span>
+                </div>
+
+                <!-- عکس غذا: buffalo-wings.jpg در پوشه products -->
+                <figure class="recipe-photo-figure">
+                    <div class="recipe-photo-box">
+                        <img src="../products/buffalo-wings.jpg" data-base="buffalo-wings" data-dir="../products/" alt="بال مرغ بوفالو" onerror="tryNextImg(this)">
+                    </div>
+                </figure>
+
+                <div class="recipe-info-bar">
+                    <span class="recipe-info-item"><strong>زمان آماده‌سازی:</strong> ۱۵ دقیقه</span>
+                    <span class="recipe-info-item"><strong>زمان پخت:</strong> ۴۰ تا ۴۵ دقیقه</span>
+                    <span class="recipe-info-item"><strong>مناسب برای:</strong> ۲ نفر</span>
+                </div>
+
+                <h3 class="recipe-subhead">مواد لازم</h3>
+                <ul class="recipe-list">
+                    <li>بال مرغ: ۵۰۰ گرم</li>
+                    <li>پودر سیر: نصف قاشق چای‌خوری</li>
+                    <li>پاپریکا: ۱ قاشق چای‌خوری</li>
+                    <li>نشاسته ذرت: ۱ قاشق غذاخوری</li>
+                    <li>نمک و فلفل: به مقدار لازم</li>
+                    <li>روغن: کمی</li>
+                </ul>
+
+                <h3 class="recipe-subhead secondary">مواد لازم برای سس بوفالو</h3>
+                <ul class="recipe-list">
+                    <li>سس تند فلفلی: ۳ قاشق غذاخوری</li>
+                    <li>کره: ۳۰ گرم</li>
+                    <li>سرکه سفید: ۱ قاشق چای‌خوری</li>
+                    <li>پودر سیر: کمی</li>
+                    <li>عسل: نصف قاشق چای‌خوری (اختیاری)</li>
+                </ul>
+
+                <h3 class="recipe-subhead">طرز تهیه</h3>
+                <ol class="recipe-steps">
+                    <li>بال‌های مرغ را بشویید و با دستمال کاملاً خشک کنید.</li>
+                    <li>پودر سیر، پاپریکا، نشاسته ذرت، نمک و فلفل را با بال مرغ مخلوط کنید.</li>
+                    <li>فر را روی ۲۲۰ درجه سانتی‌گراد تنظیم و از قبل گرم کنید.</li>
+                    <li>بال‌ها را روی سینی فر، ترجیحاً روی توری مخصوص، بچینید.</li>
+                    <li>مرغ‌ها را حدود ۴۰ تا ۴۵ دقیقه بپزید و در نیمه زمان آن‌ها را برگردانید تا هر دو طرف طلایی و ترد شوند.</li>
+                    <li>برای تهیه سس، کره را در یک قابلمه کوچک با حرارت ملایم آب کنید.</li>
+                    <li>سس تند، سرکه، پودر سیر و عسل را به آن اضافه کنید و هم بزنید.</li>
+                    <li>بال‌های پخته‌شده را داخل یک ظرف بزرگ بریزید و سس را روی آن‌ها اضافه کنید.</li>
+                    <li>مواد را به‌آرامی مخلوط کنید تا تمام قسمت‌های مرغ به سس آغشته شوند.</li>
+                </ol>
+
+                <div class="recipe-note">
+                    <strong>نحوه سرو:</strong> بال مرغ بوفالو معمولاً همراه با کرفس خردشده و سس رنچ یا سس پنیر آبی سرو می‌شود. دمای داخلی مرغ باید به ۷۴ درجه سانتی‌گراد برسد.
+                </div>
+            </section>
+
+            <!-- ========================================== -->
+            <!-- ۳. چیزکیک نیویورکی                          -->
+            <!-- ========================================== -->
+            <section class="recipe-section" id="ny-cheesecake">
+                <div class="recipe-head">
+                    <h2 class="recipe-title">۳. چیزکیک نیویورکی</h2>
+                    <span class="recipe-title-en">New York Cheesecake</span>
+                </div>
+
+                <!-- عکس غذا: ny-cheesecake.jpg در پوشه products -->
+                <figure class="recipe-photo-figure">
+                    <div class="recipe-photo-box">
+                        <img src="../products/ny-cheesecake.jpg" data-base="ny-cheesecake" data-dir="../products/" alt="چیزکیک نیویورکی" onerror="tryNextImg(this)">
+                    </div>
+                </figure>
+
+                <div class="recipe-info-bar">
+                    <span class="recipe-info-item"><strong>زمان آماده‌سازی:</strong> ۳۰ دقیقه</span>
+                    <span class="recipe-info-item"><strong>زمان پخت:</strong> ۵۵ تا ۷۰ دقیقه</span>
+                    <span class="recipe-info-item"><strong>زمان استراحت:</strong> حداقل ۶ ساعت در یخچال</span>
+                    <span class="recipe-info-item"><strong>مناسب برای:</strong> ۶ تا ۸ نفر</span>
+                </div>
+
+                <h3 class="recipe-subhead">مواد لازم برای پایه بیسکویتی</h3>
+                <ul class="recipe-list">
+                    <li>بیسکویت پتی‌بور یا دایجستیو: ۱۸۰ گرم</li>
+                    <li>کره آب‌شده: ۸۰ گرم</li>
+                </ul>
+
+                <h3 class="recipe-subhead secondary">مواد لازم برای لایه پنیری</h3>
+                <ul class="recipe-list">
+                    <li>پنیر خامه‌ای: ۴۰۰ گرم</li>
+                    <li>شکر: ۱۲۰ گرم</li>
+                    <li>تخم‌مرغ: ۲ عدد</li>
+                    <li>خامه صبحانه: ۱۵۰ گرم</li>
+                    <li>وانیل: نصف قاشق چای‌خوری</li>
+                    <li>آرد سفید: ۱ قاشق غذاخوری</li>
+                    <li>آب‌لیمو: ۱ قاشق چای‌خوری</li>
+                </ul>
+
+                <h3 class="recipe-subhead">طرز تهیه</h3>
+                <ol class="recipe-steps">
+                    <li>ابتدا بیسکویت‌ها را کاملاً پودر کنید.</li>
+                    <li>کره آب‌شده را به بیسکویت اضافه کنید و هم بزنید تا ترکیبی شبیه شن مرطوب به دست آید.</li>
+                    <li>مخلوط را کف قالب کمربندی ۱۸ سانتی‌متری بریزید و با پشت قاشق کاملاً فشرده کنید.</li>
+                    <li>قالب را حدود ۱۵ دقیقه در یخچال قرار دهید.</li>
+                    <li>پنیر خامه‌ای و شکر را با همزن با سرعت کم مخلوط کنید تا یکدست شوند.</li>
+                    <li>تخم‌مرغ‌ها را یکی‌یکی اضافه کنید و بعد از هر بار اضافه کردن، مواد را به‌آرامی هم بزنید.</li>
+                    <li>خامه، وانیل، آرد و آب‌لیمو را اضافه کنید و مخلوط را تا زمانی که کاملاً یکدست شود هم بزنید.</li>
+                    <li>مواد پنیری را روی پایه بیسکویتی بریزید.</li>
+                    <li>فر را از قبل روی ۱۶۰ درجه سانتی‌گراد گرم کنید.</li>
+                    <li>قالب را به مدت ۵۵ تا ۷۰ دقیقه در فر قرار دهید. مرکز چیزکیک باید هنگام خارج کردن کمی لرزان باشد.</li>
+                    <li>فر را خاموش کنید و اجازه دهید کیک با در نیمه‌باز به‌آرامی خنک شود.</li>
+                    <li>پس از خنک شدن، چیزکیک را حداقل ۶ ساعت در یخچال قرار دهید.</li>
+                </ol>
+
+                <div class="recipe-note">
+                    <strong>نکته آشپزی:</strong> راز یک چیزکیک نیویورکی خوب، بافت متراکم و خامه‌ای آن است. برای جلوگیری از ترک خوردن سطح کیک، مواد را بیش از حد هم نزنید و اجازه دهید کیک به‌آرامی خنک شود.
+                </div>
+            </section>
+
+            <!-- ========================================== -->
+            <!-- ۴. کوکی شکلاتی آمریکایی                    -->
+            <!-- ========================================== -->
+            <section class="recipe-section" id="chocolate-chip-cookies">
+                <div class="recipe-head">
+                    <h2 class="recipe-title">۴. کوکی شکلاتی آمریکایی</h2>
+                    <span class="recipe-title-en">Chocolate Chip Cookies</span>
+                </div>
+
+                <!-- عکس غذا: chocolate-chip-cookies.jpg در پوشه products -->
+                <figure class="recipe-photo-figure">
+                    <div class="recipe-photo-box">
+                        <img src="../products/chocolate-chip-cookies.jpg" data-base="chocolate-chip-cookies" data-dir="../products/" alt="کوکی شکلاتی آمریکایی" onerror="tryNextImg(this)">
+                    </div>
+                </figure>
+
+                <div class="recipe-info-bar">
+                    <span class="recipe-info-item"><strong>زمان آماده‌سازی:</strong> ۱۵ دقیقه</span>
+                    <span class="recipe-info-item"><strong>زمان استراحت خمیر:</strong> ۳۰ دقیقه</span>
+                    <span class="recipe-info-item"><strong>زمان پخت:</strong> ۱۰ تا ۱۳ دقیقه</span>
+                    <span class="recipe-info-item"><strong>تعداد:</strong> حدود ۱۲ عدد</span>
+                </div>
+
+                <h3 class="recipe-subhead">مواد لازم</h3>
+                <ul class="recipe-list">
+                    <li>آرد سفید: ۲۰۰ گرم</li>
+                    <li>کره نرم‌شده: ۱۱۰ گرم</li>
+                    <li>شکر قهوه‌ای: ۱۰۰ گرم</li>
+                    <li>شکر سفید: ۵۰ گرم</li>
+                    <li>تخم‌مرغ: ۱ عدد</li>
+                    <li>وانیل: نصف قاشق چای‌خوری</li>
+                    <li>جوش شیرین: نصف قاشق چای‌خوری</li>
+                    <li>نمک: یک‌چهارم قاشق چای‌خوری</li>
+                    <li>شکلات چیپسی یا خردشده: ۱۵۰ گرم</li>
+                </ul>
+
+                <h3 class="recipe-subhead">طرز تهیه</h3>
+                <ol class="recipe-steps">
+                    <li>کره نرم‌شده را همراه با شکر سفید و شکر قهوه‌ای داخل یک ظرف بریزید و مخلوط کنید تا بافتی نرم و یکدست پیدا کند.</li>
+                    <li>تخم‌مرغ و وانیل را اضافه کنید و هم بزنید.</li>
+                    <li>آرد، جوش شیرین و نمک را در ظرف دیگری مخلوط کنید.</li>
+                    <li>مواد خشک را به‌آرامی به ترکیب کره اضافه کنید و هم بزنید تا خمیر شکل بگیرد.</li>
+                    <li>شکلات چیپسی یا شکلات خردشده را به خمیر اضافه کنید.</li>
+                    <li>خمیر را حدود ۳۰ دقیقه داخل یخچال قرار دهید.</li>
+                    <li>فر را روی ۱۸۰ درجه سانتی‌گراد گرم کنید.</li>
+                    <li>از خمیر گلوله‌های تقریباً هم‌اندازه درست کنید و با فاصله روی سینی پوشیده‌شده با کاغذ روغنی قرار دهید.</li>
+                    <li>کوکی‌ها را حدود ۱۰ تا ۱۳ دقیقه بپزید تا لبه‌های آن‌ها طلایی شود.</li>
+                    <li>پس از خارج کردن از فر، اجازه دهید کوکی‌ها حدود ۱۰ دقیقه روی سینی باقی بمانند تا بافتشان تثبیت شود.</li>
+                </ol>
+
+                <div class="recipe-note">
+                    <strong>نکته آشپزی:</strong> نرم بودن مرکز کوکی‌ها پس از خروج از فر طبیعی است. پس از خنک شدن، لبه‌ها کمی ترد و مرکز آن‌ها نرم و شکلاتی خواهد بود.
+                </div>
+            </section>
+        </article>
     </main>
 
     <footer>
@@ -665,6 +1048,35 @@
         document.addEventListener('keydown', (e) => {
             if (e.key === 'Escape') closeDrawer();
         });
+
+        function tryNextImg(img) {
+            const base = img.getAttribute('data-base');
+            const dir = img.getAttribute('data-dir') || '../products/';
+            if (!base) { img.style.opacity = '0'; return; }
+            const capBase = base.charAt(0).toUpperCase() + base.slice(1);
+            const candidates = [
+                dir + base + '.jpeg',
+                dir + base + '.png',
+                dir + base + '.webp',
+                dir + base + '.JPG',
+                dir + base + '.JPEG',
+                dir + base + '.PNG',
+                dir + capBase + '.jpg',
+                dir + capBase + '.jpeg',
+                dir + capBase + '.png',
+                '../' + base + '.jpg',
+                '../' + base + '.jpeg',
+                '../' + base + '.png'
+            ];
+            let step = parseInt(img.getAttribute('data-try') || '0', 10);
+            if (step < candidates.length) {
+                img.setAttribute('data-try', String(step + 1));
+                img.src = candidates[step];
+            } else {
+                img.onerror = null;
+                img.closest('figure').style.display = 'none';
+            }
+        }
     </script>
 </body>
 </html>
