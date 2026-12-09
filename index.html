@@ -1118,6 +1118,116 @@
             }
         }
 
+
+        /* ========================================== */
+        /* بخش فرهنگ و سبک زندگی (بالای بخش آشپزی)    */
+        /* ========================================== */
+        .culture-band {
+            max-width: 740px;
+            margin: 0 auto 28px auto;
+            padding-top: 16px;
+            border-top: 2px solid #121212;
+            text-align: right;
+        }
+        .culture-section-label {
+            font-size: 13.5px;
+            font-weight: 800;
+            color: #121212;
+            margin-bottom: 12px;
+            display: block;
+        }
+        .culture-lead-photo {
+            width: 100%;
+            overflow: hidden;
+            background-color: #f2f2f2;
+            margin-top: 14px;
+        }
+        .culture-lead-photo img {
+            width: 100%;
+            height: auto;
+            max-height: 490px;
+            object-fit: cover;
+            display: block;
+            transition: opacity 0.25s ease;
+        }
+        .nyt-story-item:hover .culture-lead-photo img {
+            opacity: 0.93;
+        }
+        .culture-list {
+            margin-top: 18px;
+            border-top: 1px solid #d8d8d8;
+        }
+        .culture-list article {
+            border-bottom: 1px solid #e2e2e2;
+        }
+        .culture-list article:last-child {
+            border-bottom: none;
+        }
+        .culture-row-card {
+            display: grid;
+            grid-template-columns: 1fr 112px;
+            gap: 16px;
+            align-items: start;
+            padding: 18px 0;
+            text-align: right;
+            transition: opacity 0.2s ease;
+        }
+        .culture-row-card:hover {
+            opacity: 0.78;
+        }
+        .culture-row-kicker {
+            display: block;
+            font-size: 11.5px;
+            font-weight: 800;
+            color: #444444;
+            margin-bottom: 5px;
+        }
+        .culture-row-title {
+            font-family: 'Vazirmatn', 'IRANSans', Georgia, serif;
+            font-size: 18px;
+            font-weight: 800;
+            color: #121212;
+            line-height: 1.5;
+            margin-bottom: 6px;
+        }
+        .culture-row-excerpt {
+            font-size: 13.5px;
+            color: #5a5a5a;
+            line-height: 1.8;
+            margin-bottom: 6px;
+        }
+        .culture-row-thumb {
+            width: 112px;
+            height: 112px;
+            background-color: #f2f2f2;
+            overflow: hidden;
+            flex-shrink: 0;
+            border: 1px solid #ececec;
+        }
+        .culture-row-thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        @media (max-width: 600px) {
+            .culture-row-card {
+                grid-template-columns: 1fr 94px;
+                gap: 12px;
+                padding: 15px 0;
+            }
+            .culture-row-title {
+                font-size: 16px;
+            }
+            .culture-row-excerpt {
+                font-size: 13px;
+            }
+            .culture-row-thumb {
+                width: 94px;
+                height: 94px;
+            }
+        }
+
         /* فوتر مینیمال سفید */
         footer {
             background-color: #ffffff;
@@ -1864,6 +1974,75 @@
         </section>
 
         <!-- ========================================== -->
+        <!-- بخش فرهنگ و سبک زندگی (قبل از این هفته چی بپزیم؟) -->
+        <!-- ========================================== -->
+        <section class="culture-band" aria-label="فرهنگ و سبک زندگی">
+            <span class="culture-section-label">فرهنگ و سبک زندگی</span>
+
+            <!-- خبر اول فرهنگ و سبک زندگی (اصلی با عکس بزرگ) -->
+            <article>
+                <a href="N1/news12.html" class="nyt-story-item">
+                    <h2 class="nyt-story-title lead">۵ مکان مورد علاقه بازیگر سوفی نلیس در مونترال</h2>
+                    <p class="nyt-story-excerpt">ستاره سریال‌های «یلو جکتس» و «رقابت داغ» فاش می‌کند که در زادگاهش کجا می‌توان دونات، اجناس قدیمی ارزان یا آرامش زمستانی پیدا کرد.</p>
+                    <span class="nyt-read-meta">۳ دقیقه مطالعه</span>
+
+                    <!-- عکس را با نام sophie-nelisse-montreal.jpg در پوشه products قرار دهید -->
+                    <figure class="nyt-lead-figure">
+                        <div class="culture-lead-photo">
+                            <img src="products/sophie-nelisse-montreal.jpg" data-base="sophie-nelisse-montreal" data-dir="products/" alt="۵ مکان مورد علاقه بازیگر سوفی نلیس در مونترال" onerror="tryNextImg(this)">
+                        </div>
+                        <figcaption class="nyt-photo-credit">الکسی هابز / گلهای رنگارنگ</figcaption>
+                    </figure>
+                </a>
+            </article>
+
+            <!-- سه خبر مرتبط فرهنگ و سبک زندگی با تصویر مربعی -->
+            <div class="culture-list">
+                <article>
+                    <a href="N1/news13.html" class="culture-row-card">
+                        <div>
+                            <h3 class="culture-row-title">آیا می‌توانید نام شهرهایی را که این کارآگاهان پرونده‌هایشان را در آنجا حل کرده‌اند، ذکر کنید؟</h3>
+                            <p class="culture-row-excerpt">این آزمون را امتحان کنید تا ببینید چند مورد را می‌توانید شناسایی کنید.</p>
+                        </div>
+                        <!-- عکس را با نام detective-quiz.jpg در پوشه products قرار دهید -->
+                        <div class="culture-row-thumb">
+                            <img src="products/detective-quiz.jpg" data-base="detective-quiz" data-dir="products/" alt="آزمون شهرهای کارآگاهان" onerror="tryNextImg(this)">
+                        </div>
+                    </a>
+                </article>
+
+                <article>
+                    <a href="N1/news14.html" class="culture-row-card">
+                        <div>
+                            <span class="culture-row-kicker">نقد کتاب</span>
+                            <h3 class="culture-row-title">جاسوسی آمریکایی همیشه بازی ثروتمندان بوده است</h3>
+                            <p class="culture-row-excerpt">هنری آر. شلزینگر در «عصر آماتورها» اطلاعات دولتی را به طبقه اجتماعی مرتبط می‌کند.</p>
+                            <span class="nyt-read-meta">۳ دقیقه مطالعه</span>
+                        </div>
+                        <!-- عکس را با نام american-spying-book.jpg در پوشه products قرار دهید -->
+                        <div class="culture-row-thumb">
+                            <img src="products/american-spying-book.jpg" data-base="american-spying-book" data-dir="products/" alt="نقد کتاب عصر آماتورها" onerror="tryNextImg(this)">
+                        </div>
+                    </a>
+                </article>
+
+                <article>
+                    <a href="N1/news15.html" class="culture-row-card">
+                        <div>
+                            <h3 class="culture-row-title">برای بسیاری از ارکسترهای آمریکایی، مبارزه برای ادامه حیات</h3>
+                            <p class="culture-row-excerpt">در شهرهای سراسر کشور، ارکسترها خود را در موقعیت‌های مالی متزلزلی می‌بینند.</p>
+                            <span class="nyt-read-meta">۵ دقیقه مطالعه</span>
+                        </div>
+                        <!-- عکس را با نام american-orchestras.jpg در پوشه products قرار دهید -->
+                        <div class="culture-row-thumb">
+                            <img src="products/american-orchestras.jpg" data-base="american-orchestras" data-dir="products/" alt="ارکسترهای آمریکایی" onerror="tryNextImg(this)">
+                        </div>
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
         <!-- بخش این هفته چی بپزیم؟ (بالای هواشناسی)     -->
         <!-- ========================================== -->
         <section class="cooking-band" aria-label="این هفته چی بپزیم؟">
@@ -1878,7 +2057,7 @@
                     <a href="sections/recipes.html#cheeseburger" class="cooking-card">
                         <!-- عکس را با نام classic-cheeseburger.jpg در پوشه products قرار دهید -->
                         <div class="cooking-photo-box">
-                            <img src="products/classic-cheeseburger.jpg" alt="چیزبرگر آمریکایی" onerror="this.style.opacity='0';">
+                            <img src="products/classic-cheeseburger.jpg" data-base="classic-cheeseburger" data-dir="products/" alt="چیزبرگر آمریکایی" onerror="tryNextImg(this)">
                         </div>
                         <div class="cooking-card-info">
                             <h3 class="cooking-card-title">۱. چیزبرگر آمریکایی</h3>
@@ -1892,7 +2071,7 @@
                     <a href="sections/recipes.html#buffalo-wings" class="cooking-card">
                         <!-- عکس را با نام buffalo-wings.jpg در پوشه products قرار دهید -->
                         <div class="cooking-photo-box">
-                            <img src="products/buffalo-wings.jpg" alt="بال مرغ بوفالو" onerror="this.style.opacity='0';">
+                            <img src="products/buffalo-wings.jpg" data-base="buffalo-wings" data-dir="products/" alt="بال مرغ بوفالو" onerror="tryNextImg(this)">
                         </div>
                         <div class="cooking-card-info">
                             <h3 class="cooking-card-title">۲. بال مرغ بوفالو</h3>
@@ -1906,7 +2085,7 @@
                     <a href="sections/recipes.html#ny-cheesecake" class="cooking-card">
                         <!-- عکس را با نام ny-cheesecake.jpg در پوشه products قرار دهید -->
                         <div class="cooking-photo-box">
-                            <img src="products/ny-cheesecake.jpg" alt="چیزکیک نیویورکی" onerror="this.style.opacity='0';">
+                            <img src="products/ny-cheesecake.jpg" data-base="ny-cheesecake" data-dir="products/" alt="چیزکیک نیویورکی" onerror="tryNextImg(this)">
                         </div>
                         <div class="cooking-card-info">
                             <h3 class="cooking-card-title">۳. چیزکیک نیویورکی</h3>
@@ -1920,7 +2099,7 @@
                     <a href="sections/recipes.html#chocolate-chip-cookies" class="cooking-card">
                         <!-- عکس را با نام chocolate-chip-cookies.jpg در پوشه products قرار دهید -->
                         <div class="cooking-photo-box">
-                            <img src="products/chocolate-chip-cookies.jpg" alt="کوکی شکلاتی آمریکایی" onerror="this.style.opacity='0';">
+                            <img src="products/chocolate-chip-cookies.jpg" data-base="chocolate-chip-cookies" data-dir="products/" alt="کوکی شکلاتی آمریکایی" onerror="tryNextImg(this)">
                         </div>
                         <div class="cooking-card-info">
                             <h3 class="cooking-card-title">۴. کوکی شکلاتی آمریکایی</h3>
@@ -2319,6 +2498,36 @@
                 cards.forEach((c) => observer.observe(c));
             }
         })();
+
+        /* ۶. تشخیص خودکار پسوند عکس‌ها (jpg / jpeg / png / webp / حروف بزرگ) */
+        function tryNextImg(img) {
+            const base = img.getAttribute('data-base');
+            const dir = img.getAttribute('data-dir') || 'products/';
+            if (!base) { img.style.opacity = '0'; return; }
+            const capBase = base.charAt(0).toUpperCase() + base.slice(1);
+            const candidates = [
+                dir + base + '.jpeg',
+                dir + base + '.png',
+                dir + base + '.webp',
+                dir + base + '.JPG',
+                dir + base + '.JPEG',
+                dir + base + '.PNG',
+                dir + capBase + '.jpg',
+                dir + capBase + '.jpeg',
+                dir + capBase + '.png',
+                base + '.jpg',
+                base + '.jpeg',
+                base + '.png'
+            ];
+            let step = parseInt(img.getAttribute('data-try') || '0', 10);
+            if (step < candidates.length) {
+                img.setAttribute('data-try', String(step + 1));
+                img.src = candidates[step];
+            } else {
+                img.onerror = null;
+                img.style.opacity = '0';
+            }
+        }
     </script>
 </body>
 </html>
