@@ -6,8 +6,8 @@
     <meta name="theme-color" content="#ffffff">
     <meta name="description" content="این هفته چی بپزیم؟ دستور پخت ۴ غذای کلاسیک آمریکایی - نویسنده: نیلوفر داوودی - گُـلـهاےِ رَنگـارَنـگـــ">
 
-    <link rel="icon" type="image/png" href="../products/Icon-512.png?v=2">
-    <link rel="apple-touch-icon" href="../products/Icon-512.png?v=2">
+    <link rel="icon" type="image/png" href="../products/icon-512.png?v=2">
+    <link rel="apple-touch-icon" href="../products/icon-512.png?v=2">
     <link rel="manifest" href="../manifest.json?v=2">
 
     <title>این هفته چی بپزیم؟ | دستور پخت | گُـلـهاےِ رَنگـارَنـگـــ</title>
@@ -377,10 +377,41 @@
             border-radius: 20px;
             transition: background-color 0.2s, color 0.2s, border-color 0.2s;
         }
-        .recipe-toc a:hover {
+        .recipe-toc a:hover,
+        .recipe-toc a.active-pill {
             background-color: #121212;
             color: #ffffff;
             border-color: #121212;
+        }
+        .recipe-section.is-hidden {
+            display: none;
+        }
+        .show-all-wrap {
+            display: none;
+            margin-top: 22px;
+            padding-top: 18px;
+            border-top: 1px solid #e4e4e4;
+            text-align: center;
+        }
+        .show-all-wrap.visible {
+            display: block;
+        }
+        .show-all-btn {
+            display: inline-block;
+            padding: 9px 20px;
+            font-size: 13.5px;
+            font-weight: 700;
+            color: #121212;
+            background-color: #ffffff;
+            border: 1.5px solid #121212;
+            border-radius: 6px;
+            cursor: pointer;
+            font-family: 'Vazirmatn', 'IRANSans', sans-serif;
+            transition: background-color 0.2s, color 0.2s;
+        }
+        .show-all-btn:hover {
+            background-color: #121212;
+            color: #ffffff;
         }
         .recipe-section {
             padding: 28px 0 34px 0;
@@ -737,11 +768,12 @@
             </div>
 
             <!-- دسترسی سریع به هر چهار غذا -->
-            <nav class="recipe-toc" aria-label="فهرست دستور پخت‌های این هفته">
-                <a href="#cheeseburger">۱. چیزبرگر آمریکایی</a>
-                <a href="#buffalo-wings">۲. بال مرغ بوفالو</a>
-                <a href="#ny-cheesecake">۳. چیزکیک نیویورکی</a>
-                <a href="#chocolate-chip-cookies">۴. کوکی شکلاتی آمریکایی</a>
+            <nav class="recipe-toc" id="recipeToc" aria-label="فهرست دستور پخت‌های این هفته">
+                <a href="#all" data-target="all">همه ۴ غذا</a>
+                <a href="#cheeseburger" data-target="cheeseburger">۱. چیزبرگر آمریکایی</a>
+                <a href="#wings" data-target="wings">۲. بال مرغ بوفالو</a>
+                <a href="#cake" data-target="cake">۳. چیزکیک نیویورکی</a>
+                <a href="#cookie" data-target="cookie">۴. کوکی شکلاتی آمریکایی</a>
             </nav>
 
             <!-- ========================================== -->
@@ -753,10 +785,10 @@
                     <span class="recipe-title-en">Classic Cheeseburger</span>
                 </div>
 
-                <!-- عکس غذا: classic-cheeseburger.jpg در پوشه products -->
+                <!-- عکس غذا: burger.jpg در پوشه products -->
                 <figure class="recipe-photo-figure">
                     <div class="recipe-photo-box">
-                        <img src="../products/classic-cheeseburger.jpg" data-base="classic-cheeseburger" data-dir="../products/" alt="چیزبرگر آمریکایی" onerror="tryNextImg(this)">
+                        <img src="../products/burger.jpg" data-base="burger" data-dir="../products/" alt="چیزبرگر آمریکایی" onerror="tryNextImg(this)">
                     </div>
                 </figure>
 
@@ -807,16 +839,16 @@
             <!-- ========================================== -->
             <!-- ۲. بال مرغ بوفالو                           -->
             <!-- ========================================== -->
-            <section class="recipe-section" id="buffalo-wings">
+            <section class="recipe-section" id="wings">
                 <div class="recipe-head">
                     <h2 class="recipe-title">۲. بال مرغ بوفالو</h2>
                     <span class="recipe-title-en">Buffalo Wings</span>
                 </div>
 
-                <!-- عکس غذا: buffalo-wings.jpg در پوشه products -->
+                <!-- عکس غذا: wings.jpg در پوشه products -->
                 <figure class="recipe-photo-figure">
                     <div class="recipe-photo-box">
-                        <img src="../products/buffalo-wings.jpg" data-base="buffalo-wings" data-dir="../products/" alt="بال مرغ بوفالو" onerror="tryNextImg(this)">
+                        <img src="../products/wings.jpg" data-base="wings" data-dir="../products/" alt="بال مرغ بوفالو" onerror="tryNextImg(this)">
                     </div>
                 </figure>
 
@@ -866,16 +898,16 @@
             <!-- ========================================== -->
             <!-- ۳. چیزکیک نیویورکی                          -->
             <!-- ========================================== -->
-            <section class="recipe-section" id="ny-cheesecake">
+            <section class="recipe-section" id="cake">
                 <div class="recipe-head">
                     <h2 class="recipe-title">۳. چیزکیک نیویورکی</h2>
                     <span class="recipe-title-en">New York Cheesecake</span>
                 </div>
 
-                <!-- عکس غذا: ny-cheesecake.jpg در پوشه products -->
+                <!-- عکس غذا: cake.jpg در پوشه products -->
                 <figure class="recipe-photo-figure">
                     <div class="recipe-photo-box">
-                        <img src="../products/ny-cheesecake.jpg" data-base="ny-cheesecake" data-dir="../products/" alt="چیزکیک نیویورکی" onerror="tryNextImg(this)">
+                        <img src="../products/cake.jpg" data-base="cake" data-dir="../products/" alt="چیزکیک نیویورکی" onerror="tryNextImg(this)">
                     </div>
                 </figure>
 
@@ -927,16 +959,16 @@
             <!-- ========================================== -->
             <!-- ۴. کوکی شکلاتی آمریکایی                    -->
             <!-- ========================================== -->
-            <section class="recipe-section" id="chocolate-chip-cookies">
+            <section class="recipe-section" id="cookie">
                 <div class="recipe-head">
                     <h2 class="recipe-title">۴. کوکی شکلاتی آمریکایی</h2>
                     <span class="recipe-title-en">Chocolate Chip Cookies</span>
                 </div>
 
-                <!-- عکس غذا: chocolate-chip-cookies.jpg در پوشه products -->
+                <!-- عکس غذا: cookie.jpg در پوشه products -->
                 <figure class="recipe-photo-figure">
                     <div class="recipe-photo-box">
-                        <img src="../products/chocolate-chip-cookies.jpg" data-base="chocolate-chip-cookies" data-dir="../products/" alt="کوکی شکلاتی آمریکایی" onerror="tryNextImg(this)">
+                        <img src="../products/cookie.jpg" data-base="cookie" data-dir="../products/" alt="کوکی شکلاتی آمریکایی" onerror="tryNextImg(this)">
                     </div>
                 </figure>
 
@@ -978,6 +1010,10 @@
                     <strong>نکته آشپزی:</strong> نرم بودن مرکز کوکی‌ها پس از خروج از فر طبیعی است. پس از خنک شدن، لبه‌ها کمی ترد و مرکز آن‌ها نرم و شکلاتی خواهد بود.
                 </div>
             </section>
+
+            <div class="show-all-wrap" id="showAllWrap">
+                <button type="button" class="show-all-btn" onclick="showRecipe('all')">مشاهده همه ۴ دستور پخت این هفته</button>
+            </div>
         </article>
     </main>
 
@@ -1077,6 +1113,82 @@
                 img.closest('figure').style.display = 'none';
             }
         }
+
+        /* نمایش مستقیم غذای انتخاب‌شده از صفحه اصلی */
+        const RECIPE_ALIAS = {
+            'cheeseburger': 'cheeseburger',
+            'burger': 'cheeseburger',
+            'classic-cheeseburger': 'cheeseburger',
+            'wings': 'wings',
+            'buffalo-wings': 'wings',
+            'cake': 'cake',
+            'ny-cheesecake': 'cake',
+            'cheesecake': 'cake',
+            'cookie': 'cookie',
+            'chocolate-chip-cookies': 'cookie',
+            'cookies': 'cookie'
+        };
+
+        function showRecipe(target, updateUrl) {
+            const sections = document.querySelectorAll('.recipe-section');
+            const pills = document.querySelectorAll('#recipeToc a');
+            const showAllWrap = document.getElementById('showAllWrap');
+            const normalized = RECIPE_ALIAS[target] || 'all';
+
+            sections.forEach((sec) => {
+                if (normalized === 'all') {
+                    sec.classList.remove('is-hidden');
+                } else {
+                    sec.classList.toggle('is-hidden', sec.id !== normalized);
+                }
+            });
+
+            pills.forEach((p) => {
+                p.classList.toggle('active-pill', p.getAttribute('data-target') === normalized);
+            });
+
+            if (showAllWrap) {
+                showAllWrap.classList.toggle('visible', normalized !== 'all');
+            }
+
+            if (updateUrl !== false) {
+                if (normalized === 'all') {
+                    history.replaceState(null, '', window.location.pathname);
+                } else {
+                    history.replaceState(null, '', window.location.pathname + '?dish=' + normalized + '#' + normalized);
+                }
+            }
+            window.scrollTo(0, 0);
+            setTimeout(() => window.scrollTo(0, 0), 40);
+        }
+
+        function getRequestedDish() {
+            const params = new URLSearchParams(window.location.search);
+            const fromQuery = (params.get('dish') || params.get('food') || '').trim().toLowerCase();
+            const fromHash = (window.location.hash || '').replace('#', '').trim().toLowerCase();
+            if (fromQuery && RECIPE_ALIAS[fromQuery]) return RECIPE_ALIAS[fromQuery];
+            if (fromHash && RECIPE_ALIAS[fromHash]) return RECIPE_ALIAS[fromHash];
+            return 'all';
+        }
+
+        function syncRecipeFromUrl() {
+            showRecipe(getRequestedDish(), false);
+        }
+
+        document.querySelectorAll('#recipeToc a').forEach((a) => {
+            a.addEventListener('click', (e) => {
+                e.preventDefault();
+                showRecipe(a.getAttribute('data-target'), true);
+            });
+        });
+
+        window.addEventListener('hashchange', syncRecipeFromUrl);
+        window.addEventListener('load', () => {
+            if (getRequestedDish() !== 'all') {
+                setTimeout(() => window.scrollTo(0, 0), 60);
+            }
+        });
+        syncRecipeFromUrl();
     </script>
 </body>
-</html>
+    </html>
