@@ -1028,6 +1028,84 @@
             }
         }
 
+
+        .nyt-substory-excerpt {
+            font-size: 14px;
+            color: #5a5a5a;
+            line-height: 1.85;
+            margin: 6px 0 8px 0;
+        }
+        .nyt-photo-credit {
+            margin-top: 7px;
+            font-size: 11px;
+            color: #888888;
+            text-align: left;
+        }
+
+        /* ========================================== */
+        /* بخش این هفته چی بپزیم؟ (۴ غذای آمریکایی)    */
+        /* ========================================== */
+        .cooking-band {
+            max-width: 740px;
+            margin: 0 auto 30px auto;
+            padding-top: 16px;
+            border-top: 2px solid #121212;
+            text-align: right;
+        }
+        .cooking-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+        .cooking-card {
+            display: flex;
+            flex-direction: column;
+            border: 1px solid #e6e6e6;
+            background-color: #ffffff;
+            transition: opacity 0.2s ease, border-color 0.2s ease;
+            overflow: hidden;
+        }
+        .cooking-card:hover {
+            opacity: 0.88;
+            border-color: #bdbdbd;
+        }
+        .cooking-photo-box {
+            width: 100%;
+            aspect-ratio: 16 / 11;
+            background-color: #f3f3f3;
+            overflow: hidden;
+        }
+        .cooking-photo-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .cooking-card-info {
+            padding: 12px 14px 14px 14px;
+        }
+        .cooking-card-title {
+            font-size: 15px;
+            font-weight: 800;
+            color: #121212;
+            line-height: 1.55;
+            margin-bottom: 3px;
+        }
+        .cooking-card-en {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+            font-size: 11.5px;
+            color: #767676;
+            direction: ltr;
+            text-align: left;
+            display: block;
+        }
+        @media (max-width: 560px) {
+            .cooking-grid {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+        }
+
         /* فوتر مینیمال سفید */
         footer {
             background-color: #ffffff;
@@ -1224,7 +1302,7 @@
                     <span>دانلود اپلیکیشن</span>
                 </button>
 
-                <div class="nyt-live-date" id="nytLiveDate" dir="ltr">Tuesday, December 8, 2026</div>
+                <div class="nyt-live-date" id="nytLiveDate" dir="ltr">Wednesday, December 9, 2026</div>
             </div>
         </div>
     </header>
@@ -1480,13 +1558,74 @@
         </div>
 
         <!-- ========================================== -->
+        <!-- بسته خبری جدید ۱: ترامپ، روسیه و اروپا     -->
+        <!-- ========================================== -->
+        <section class="nyt-lead-package" aria-label="اخبار ترامپ، روسیه و اروپا">
+            <article>
+                <a href="N1/news8.html" class="nyt-story-item">
+                    <h1 class="nyt-story-title lead">ترامپ اصرار دارد روسیه خواهان صلح است؛ اما اروپا آن را باور نمی‌کند</h1>
+                    <p class="nyt-story-excerpt">رهبران اروپایی مشتاق پایان دادن به جنگ روسیه علیه اوکراین هستند، اما نه با شروط مسکو؛ از این رو با وجود اطمینان‌بخشی‌های رئیس‌جمهور ترامپ، برای ادامه نبرد برنامه‌ریزی می‌کنند.</p>
+                    <span class="nyt-read-meta">۵ دقیقه مطالعه</span>
+
+                    <!-- عکس را با نام trump-russia-peace.jpg در پوشه products قرار دهید -->
+                    <figure class="nyt-lead-figure">
+                        <div class="nyt-lead-photo-box">
+                            <img src="products/trump-russia-peace.jpg" alt="آتش‌سوزی پس از حمله در اوکراین" onerror="this.parentElement.style.display='none';">
+                        </div>
+                        <figcaption class="nyt-photo-credit">فریبا مسعودی / گلهای رنگارنگ</figcaption>
+                    </figure>
+                </a>
+            </article>
+
+            <div class="nyt-substory-list">
+                <article>
+                    <a href="N1/news9.html" class="nyt-substory-item">
+                        <h2 class="nyt-substory-title">پایگاه نفتی پنهان روسیه در هند، کارکرد تازه‌ای پیدا کرده است</h2>
+                        <p class="nyt-substory-excerpt">یک پالایشگاه عظیم با مالکیت بخشی روسی، به مسکو کمک می‌کند ذخایر سوخت خود را بازسازی کند و نفت را در مسیری رفت‌وبرگشتی به طول ۱۶ هزار مایل جابه‌جا می‌کند.</p>
+                        <span class="nyt-read-meta">۵ دقیقه مطالعه</span>
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- بسته خبری جدید ۲: ترامپ و فدرال رزرو       -->
+        <!-- ========================================== -->
+        <section class="nyt-lead-package" aria-label="اخبار ترامپ و نرخ بهره فدرال رزرو">
+            <article>
+                <a href="N1/news10.html" class="nyt-story-item">
+                    <h2 class="nyt-story-title lead">ترامپ مستقیماً به مقامات فدرال رزرو نامه نوشت تا برای کاهش نرخ بهره فشار بیاورند</h2>
+                    <p class="nyt-story-excerpt">گفته می‌شود پرزیدنت ترامپ با اعضای هیئت مدیره فدرال رزرو تماس گرفته تا نارضایتی‌های خود را در مورد نرخ بهره ابراز کند.</p>
+                    <span class="nyt-read-meta">۳ دقیقه مطالعه</span>
+
+                    <!-- عکس را با نام trump-fed-rates.jpg در پوشه products قرار دهید -->
+                    <figure class="nyt-lead-figure">
+                        <div class="nyt-lead-photo-box">
+                            <img src="products/trump-fed-rates.jpg" alt="دونالد ترامپ در حال سخنرانی" onerror="this.parentElement.style.display='none';">
+                        </div>
+                        <figcaption class="nyt-photo-credit">فریبا مسعودی / گلهای رنگارنگ</figcaption>
+                    </figure>
+                </a>
+            </article>
+
+            <div class="nyt-substory-list">
+                <article>
+                    <a href="N1/news11.html" class="nyt-substory-item">
+                        <h2 class="nyt-substory-title">نکاتی که باید در جلسه امروز فدرال رزرو به آن‌ها توجه کرد</h2>
+                        <span class="nyt-read-meta">۵ دقیقه مطالعه</span>
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
         <!-- بسته خبری ویژه آلمان (۳ خبر - سبک روزنامه‌ای)   -->
         <!-- ========================================== -->
         <section class="nyt-lead-package" aria-label="خبر ویژه آلمان">
             <!-- خبر اول (اصلی با تصویر) -->
             <article>
                 <a href="N1/news3.html" class="nyt-story-item">
-                    <h1 class="nyt-story-title lead">حزب راست افراطی برای نخستین بار پس از جنگ جهانی دوم در یکی از ایالت‌های آلمان به قدرت رسید</h1>
+                    <h2 class="nyt-story-title lead">حزب راست افراطی برای نخستین بار پس از جنگ جهانی دوم در یکی از ایالت‌های آلمان به قدرت رسید</h2>
                     <p class="nyt-story-excerpt">حزب «آلترناتیو برای آلمان» نخست‌وزیری ایالت زاکسن-آنهالت را به دست آورد و به هشت دهه سلطه احزاب میانه‌رو بر سیاست ایالتی و فدرال پایان داد.</p>
                     <span class="nyt-read-meta">۴ دقیقه مطالعه</span>
 
@@ -1729,11 +1868,79 @@
         </section>
 
         <!-- ========================================== -->
-        <!-- بخش هواشناسی امروز (۸ دسامبر ۲۰۲۶ - ۶ شهر) -->
+        <!-- بخش این هفته چی بپزیم؟ (بالای هواشناسی)     -->
+        <!-- ========================================== -->
+        <section class="cooking-band" aria-label="این هفته چی بپزیم؟">
+            <div class="editorial-band-head">
+                <h2 class="editorial-band-title">این هفته چی بپزیم؟</h2>
+                <span class="editorial-band-sub">آشپزی و دستور پخت</span>
+            </div>
+
+            <div class="cooking-grid">
+                <!-- ۱. چیزبرگر آمریکایی -->
+                <article>
+                    <a href="sections/recipes.html#cheeseburger" class="cooking-card">
+                        <!-- عکس را با نام classic-cheeseburger.jpg در پوشه products قرار دهید -->
+                        <div class="cooking-photo-box">
+                            <img src="products/classic-cheeseburger.jpg" alt="چیزبرگر آمریکایی" onerror="this.style.opacity='0';">
+                        </div>
+                        <div class="cooking-card-info">
+                            <h3 class="cooking-card-title">۱. چیزبرگر آمریکایی</h3>
+                            <span class="cooking-card-en">Classic Cheeseburger</span>
+                        </div>
+                    </a>
+                </article>
+
+                <!-- ۲. بال مرغ بوفالو -->
+                <article>
+                    <a href="sections/recipes.html#buffalo-wings" class="cooking-card">
+                        <!-- عکس را با نام buffalo-wings.jpg در پوشه products قرار دهید -->
+                        <div class="cooking-photo-box">
+                            <img src="products/buffalo-wings.jpg" alt="بال مرغ بوفالو" onerror="this.style.opacity='0';">
+                        </div>
+                        <div class="cooking-card-info">
+                            <h3 class="cooking-card-title">۲. بال مرغ بوفالو</h3>
+                            <span class="cooking-card-en">Buffalo Wings</span>
+                        </div>
+                    </a>
+                </article>
+
+                <!-- ۳. چیزکیک نیویورکی -->
+                <article>
+                    <a href="sections/recipes.html#ny-cheesecake" class="cooking-card">
+                        <!-- عکس را با نام ny-cheesecake.jpg در پوشه products قرار دهید -->
+                        <div class="cooking-photo-box">
+                            <img src="products/ny-cheesecake.jpg" alt="چیزکیک نیویورکی" onerror="this.style.opacity='0';">
+                        </div>
+                        <div class="cooking-card-info">
+                            <h3 class="cooking-card-title">۳. چیزکیک نیویورکی</h3>
+                            <span class="cooking-card-en">New York Cheesecake</span>
+                        </div>
+                    </a>
+                </article>
+
+                <!-- ۴. کوکی شکلاتی آمریکایی -->
+                <article>
+                    <a href="sections/recipes.html#chocolate-chip-cookies" class="cooking-card">
+                        <!-- عکس را با نام chocolate-chip-cookies.jpg در پوشه products قرار دهید -->
+                        <div class="cooking-photo-box">
+                            <img src="products/chocolate-chip-cookies.jpg" alt="کوکی شکلاتی آمریکایی" onerror="this.style.opacity='0';">
+                        </div>
+                        <div class="cooking-card-info">
+                            <h3 class="cooking-card-title">۴. کوکی شکلاتی آمریکایی</h3>
+                            <span class="cooking-card-en">Chocolate Chip Cookies</span>
+                        </div>
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- بخش هواشناسی امروز (۹ دسامبر ۲۰۲۶ - ۶ شهر) -->
         <!-- ========================================== -->
         <section class="weather-section-wrap" id="weather-section" aria-label="هواشناسی امروز">
             <div class="weather-top-bar">
-                <h2 class="weather-heading">هواشناسی امروز، ۸ دسامبر ۲۰۲۶ 🇺🇸</h2>
+                <h2 class="weather-heading">هواشناسی امروز، ۹ دسامبر ۲۰۲۶ 🇺🇸</h2>
                 <div class="weather-nav-controls">
                     <button type="button" class="weather-arrow-btn" onclick="weatherStep(-1)" aria-label="شهر قبلی">›</button>
                     <button type="button" class="weather-arrow-btn" onclick="weatherStep(1)" aria-label="شهر بعدی">‹</button>
@@ -1750,7 +1957,7 @@
                                     <span class="weather-city-name">لوس سانتوس</span>
                                     <span class="weather-chevron">‹</span>
                                 </div>
-                                <div class="weather-temp">۱۵°</div>
+                                <div class="weather-temp">۱۶°</div>
                             </div>
                             <div class="weather-icon-box" aria-hidden="true">
                                 <svg viewBox="0 0 64 64" fill="none">
@@ -1760,7 +1967,7 @@
                                 </svg>
                             </div>
                         </div>
-                        <p class="weather-analysis">آفتابی و صاف همراه با نسیم آرام ساحلی. <strong>بیشینه ۱۷°</strong> در ساعت ۱۴.</p>
+                        <p class="weather-analysis">آفتابی و دلپذیر با نسیم ملایم غربی در امتداد ساحل. <strong>بیشینه ۱۸°</strong> در ساعت ۱۴.</p>
                     </div>
                     <div class="weather-footer-meta">منبع: هواشناسی گلهای رنگارنگ</div>
                 </article>
@@ -1774,7 +1981,7 @@
                                     <span class="weather-city-name">سن فیرو</span>
                                     <span class="weather-chevron">‹</span>
                                 </div>
-                                <div class="weather-temp">۱۰°</div>
+                                <div class="weather-temp">۱۱°</div>
                             </div>
                             <div class="weather-icon-box" aria-hidden="true">
                                 <svg viewBox="0 0 64 64" fill="none">
@@ -1784,7 +1991,7 @@
                                 </svg>
                             </div>
                         </div>
-                        <p class="weather-analysis">نیمه‌ابری و خنک با مه صبحگاهی در نواحی بندری. <strong>بیشینه ۱۲°</strong> در میانه روز.</p>
+                        <p class="weather-analysis">ابری با احتمال نم‌نم باران پراکنده در ساعات صبح. <strong>بیشینه ۱۳°</strong> در میانه روز.</p>
                     </div>
                     <div class="weather-footer-meta">منبع: هواشناسی گلهای رنگارنگ</div>
                 </article>
@@ -1798,7 +2005,7 @@
                                     <span class="weather-city-name">لیبرتی سیتی</span>
                                     <span class="weather-chevron">‹</span>
                                 </div>
-                                <div class="weather-temp">۱۵°</div>
+                                <div class="weather-temp">۱۳°</div>
                             </div>
                             <div class="weather-icon-box" aria-hidden="true">
                                 <svg viewBox="0 0 64 64" fill="none">
@@ -1807,7 +2014,7 @@
                                 </svg>
                             </div>
                         </div>
-                        <p class="weather-analysis">ابری با وزش باد ملایم شهری. <strong>بیشینه ۱۶°</strong> در ساعات بعدازظهر.</p>
+                        <p class="weather-analysis">نیمه‌ابری و خنک همراه با وزش باد نسبتاً شدید. <strong>بیشینه ۱۴°</strong> در ساعات بعدازظهر.</p>
                     </div>
                     <div class="weather-footer-meta">منبع: هواشناسی گلهای رنگارنگ</div>
                 </article>
@@ -1821,7 +2028,7 @@
                                     <span class="weather-city-name">وای سیتی</span>
                                     <span class="weather-chevron">‹</span>
                                 </div>
-                                <div class="weather-temp">۲۷°</div>
+                                <div class="weather-temp">۲۶°</div>
                             </div>
                             <div class="weather-icon-box" aria-hidden="true">
                                 <svg viewBox="0 0 64 64" fill="none">
@@ -1831,7 +2038,7 @@
                                 </svg>
                             </div>
                         </div>
-                        <p class="weather-analysis">آفتابی و گرم با رطوبت ساحلی. <strong>بیشینه ۲۹°</strong> در ساعات ظهر.</p>
+                        <p class="weather-analysis">گرم و نیمه‌آفتابی با رطوبت معتدل ساحلی. <strong>بیشینه ۲۸°</strong> در ساعات ظهر.</p>
                     </div>
                     <div class="weather-footer-meta">منبع: هواشناسی گلهای رنگارنگ</div>
                 </article>
@@ -1845,7 +2052,7 @@
                                     <span class="weather-city-name">کارل سیتی</span>
                                     <span class="weather-chevron">‹</span>
                                 </div>
-                                <div class="weather-temp">۸°</div>
+                                <div class="weather-temp">۷°</div>
                             </div>
                             <div class="weather-icon-box" aria-hidden="true">
                                 <svg viewBox="0 0 64 64" fill="none">
@@ -1856,7 +2063,7 @@
                                 </svg>
                             </div>
                         </div>
-                        <p class="weather-analysis">بارانی و سرد با رگبار پراکنده. <strong>بیشینه ۱۱°</strong> در طول روز.</p>
+                        <p class="weather-analysis">هوای سرد و بارانی با پوشش ابر متراکم. <strong>بیشینه ۱۰°</strong> در طول روز.</p>
                     </div>
                     <div class="weather-footer-meta">منبع: هواشناسی گلهای رنگارنگ</div>
                 </article>
@@ -1870,7 +2077,7 @@
                                     <span class="weather-city-name">لاسونتراس</span>
                                     <span class="weather-chevron">‹</span>
                                 </div>
-                                <div class="weather-temp">۱۱°</div>
+                                <div class="weather-temp">۱۲°</div>
                             </div>
                             <div class="weather-icon-box" aria-hidden="true">
                                 <svg viewBox="0 0 64 64" fill="none">
@@ -1880,7 +2087,7 @@
                                 </svg>
                             </div>
                         </div>
-                        <p class="weather-analysis">صاف و خنک با هوای خشک ایالتی. <strong>بیشینه ۱۳°</strong> و کاهش دما در شب.</p>
+                        <p class="weather-analysis">آسمان صاف و آفتابی با هوای خشک ایالتی. <strong>بیشینه ۱۴°</strong> و سرمای محسوس شبانه.</p>
                     </div>
                     <div class="weather-footer-meta">منبع: هواشناسی گلهای رنگارنگ</div>
                 </article>
