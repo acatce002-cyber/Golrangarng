@@ -1043,37 +1043,40 @@
         }
 
         /* ========================================== */
-        /* بخش این هفته چی بپزیم؟ (۴ غذای آمریکایی)    */
+        /* بخش این هفته چی بپزیم؟ (جمع‌وجور ۴تایی)     */
         /* ========================================== */
         .cooking-band {
             max-width: 740px;
-            margin: 0 auto 30px auto;
-            padding-top: 16px;
+            margin: 0 auto 24px auto;
+            padding-top: 14px;
             border-top: 2px solid #121212;
             text-align: right;
         }
+        .cooking-band .editorial-band-head {
+            margin-bottom: 12px;
+        }
         .cooking-grid {
             display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 20px;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
         }
         .cooking-card {
             display: flex;
             flex-direction: column;
-            border: 1px solid #e6e6e6;
             background-color: #ffffff;
-            transition: opacity 0.2s ease, border-color 0.2s ease;
-            overflow: hidden;
+            transition: opacity 0.2s ease;
         }
         .cooking-card:hover {
-            opacity: 0.88;
-            border-color: #bdbdbd;
+            opacity: 0.85;
         }
         .cooking-photo-box {
             width: 100%;
-            aspect-ratio: 16 / 11;
+            aspect-ratio: 1 / 1;
             background-color: #f3f3f3;
+            border: 1px solid #ececec;
+            border-radius: 4px;
             overflow: hidden;
+            margin-bottom: 6px;
         }
         .cooking-photo-box img {
             width: 100%;
@@ -1082,27 +1085,36 @@
             display: block;
         }
         .cooking-card-info {
-            padding: 12px 14px 14px 14px;
+            padding: 0 2px;
         }
         .cooking-card-title {
-            font-size: 15px;
-            font-weight: 800;
+            font-size: 12.5px;
+            font-weight: 700;
             color: #121212;
-            line-height: 1.55;
-            margin-bottom: 3px;
+            line-height: 1.45;
+            margin-bottom: 2px;
         }
         .cooking-card-en {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
-            font-size: 11.5px;
+            font-size: 10px;
             color: #767676;
             direction: ltr;
             text-align: left;
             display: block;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
         }
-        @media (max-width: 560px) {
+        @media (max-width: 600px) {
             .cooking-grid {
-                grid-template-columns: 1fr;
-                gap: 16px;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 10px;
+            }
+            .cooking-card-title {
+                font-size: 12px;
+            }
+            .cooking-card-en {
+                font-size: 9.5px;
             }
         }
 
@@ -1501,43 +1513,43 @@
 
                 <div class="urgent-list" id="urgentList">
                     <div class="urgent-item active">
-                        <div class="urgent-item-title">کنست (پارلمان اسرائیل) نامه رسمی تشکیل دولت توسط آیزنکوت را دریافت کرد</div>
+                        <div class="urgent-item-title">کره شمالی چند موشک بالستیک به سمت دریا شلیک کرد.</div>
+                        <span class="urgent-item-source">نظامی</span>
+                    </div>
+                    <div class="urgent-item">
+                        <div class="urgent-item-title">افغانستان و پاکستان پس از درگیری‌های مرزی، حملات متقابل گزارش کردند.</div>
+                        <span class="urgent-item-source">نظامی</span>
+                    </div>
+                    <div class="urgent-item">
+                        <div class="urgent-item-title">سازمان ملل خواستار نظارت بیشتر بر هوش مصنوعی شد.</div>
+                        <span class="urgent-item-source">فناوری</span>
+                    </div>
+                    <div class="urgent-item">
+                        <div class="urgent-item-title">کنگره آمریکا برای جلوگیری از تعطیلی بخشی از دولت تلاش می‌کند.</div>
+                        <span class="urgent-item-source">آمریکا</span>
+                    </div>
+                    <div class="urgent-item">
+                        <div class="urgent-item-title">سنای آمریکا با طرح جلوگیری از همکاری هسته‌ای غیرنظامی با عربستان مخالفت کرد.</div>
                         <span class="urgent-item-source">سیاسی</span>
                     </div>
                     <div class="urgent-item">
-                        <div class="urgent-item-title">چین نسل جدیدی از پهپادهای رزمی خود با نام‌های CS-200 و CS-500 را به نمایش گذاشت</div>
-                        <span class="urgent-item-source">نظامی</span>
+                        <div class="urgent-item-title">الکساندریا اوکاسیو-کورتز نامزدی مجلس سنای آمریکا را انتخاب کرد.</div>
+                        <span class="urgent-item-source">انتخابات</span>
                     </div>
                     <div class="urgent-item">
-                        <div class="urgent-item-title">گزارش‌های اولیه مبنی بر وقوع انفجارهایی در فرودگاه بین‌المللی شهر جدّه، واقع در شرق عربستان سعودی</div>
+                        <div class="urgent-item-title">حمله‌ای در ریاض باعث زخمی شدن چندین نفر و خسارت به یک ساختمان شد.</div>
                         <span class="urgent-item-source">خاورمیانه</span>
                     </div>
                     <div class="urgent-item">
-                        <div class="urgent-item-title">طبق گزارش‌ها چندین هواپیمای ترابری نظامی آمریکایی در روزهای گذشته به طور غیرعادی وارد پایگاه نظامی آمریکا در ترکیه شدند و پس از تخلیه تجهیزات نظامی به سمت اروپا بازگشتند</div>
-                        <span class="urgent-item-source">نظامی</span>
-                    </div>
-                    <div class="urgent-item">
-                        <div class="urgent-item-title">آمریکا رسماً ۷ نفتکش مرتبط به ایران را رفع تحریم کرد</div>
-                        <span class="urgent-item-source">اقتصادی</span>
-                    </div>
-                    <div class="urgent-item">
-                        <div class="urgent-item-title">اصابت پهپاد یمنی‌ها به برج الفیصلیه ریاض</div>
+                        <div class="urgent-item-title">اعتراضات حامیان حزب‌الله در بیروت و چند مسیر اصلی ادامه دارد.</div>
                         <span class="urgent-item-source">خاورمیانه</span>
                     </div>
                     <div class="urgent-item">
-                        <div class="urgent-item-title">نیروی هوایی اوکراین: پدافند ما ۸۸ فروند از ۱۱۴ پهپاد تهاجمی را که روسیه از عصر یکشنبه پرتاب کرده بود، سرنگون یا خنثی کرد</div>
-                        <span class="urgent-item-source">نظامی</span>
+                        <div class="urgent-item-title">گادی آیزنکوت قرار است برای تشکیل دولت جدید در اسرائیل تلاش کند.</div>
+                        <span class="urgent-item-source">سیاسی</span>
                     </div>
                     <div class="urgent-item">
-                        <div class="urgent-item-title">فرستاده ویژه وزیر خارجه عربستان: با ایران همکاری بسیار نزدیکی خواهیم داشت تا به یک شریک برای صلح بین‌المللی تبدیل شود</div>
-                        <span class="urgent-item-source">بین‌الملل</span>
-                    </div>
-                    <div class="urgent-item">
-                        <div class="urgent-item-title">درگیری‌های شدید بین ارتش لبنان و حامیان حزب‌الله</div>
-                        <span class="urgent-item-source">خاورمیانه</span>
-                    </div>
-                    <div class="urgent-item">
-                        <div class="urgent-item-title">نفت برنت قیمت هفته جدید میلادی را با ۹۳ دلار شروع کرد</div>
+                        <div class="urgent-item-title">آمریکا محدودیت‌های صادراتی مشخصی علیه سوریه را کاهش داد.</div>
                         <span class="urgent-item-source">اقتصادی</span>
                     </div>
                 </div>
@@ -1838,33 +1850,17 @@
                 <span class="editorial-band-sub">این هفته چی ببینم؟</span>
             </div>
 
-            <div class="editorial-two-col">
-                <!-- این هفته چی ببینم؟ -->
-                <article>
-                    <a href="sections/cinema.html" class="editorial-card">
-                        <span class="editorial-card-kicker">سینما و نمایش خانگی</span>
-                        <h3 class="editorial-card-heading">این هفته چی ببینم؟</h3>
-                        <!-- عکس را با نام watch-this-week.jpg در پوشه products قرار دهید -->
-                        <div class="editorial-card-media">
-                            <img src="products/watch-this-week.jpg" alt="این هفته چی ببینم؟" onerror="this.style.opacity='0';">
-                        </div>
-                        <p class="editorial-card-text">تازه‌ترین فیلم‌ها و سریال‌های دیدنی هفته برای تماشا در پایان هفته و اوقات فراغت.</p>
-                    </a>
-                </article>
-
-                <!-- پیشنهادی گلهای رنگارنگ (تیتر بالا، عکس زیرش) -->
-                <article>
-                    <a href="sections/cinema.html" class="editorial-card">
-                        <span class="editorial-card-kicker">انتخاب تحریریه</span>
-                        <h3 class="editorial-card-heading">پیشنهادی گلهای رنگارنگ</h3>
-                        <!-- عکس را با نام golha-pick.jpg در پوشه products قرار دهید -->
-                        <div class="editorial-card-media">
-                            <img src="products/golha-pick.jpg" alt="پیشنهادی گلهای رنگارنگ" onerror="this.style.opacity='0';">
-                        </div>
-                        <p class="editorial-card-text">پیشنهاد ویژه تحریریه گلهای رنگارنگ از میان بهترین آثار سینمایی و سریال‌های روز.</p>
-                    </a>
-                </article>
-            </div>
+            <article>
+                <a href="sections/cinema.html" class="editorial-card">
+                    <span class="editorial-card-kicker">سینما و نمایش خانگی</span>
+                    <h3 class="editorial-card-heading">این هفته چی ببینم؟</h3>
+                    <!-- عکس را با نام watch-this-week.jpg در پوشه products قرار دهید -->
+                    <div class="editorial-card-media">
+                        <img src="products/watch-this-week.jpg" alt="این هفته چی ببینم؟" onerror="this.style.opacity='0';">
+                    </div>
+                    <p class="editorial-card-text">تازه‌ترین فیلم‌ها و سریال‌های دیدنی هفته برای تماشا در پایان هفته و اوقات فراغت.</p>
+                </a>
+            </article>
         </section>
 
         <!-- ========================================== -->
@@ -2325,4 +2321,4 @@
         })();
     </script>
 </body>
-    </html>
+</html>
