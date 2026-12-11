@@ -446,46 +446,54 @@
             display: inline-block;
             will-change: opacity, transform;
         }
-        .shab-w.w2 {
+        .shab-w.w1 {
             font-weight: 900;
             text-shadow: 0 0 8px rgba(255, 255, 255, 0.55);
+            animation: shabWord1 8s ease-in-out infinite;
+        }
+        .shab-w.w2 {
+            font-weight: 800;
+            animation: shabWord2 8s ease-in-out infinite;
         }
         .shab-w.w3 {
-            font-weight: 800;
+            font-weight: 700;
+            animation: shabWord3 8s ease-in-out infinite;
         }
         .shab-w.w4 {
             font-weight: 700;
+            animation: shabWord4 8s ease-in-out infinite;
         }
-        .shab-w.w1 { animation: shabWord1 5.2s ease-in-out infinite; }
-        .shab-w.w2 { animation: shabWord2 5.2s ease-in-out infinite; }
-        .shab-w.w3 { animation: shabWord3 5.2s ease-in-out infinite; }
-        .shab-w.w4 { animation: shabWord4 5.2s ease-in-out infinite; }
+        .shab-ltr {
+            direction: ltr;
+            unicode-bidi: isolate;
+            display: inline-block;
+        }
 
         @keyframes shabNeonBorder {
             0%   { background-position: 0% 50%; }
             100% { background-position: 300% 50%; }
         }
+        /* چرخه ۸ ثانیه‌ای: تا ۲.۴ ثانیه کامل می‌شود، دقیقاً ۵ ثانیه ثابت می‌ماند (تا ۷.۴ ثانیه)، سپس محو و از نو */
         @keyframes shabWord1 {
-            0%, 4%   { opacity: 0; transform: translateY(6px); }
-            12%, 86% { opacity: 1; transform: translateY(0); }
-            94%, 100%{ opacity: 0; transform: translateY(-4px); }
+            0%, 2.5%    { opacity: 0; transform: translateY(6px); }
+            7.5%, 92.5% { opacity: 1; transform: translateY(0); }
+            97.5%, 100% { opacity: 0; transform: translateY(-4px); }
         }
         @keyframes shabWord2 {
-            0%, 18%  { opacity: 0; transform: translateY(6px); }
-            26%, 86% { opacity: 1; transform: translateY(0); }
-            94%, 100%{ opacity: 0; transform: translateY(-4px); }
+            0%, 10%     { opacity: 0; transform: translateY(6px); }
+            15%, 92.5%  { opacity: 1; transform: translateY(0); }
+            97.5%, 100% { opacity: 0; transform: translateY(-4px); }
         }
         @keyframes shabWord3 {
-            0%, 34%  { opacity: 0; transform: translateY(6px); }
-            42%, 86% { opacity: 1; transform: translateY(0); }
-            94%, 100%{ opacity: 0; transform: translateY(-4px); }
+            0%, 17.5%   { opacity: 0; transform: translateY(6px); }
+            22.5%, 92.5%{ opacity: 1; transform: translateY(0); }
+            97.5%, 100% { opacity: 0; transform: translateY(-4px); }
         }
         @keyframes shabWord4 {
-            0%, 50%  { opacity: 0; transform: translateY(6px); }
-            58%, 86% { opacity: 1; transform: translateY(0); }
-            94%, 100%{ opacity: 0; transform: translateY(-4px); }
+            0%, 25%     { opacity: 0; transform: translateY(6px); }
+            30%, 92.5%  { opacity: 1; transform: translateY(0); }
+            97.5%, 100% { opacity: 0; transform: translateY(-4px); }
         }
-
         /* ========================================== */
         /* فوری | اخبار لحظه‌ای (جمع‌وجور با ارتفاع ثابت) */
         /* ========================================== */
@@ -596,7 +604,7 @@
                 gap: 5px;
             }
             .shab-w {
-                font-size: 12px;
+                font-size: 11.5px;
             }
             .urgent-list {
                 height: 46px;
@@ -604,6 +612,15 @@
             .urgent-item-title {
                 font-size: 12.5px;
                 line-height: 1.58;
+            }
+        }
+        @media (max-width: 400px) {
+            .shab-promo-inner {
+                gap: 4px;
+                padding: 0 6px;
+            }
+            .shab-w {
+                font-size: 10.5px;
             }
         }
 
@@ -1721,12 +1738,12 @@
         <!-- شیار نئونی متحرک برنامه شب ماندگار         -->
         <!-- ========================================== -->
         <div class="shab-promo-wrap">
-            <a href="https://chat.whatsapp.com/Ij0qPvO3twGH7AgHeAXwxX?s=cl&p=a&ilr=1" class="shab-promo-link" target="_blank" rel="noopener" aria-label="برنامه شب ماندگار قسمت دوم به زودی - کانال واتس‌اپ">
+            <a href="https://chat.whatsapp.com/Ij0qPvO3twGH7AgHeAXwxX?s=cl&p=a&ilr=1" class="shab-promo-link" target="_blank" rel="noopener" aria-label="شب ماندگار قسمت دوم 11 دسامبر ساعت 10 Pm - کانال واتس‌اپ">
                 <div class="shab-promo-inner">
-                    <span class="shab-w w1">برنامه</span>
-                    <span class="shab-w w2">شب ماندگار</span>
-                    <span class="shab-w w3">"قسمت دوم"</span>
-                    <span class="shab-w w4">به زودی</span>
+                    <span class="shab-w w1">شب ماندگار</span>
+                    <span class="shab-w w2">"قسمت دوم"</span>
+                    <span class="shab-w w3">11 دسامبر</span>
+                    <span class="shab-w w4">ساعت <span class="shab-ltr">10 Pm</span></span>
                 </div>
             </a>
         </div>
@@ -2703,4 +2720,4 @@
         })();
     </script>
 </body>
-    </html>
+                </html>
