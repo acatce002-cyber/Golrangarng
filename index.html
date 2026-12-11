@@ -428,14 +428,15 @@
         .shab-promo-inner {
             background: linear-gradient(135deg, #0b0d14 0%, #141826 100%);
             border-radius: 8px;
-            height: 40px;
-            padding: 0 12px;
+            min-height: 40px;
+            padding: 7px 12px;
             display: flex;
+            flex-wrap: wrap;
             align-items: center;
             justify-content: center;
-            gap: 6px;
+            gap: 4px 6px;
+            text-align: center;
             overflow: hidden;
-            white-space: nowrap;
         }
         .shab-w {
             color: #ffffff;
@@ -599,9 +600,9 @@
         }
         @media (max-width: 600px) {
             .shab-promo-inner {
-                height: 36px;
-                padding: 0 8px;
-                gap: 5px;
+                min-height: 36px;
+                padding: 6px 8px;
+                gap: 3px 5px;
             }
             .shab-w {
                 font-size: 11.5px;
@@ -839,6 +840,14 @@
         /* ========================================== */
         /* باکس اخبار امنیت ملی و هوش مصنوعی (NSA)     */
         /* ========================================== */
+                .ideas-kicker {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 800;
+            color: #333333;
+            letter-spacing: 0.3px;
+            margin-bottom: 6px;
+        }
         .nyt-feature-package {
             max-width: 740px;
             margin: 0 auto 30px auto;
@@ -1738,12 +1747,12 @@
         <!-- شیار نئونی متحرک برنامه شب ماندگار         -->
         <!-- ========================================== -->
         <div class="shab-promo-wrap">
-            <a href="https://chat.whatsapp.com/Ij0qPvO3twGH7AgHeAXwxX?s=cl&p=a&ilr=1" class="shab-promo-link" target="_blank" rel="noopener" aria-label="شب ماندگار قسمت دوم 11 دسامبر ساعت 10 Pm - کانال واتس‌اپ">
+            <a href="https://chat.whatsapp.com/Ij0qPvO3twGH7AgHeAXwxX?s=cl&p=a&ilr=1" class="shab-promo-link" target="_blank" rel="noopener" aria-label="فرانک تمپنی مهمان قسمت دوم برنامه شب ماندگار 11 دسامبر - کانال واتس‌اپ">
                 <div class="shab-promo-inner">
-                    <span class="shab-w w1">شب ماندگار</span>
-                    <span class="shab-w w2">"قسمت دوم"</span>
-                    <span class="shab-w w3">11 دسامبر</span>
-                    <span class="shab-w w4">ساعت <span class="shab-ltr">10 Pm</span></span>
+                    <span class="shab-w w1">فرانک تمپنی</span>
+                    <span class="shab-w w2">مهمان "قسمت دوم"</span>
+                    <span class="shab-w w3">برنامه شب ماندگار/</span>
+                    <span class="shab-w w4">11 دسامبر</span>
                 </div>
             </a>
         </div>
@@ -2120,6 +2129,29 @@
                 <a href="N1/news7.html" class="nyt-story-item">
                     <h2 class="nyt-story-title secondary">درون مسابقه‌ی OpenAI برای جلوگیری از سرکشی عوامل هوش مصنوعی</h2>
                     <p class="nyt-story-excerpt">این شرکت در تلاش است تا آنچه را که در داخل یک مدل هوش مصنوعی اتفاق می‌افتد بهتر درک کند و روش‌های جدیدی برای نظارت و کنترل این سیستم‌ها در طول آموزش ایجاد کند.</p>
+                </a>
+            </article>
+        </section>
+
+
+        <!-- ========================================== -->
+        <!-- بخش ایده‌ها: ابرشرور جدید سینما (زیر اخبار هوش مصنوعی) -->
+        <!-- ========================================== -->
+        <section class="nyt-feature-package" aria-label="ایده‌ها - ابرشرور جدید سینما">
+            <article>
+                <a href="N1/news22.html" class="nyt-story-item">
+                    <span class="ideas-kicker">ایده‌ها</span>
+                    <h2 class="nyt-story-title lead">با ابرشرور جدید سینما آشنا شوید؛ قدرت او پول است و مخفیگاهش سیلیکون‌ولی</h2>
+                    <p class="nyt-story-excerpt">فیلم‌ها و سریال‌های تلویزیونی، غول‌های فناوری را کمتر به عنوان چهره‌های آینده‌نگر و بیشتر به عنوان نوابغ شرورِ اسیر طمع به تصویر می‌کشند.</p>
+                    <span class="nyt-read-meta">۸ دقیقه مطالعه</span>
+
+                    <!-- عکس را با نام villain.jpg در پوشه products قرار دهید -->
+                    <figure class="nyt-feature-figure">
+                        <div class="nyt-feature-photo-box">
+                            <img src="products/villain.jpg" data-base="villain" data-alt-bases="supervillain,silicon,ideas" data-dir="products/" alt="تصویرسازی غول‌های فناوری سیلیکون‌ولی" onerror="tryNextImg(this)">
+                        </div>
+                        <figcaption class="nyt-feature-credit">تصویرسازی عکس: شانتال جچان</figcaption>
+                    </figure>
                 </a>
             </article>
         </section>
@@ -2720,4 +2752,4 @@
         })();
     </script>
 </body>
-                </html>
+    </html>
