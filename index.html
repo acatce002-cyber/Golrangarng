@@ -1199,6 +1199,25 @@
             line-height: 1.45;
             margin-bottom: 2px;
         }
+                .cooking-card-time {
+            display: block;
+            font-size: 10.5px;
+            font-weight: 700;
+            color: #666666;
+            margin-top: 2px;
+        }
+        .cooking-archive-link {
+            display: inline-block;
+            margin-top: 12px;
+            font-size: 12px;
+            font-weight: 700;
+            color: #567b95;
+            transition: opacity 0.2s;
+        }
+        .cooking-archive-link:hover {
+            opacity: 0.75;
+            text-decoration: underline;
+        }
         .cooking-card-en {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
             font-size: 10px;
@@ -2368,66 +2387,68 @@
         <section class="cooking-band" aria-label="این هفته چی بپزیم؟">
             <div class="editorial-band-head">
                 <h2 class="editorial-band-title">این هفته چی بپزیم؟</h2>
-                <span class="editorial-band-sub">آشپزی و دستور پخت</span>
+                <span class="editorial-band-sub">پیشنهاد آخر هفته • ۱۲ دسامبر ۲۰۲۶</span>
             </div>
 
             <div class="cooking-grid">
-                <!-- ۱. چیزبرگر آمریکایی -->
+                <!-- ۱. سوپ پیاز فرانسوی: 7.jpg در پوشه products -->
                 <article>
-                    <a href="sections/recipes.html?dish=cheeseburger#cheeseburger" class="cooking-card">
-                        <!-- عکس را با نام burger.jpg در پوشه products قرار دهید -->
+                    <a href="sections/recipes.html?dish=french-onion#french-onion" class="cooking-card">
                         <div class="cooking-photo-box">
-                            <img src="products/burger.jpg" data-base="burger" data-dir="products/" alt="چیزبرگر آمریکایی" onerror="tryNextImg(this)">
+                            <img src="products/7.jpg" data-base="7" data-dir="products/" alt="سوپ پیاز فرانسوی" onerror="tryNextImg(this)">
                         </div>
                         <div class="cooking-card-info">
-                            <h3 class="cooking-card-title">۱. چیزبرگر آمریکایی</h3>
-                            <span class="cooking-card-en">Classic Cheeseburger</span>
+                            <h3 class="cooking-card-title">۱. سوپ پیاز فرانسوی</h3>
+                            <span class="cooking-card-en">French Onion Soup</span>
+                            <span class="cooking-card-time">۱ ساعت و ۳۰ دقیقه</span>
                         </div>
                     </a>
                 </article>
 
-                <!-- ۲. بال مرغ بوفالو -->
+                <!-- ۲. پنیر فتای هم‌زده با عسل کاراملی: 8.jpg در پوشه products -->
                 <article>
-                    <a href="sections/recipes.html?dish=wings#wings" class="cooking-card">
-                        <!-- عکس را با نام wings.jpg در پوشه products قرار دهید -->
+                    <a href="sections/recipes.html?dish=whipped-feta#whipped-feta" class="cooking-card">
                         <div class="cooking-photo-box">
-                            <img src="products/wings.jpg" data-base="wings" data-dir="products/" alt="بال مرغ بوفالو" onerror="tryNextImg(this)">
+                            <img src="products/8.jpg" data-base="8" data-dir="products/" alt="پنیر فتای هم‌زده با عسل کاراملی‌شده" onerror="tryNextImg(this)">
                         </div>
                         <div class="cooking-card-info">
-                            <h3 class="cooking-card-title">۲. بال مرغ بوفالو</h3>
-                            <span class="cooking-card-en">Buffalo Wings</span>
+                            <h3 class="cooking-card-title">۲. فتای هم‌زده با عسل کاراملی</h3>
+                            <span class="cooking-card-en">Whipped Feta With Burnt Honey</span>
+                            <span class="cooking-card-time">۲۰ دقیقه</span>
                         </div>
                     </a>
                 </article>
 
-                <!-- ۳. چیزکیک نیویورکی -->
+                <!-- ۳. خمیرترش خانگی از صفر: 9.jpg در پوشه products -->
                 <article>
-                    <a href="sections/recipes.html?dish=cake#cake" class="cooking-card">
-                        <!-- عکس را با نام cake.jpg در پوشه products قرار دهید -->
+                    <a href="sections/recipes.html?dish=sourdough#sourdough" class="cooking-card">
                         <div class="cooking-photo-box">
-                            <img src="products/cake.jpg" data-base="cake" data-dir="products/" alt="چیزکیک نیویورکی" onerror="tryNextImg(this)">
+                            <img src="products/9.jpg" data-base="9" data-dir="products/" alt="خمیرترش خانگی از صفر" onerror="tryNextImg(this)">
                         </div>
                         <div class="cooking-card-info">
-                            <h3 class="cooking-card-title">۳. چیزکیک نیویورکی</h3>
-                            <span class="cooking-card-en">New York Cheesecake</span>
+                            <h3 class="cooking-card-title">۳. خمیرترش خانگی از صفر</h3>
+                            <span class="cooking-card-en">Sourdough Starter From Scratch</span>
+                            <span class="cooking-card-time">۵ دقیقه (روزانه)</span>
                         </div>
                     </a>
                 </article>
 
-                <!-- ۴. کوکی شکلاتی آمریکایی -->
+                <!-- ۴. کوکی کره‌ای دانمارکی: 10.jpg در پوشه products -->
                 <article>
-                    <a href="sections/recipes.html?dish=cookie#cookie" class="cooking-card">
-                        <!-- عکس را با نام cookie.jpg در پوشه products قرار دهید -->
+                    <a href="sections/recipes.html?dish=danish-cookies#danish-cookies" class="cooking-card">
                         <div class="cooking-photo-box">
-                            <img src="products/cookie.jpg" data-base="cookie" data-dir="products/" alt="کوکی شکلاتی آمریکایی" onerror="tryNextImg(this)">
+                            <img src="products/10.jpg" data-base="10" data-dir="products/" alt="کوکی کره‌ای دانمارکی" onerror="tryNextImg(this)">
                         </div>
                         <div class="cooking-card-info">
-                            <h3 class="cooking-card-title">۴. کوکی شکلاتی آمریکایی</h3>
-                            <span class="cooking-card-en">Chocolate Chip Cookies</span>
+                            <h3 class="cooking-card-title">۴. کوکی کره‌ای دانمارکی</h3>
+                            <span class="cooking-card-en">Danish Butter Cookies</span>
+                            <span class="cooking-card-time">۵۵ دقیقه</span>
                         </div>
                     </a>
                 </article>
             </div>
+
+            <a href="sections/recipes.html?cat=archive" class="cooking-archive-link">مشاهده آرشیو غذاهای هفته قبل (چیزبرگر، بال بوفالو، چیزکیک و کوکی) ←</a>
         </section>
 
         <!-- ========================================== -->
@@ -2829,4 +2850,4 @@
         })();
     </script>
 </body>
-                        </html>
+                    </html>
