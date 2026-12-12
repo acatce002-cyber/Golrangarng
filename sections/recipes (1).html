@@ -1,0 +1,1541 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="این هفته چی بپزیم؟ دستور پخت ۴ غذای کلاسیک آمریکایی - نویسنده: نیلوفر داوودی - گُـلـهاےِ رَنگـارَنـگـــ">
+
+    <link rel="icon" type="image/png" href="../products/icon-512.png?v=2">
+    <link rel="apple-touch-icon" href="../products/icon-512.png?v=2">
+    <link rel="manifest" href="../manifest.json?v=2">
+
+    <title>این هفته چی بپزیم؟ | دستور پخت | گُـلـهاےِ رَنگـارَنـگـــ</title>
+
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+
+    <style>
+        @font-face {
+            font-family: 'IRANSans';
+            src: url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Regular.woff2') format('woff2');
+            font-weight: normal; font-style: normal; font-display: swap;
+        }
+        @font-face {
+            font-family: 'IRANSans';
+            src: url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Bold.woff2') format('woff2');
+            font-weight: bold; font-style: normal; font-display: swap;
+        }
+
+        :root {
+            --ink: #121212;
+            --text: #2b2b2b;
+            --muted: #5a5a5a;
+            --light-muted: #767676;
+            --bg: #ffffff;
+            --surface: #fafafa;
+            --border: #e2e2e2;
+            --border-dark: #121212;
+            --accent: #567b95;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        html { scroll-behavior: smooth; }
+        html, body {
+            max-width: 100%;
+            overflow-x: hidden;
+            background-color: var(--bg);
+            color: var(--ink);
+            font-family: 'Vazirmatn', 'IRANSans', Tahoma, Arial, sans-serif;
+            line-height: 1.85;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        a { color: inherit; text-decoration: none; }
+
+        /* هدر مینیمال روزنامه‌ای */
+        .nyt-header {
+            background-color: #ffffff;
+            width: 100%;
+            position: sticky;
+            top: 0;
+            z-index: 120;
+            border-bottom: 1px solid var(--border);
+        }
+        .nyt-header-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+        .masthead-row {
+            display: grid;
+            grid-template-columns: 44px 1fr 44px;
+            align-items: center;
+            padding: 13px 0 11px 0;
+            gap: 8px;
+        }
+        .menu-trigger {
+            width: 40px;
+            height: 40px;
+            border: none;
+            background: transparent;
+            border-radius: 6px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+            justify-self: start;
+        }
+        .menu-trigger:hover { background-color: #f3f3f3; }
+        .menu-trigger span {
+            display: block;
+            width: 22px;
+            height: 2.2px;
+            background-color: #000000;
+            border-radius: 2px;
+            transition: transform 0.25s ease, opacity 0.2s ease;
+        }
+        .menu-trigger.active span:nth-child(1) { transform: translateY(7.2px) rotate(45deg); }
+        .menu-trigger.active span:nth-child(2) { opacity: 0; }
+        .menu-trigger.active span:nth-child(3) { transform: translateY(-7.2px) rotate(-45deg); }
+
+        .masthead-center {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            justify-self: center;
+            text-align: center;
+            min-width: 0;
+        }
+        .masthead-logo {
+            width: 38px;
+            height: 38px;
+            object-fit: contain;
+            border-radius: 6px;
+            flex-shrink: 0;
+            display: block;
+        }
+        .masthead-title {
+            font-size: 27px;
+            font-weight: 900;
+            color: #000000;
+            line-height: 1.25;
+            white-space: nowrap;
+        }
+
+        .subbar-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 8px 0 10px 0;
+            border-top: 1px solid #ececec;
+            gap: 12px;
+        }
+        .back-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 12px;
+            font-weight: 700;
+            color: #121212;
+            padding: 4px 10px;
+            border: 1px solid #d8d8d8;
+            border-radius: 4px;
+            transition: background-color 0.2s, border-color 0.2s;
+            white-space: nowrap;
+        }
+        .back-pill:hover {
+            background-color: #f4f4f4;
+            border-color: #121212;
+        }
+        .nyt-live-date {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+            font-size: 12px;
+            font-weight: 600;
+            color: #222222;
+            direction: ltr;
+            text-align: left;
+            white-space: nowrap;
+        }
+        .nyt-double-rule {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+        .nyt-double-rule::after {
+            content: '';
+            display: block;
+            height: 3px;
+            border-top: 1px solid #121212;
+            border-bottom: 1px solid #121212;
+        }
+
+        /* منوی کشویی */
+        .drawer-backdrop {
+            position: fixed;
+            inset: 0;
+            background-color: rgba(0, 0, 0, 0.42);
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.28s ease, visibility 0.28s ease;
+            z-index: 200;
+        }
+        .drawer-backdrop.open { opacity: 1; visibility: visible; }
+
+        .nav-drawer {
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 330px;
+            max-width: 88vw;
+            height: 100vh;
+            background-color: #ffffff;
+            z-index: 210;
+            transform: translateX(100%);
+            transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+            display: flex;
+            flex-direction: column;
+            box-shadow: -8px 0 30px rgba(0, 0, 0, 0.14);
+        }
+        .nav-drawer.open { transform: translateX(0); }
+
+        .drawer-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 18px;
+            border-bottom: 1px solid var(--border);
+            flex-shrink: 0;
+            gap: 10px;
+        }
+        .drawer-brand-wrap {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            min-width: 0;
+        }
+        .drawer-logo {
+            width: 32px;
+            height: 32px;
+            object-fit: contain;
+            border-radius: 5px;
+            flex-shrink: 0;
+            display: block;
+        }
+        .drawer-brand {
+            font-size: 16px;
+            font-weight: 800;
+            color: #000000;
+            white-space: nowrap;
+        }
+        .drawer-close {
+            width: 34px;
+            height: 34px;
+            border: 1px solid var(--border);
+            background: #ffffff;
+            border-radius: 6px;
+            font-size: 20px;
+            line-height: 1;
+            color: var(--ink);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .drawer-scroll { flex: 1; overflow-y: auto; padding: 6px 0 28px 0; }
+        .nav-acc-item { border-bottom: 1px solid #efefef; }
+        .nav-acc-btn {
+            width: 100%;
+            background: transparent;
+            border: none;
+            padding: 14px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            cursor: pointer;
+            text-align: right;
+            font-family: 'Vazirmatn', 'IRANSans', sans-serif;
+        }
+        .nav-acc-btn:hover { background-color: #f8f8f8; }
+        .nav-acc-title { font-size: 14.5px; font-weight: 700; color: var(--ink); }
+        .nav-acc-chevron {
+            width: 18px;
+            height: 18px;
+            flex-shrink: 0;
+            color: #444444;
+            transition: transform 0.25s ease;
+        }
+        .nav-acc-item.expanded .nav-acc-chevron { transform: rotate(180deg); color: #000000; }
+        .nav-acc-panel { max-height: 0; overflow: hidden; transition: max-height 0.28s ease; background-color: #fafafa; }
+        .nav-acc-item.expanded .nav-acc-panel { max-height: 380px; }
+        .nav-sub-links { padding: 6px 26px 12px 20px; display: flex; flex-direction: column; gap: 2px; }
+        .nav-sub-links a {
+            display: block;
+            padding: 8px 10px;
+            font-size: 13px;
+            font-weight: 500;
+            color: #2f2f2f;
+            border-radius: 6px;
+        }
+        .nav-sub-links a:hover { background-color: #ededed; color: #000000; }
+        .nav-sub-links a.active-link { font-weight: 700; color: #000000; }
+
+        /* بدنه اصلی صفحه */
+        .article-container {
+            max-width: 780px;
+            width: 100%;
+            margin: 26px auto 52px auto;
+            padding: 0 18px;
+            flex: 1;
+        }
+        .breadcrumb {
+            font-size: 12px;
+            color: var(--muted);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            flex-wrap: wrap;
+        }
+        .breadcrumb a:hover { text-decoration: underline; color: var(--ink); }
+
+        .page-headline {
+            font-size: 30px;
+            font-weight: 900;
+            color: #121212;
+            line-height: 1.42;
+            margin-bottom: 10px;
+        }
+        .page-subtitle {
+            font-size: 15.5px;
+            color: #4a4a4a;
+            line-height: 1.85;
+            margin-bottom: 18px;
+        }
+        .hero-figure {
+            margin: 0 0 20px 0;
+        }
+        .hero-figure img {
+            width: 100%;
+            max-height: 440px;
+            object-fit: cover;
+            display: block;
+            background-color: #f3f3f3;
+            border: 1px solid #eaeaea;
+        }
+        .article-meta {
+            padding: 13px 0;
+            margin-bottom: 26px;
+            border-top: 1px solid #e4e4e4;
+            border-bottom: 1px solid #e4e4e4;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px 16px;
+        }
+        .article-author {
+            font-size: 14px;
+            font-weight: 800;
+            color: #121212;
+        }
+        .article-update {
+            font-size: 12px;
+            color: var(--light-muted);
+            font-weight: 600;
+        }
+
+        
+        
+        .recipe-toc {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 0 0 28px 0;
+            padding-bottom: 18px;
+            border-bottom: 1px solid #e4e4e4;
+        }
+        .recipe-toc a {
+            display: inline-block;
+            padding: 6px 12px;
+            font-size: 13px;
+            font-weight: 700;
+            color: #121212;
+            background-color: #f6f6f6;
+            border: 1px solid #e0e0e0;
+            border-radius: 20px;
+            transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+        }
+        .recipe-toc a:hover,
+        .recipe-toc a.active-pill {
+            background-color: #121212;
+            color: #ffffff;
+            border-color: #121212;
+        }
+        .recipe-section.is-hidden {
+            display: none;
+        }
+        .show-all-wrap {
+            display: none;
+            margin-top: 22px;
+            padding-top: 18px;
+            border-top: 1px solid #e4e4e4;
+            text-align: center;
+        }
+        .show-all-wrap.visible {
+            display: block;
+        }
+        .show-all-btn {
+            display: inline-block;
+            padding: 9px 20px;
+            font-size: 13.5px;
+            font-weight: 700;
+            color: #121212;
+            background-color: #ffffff;
+            border: 1.5px solid #121212;
+            border-radius: 6px;
+            cursor: pointer;
+            font-family: 'Vazirmatn', 'IRANSans', sans-serif;
+            transition: background-color 0.2s, color 0.2s;
+        }
+        .show-all-btn:hover {
+            background-color: #121212;
+            color: #ffffff;
+        }
+        .recipe-section {
+            padding: 28px 0 34px 0;
+            border-bottom: 2px solid #121212;
+            scroll-margin-top: 118px;
+        }
+        .recipe-section:first-of-type {
+            padding-top: 6px;
+        }
+        .recipe-section:last-of-type {
+            border-bottom: none;
+        }
+        .recipe-head {
+            margin-bottom: 14px;
+        }
+        .recipe-title {
+            font-size: 24px;
+            font-weight: 900;
+            color: #121212;
+            line-height: 1.45;
+            margin-bottom: 3px;
+        }
+        .recipe-title-en {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+            font-size: 13px;
+            font-weight: 600;
+            color: #767676;
+            direction: ltr;
+            text-align: right;
+            display: block;
+        }
+        .recipe-photo-figure {
+            margin: 0 0 18px 0;
+        }
+        .recipe-photo-box {
+            width: 100%;
+            aspect-ratio: 16 / 10;
+            max-height: 430px;
+            overflow: hidden;
+            background-color: #f3f3f3;
+            border: 1px solid #eaeaea;
+        }
+        .recipe-photo-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .recipe-info-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 14px;
+            padding: 12px 14px;
+            margin-bottom: 20px;
+            background-color: #fafafa;
+            border: 1px solid #e6e6e6;
+            border-radius: 6px;
+            font-size: 13px;
+            color: #333333;
+        }
+        .recipe-info-item strong {
+            color: #121212;
+            font-weight: 800;
+        }
+        .recipe-subhead {
+            font-size: 16.5px;
+            font-weight: 800;
+            color: #121212;
+            margin: 20px 0 10px 0;
+            padding-right: 10px;
+            border-right: 3px solid #121212;
+        }
+        .recipe-subhead.secondary {
+            font-size: 15px;
+            border-right-color: #567b95;
+            color: #2b2b2b;
+        }
+        .recipe-list {
+            list-style: disc;
+            padding-right: 22px;
+            margin-bottom: 14px;
+        }
+        .recipe-list li {
+            font-size: 15px;
+            color: var(--text);
+            line-height: 1.9;
+            margin-bottom: 6px;
+        }
+        .recipe-steps {
+            list-style: decimal;
+            padding-right: 22px;
+            margin-bottom: 16px;
+        }
+        .recipe-steps li {
+            font-size: 15.5px;
+            color: var(--text);
+            line-height: 1.95;
+            margin-bottom: 10px;
+        }
+        .recipe-note {
+            margin-top: 18px;
+            padding: 14px 16px;
+            background-color: #fafafa;
+            border: 1px solid #e2e2e2;
+            border-right: 3px solid #567b95;
+            font-size: 14.5px;
+            color: #333333;
+            line-height: 1.9;
+        }
+        .recipe-note strong {
+            color: #121212;
+        }
+        @media (max-width: 600px) {
+            .recipe-title { font-size: 20px; }
+            .recipe-list li, .recipe-steps li { font-size: 14.5px; }
+            .recipe-info-bar { font-size: 12.5px; padding: 10px 12px; }
+        }
+
+
+
+        .recipe-cat-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 0 0 14px 0;
+        }
+        .recipe-cat-btn {
+            padding: 7px 14px;
+            font-family: 'Vazirmatn', 'IRANSans', sans-serif;
+            font-size: 13px;
+            font-weight: 800;
+            color: #222222;
+            background-color: #ffffff;
+            border: 1.5px solid #d4d4d4;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+        }
+        .recipe-cat-btn:hover {
+            border-color: #121212;
+        }
+        .recipe-cat-btn.active {
+            background-color: #121212;
+            border-color: #121212;
+            color: #ffffff;
+        }
+        .recipe-group-banner {
+            margin: 10px 0 8px 0;
+            padding: 10px 14px;
+            background-color: #f7f7f7;
+            border-right: 3px solid #121212;
+            font-size: 14px;
+            font-weight: 800;
+            color: #121212;
+        }
+        .recipe-group-banner.archive {
+            margin-top: 26px;
+            border-right-color: #567b95;
+            color: #2c2c2c;
+        }
+        .recipe-group-banner.is-hidden {
+            display: none;
+        }
+        .recipe-cat-badge {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 800;
+            color: #567b95;
+            margin-bottom: 4px;
+        }
+
+        /* فوتر مینیمال سفید */
+        footer {
+            background-color: #ffffff;
+            border-top: 3px double #d5d5d5;
+            padding: 28px 16px 24px 16px;
+            margin-top: auto;
+        }
+        .footer-inner { max-width: 1200px; margin: 0 auto; }
+        .footer-brand { text-align: center; font-size: 19px; font-weight: 900; color: #000000; margin-bottom: 16px; }
+        .footer-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px 24px; margin-bottom: 18px; }
+        .footer-row a { color: #555555; font-size: 12px; white-space: nowrap; }
+        .footer-row a:hover { color: #000000; text-decoration: underline; }
+        .footer-row a.about-link { font-weight: 700; color: var(--ink); }
+        .footer-copyright { text-align: center; color: var(--light-muted); font-size: 11px; line-height: 2; padding-top: 14px; border-top: 1px solid #ececec; }
+
+        @media (max-width: 600px) {
+            .masthead-row { grid-template-columns: 38px 1fr 38px; padding: 10px 0 9px 0; }
+            .masthead-logo { width: 32px; height: 32px; }
+            .masthead-title { font-size: 20px; }
+            .article-container { margin: 20px auto 40px auto; padding: 0 15px; }
+            .page-headline { font-size: 23px; }
+            .page-subtitle { font-size: 14.5px; }
+        }
+    </style>
+    <script>
+        function tryNextImg(img) {
+            const base = img.getAttribute('data-base');
+            const dir = img.getAttribute('data-dir') || '../products/';
+            if (!base) { img.style.opacity = '0'; return; }
+            const capBase = base.charAt(0).toUpperCase() + base.slice(1);
+            const candidates = [
+                dir + base + '.jpeg',
+                dir + base + '.png',
+                dir + base + '.webp',
+                dir + base + '.JPG',
+                dir + base + '.JPEG',
+                dir + base + '.PNG',
+                dir + capBase + '.jpg',
+                dir + capBase + '.jpeg',
+                dir + capBase + '.png',
+                '../' + base + '.jpg',
+                '../' + base + '.jpeg',
+                '../' + base + '.png'
+            ];
+            let step = parseInt(img.getAttribute('data-try') || '0', 10);
+            if (step < candidates.length) {
+                img.setAttribute('data-try', String(step + 1));
+                img.src = candidates[step];
+            } else {
+                img.onerror = null;
+                if (img.closest('figure')) img.closest('figure').style.display = 'none';
+                else img.style.display = 'none';
+            }
+        }
+        window.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('img[data-base]').forEach(function(img) {
+                if (img.complete && img.naturalWidth === 0) tryNextImg(img);
+            });
+        });
+    </script>
+</head>
+<body>
+
+    <header class="nyt-header">
+        <div class="nyt-header-inner">
+            <div class="masthead-row">
+                <button type="button" class="menu-trigger" id="menuBtn" onclick="openDrawer()" aria-label="باز کردن منو">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <a href="../index.html" class="masthead-center">
+                    <img src="../products/logo.png" alt="لوگو گلهای رنگارنگ" class="masthead-logo" onerror="this.style.display='none';">
+                    <span class="masthead-title">گُـلـهاےِ رَنگـارَنـگـــ</span>
+                </a>
+
+                <div aria-hidden="true"></div>
+            </div>
+
+            <div class="subbar-row">
+                <a href="../index.html" class="back-pill">← صفحه اصلی</a>
+                <div class="nyt-live-date" id="nytLiveDate" dir="ltr">Saturday, December 12, 2026</div>
+            </div>
+        </div>
+    </header>
+    <div class="nyt-double-rule" aria-hidden="true"></div>
+
+    <div class="drawer-backdrop" id="drawerBackdrop" onclick="closeDrawer()"></div>
+    <aside class="nav-drawer" id="navDrawer" aria-label="منوی بخش‌ها">
+        <div class="drawer-head">
+            <div class="drawer-brand-wrap">
+                <img src="../products/logo.png" alt="لوگو گلهای رنگارنگ" class="drawer-logo" onerror="this.style.display='none';">
+                <span class="drawer-brand">گُـلـهاےِ رَنگـارَنـگـــ</span>
+            </div>
+            <button type="button" class="drawer-close" onclick="closeDrawer()" aria-label="بستن منو">×</button>
+        </div>
+
+        <div class="drawer-scroll">
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">آمریکا</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="us-news.html">اخبار آمریکا</a>
+                        <a href="government.html">دولت</a>
+                        <a href="elections.html">انتخابات</a>
+                        <a href="society.html">جامعه</a>
+                        <a href="../LASVENTRAS/index.html" class="active-link">اخبار ایالت لاسونتراس</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">جهان</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="world-news.html">اخبار کشورهای جهان</a>
+                        <a href="international.html">روابط بین‌الملل</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">اقتصاد و تجارت</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="economy.html">اقتصاد</a>
+                        <a href="markets.html">بازارهای مالی</a>
+                        <a href="companies.html">شرکت‌ها</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">هنر</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="arts.html">هنر</a>
+                        <a href="cinema.html">سینما</a>
+                        <a href="music.html">موسیقی</a>
+                        <a href="culture.html">فرهنگ</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">سبک زندگی</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="lifestyle.html">سبک زندگی</a>
+                        <a href="travel.html">سفر</a>
+                        <a href="fashion.html">مد</a>
+                        <a href="health.html">سلامت</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">دیدگاه‌ها</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="opinion.html">دیدگاه‌ها</a>
+                        <a href="notes.html">یادداشت‌ها</a>
+                        <a href="editorials.html">سرمقاله‌ها</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">برنامه‌ها</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="video-shows.html">برنامه‌های ویدیویی</a>
+                        <a href="interviews.html">مصاحبه‌ها</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">بازی و سرگرمی</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="games.html">بازی‌ها</a>
+                        <a href="entertainment.html">سرگرمی</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">آشپزی</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="food.html">غذا</a>
+                        <a href="cooking.html">آشپزی</a>
+                        <a href="recipes.html">دستور پخت</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">بررسی محصولات</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="reviews.html">بررسی محصولات</a>
+                        <a href="products-guide.html">معرفی محصولات</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">ورزش</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="sports.html">ورزش</a>
+                        <a href="matches.html">پوشش مسابقات</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <main class="article-container">
+        <nav class="breadcrumb" aria-label="مسیر صفحه">
+            <a href="../index.html">صفحه اصلی</a>
+            <span>/</span>
+            <span>آشپزی</span>
+            <span>/</span>
+            <strong>این هفته چی بپزیم؟</strong>
+        </nav>
+
+        <article>
+            <h1 class="page-headline">این هفته چی بپزیم؟</h1>
+            <p class="page-subtitle">چهار دستور پخت تازه و منتخب برای آخر هفته (۱۲ دسامبر ۲۰۲۶) به همراه آرشیو کامل غذاهای کلاسیک آمریکایی هفته قبل</p>
+
+            <div class="article-meta">
+                <div class="article-author">نویسنده: نیلوفر داوودی</div>
+                <div class="article-update">به‌روزرسانی هفته: ۱۲ دسامبر ۲۰۲۶ • هر هفته به‌روزرسانی می‌شود</div>
+            </div>
+
+            <!-- دسته‌بندی دستور پخت‌ها -->
+            <div class="recipe-cat-tabs" id="recipeCatTabs" role="tablist" aria-label="دسته‌بندی دستور پخت‌ها">
+                <button type="button" class="recipe-cat-btn active" data-cat="thisweek" onclick="showCategory('thisweek')">پیشنهاد این هفته (۴ غذا)</button>
+                <button type="button" class="recipe-cat-btn" data-cat="archive" onclick="showCategory('archive')">آرشیو هفته قبل (کلاسیک‌های آمریکایی)</button>
+                <button type="button" class="recipe-cat-btn" data-cat="all" onclick="showCategory('all')">همه ۸ دستور پخت</button>
+            </div>
+
+            <!-- دسترسی سریع به غذاها -->
+            <nav class="recipe-toc" id="recipeToc" aria-label="فهرست دستور پخت‌ها">
+                <a href="#french-onion" data-target="french-onion" data-cat="thisweek">۱. سوپ پیاز فرانسوی</a>
+                <a href="#whipped-feta" data-target="whipped-feta" data-cat="thisweek">۲. فتای هم‌زده با عسل کاراملی</a>
+                <a href="#sourdough" data-target="sourdough" data-cat="thisweek">۳. خمیرترش خانگی</a>
+                <a href="#danish-cookies" data-target="danish-cookies" data-cat="thisweek">۴. کوکی کره‌ای دانمارکی</a>
+                <a href="#cheeseburger" data-target="cheeseburger" data-cat="archive">چیزبرگر آمریکایی</a>
+                <a href="#wings" data-target="wings" data-cat="archive">بال مرغ بوفالو</a>
+                <a href="#cake" data-target="cake" data-cat="archive">چیزکیک نیویورکی</a>
+                <a href="#cookie" data-target="cookie" data-cat="archive">کوکی شکلاتی آمریکایی</a>
+            </nav>
+
+            <div class="recipe-group-banner" id="bannerThisWeek">پیشنهاد این هفته (۱۲ دسامبر ۲۰۲۶) — ۴ دستور پخت تازه</div>
+
+            <!-- ========================================== -->
+            <!-- ۱. سوپ پیاز فرانسوی                         -->
+            <!-- ========================================== -->
+            <section class="recipe-section" data-cat="thisweek" id="french-onion">
+                <div class="recipe-head">
+                    <span class="recipe-cat-badge">پیشنهاد این هفته • پیش‌غذا و سوپ گرم</span>
+                    <h2 class="recipe-title">۱. سوپ پیاز فرانسوی</h2>
+                    <span class="recipe-title-en">French Onion Soup</span>
+                </div>
+
+                <!-- عکس غذا: 7.jpg در پوشه products -->
+                <figure class="recipe-photo-figure">
+                    <div class="recipe-photo-box">
+                        <img src="../products/7.jpg" data-base="7" data-dir="../products/" alt="سوپ پیاز فرانسوی با نان تست و پنیر ذوب‌شده" onerror="tryNextImg(this)">
+                    </div>
+                </figure>
+
+                <div class="recipe-info-bar">
+                    <span class="recipe-info-item"><strong>زمان آماده‌سازی:</strong> ۱۵ دقیقه</span>
+                    <span class="recipe-info-item"><strong>زمان پخت:</strong> ۱ ساعت و ۱۵ دقیقه</span>
+                    <span class="recipe-info-item"><strong>زمان کل:</strong> ۱ ساعت و ۳۰ دقیقه</span>
+                    <span class="recipe-info-item"><strong>مناسب برای:</strong> ۴ تا ۶ نفر</span>
+                </div>
+
+                <h3 class="recipe-subhead">مواد لازم</h3>
+                <ul class="recipe-list">
+                    <li>پیاز زرد یا قهوه‌ای درشت: ۱.۲۵ کیلوگرم (حدود ۵ تا ۶ عدد بزرگ، پوست‌کنده و نازک خلالی‌شده)</li>
+                    <li>کره بدون نمک: ۱۰۰ گرم (به همراه ۲ قاشق غذاخوری روغن زیتون)</li>
+                    <li>سیر رنده‌شده: ۲ تا ۳ حبه</li>
+                    <li>آرد سفید همه‌منظوره: ۲ قاشق غذاخوری</li>
+                    <li>عصاره گوشت گاو کم‌نمک (یا عصاره مرغ/سبزیجات): ۱.۵ لیتر (۶ پیمانه)</li>
+                    <li>سرکه بالزامیک یا آب سیب طبیعی (یا آب انگور سفید غیرشیرین برای طعم‌دهی دیگ): ۲ قاشق غذاخوری تا نصف پیمانه</li>
+                    <li>سس ووسترشایر (اختیاری): ۱ قاشق غذاخوری</li>
+                    <li>آویشن تازه: ۳ شاخه (یا نصف قاشق چای‌خوری آویشن خشک)</li>
+                    <li>برگ بو: ۲ عدد</li>
+                    <li>نمک و فلفل سیاه تازه آسیاب‌شده: به مقدار لازم</li>
+                </ul>
+
+                <h3 class="recipe-subhead secondary">مواد لازم برای نان پنیری روی سوپ</h3>
+                <ul class="recipe-list">
+                    <li>نان باگت فرانسوی: ۸ برش به ضخامت ۱.۵ سانتی‌متر</li>
+                    <li>پنیر گرویر رنده‌شده (یا ترکیب موزارلا و چدار کهنه): ۲ پیمانه</li>
+                </ul>
+
+                <h3 class="recipe-subhead">طرز تهیه</h3>
+                <ol class="recipe-steps">
+                    <li>کره و روغن زیتون را در یک قابلمه سنگین و گود (مانند قابلمه چدنی) روی حرارت متوسط ذوب کنید. پیازهای نازک خلالی‌شده را اضافه کرده و هم بزنید تا کاملاً به کره آغشته شوند.</li>
+                    <li>حرارت را کم کنید و پیازها را حدود ۳۰ دقیقه بپزید و هر چند دقیقه هم بزنید تا کاملاً نرم و نیمه‌شفاف شوند.</li>
+                    <li>کمی نمک اضافه کنید، حرارت را کمی بالاتر ببرید (متوسط) و ۲۰ تا ۳۰ دقیقه دیگر با هم زدن مرتب به پخت ادامه دهید تا پیازها کاملاً کاراملی، شیرین و به رنگ طلایی-قهوه‌ای عمیق درآیند. مراقب باشید پیازها نسوزند.</li>
+                    <li>سیر رنده‌شده را اضافه کرده و ۱ دقیقه تفت دهید. سپس آرد را روی پیازها بپاشید و ۱ تا ۲ دقیقه دیگر هم بزنید تا خامی آرد گرفته شود.</li>
+                    <li>سرکه بالزامیک (یا آب سیب طبیعی) را برای آزاد کردن طعم‌های کاراملی چسبیده به کف قابلمه اضافه کنید و ۲ دقیقه روی حرارت هم بزنید تا بخار شود.</li>
+                    <li>عصاره گوشت، سس ووسترشایر، برگ بو و شاخه‌های آویشن را اضافه کنید. پس از به جوش آمدن، در قابلمه را بگذارید، شعله را ملایم کنید و اجازه دهید سوپ ۳۰ دقیقه آرام بجوشد تا جا بیفتد. در پایان برگ بو و شاخه‌های آویشن را خارج کرده و نمک و فلفل را اندازه کنید.</li>
+                    <li>هم‌زمان گریل فر را روشن کنید و برش‌های نان باگت را در فر کمی برشته (تست) کنید تا داخل سوپ خمیر نشوند.</li>
+                    <li>سوپ داغ را در کاسه‌های نسوز مخصوص فر بریزید، روی هر کاسه یک یا دو برش نان تست‌شده بگذارید و روی آن را پر از پنیر رنده‌شده کنید.</li>
+                    <li>کاسه‌ها را به مدت ۲ تا ۴ دقیقه زیر گریل فر بگذارید تا پنیر کاملاً ذوب، حباب‌دار و طلایی شود، سپس بلافاصله سرو کنید.</li>
+                </ol>
+
+                <div class="recipe-note">
+                    <strong>نکته آشپزی:</strong> راز اصلی طعم بی‌نظیر سوپ پیاز فرانسوی، صبر و حوصله در کاراملی کردن پیازهاست؛ هرگز این مرحله را عجولانه و با شعله زیاد انجام ندهید. اگر در حین تفت دادن کف قابلمه کمی خشک شد، یک قاشق آب اضافه کنید.
+                </div>
+            </section>
+
+            <!-- ========================================== -->
+            <!-- ۲. پنیر فتای هم‌زده با عسل کاراملی‌شده      -->
+            <!-- ========================================== -->
+            <section class="recipe-section" data-cat="thisweek" id="whipped-feta">
+                <div class="recipe-head">
+                    <span class="recipe-cat-badge">پیشنهاد این هفته • دیپ و پیش‌غذا</span>
+                    <h2 class="recipe-title">۲. پنیر فتای هم‌زده با عسل کاراملی‌شده</h2>
+                    <span class="recipe-title-en">Whipped Feta With Burnt Honey</span>
+                </div>
+
+                <!-- عکس غذا: 8.jpg در پوشه products -->
+                <figure class="recipe-photo-figure">
+                    <div class="recipe-photo-box">
+                        <img src="../products/8.jpg" data-base="8" data-dir="../products/" alt="پنیر فتای هم‌زده با عسل کاراملی‌شده همراه با نان تست و سبزیجات ترد" onerror="tryNextImg(this)">
+                    </div>
+                </figure>
+
+                <div class="recipe-info-bar">
+                    <span class="recipe-info-item"><strong>زمان آماده‌سازی:</strong> ۱۵ دقیقه</span>
+                    <span class="recipe-info-item"><strong>زمان پخت عسل:</strong> ۵ دقیقه</span>
+                    <span class="recipe-info-item"><strong>زمان کل:</strong> ۲۰ دقیقه</span>
+                    <span class="recipe-info-item"><strong>مناسب برای:</strong> ۴ تا ۶ نفر</span>
+                </div>
+
+                <h3 class="recipe-subhead">مواد لازم</h3>
+                <ul class="recipe-list">
+                    <li>پنیر فتای باکیفیت (ترجیحاً قالبی، نه خردشده): ۲۲۵ گرم</li>
+                    <li>ماست یونانی پرچرب و غلیظ: نصف پیمانه (یا ۲ تا ۳ قاشق غذاخوری شیر پرچرب)</li>
+                    <li>روغن زیتون فرابکر: ۲ قاشق غذاخوری (به همراه کمی اضافه برای تزئین)</li>
+                    <li>آب لیموترش تازه: ۱ قاشق غذاخوری (و کمی پوست لیموی رنده‌شده در صورت تمایل)</li>
+                    <li>سیر رنده‌شده خیلی ریز: نصف تا ۱ حبه کوچک</li>
+                    <li>عسل طبیعی: یک‌چهارم پیمانه</li>
+                    <li>فلفل سیاه درشت‌ساب و پولکی نمک دریایی: به مقدار لازم</li>
+                    <li>پول‌بیبر یا فلفل قرمز پرک (اختیاری): نصف قاشق چای‌خوری</li>
+                    <li>نان ساوردو یا باگت تست‌شده و سبزیجات ترد (تربچه، خیار، هویج، نخودفرنگی غلاف‌دار) برای سرو</li>
+                </ul>
+
+                <h3 class="recipe-subhead">طرز تهیه</h3>
+                <ol class="recipe-steps">
+                    <li>اگر پنیر فتای شما خیلی شور است، تکه‌های آن را چند ثانیه زیر آب سرد بشویید و کاملاً خشک کنید. سپس پنیر را به قطعات درشت خرد کرده و داخل غذاساز بریزید.</li>
+                    <li>ماست یونانی، آب لیموترش تازه و سیر رنده‌شده را به پنیر اضافه کنید و دستگاه را بزنید تا مخلوط یکدست شود.</li>
+                    <li>در حالی که غذاساز روشن است، روغن زیتون را به‌آرامی به صورت باریکه اضافه کنید. دیواره‌های کاسه را با لیسک بتراشید و دوباره بزنید تا دیپ کاملاً نرم، پفکی و شبیه خامه غلیظ شود.</li>
+                    <li>برای تهیه عسل کاراملی‌شده (Burnt Honey)، عسل را در یک شیرجوش کوچک روی حرارت متوسط قرار دهید تا به جوش بیاید و شروع به کف کردن کند.</li>
+                    <li>حدود ۲ تا ۴ دقیقه روی حرارت ملایم مراقب آن باشید تا رنگ عسل به کهربایی تیره تغییر کند و عطر کاراملی و کمی دودی بدهد (مراقب باشید نسوزد و تلخ نشود). سپس از روی حرارت بردارید، ۱ قاشق غذاخوری آب گرم یا چند قطره آب لیمو اضافه کنید و هم بزنید تا بعد از سرد شدن سفت نشود.</li>
+                    <li>پنیر فتای هم‌زده را در ظرف سرو بریزید و با پشت قاشق روی آن شیارهای دایره‌ای ایجاد کنید.</li>
+                    <li>عسل کاراملی گرم یا هم‌دما را روی پنیر بریزید، کمی روغن زیتون، فلفل سیاه تازه و در صورت تمایل نمک دریایی یا پسته خردشده بپاشید و کنار نان برشته و سبزیجات ترد سرو کنید.</li>
+                </ol>
+
+                <div class="recipe-note">
+                    <strong>نکته آشپزی:</strong> می‌توانید دیپ پنیر فتا را تا ۳ روز پیش از مهمانی آماده کرده و در یخچال نگه دارید؛ اما بهتر است عسل کاراملی‌شده را درست پیش از سرو روی آن بریزید تا تضاد طعم شورِ خنک و شیرینِ گرم به بهترین شکل حفظ شود.
+                </div>
+            </section>
+
+            <!-- ========================================== -->
+            <!-- ۳. خمیرترش خانگی از صفر                     -->
+            <!-- ========================================== -->
+            <section class="recipe-section" data-cat="thisweek" id="sourdough">
+                <div class="recipe-head">
+                    <span class="recipe-cat-badge">پیشنهاد این هفته • نانوایی خانگی</span>
+                    <h2 class="recipe-title">۳. خمیرترش خانگی از صفر</h2>
+                    <span class="recipe-title-en">Sourdough Starter From Scratch</span>
+                </div>
+
+                <!-- عکس غذا: 9.jpg در پوشه products -->
+                <figure class="recipe-photo-figure">
+                    <div class="recipe-photo-box">
+                        <img src="../products/9.jpg" data-base="9" data-dir="../products/" alt="شیشه خمیرترش خانگی فعال و حباب‌دار" onerror="tryNextImg(this)">
+                    </div>
+                </figure>
+
+                <div class="recipe-info-bar">
+                    <span class="recipe-info-item"><strong>زمان کار روزانه:</strong> ۵ دقیقه</span>
+                    <span class="recipe-info-item"><strong>دوره پرورش:</strong> ۵ تا ۷ روز</span>
+                    <span class="recipe-info-item"><strong>دمای ایده‌آل محیط:</strong> ۲۱ تا ۲۴ درجه سانتی‌گراد</span>
+                </div>
+
+                <h3 class="recipe-subhead">مواد و وسایل لازم</h3>
+                <ul class="recipe-list">
+                    <li>آرد گندم کامل (سبوس‌دار) یا آرد چاودار برای شروع روز اول: ۶۰ گرم (نصف پیمانه)</li>
+                    <li>آرد سفید نان یا آرد همه‌منظوره سفیدنشده (برای تغذیه روزهای بعد): روزانه ۶۰ گرم</li>
+                    <li>آب تصفیه‌شده یا آب بدون کلر ولرم: روزانه ۶۰ گرم (یک‌چهارم پیمانه)</li>
+                    <li>شیشه تمیز و شفاف با دهانه گشاد (مانند شیشه مربای بزرگ) به همراه کش برای علامت زدن ارتفاع</li>
+                    <li>ترازوی آشپزخانه (برای دقت بیشتر) و قاشق یا چنگال</li>
+                </ul>
+
+                <h3 class="recipe-subhead">طرز تهیه گام‌به‌گام (برنامه ۷ روزه)</h3>
+                <ol class="recipe-steps">
+                    <li><strong>روز اول (ساخت پایه):</strong> ۶۰ گرم آرد گندم کامل و ۶۰ گرم آب ولرم تصفیه‌شده را داخل شیشه تمیز بریزید و با چنگال خوب مخلوط کنید تا خمیری غلیظ و بدون گلوله به دست آید. درِ شیشه را به‌صورت شل (بدون چفت کردن کامل) بگذارید و ۲۴ ساعت در جای گرم (حدود ۲۲ تا ۲۴ درجه) قرار دهید.</li>
+                    <li><strong>روز دوم (استراحت و شروع فعالیت):</strong> خمیر را بررسی کنید؛ ممکن است حباب‌های ریز ببینید یا هنوز تغییری نکرده باشد. می‌توانید در پایان روز دوم بدون نیاز به دور ریختن یا با دور ریختن نیمی از آن، تغذیه را شروع کنید و دوباره ۲۴ ساعت استراحت دهید.</li>
+                    <li><strong>روز سوم (نخستین تغذیه اصلی):</strong> نیمی از خمیر (حدود ۶۰ گرم) را از شیشه خارج و دور بریزید. سپس ۶۰ گرم آرد سفید همه‌منظوره و ۶۰ گرم آب ولرم به باقی‌مانده اضافه کرده و خوب هم بزنید تا بافتی شبیه مایه پنکیک غلیظ یا ماست پیدا کند. دیواره‌ها را تمیز کرده، یک کش دور شیشه روی سطح خمیر بگذارید و ۲۴ ساعت استراحت دهید.</li>
+                    <li><strong>روز چهارم و پنجم (تقویت مخمرهای وحشی):</strong> هر ۲۴ ساعت یک‌بار دوباره نیمی از خمیر را بردارید و ۶۰ گرم آرد سفید + ۶۰ گرم آب ولرم اضافه کنید. در این روزها حباب‌ها بیشتر می‌شوند و بوی مطبوع و کمی ترشِ شبیه ماست یا میوه حس خواهید کرد.</li>
+                    <li><strong>روز ششم و هفتم (آماده شدن برای پخت نان):</strong> همین روند تغذیه را ادامه دهید (در صورت فعال شدن سریع، می‌توانید هر ۱۲ ساعت تغذیه کنید). زمانی که خمیرترش ظرف ۴ تا ۶ ساعت پس از تغذیه کاملاً حباب‌دار شد و حجم آن به دو برابر علامت کش رسید، خمیرترش شما آماده پخت نان است.</li>
+                    <li><strong>تست شناوری و نگهداری:</strong> یک قاشق چای‌خوری از خمیرترشِ به اوج رسیده را داخل لیوان آب بیندازید؛ اگر روی آب شناور ماند، کاملاً فعال است. پس از آماده شدن، می‌توانید آن را در یخچال نگه دارید و هفته‌ای یک‌بار تغذیه کنید.</li>
+                </ol>
+
+                <div class="recipe-note">
+                    <strong>نکته آشپزی:</strong> رایج‌ترین دلیل فعال نشدن خمیرترش، سرد بودن آشپزخانه یا وجود کلر در آب لوله‌کشی است. از آب تصفیه‌شده یا آب جوشیده سردشده استفاده کنید و شیشه را در محیطی گرم (مثلاً داخل فرِ خاموش با چراغ روشن) قرار دهید.
+                </div>
+            </section>
+
+            <!-- ========================================== -->
+            <!-- ۴. کوکی کره‌ای دانمارکی                     -->
+            <!-- ========================================== -->
+            <section class="recipe-section" data-cat="thisweek" id="danish-cookies">
+                <div class="recipe-head">
+                    <span class="recipe-cat-badge">پیشنهاد این هفته • شیرینی و دسر</span>
+                    <h2 class="recipe-title">۴. کوکی کره‌ای دانمارکی</h2>
+                    <span class="recipe-title-en">Danish Butter Cookies</span>
+                </div>
+
+                <!-- عکس غذا: 10.jpg در پوشه products -->
+                <figure class="recipe-photo-figure">
+                    <div class="recipe-photo-box">
+                        <img src="../products/10.jpg" data-base="10" data-dir="../products/" alt="کوکی‌های کره‌ای دانمارکی حلقه‌ای و شکوفه‌ای طلایی" onerror="tryNextImg(this)">
+                    </div>
+                </figure>
+
+                <div class="recipe-info-bar">
+                    <span class="recipe-info-item"><strong>زمان آماده‌سازی:</strong> ۲۰ دقیقه</span>
+                    <span class="recipe-info-item"><strong>استراحت در یخچال:</strong> ۱۵ دقیقه</span>
+                    <span class="recipe-info-item"><strong>زمان پخت:</strong> ۲۰ دقیقه (کل: ۵۵ دقیقه)</span>
+                    <span class="recipe-info-item"><strong>تعداد:</strong> حدود ۲۴ عدد</span>
+                </div>
+
+                <h3 class="recipe-subhead">مواد لازم</h3>
+                <ul class="recipe-list">
+                    <li>کره بدون نمک هم‌دمای محیط (نرم اما نه آب‌شده): ۱۴۰ گرم (۱۰ قاشق غذاخوری)</li>
+                    <li>شکر دانه‌ریز (شکر قنادى یا شکر سفید آسیاب‌شده به مدت ۲۰ ثانیه، نه پودر قند): ۱۱۰ گرم (نصف پیمانه + ۱ قاشق غذاخوری)</li>
+                    <li>زرده تخم‌مرغ درشت: ۱ عدد</li>
+                    <li>عصاره وانیل خالص: ۱ قاشق چای‌خوری</li>
+                    <li>آرد سفید همه‌منظوره: ۲۰۰ گرم (۱ و دو‌سوم پیمانه)</li>
+                    <li>نمک ریز: نصف قاشق چای‌خوری</li>
+                    <li>شیر پرچرب هم‌دمای محیط: ۱ قاشق غذاخوری (در صورت نیاز نیم تا ۱ قاشق چای‌خوری بیشتر)</li>
+                    <li>شکر درشت برای پاشیدن روی کوکی‌ها پیش از پخت (اختیاری): ۲ قاشق غذاخوری</li>
+                </ul>
+
+                <h3 class="recipe-subhead">طرز تهیه</h3>
+                <ol class="recipe-steps">
+                    <li>فر را روی ۱۷۵ درجه سانتی‌گراد (۳۵۰ درجه فارنهایت) گرم کنید و کف دو سینی فر را با کاغذ روغنی بپوشانید.</li>
+                    <li>آرد و نمک را در کاسه‌ای جداگانه با هم مخلوط و الک کنید.</li>
+                    <li>کره نرم‌شده و شکر دانه‌ریز را در کاسه همزن بریزید و حدود ۶۰ تا ۹۰ ثانیه بزنید تا فقط نرم و کرمی شوند (زیاد نزنید که بیش از حد پف کند، وگرنه طرح ماسوره در فر محو می‌شود).</li>
+                    <li>زرده تخم‌مرغ و عصاره وانیل را اضافه کرده و به مدت ۳۰ ثانیه مخلوط کنید تا یکدست شوند.</li>
+                    <li>مخلوط آرد را کم‌کم با دور کند همزن یا لیسک اضافه کنید. سپس شیر پرچرب را بریزید و حدود ۲۰ تا ۳۰ ثانیه مخلوط کنید تا خمیری نرم، لطیف و قابل پایپ کردن با قیف شکل بگیرد.</li>
+                    <li>خمیر را داخل قیف پارچه‌ای یا یک‌بارمصرف ضخیم با ماسوره ستاره‌ای باز (مانند 1M یا 8B) بریزید و با فاصله روی سینی فر به شکل حلقه، شکوفه یا چوب‌شور (پرتزل) پایپ کنید. در صورت تمایل کمی شکر درشت روی آن‌ها بپاشید.</li>
+                    <li>سینی کوکی‌های شکل‌داده‌شده را ۱۵ دقیقه داخل یخچال قرار دهید تا کره خنک شود و کوکی‌ها هنگام پخت شکل زیبای خود را کاملاً حفظ کنند.</li>
+                    <li>کوکی‌ها را به مدت ۱۸ تا ۲۰ دقیقه در فر بپزید تا زیر و لبه‌های آن‌ها طلایی ملایم شود، در حالی که مرکزشان روشن و کره‌ای باقی می‌ماند.</li>
+                    <li>پس از خروج از فر، ۵ دقیقه روی سینی استراحت دهید و سپس روی توری خنک‌کننده منتقل کنید تا کاملاً ترد و شکننده شوند.</li>
+                </ol>
+
+                <div class="recipe-note">
+                    <strong>نکته آشپزی:</strong> استفاده از زرده تخم‌مرغ به‌تنهایی (بدون سفیده) و شکر دانه‌ریز به جای پودر قند، دقیقاً همان بافت ترد و کره‌ایِ معروف جعبه‌های آبی دانمارکی را ایجاد می‌کند. کوکی‌های خنک‌شده در ظرف دربسته تا ۲ هفته تازه می‌مانند.
+                </div>
+            </section>
+
+            <div class="recipe-group-banner archive" id="bannerArchive">آرشیو هفته قبل — غذاهای کلاسیک آمریکایی</div>
+
+
+            <!-- ========================================== -->
+            <!-- ۱. چیزبرگر آمریکایی                         -->
+            <!-- ========================================== -->
+            <section class="recipe-section" data-cat="archive" id="cheeseburger">
+                <div class="recipe-head">
+                    <h2 class="recipe-title">۱. چیزبرگر آمریکایی</h2>
+                    <span class="recipe-title-en">Classic Cheeseburger</span>
+                </div>
+
+                <!-- عکس غذا: burger.jpg در پوشه products -->
+                <figure class="recipe-photo-figure">
+                    <div class="recipe-photo-box">
+                        <img src="../products/burger.jpg" data-base="burger" data-dir="../products/" alt="چیزبرگر آمریکایی" onerror="tryNextImg(this)">
+                    </div>
+                </figure>
+
+                <div class="recipe-info-bar">
+                    <span class="recipe-info-item"><strong>زمان آماده‌سازی:</strong> ۱۵ دقیقه</span>
+                    <span class="recipe-info-item"><strong>زمان پخت:</strong> ۱۵ دقیقه</span>
+                    <span class="recipe-info-item"><strong>مناسب برای:</strong> ۲ نفر</span>
+                </div>
+
+                <h3 class="recipe-subhead">مواد لازم</h3>
+                <ul class="recipe-list">
+                    <li>گوشت چرخ‌کرده: ۳۰۰ گرم</li>
+                    <li>نان همبرگر: ۲ عدد</li>
+                    <li>پنیر چدار: ۲ ورقه</li>
+                    <li>کاهو: ۲ برگ</li>
+                    <li>گوجه‌فرنگی: ۱ عدد</li>
+                    <li>خیارشور: ۲ عدد</li>
+                    <li>پیاز: نصف عدد</li>
+                    <li>نمک و فلفل سیاه: به مقدار لازم</li>
+                    <li>روغن یا کره: کمی</li>
+                </ul>
+
+                <h3 class="recipe-subhead secondary">مواد لازم برای سس مخصوص</h3>
+                <ul class="recipe-list">
+                    <li>مایونز: ۲ قاشق غذاخوری</li>
+                    <li>کچاپ: ۱ قاشق غذاخوری</li>
+                    <li>خردل: ۱ قاشق چای‌خوری</li>
+                    <li>خیارشور خردشده: ۱ قاشق غذاخوری</li>
+                </ul>
+
+                <h3 class="recipe-subhead">طرز تهیه</h3>
+                <ol class="recipe-steps">
+                    <li>ابتدا گوشت چرخ‌کرده را به دو قسمت تقسیم کنید و هر قسمت را به شکل یک دایره پهن درآورید.</li>
+                    <li>دو طرف گوشت را با نمک و فلفل سیاه مزه‌دار کنید.</li>
+                    <li>یک تابه را روی حرارت متوسط رو به بالا قرار دهید و کمی روغن اضافه کنید.</li>
+                    <li>گوشت‌ها را داخل تابه قرار دهید و هر طرف را حدود ۳ تا ۵ دقیقه بپزید تا کاملاً مغزپخت شوند.</li>
+                    <li>در دقایق پایانی، یک ورقه پنیر چدار روی هر همبرگر قرار دهید تا با حرارت گوشت آب شود.</li>
+                    <li>برای تهیه سس، مایونز، کچاپ، خردل و خیارشور خردشده را با یکدیگر مخلوط کنید.</li>
+                    <li>نان‌های همبرگر را از وسط برش دهید و قسمت داخلی آن‌ها را با کمی کره در تابه برشته کنید.</li>
+                    <li>در نهایت سس را روی نان بمالید و کاهو، گوشت، پنیر، گوجه‌فرنگی، پیاز و خیارشور را روی آن قرار دهید.</li>
+                </ol>
+
+                <div class="recipe-note">
+                    <strong>نکته آشپزی:</strong> استفاده از پنیر چدار و نان برشته‌شده با کره، طعم این همبرگر را به نسخه کلاسیک آمریکایی نزدیک‌تر می‌کند. دمای داخلی گوشت چرخ‌کرده باید به ۷۱ درجه سانتی‌گراد برسد.
+                </div>
+            </section>
+
+            <!-- ========================================== -->
+            <!-- ۲. بال مرغ بوفالو                           -->
+            <!-- ========================================== -->
+            <section class="recipe-section" data-cat="archive" id="wings">
+                <div class="recipe-head">
+                    <h2 class="recipe-title">۲. بال مرغ بوفالو</h2>
+                    <span class="recipe-title-en">Buffalo Wings</span>
+                </div>
+
+                <!-- عکس غذا: wings.jpg در پوشه products -->
+                <figure class="recipe-photo-figure">
+                    <div class="recipe-photo-box">
+                        <img src="../products/wings.jpg" data-base="wings" data-dir="../products/" alt="بال مرغ بوفالو" onerror="tryNextImg(this)">
+                    </div>
+                </figure>
+
+                <div class="recipe-info-bar">
+                    <span class="recipe-info-item"><strong>زمان آماده‌سازی:</strong> ۱۵ دقیقه</span>
+                    <span class="recipe-info-item"><strong>زمان پخت:</strong> ۴۰ تا ۴۵ دقیقه</span>
+                    <span class="recipe-info-item"><strong>مناسب برای:</strong> ۲ نفر</span>
+                </div>
+
+                <h3 class="recipe-subhead">مواد لازم</h3>
+                <ul class="recipe-list">
+                    <li>بال مرغ: ۵۰۰ گرم</li>
+                    <li>پودر سیر: نصف قاشق چای‌خوری</li>
+                    <li>پاپریکا: ۱ قاشق چای‌خوری</li>
+                    <li>نشاسته ذرت: ۱ قاشق غذاخوری</li>
+                    <li>نمک و فلفل: به مقدار لازم</li>
+                    <li>روغن: کمی</li>
+                </ul>
+
+                <h3 class="recipe-subhead secondary">مواد لازم برای سس بوفالو</h3>
+                <ul class="recipe-list">
+                    <li>سس تند فلفلی: ۳ قاشق غذاخوری</li>
+                    <li>کره: ۳۰ گرم</li>
+                    <li>سرکه سفید: ۱ قاشق چای‌خوری</li>
+                    <li>پودر سیر: کمی</li>
+                    <li>عسل: نصف قاشق چای‌خوری (اختیاری)</li>
+                </ul>
+
+                <h3 class="recipe-subhead">طرز تهیه</h3>
+                <ol class="recipe-steps">
+                    <li>بال‌های مرغ را بشویید و با دستمال کاملاً خشک کنید.</li>
+                    <li>پودر سیر، پاپریکا، نشاسته ذرت، نمک و فلفل را با بال مرغ مخلوط کنید.</li>
+                    <li>فر را روی ۲۲۰ درجه سانتی‌گراد تنظیم و از قبل گرم کنید.</li>
+                    <li>بال‌ها را روی سینی فر، ترجیحاً روی توری مخصوص، بچینید.</li>
+                    <li>مرغ‌ها را حدود ۴۰ تا ۴۵ دقیقه بپزید و در نیمه زمان آن‌ها را برگردانید تا هر دو طرف طلایی و ترد شوند.</li>
+                    <li>برای تهیه سس، کره را در یک قابلمه کوچک با حرارت ملایم آب کنید.</li>
+                    <li>سس تند، سرکه، پودر سیر و عسل را به آن اضافه کنید و هم بزنید.</li>
+                    <li>بال‌های پخته‌شده را داخل یک ظرف بزرگ بریزید و سس را روی آن‌ها اضافه کنید.</li>
+                    <li>مواد را به‌آرامی مخلوط کنید تا تمام قسمت‌های مرغ به سس آغشته شوند.</li>
+                </ol>
+
+                <div class="recipe-note">
+                    <strong>نحوه سرو:</strong> بال مرغ بوفالو معمولاً همراه با کرفس خردشده و سس رنچ یا سس پنیر آبی سرو می‌شود. دمای داخلی مرغ باید به ۷۴ درجه سانتی‌گراد برسد.
+                </div>
+            </section>
+
+            <!-- ========================================== -->
+            <!-- ۳. چیزکیک نیویورکی                          -->
+            <!-- ========================================== -->
+            <section class="recipe-section" data-cat="archive" id="cake">
+                <div class="recipe-head">
+                    <h2 class="recipe-title">۳. چیزکیک نیویورکی</h2>
+                    <span class="recipe-title-en">New York Cheesecake</span>
+                </div>
+
+                <!-- عکس غذا: cake.jpg در پوشه products -->
+                <figure class="recipe-photo-figure">
+                    <div class="recipe-photo-box">
+                        <img src="../products/cake.jpg" data-base="cake" data-dir="../products/" alt="چیزکیک نیویورکی" onerror="tryNextImg(this)">
+                    </div>
+                </figure>
+
+                <div class="recipe-info-bar">
+                    <span class="recipe-info-item"><strong>زمان آماده‌سازی:</strong> ۳۰ دقیقه</span>
+                    <span class="recipe-info-item"><strong>زمان پخت:</strong> ۵۵ تا ۷۰ دقیقه</span>
+                    <span class="recipe-info-item"><strong>زمان استراحت:</strong> حداقل ۶ ساعت در یخچال</span>
+                    <span class="recipe-info-item"><strong>مناسب برای:</strong> ۶ تا ۸ نفر</span>
+                </div>
+
+                <h3 class="recipe-subhead">مواد لازم برای پایه بیسکویتی</h3>
+                <ul class="recipe-list">
+                    <li>بیسکویت پتی‌بور یا دایجستیو: ۱۸۰ گرم</li>
+                    <li>کره آب‌شده: ۸۰ گرم</li>
+                </ul>
+
+                <h3 class="recipe-subhead secondary">مواد لازم برای لایه پنیری</h3>
+                <ul class="recipe-list">
+                    <li>پنیر خامه‌ای: ۴۰۰ گرم</li>
+                    <li>شکر: ۱۲۰ گرم</li>
+                    <li>تخم‌مرغ: ۲ عدد</li>
+                    <li>خامه صبحانه: ۱۵۰ گرم</li>
+                    <li>وانیل: نصف قاشق چای‌خوری</li>
+                    <li>آرد سفید: ۱ قاشق غذاخوری</li>
+                    <li>آب‌لیمو: ۱ قاشق چای‌خوری</li>
+                </ul>
+
+                <h3 class="recipe-subhead">طرز تهیه</h3>
+                <ol class="recipe-steps">
+                    <li>ابتدا بیسکویت‌ها را کاملاً پودر کنید.</li>
+                    <li>کره آب‌شده را به بیسکویت اضافه کنید و هم بزنید تا ترکیبی شبیه شن مرطوب به دست آید.</li>
+                    <li>مخلوط را کف قالب کمربندی ۱۸ سانتی‌متری بریزید و با پشت قاشق کاملاً فشرده کنید.</li>
+                    <li>قالب را حدود ۱۵ دقیقه در یخچال قرار دهید.</li>
+                    <li>پنیر خامه‌ای و شکر را با همزن با سرعت کم مخلوط کنید تا یکدست شوند.</li>
+                    <li>تخم‌مرغ‌ها را یکی‌یکی اضافه کنید و بعد از هر بار اضافه کردن، مواد را به‌آرامی هم بزنید.</li>
+                    <li>خامه، وانیل، آرد و آب‌لیمو را اضافه کنید و مخلوط را تا زمانی که کاملاً یکدست شود هم بزنید.</li>
+                    <li>مواد پنیری را روی پایه بیسکویتی بریزید.</li>
+                    <li>فر را از قبل روی ۱۶۰ درجه سانتی‌گراد گرم کنید.</li>
+                    <li>قالب را به مدت ۵۵ تا ۷۰ دقیقه در فر قرار دهید. مرکز چیزکیک باید هنگام خارج کردن کمی لرزان باشد.</li>
+                    <li>فر را خاموش کنید و اجازه دهید کیک با در نیمه‌باز به‌آرامی خنک شود.</li>
+                    <li>پس از خنک شدن، چیزکیک را حداقل ۶ ساعت در یخچال قرار دهید.</li>
+                </ol>
+
+                <div class="recipe-note">
+                    <strong>نکته آشپزی:</strong> راز یک چیزکیک نیویورکی خوب، بافت متراکم و خامه‌ای آن است. برای جلوگیری از ترک خوردن سطح کیک، مواد را بیش از حد هم نزنید و اجازه دهید کیک به‌آرامی خنک شود.
+                </div>
+            </section>
+
+            <!-- ========================================== -->
+            <!-- ۴. کوکی شکلاتی آمریکایی                    -->
+            <!-- ========================================== -->
+            <section class="recipe-section" data-cat="archive" id="cookie">
+                <div class="recipe-head">
+                    <h2 class="recipe-title">۴. کوکی شکلاتی آمریکایی</h2>
+                    <span class="recipe-title-en">Chocolate Chip Cookies</span>
+                </div>
+
+                <!-- عکس غذا: cookie.jpg در پوشه products -->
+                <figure class="recipe-photo-figure">
+                    <div class="recipe-photo-box">
+                        <img src="../products/cookie.jpg" data-base="cookie" data-dir="../products/" alt="کوکی شکلاتی آمریکایی" onerror="tryNextImg(this)">
+                    </div>
+                </figure>
+
+                <div class="recipe-info-bar">
+                    <span class="recipe-info-item"><strong>زمان آماده‌سازی:</strong> ۱۵ دقیقه</span>
+                    <span class="recipe-info-item"><strong>زمان استراحت خمیر:</strong> ۳۰ دقیقه</span>
+                    <span class="recipe-info-item"><strong>زمان پخت:</strong> ۱۰ تا ۱۳ دقیقه</span>
+                    <span class="recipe-info-item"><strong>تعداد:</strong> حدود ۱۲ عدد</span>
+                </div>
+
+                <h3 class="recipe-subhead">مواد لازم</h3>
+                <ul class="recipe-list">
+                    <li>آرد سفید: ۲۰۰ گرم</li>
+                    <li>کره نرم‌شده: ۱۱۰ گرم</li>
+                    <li>شکر قهوه‌ای: ۱۰۰ گرم</li>
+                    <li>شکر سفید: ۵۰ گرم</li>
+                    <li>تخم‌مرغ: ۱ عدد</li>
+                    <li>وانیل: نصف قاشق چای‌خوری</li>
+                    <li>جوش شیرین: نصف قاشق چای‌خوری</li>
+                    <li>نمک: یک‌چهارم قاشق چای‌خوری</li>
+                    <li>شکلات چیپسی یا خردشده: ۱۵۰ گرم</li>
+                </ul>
+
+                <h3 class="recipe-subhead">طرز تهیه</h3>
+                <ol class="recipe-steps">
+                    <li>کره نرم‌شده را همراه با شکر سفید و شکر قهوه‌ای داخل یک ظرف بریزید و مخلوط کنید تا بافتی نرم و یکدست پیدا کند.</li>
+                    <li>تخم‌مرغ و وانیل را اضافه کنید و هم بزنید.</li>
+                    <li>آرد، جوش شیرین و نمک را در ظرف دیگری مخلوط کنید.</li>
+                    <li>مواد خشک را به‌آرامی به ترکیب کره اضافه کنید و هم بزنید تا خمیر شکل بگیرد.</li>
+                    <li>شکلات چیپسی یا شکلات خردشده را به خمیر اضافه کنید.</li>
+                    <li>خمیر را حدود ۳۰ دقیقه داخل یخچال قرار دهید.</li>
+                    <li>فر را روی ۱۸۰ درجه سانتی‌گراد گرم کنید.</li>
+                    <li>از خمیر گلوله‌های تقریباً هم‌اندازه درست کنید و با فاصله روی سینی پوشیده‌شده با کاغذ روغنی قرار دهید.</li>
+                    <li>کوکی‌ها را حدود ۱۰ تا ۱۳ دقیقه بپزید تا لبه‌های آن‌ها طلایی شود.</li>
+                    <li>پس از خارج کردن از فر، اجازه دهید کوکی‌ها حدود ۱۰ دقیقه روی سینی باقی بمانند تا بافتشان تثبیت شود.</li>
+                </ol>
+
+                <div class="recipe-note">
+                    <strong>نکته آشپزی:</strong> نرم بودن مرکز کوکی‌ها پس از خروج از فر طبیعی است. پس از خنک شدن، لبه‌ها کمی ترد و مرکز آن‌ها نرم و شکلاتی خواهد بود.
+                </div>
+            </section>
+
+            <div class="show-all-wrap" id="showAllWrap">
+                <button type="button" class="show-all-btn" onclick="showCategory('thisweek')">مشاهده همه ۴ دستور پخت این هفته</button>
+                <button type="button" class="show-all-btn" style="margin-right:8px;" onclick="showCategory('all')">مشاهده کل آرشیو (۸ غذا)</button>
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-brand">گُـلـهاےِ رَنگـارَنـگـــ</div>
+            <div class="footer-row">
+                <a href="../pages/terms.html">Terms of Use</a>
+                <a href="../pages/privacy.html">Privacy Policy</a>
+                <a href="../pages/cookies.html">+Manage Cookies</a>
+                <a href="../pages/adchoices.html">Ad Choices</a>
+                <a href="../pages/accessibility.html">Accessibility & CC</a>
+                <a href="../pages/newsletters.html">Newsletters</a>
+                <a href="../pages/transcripts.html">Transcripts</a>
+                <a href="../pages/sitemap.html">Sitemap</a>
+                <a href="../pages/about.html" class="about-link">درباره ما</a>
+            </div>
+            <div class="footer-copyright">
+                <p dir="ltr">© 2026 Golhaye Rangarang Company</p>
+            </div>
+        </div>
+    </footer>
+
+        <script>
+        (function updateEnglishDate() {
+            const el = document.getElementById('nytLiveDate');
+            if (!el) return;
+            function renderDate() {
+                const now = new Date();
+                el.textContent = new Intl.DateTimeFormat('en-US', {
+                    weekday: 'long', month: 'long', day: 'numeric', year: 'numeric'
+                }).format(now);
+            }
+            renderDate();
+            setInterval(renderDate, 60000);
+        })();
+
+        function openDrawer() {
+            const drawer = document.getElementById('navDrawer');
+            const backdrop = document.getElementById('drawerBackdrop');
+            const btn = document.getElementById('menuBtn');
+            if (drawer.classList.contains('open')) {
+                closeDrawer();
+            } else {
+                drawer.classList.add('open');
+                backdrop.classList.add('open');
+                btn.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        function closeDrawer() {
+            document.getElementById('navDrawer').classList.remove('open');
+            document.getElementById('drawerBackdrop').classList.remove('open');
+            document.getElementById('menuBtn').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        function toggleAcc(button) {
+            const item = button.closest('.nav-acc-item');
+            const wasExpanded = item.classList.contains('expanded');
+            document.querySelectorAll('.nav-acc-item.expanded').forEach((openItem) => {
+                openItem.classList.remove('expanded');
+            });
+            if (!wasExpanded) item.classList.add('expanded');
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeDrawer();
+        });
+
+        /* نگاشت نام‌های مستعار همه ۸ دستور پخت */
+        const RECIPE_ALIAS = {
+            'french-onion': 'french-onion',
+            'onion-soup': 'french-onion',
+            'soup': 'french-onion',
+            'whipped-feta': 'whipped-feta',
+            'feta': 'whipped-feta',
+            'honey-feta': 'whipped-feta',
+            'sourdough': 'sourdough',
+            'starter': 'sourdough',
+            'danish-cookies': 'danish-cookies',
+            'danish': 'danish-cookies',
+            'butter-cookies': 'danish-cookies',
+            'cheeseburger': 'cheeseburger',
+            'burger': 'cheeseburger',
+            'classic-cheeseburger': 'cheeseburger',
+            'wings': 'wings',
+            'buffalo-wings': 'wings',
+            'cake': 'cake',
+            'ny-cheesecake': 'cake',
+            'cheesecake': 'cake',
+            'cookie': 'cookie',
+            'chocolate-chip-cookies': 'cookie',
+            'cookies': 'cookie'
+        };
+
+        function showCategory(cat, updateUrl) {
+            const validCat = (cat === 'archive' || cat === 'all') ? cat : 'thisweek';
+            const sections = document.querySelectorAll('.recipe-section');
+            const catBtns = document.querySelectorAll('#recipeCatTabs .recipe-cat-btn');
+            const pills = document.querySelectorAll('#recipeToc a');
+            const bannerThisWeek = document.getElementById('bannerThisWeek');
+            const bannerArchive = document.getElementById('bannerArchive');
+            const showAllWrap = document.getElementById('showAllWrap');
+
+            sections.forEach((sec) => {
+                const sc = sec.getAttribute('data-cat');
+                if (validCat === 'all') {
+                    sec.classList.remove('is-hidden');
+                } else {
+                    sec.classList.toggle('is-hidden', sc !== validCat);
+                }
+            });
+
+            if (bannerThisWeek) bannerThisWeek.classList.toggle('is-hidden', validCat === 'archive');
+            if (bannerArchive) bannerArchive.classList.toggle('is-hidden', validCat === 'thisweek');
+
+            catBtns.forEach((b) => b.classList.toggle('active', b.getAttribute('data-cat') === validCat));
+            pills.forEach((p) => {
+                p.classList.remove('active-pill');
+                const pc = p.getAttribute('data-cat');
+                p.style.display = (validCat === 'all' || pc === validCat) ? 'inline-block' : 'none';
+            });
+
+            if (showAllWrap) showAllWrap.classList.remove('visible');
+
+            if (updateUrl !== false) {
+                if (validCat === 'thisweek') {
+                    history.replaceState(null, '', window.location.pathname);
+                } else {
+                    history.replaceState(null, '', window.location.pathname + '?cat=' + validCat);
+                }
+            }
+            window.scrollTo(0, 0);
+        }
+
+        function showRecipe(target, updateUrl) {
+            const normalized = RECIPE_ALIAS[target];
+            if (!normalized) {
+                showCategory('thisweek', updateUrl);
+                return;
+            }
+            const sections = document.querySelectorAll('.recipe-section');
+            const catBtns = document.querySelectorAll('#recipeCatTabs .recipe-cat-btn');
+            const pills = document.querySelectorAll('#recipeToc a');
+            const bannerThisWeek = document.getElementById('bannerThisWeek');
+            const bannerArchive = document.getElementById('bannerArchive');
+            const showAllWrap = document.getElementById('showAllWrap');
+
+            let selectedCat = 'thisweek';
+            sections.forEach((sec) => {
+                const match = sec.id === normalized;
+                sec.classList.toggle('is-hidden', !match);
+                if (match) selectedCat = sec.getAttribute('data-cat') || 'thisweek';
+            });
+
+            if (bannerThisWeek) bannerThisWeek.classList.add('is-hidden');
+            if (bannerArchive) bannerArchive.classList.add('is-hidden');
+
+            catBtns.forEach((b) => b.classList.toggle('active', b.getAttribute('data-cat') === selectedCat));
+            pills.forEach((p) => {
+                const pc = p.getAttribute('data-cat');
+                p.style.display = (pc === selectedCat) ? 'inline-block' : 'none';
+                p.classList.toggle('active-pill', p.getAttribute('data-target') === normalized);
+            });
+
+            if (showAllWrap) showAllWrap.classList.add('visible');
+
+            if (updateUrl !== false) {
+                history.replaceState(null, '', window.location.pathname + '?dish=' + normalized + '#' + normalized);
+            }
+            window.scrollTo(0, 0);
+            setTimeout(() => window.scrollTo(0, 0), 40);
+        }
+
+        function syncFromUrl() {
+            const params = new URLSearchParams(window.location.search);
+            const dish = (params.get('dish') || params.get('food') || '').trim().toLowerCase();
+            const hash = (window.location.hash || '').replace('#', '').trim().toLowerCase();
+            const cat = (params.get('cat') || '').trim().toLowerCase();
+
+            if (dish && RECIPE_ALIAS[dish]) {
+                showRecipe(dish, false);
+            } else if (hash && RECIPE_ALIAS[hash]) {
+                showRecipe(hash, false);
+            } else if (cat === 'archive' || cat === 'all') {
+                showCategory(cat, false);
+            } else {
+                showCategory('thisweek', false);
+            }
+        }
+
+        document.querySelectorAll('#recipeToc a').forEach((a) => {
+            a.addEventListener('click', (e) => {
+                e.preventDefault();
+                showRecipe(a.getAttribute('data-target'), true);
+            });
+        });
+
+        window.addEventListener('hashchange', syncFromUrl);
+        syncFromUrl();
+    </script>
+</body>
+</html>
