@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#ffffff">
-    <meta name="description" content="جنگ ایران می‌تواند نظم نوین جهانی انرژی را رقم بزند - سارا تهماسبی - گُـلـهاےِ رَنگـارَنـگـــ">
+    <meta name="description" content="جنگ ایران می‌تواند نظم نوین جهانی انرژی را رقم بزند - سارا احمدی - گُـلـهاےِ رَنگـارَنـگـــ">
 
     <link rel="icon" type="image/png" href="../products/icon-512.png?v=2">
     <link rel="apple-touch-icon" href="../products/icon-512.png?v=2">
@@ -695,45 +695,32 @@
         }
 
 
-        /* بلوک استاندارد نویسنده (مطابق الگوی تک‌نویسنده و چندنویسنده با زوم چهره) */
+        /* بلوک نویسنده با عکس دایره‌ای زوم‌شده روی چهره (سبک مینیمال روزنامه‌ای) */
         .author-byline-block {
-            padding: 6px 0 4px 0;
-            margin: 4px 0 26px 0;
+            padding: 8px 0 10px 0;
+            margin: 6px 0 22px 0;
             display: flex;
             flex-direction: column;
             align-items: flex-start;
-            gap: 12px;
+            gap: 10px;
         }
-        /* حالت تک‌نویسنده: عکس دایره‌ای کنار نام و سمت */
-        .author-byline-block.single-author .author-top-row {
+        .author-single-row {
             display: flex;
             align-items: center;
-            gap: 14px;
-            width: 100%;
-        }
-        .author-byline-block.single-author .author-text-stack {
-            display: flex;
-            flex-direction: column;
-            gap: 2px;
-            min-width: 0;
-        }
-        /* حالت چندنویسنده: ردیف عکس‌ها بالا، نام‌ها و توضیح پایین */
-        .author-byline-block.multi-author {
-            gap: 10px;
+            gap: 12px;
         }
         .author-avatars-row {
             display: flex;
             align-items: center;
             gap: 10px;
-            flex-wrap: wrap;
         }
         .author-avatar-circle {
-            width: 58px;
-            height: 58px;
+            width: 52px;
+            height: 52px;
             border-radius: 50%;
             overflow: hidden;
             background-color: #f0f0f0;
-            border: 1px solid rgba(0, 0, 0, 0.08);
+            border: 1px solid #e6e6e6;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -744,9 +731,9 @@
             width: 100%;
             height: 100%;
             object-fit: cover;
-            object-position: 50% 20%;
+            object-position: center 20%;
             transform: scale(1.28);
-            transform-origin: 50% 22%;
+            transform-origin: center 22%;
             display: block;
             position: relative;
             z-index: 2;
@@ -757,7 +744,7 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 16px;
+            font-size: 14px;
             font-weight: 800;
             color: #555555;
             background-color: #efefef;
@@ -767,43 +754,30 @@
             font-size: 15px;
             font-weight: 800;
             color: #121212;
-            line-height: 1.55;
+            line-height: 1.5;
         }
         .author-byline-names span {
             text-decoration: underline;
-            text-decoration-color: #767676;
             text-decoration-thickness: 1px;
+            text-decoration-color: #666666;
             text-underline-offset: 4px;
         }
-        .author-byline-bio {
-            font-size: 13.5px;
-            color: #3a3a3a;
-            line-height: 1.68;
-        }
         .author-byline-date {
-            font-size: 12.5px;
-            color: #4a4a4a;
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            gap: 6px 14px;
+            font-size: 13px;
+            color: #555555;
+            font-weight: 500;
+            line-height: 1.5;
         }
         @media (max-width: 600px) {
             .author-avatar-circle {
-                width: 54px;
-                height: 54px;
-            }
-            .author-byline-block.single-author .author-top-row {
-                gap: 12px;
+                width: 48px;
+                height: 48px;
             }
             .author-byline-names {
                 font-size: 14.5px;
             }
-            .author-byline-bio {
-                font-size: 13px;
-            }
             .author-byline-date {
-                font-size: 12px;
+                font-size: 12.5px;
             }
         }
 
@@ -1167,21 +1141,16 @@
                 </figcaption>
             </figure>
 
-            <!-- بخش نویسنده با عکس دایره‌ای زوم‌شده روی چهره (از پوشه products 1) + نام و سمت کنار عکس + تاریخ زیر آن -->
-            <div class="author-byline-block single-author">
-                <div class="author-top-row">
+            <!-- بخش نویسنده: عکس دایره‌ای زوم‌شده روی چهره + نام + تاریخ -->
+            <div class="author-byline-block">
+                <div class="author-single-row">
                     <div class="author-avatar-circle">
-                        <span class="author-avatar-fallback" aria-hidden="true">س‌ت</span>
-                        <img src="../products%201/st.jpg" data-author="st" alt="سارا تهماسبی" onerror="tryAuthorImg(this)">
+                        <span class="author-avatar-fallback" aria-hidden="true">س‌ا</span>
+                        <img src="../products%201/sa.jpg" data-author="sa" alt="سارا احمدی" onerror="tryAuthorImg(this)">
                     </div>
-                    <div class="author-text-stack">
-                        <div class="author-byline-names"><span>سارا تهماسبی</span></div>
-                        <div class="author-byline-bio">خبرنگار حوزه اقتصاد، بازارهای جهانی و انرژی</div>
-                    </div>
+                    <div class="author-byline-names"><span>سارا احمدی</span></div>
                 </div>
-                <div class="author-byline-date">
-                    <span>۱۳ دسامبر ۲۰۲۶</span>
-                </div>
+                <div class="author-byline-date">۱۳ دسامبر ۲۰۲۶</div>
             </div>
 
             <div class="article-body">
@@ -1243,10 +1212,6 @@
                 <p>اما دیگران ممکن است انتخاب‌های مشابهی نداشته باشند.</p>
 
                 <p>آقای گولد از آژانس بین‌المللی انرژی گفت: «ممکن است هم‌زمان هم درس‌های سیاستی برآمده از بحران وجود داشته باشد که جایگزین‌های نفت و گاز را تشویق می‌کند، و هم محرک‌های اقتصادی‌ای که می‌توانند با افزایش مصرف این سوخت‌ها، آن روند را خنثی کنند.»</p>
-            </div>
-
-            <div class="article-contributors">
-                سارا احمدی در تهیه این گزارش مشارکت داشته است.
             </div>
         </article>
     </main>
