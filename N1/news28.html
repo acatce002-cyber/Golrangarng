@@ -695,30 +695,45 @@
         }
 
 
-        /* بلوک جدید نویسنده با عکس دایره‌ای، معرفی کوتاه و تاریخ */
+        /* بلوک استاندارد نویسنده (مطابق الگوی تک‌نویسنده و چندنویسنده با زوم چهره) */
         .author-byline-block {
-            padding: 16px 0 18px 0;
-            margin-bottom: 24px;
-            border-top: 1px solid #e6e6e6;
-            border-bottom: 1px solid #e6e6e6;
+            padding: 6px 0 4px 0;
+            margin: 4px 0 26px 0;
             display: flex;
             flex-direction: column;
             align-items: flex-start;
-            gap: 8px;
+            gap: 12px;
+        }
+        /* حالت تک‌نویسنده: عکس دایره‌ای کنار نام و سمت */
+        .author-byline-block.single-author .author-top-row {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            width: 100%;
+        }
+        .author-byline-block.single-author .author-text-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+            min-width: 0;
+        }
+        /* حالت چندنویسنده: ردیف عکس‌ها بالا، نام‌ها و توضیح پایین */
+        .author-byline-block.multi-author {
+            gap: 10px;
         }
         .author-avatars-row {
             display: flex;
             align-items: center;
             gap: 10px;
-            margin-bottom: 2px;
+            flex-wrap: wrap;
         }
         .author-avatar-circle {
-            width: 50px;
-            height: 50px;
+            width: 58px;
+            height: 58px;
             border-radius: 50%;
             overflow: hidden;
-            background-color: #ececec;
-            border: 1px solid #dcdcdc;
+            background-color: #f0f0f0;
+            border: 1px solid rgba(0, 0, 0, 0.08);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -729,6 +744,9 @@
             width: 100%;
             height: 100%;
             object-fit: cover;
+            object-position: 50% 20%;
+            transform: scale(1.28);
+            transform-origin: 50% 22%;
             display: block;
             position: relative;
             z-index: 2;
@@ -739,32 +757,54 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 15px;
+            font-size: 16px;
             font-weight: 800;
             color: #555555;
             background-color: #efefef;
             z-index: 1;
         }
         .author-byline-names {
-            font-size: 14.5px;
+            font-size: 15px;
             font-weight: 800;
             color: #121212;
-            line-height: 1.5;
+            line-height: 1.55;
         }
         .author-byline-names span {
             text-decoration: underline;
-            text-decoration-color: #bcbcbc;
+            text-decoration-color: #767676;
+            text-decoration-thickness: 1px;
             text-underline-offset: 4px;
         }
         .author-byline-bio {
-            font-size: 13px;
-            color: #4a4a4a;
-            line-height: 1.7;
+            font-size: 13.5px;
+            color: #3a3a3a;
+            line-height: 1.68;
         }
         .author-byline-date {
             font-size: 12.5px;
-            color: #666666;
-            margin-top: 2px;
+            color: #4a4a4a;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 6px 14px;
+        }
+        @media (max-width: 600px) {
+            .author-avatar-circle {
+                width: 54px;
+                height: 54px;
+            }
+            .author-byline-block.single-author .author-top-row {
+                gap: 12px;
+            }
+            .author-byline-names {
+                font-size: 14.5px;
+            }
+            .author-byline-bio {
+                font-size: 13px;
+            }
+            .author-byline-date {
+                font-size: 12px;
+            }
         }
 
         /* فوتر مینیمال سفید */
@@ -1127,17 +1167,21 @@
                 </figcaption>
             </figure>
 
-            <!-- بخش نویسنده با عکس دایره‌ای (از پوشه products 1) + توضیح خبرنگار + تاریخ -->
-            <div class="author-byline-block">
-                <div class="author-avatars-row">
+            <!-- بخش نویسنده با عکس دایره‌ای زوم‌شده روی چهره (از پوشه products 1) + نام و سمت کنار عکس + تاریخ زیر آن -->
+            <div class="author-byline-block single-author">
+                <div class="author-top-row">
                     <div class="author-avatar-circle">
                         <span class="author-avatar-fallback" aria-hidden="true">س‌ت</span>
                         <img src="../products%201/st.jpg" data-author="st" alt="سارا تهماسبی" onerror="tryAuthorImg(this)">
                     </div>
+                    <div class="author-text-stack">
+                        <div class="author-byline-names"><span>سارا تهماسبی</span></div>
+                        <div class="author-byline-bio">خبرنگار حوزه اقتصاد، بازارهای جهانی و انرژی</div>
+                    </div>
                 </div>
-                <div class="author-byline-names"><span>سارا تهماسبی</span></div>
-                <div class="author-byline-bio">سارا تهماسبی خبرنگار حوزه اقتصاد، بازارهای جهانی و انرژی در گلهای رنگارنگ است.</div>
-                <div class="author-byline-date">۱۳ دسامبر ۲۰۲۶</div>
+                <div class="author-byline-date">
+                    <span>۱۳ دسامبر ۲۰۲۶</span>
+                </div>
             </div>
 
             <div class="article-body">
