@@ -695,6 +695,42 @@
             fill: none;
             stroke-width: 1.7;
         }
+                .nyt-live-row {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 6px;
+        }
+        .nyt-live-pill {
+            font-size: 11px;
+            font-weight: 900;
+            color: #c02828;
+            letter-spacing: 0.3px;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .nyt-live-pill::before {
+            content: '';
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background-color: #c02828;
+            animation: livePulse 1.6s infinite;
+        }
+        .nyt-live-time {
+            font-size: 11px;
+            font-weight: 700;
+            color: #c02828;
+        }
+        .nyt-more-updates {
+            display: inline-block;
+            margin-top: 4px;
+            font-size: 11px;
+            font-weight: 800;
+            color: #555555;
+            letter-spacing: 0.2px;
+        }
         .nyt-story-divider {
             border: none;
             border-top: 1px solid #e2e2e2;
@@ -1590,7 +1626,7 @@
                     <span>دانلود اپلیکیشن</span>
                 </button>
 
-                <div class="nyt-live-date" id="nytLiveDate" dir="ltr">Wednesday, December 16, 2026</div>
+                <div class="nyt-live-date" id="nytLiveDate" dir="ltr">Thursday, December 17, 2026</div>
             </div>
         </div>
     </header>
@@ -1860,12 +1896,72 @@
         </div>
 
         <!-- ========================================== -->
+        <!-- بسته خبری ویژه بالا: پرونده نفوذ انویدیا و لوتنیک (۴ خبر) -->
+        <!-- ========================================== -->
+        <section class="nyt-feed-card" aria-label="اختصاصی گلهای رنگارنگ - پرونده انویدیا و قواعد هوش مصنوعی">
+            <div class="nyt-free-banner">
+                <strong>اختصاصی گلهای رنگارنگ</strong>
+            </div>
+
+            <!-- خبر اول: گزارش تحقیقی ویژه انویدیا -->
+            <article>
+                <a href="N1/news34.html" class="nyt-story-item">
+                    <h1 class="nyt-story-title lead">چگونه کارزار پنهانی و پرفشار نفوذ انویدیا، قواعد هوش مصنوعی را بازنویسی کرد</h1>
+                    <p class="nyt-story-excerpt">رابطه پنهانی جنسن هوانگ تنها بخشی از ماجراست؛ کارزار لابی‌گری فشرده انویدیا به تغییرات بزرگی در سیاست‌های کنترل صادرات دولت ترامپ انجامید.</p>
+                </a>
+            </article>
+
+            <hr class="nyt-story-divider">
+
+            <!-- خبر دوم: لوتنیک و قاچاق تراشه همراه با تصویر -->
+            <article>
+                <a href="N1/news35.html" class="nyt-story-item">
+                    <h2 class="nyt-story-title secondary">به‌نظر می‌رسد لوتنیک پیش از رسوایی انویدیا، برخورد با قاچاق تراشه را متوقف کرده بود</h2>
+                    <p class="nyt-story-excerpt">هاوارد لوتنیک، وزیر بازرگانی، اکنون اعتبار پیگیری پرونده‌های قاچاق تراشه را به نام خود می‌نویسد؛ پرونده‌هایی که زمانی تمایلی به دنبال کردنشان نداشت.</p>
+                    <span class="nyt-read-meta">۷ دقیقه مطالعه</span>
+
+                    <!-- عکس را با نام 28.jpg در پوشه products قرار دهید -->
+                    <figure class="nyt-lead-figure">
+                        <div class="nyt-lead-photo-box">
+                            <img src="products/28.jpg" data-base="28" data-dir="products/" alt="هاوارد لوتنیک وزیر بازرگانی آمریکا در محوطه کاخ سفید" onerror="tryNextImg(this)">
+                        </div>
+                        <figcaption class="nyt-photo-credit">داگ میلز / گلهای رنگارنگ</figcaption>
+                    </figure>
+                </a>
+            </article>
+
+            <hr class="nyt-story-divider">
+
+            <!-- خبر سوم: پوشش زنده شهادت لوتنیک در سنا -->
+            <article>
+                <a href="N1/news36.html" class="nyt-story-item">
+                    <div class="nyt-live-row">
+                        <span class="nyt-live-pill">زنده</span>
+                        <span class="nyt-live-time">۲ دقیقه پیش</span>
+                    </div>
+                    <h2 class="nyt-story-title secondary">لوتنیک امروز درباره انویدیا و چین در برابر سنا شهادت می‌دهد</h2>
+                    <span class="nyt-more-updates">مشاهده به‌روزرسانی‌های بیشتر ‹</span>
+                </a>
+            </article>
+
+            <hr class="nyt-story-divider">
+
+            <!-- خبر چهارم: پاسخ‌گویی تراشه‌سازان -->
+            <article>
+                <a href="N1/news37.html" class="nyt-story-item">
+                    <h2 class="nyt-story-title secondary">تراشه‌سازان سال‌ها از پاسخ‌گویی گریخته‌اند؛ آیا ماجرای انویدیا متفاوت خواهد بود؟</h2>
+                    <span class="nyt-read-meta">۵ دقیقه مطالعه</span>
+                </a>
+            </article>
+        </section>
+
+        <!-- ========================================== -->
         <!-- بسته خبری جدید بالا: کارخانه‌های کوچک و استانداردهای سایبری پنتاگون -->
         <!-- ========================================== -->
         <section class="nyt-lead-package" aria-label="خبر ویژه امنیت سایبری و پنتاگون">
             <article>
                 <a href="N1/news33.html" class="nyt-story-item">
-                    <h1 class="nyt-story-title lead">کارخانه‌های کوچک برای برآورده کردن استانداردهای سایبری وزارت دفاع در تقلا هستند</h1>
+                    <h2 class="nyt-story-title lead">کارخانه‌های کوچک برای برآورده کردن استانداردهای سایبری وزارت دفاع در تقلا هستند</h2>
                     <p class="nyt-story-excerpt">تولیدکنندگان اهداف اصلی هکرها هستند. پنتاگون الزام دریافت گواهی‌نامه امنیت سایبری را به دلیل پرهزینه بودن برای تأمین‌کنندگان متوقف کرده است.</p>
                     <span class="nyt-read-meta">۵ دقیقه مطالعه</span>
 
@@ -2993,4 +3089,4 @@
         })();
     </script>
 </body>
-    </html>
+                </html>
