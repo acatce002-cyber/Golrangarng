@@ -1,0 +1,2039 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="چگونه کارزار پنهانی و پرفشار نفوذ انویدیا، قواعد هوش مصنوعی را بازنویسی کرد - گزارش اختصاصی ویژه گلهای رنگارنگ">
+
+    <link rel="icon" type="image/png" href="../products/icon-512.png?v=2">
+    <link rel="apple-touch-icon" href="../products/icon-512.png?v=2">
+    <link rel="manifest" href="../manifest.json?v=2">
+
+    <title>چگونه کارزار پنهانی و پرفشار نفوذ انویدیا، قواعد هوش مصنوعی را بازنویسی کرد | گُـلـهاےِ رَنگـارَنـگـــ</title>
+
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+
+    <style>
+        @font-face {
+            font-family: 'IRANSans';
+            src: url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Regular.woff2') format('woff2');
+            font-weight: normal; font-style: normal; font-display: swap;
+        }
+        @font-face {
+            font-family: 'IRANSans';
+            src: url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Bold.woff2') format('woff2');
+            font-weight: bold; font-style: normal; font-display: swap;
+        }
+
+        :root {
+            --ink: #121212;
+            --text: #2b2b2b;
+            --muted: #5a5a5a;
+            --light-muted: #767676;
+            --bg: #ffffff;
+            --border: #e2e2e2;
+            --border-dark: #121212;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            max-width: 100%;
+            overflow-x: hidden;
+            background-color: var(--bg);
+            color: var(--ink);
+            font-family: 'Vazirmatn', 'IRANSans', Tahoma, Arial, sans-serif;
+            line-height: 1.85;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* ========================================== */
+        /* سربرگ مینیمال مینیمال و روزنامه‌ای     */
+        /* ========================================== */
+        .nyt-header {
+            background-color: #ffffff;
+            width: 100%;
+            position: sticky;
+            top: 0;
+            z-index: 120;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .nyt-header-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+
+        .masthead-row {
+            display: grid;
+            grid-template-columns: 44px 1fr 44px;
+            align-items: center;
+            padding: 13px 0 11px 0;
+            gap: 8px;
+        }
+
+        .menu-trigger {
+            width: 40px;
+            height: 40px;
+            border: none;
+            background: transparent;
+            border-radius: 6px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+            justify-self: start;
+        }
+        .menu-trigger:hover {
+            background-color: #f3f3f3;
+        }
+        .menu-trigger span {
+            display: block;
+            width: 22px;
+            height: 2.2px;
+            background-color: #000000;
+            border-radius: 2px;
+            transition: transform 0.25s ease, opacity 0.2s ease;
+        }
+        .menu-trigger.active span:nth-child(1) { transform: translateY(7.2px) rotate(45deg); }
+        .menu-trigger.active span:nth-child(2) { opacity: 0; }
+        .menu-trigger.active span:nth-child(3) { transform: translateY(-7.2px) rotate(-45deg); }
+
+        .masthead-center {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            justify-self: center;
+            text-align: center;
+            min-width: 0;
+        }
+        .masthead-logo {
+            width: 38px;
+            height: 38px;
+            object-fit: contain;
+            border-radius: 6px;
+            flex-shrink: 0;
+            display: block;
+        }
+        .masthead-title {
+            font-size: 27px;
+            font-weight: 900;
+            color: #000000;
+            line-height: 1.25;
+            white-space: nowrap;
+        }
+
+        .subbar-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 8px 0 10px 0;
+            border-top: 1px solid #ececec;
+            gap: 12px;
+        }
+        .back-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 12px;
+            font-weight: 700;
+            color: #121212;
+            padding: 4px 10px;
+            border: 1px solid #d8d8d8;
+            border-radius: 4px;
+            transition: background-color 0.2s, border-color 0.2s;
+            white-space: nowrap;
+        }
+        .back-pill:hover {
+            background-color: #f4f4f4;
+            border-color: #121212;
+        }
+        .nyt-live-date {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+            font-size: 12px;
+            font-weight: 600;
+            color: #222222;
+            direction: ltr;
+            text-align: left;
+            white-space: nowrap;
+        }
+
+        .nyt-double-rule {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+        .nyt-double-rule::after {
+            content: '';
+            display: block;
+            height: 3px;
+            border-top: 1px solid #121212;
+            border-bottom: 1px solid #121212;
+        }
+
+        /* منوی کشویی سمت راست */
+        .drawer-backdrop {
+            position: fixed;
+            inset: 0;
+            background-color: rgba(0, 0, 0, 0.42);
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.28s ease, visibility 0.28s ease;
+            z-index: 200;
+        }
+        .drawer-backdrop.open { opacity: 1; visibility: visible; }
+
+        .nav-drawer {
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 330px;
+            max-width: 88vw;
+            height: 100vh;
+            background-color: #ffffff;
+            z-index: 210;
+            transform: translateX(100%);
+            transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+            display: flex;
+            flex-direction: column;
+            box-shadow: -8px 0 30px rgba(0, 0, 0, 0.14);
+        }
+        .nav-drawer.open { transform: translateX(0); }
+
+        .drawer-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 18px;
+            border-bottom: 1px solid var(--border);
+            flex-shrink: 0;
+            gap: 10px;
+        }
+        .drawer-brand-wrap {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            min-width: 0;
+        }
+        .drawer-logo {
+            width: 32px;
+            height: 32px;
+            object-fit: contain;
+            border-radius: 5px;
+            flex-shrink: 0;
+            display: block;
+        }
+        .drawer-brand {
+            font-size: 16px;
+            font-weight: 800;
+            color: #000000;
+            white-space: nowrap;
+        }
+        .drawer-close {
+            width: 34px;
+            height: 34px;
+            border: 1px solid var(--border);
+            background: #ffffff;
+            border-radius: 6px;
+            font-size: 20px;
+            line-height: 1;
+            color: var(--ink);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .drawer-scroll { flex: 1; overflow-y: auto; padding: 6px 0 28px 0; }
+        .nav-acc-item { border-bottom: 1px solid #efefef; }
+        .nav-acc-btn {
+            width: 100%;
+            background: transparent;
+            border: none;
+            padding: 14px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            cursor: pointer;
+            text-align: right;
+            font-family: 'Vazirmatn', 'IRANSans', sans-serif;
+        }
+        .nav-acc-btn:hover { background-color: #f8f8f8; }
+        .nav-acc-title { font-size: 14.5px; font-weight: 700; color: var(--ink); }
+        .nav-acc-chevron {
+            width: 18px;
+            height: 18px;
+            flex-shrink: 0;
+            color: #444444;
+            transition: transform 0.25s ease;
+        }
+        .nav-acc-item.expanded .nav-acc-chevron { transform: rotate(180deg); color: #000000; }
+        .nav-acc-panel { max-height: 0; overflow: hidden; transition: max-height 0.28s ease; background-color: #fafafa; }
+        .nav-acc-item.expanded .nav-acc-panel { max-height: 380px; }
+        .nav-sub-links { padding: 6px 26px 12px 20px; display: flex; flex-direction: column; gap: 2px; }
+        .nav-sub-links a {
+            display: block;
+            padding: 8px 10px;
+            font-size: 13px;
+            font-weight: 500;
+            color: #2f2f2f;
+            border-radius: 6px;
+        }
+        .nav-sub-links a:hover { background-color: #ededed; color: #000000; }
+        .nav-sub-links a.active-link { font-weight: 700; color: #000000; }
+
+        /* ========================================== */
+        /* بدنه اختصاصی مقاله (سبک مینیمال روزنامه‌ای)       */
+        /* ========================================== */
+        .article-container {
+            max-width: 720px;
+            width: 100%;
+            margin: 30px auto 52px auto;
+            padding: 0 18px;
+            flex: 1;
+        }
+
+        .article-kicker {
+            font-size: 12px;
+            font-weight: 800;
+            color: var(--muted);
+            margin-bottom: 10px;
+            letter-spacing: 0;
+        }
+
+        .article-headline {
+            font-size: 31px;
+            font-weight: 900;
+            color: #121212;
+            line-height: 1.42;
+            margin-bottom: 14px;
+        }
+
+        .article-summary {
+            font-size: 17px;
+            font-weight: 400;
+            color: #4a4a4a;
+            line-height: 1.8;
+            margin-bottom: 22px;
+        }
+
+        .article-figure {
+            margin: 0 0 22px 0;
+        }
+        .article-figure img {
+            width: 100%;
+            height: auto;
+            display: block;
+            background-color: #f3f3f3;
+        }
+        .article-caption {
+            margin-top: 9px;
+            font-size: 12.5px;
+            color: #666666;
+            line-height: 1.75;
+        }
+        .article-credit {
+            display: inline-block;
+            color: #888888;
+            font-size: 11.5px;
+            margin-right: 4px;
+        }
+
+        .article-meta {
+            padding: 14px 0;
+            margin-bottom: 24px;
+            border-top: 1px solid #e6e6e6;
+            border-bottom: 1px solid #e6e6e6;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        .article-author {
+            font-size: 14px;
+            font-weight: 800;
+            color: #121212;
+        }
+        .article-date {
+            font-size: 12px;
+            color: var(--light-muted);
+        }
+
+        .article-body {
+            font-size: 16.5px;
+            color: var(--text);
+            line-height: 2.05;
+        }
+        .article-body p {
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+        .article-body p:last-child {
+            margin-bottom: 0;
+        }
+
+
+
+        .article-body h2 {
+            font-size: 21px;
+            font-weight: 900;
+            color: #121212;
+            line-height: 1.5;
+            margin: 30px 0 14px 0;
+            padding-top: 8px;
+            border-top: 1px solid #ececec;
+        }
+        .article-read-time {
+            display: inline-block;
+            font-size: 11.5px;
+            font-weight: 700;
+            color: #767676;
+            margin-bottom: 16px;
+        }
+
+        .article-inline-figure {
+            margin: 26px 0;
+        }
+        .article-inline-figure img {
+            width: 100%;
+            height: auto;
+            display: block;
+            background-color: #f3f3f3;
+        }
+        .article-contributors {
+            margin-top: 28px;
+            padding-top: 16px;
+            border-top: 1px solid #e6e6e6;
+            font-size: 13px;
+            color: #666666;
+            line-height: 1.85;
+        }
+
+
+        /* ========================================== */
+        /* کارت تیتر داخل عکس (ویژه فرهنگ و سبک زندگی) */
+        /* ========================================== */
+        .feature-hero-figure {
+            margin: 0 0 22px 0;
+        }
+        .feature-hero-box {
+            position: relative;
+            width: 100%;
+            min-height: 360px;
+            background-color: #1c2228;
+            overflow: hidden;
+            display: flex;
+            align-items: flex-end;
+        }
+        .feature-hero-box img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .feature-hero-scrim {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            padding: 72px 24px 24px 24px;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.86) 0%, rgba(0, 0, 0, 0.52) 55%, rgba(0, 0, 0, 0) 100%);
+            text-align: right;
+        }
+        .feature-hero-kicker {
+            display: inline-block;
+            font-size: 11.5px;
+            font-weight: 800;
+            color: #f0f0f0;
+            background-color: rgba(255, 255, 255, 0.16);
+            border: 1px solid rgba(255, 255, 255, 0.28);
+            padding: 2px 10px;
+            border-radius: 3px;
+            margin-bottom: 10px;
+        }
+        .feature-hero-title {
+            font-size: 28px;
+            font-weight: 900;
+            color: #ffffff;
+            line-height: 1.48;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+        }
+        .article-exclusive-tag {
+            font-size: 12px;
+            font-weight: 800;
+            color: #567b95;
+            margin-top: 2px;
+        }
+        @media (max-width: 600px) {
+            .feature-hero-box {
+                min-height: 290px;
+            }
+            .feature-hero-scrim {
+                padding: 54px 16px 18px 16px;
+            }
+            .feature-hero-title {
+                font-size: 21px;
+            }
+        }
+
+
+        .book-fact-box {
+            margin: 6px 0 26px 0;
+            padding: 16px 18px;
+            background-color: #fafafa;
+            border: 1px solid #e2e2e2;
+            border-right: 3px solid #121212;
+            font-size: 13.5px;
+            color: #333333;
+            line-height: 1.9;
+        }
+        .book-fact-box strong {
+            color: #121212;
+        }
+        .pull-quote {
+            margin: 26px 0;
+            padding: 16px 20px;
+            border-right: 3px solid #567b95;
+            background-color: #f9fafb;
+            font-size: 17px;
+            font-weight: 700;
+            color: #121212;
+            line-height: 1.9;
+        }
+
+
+        .article-kicker.exclusive {
+            color: #c02828;
+            font-size: 12.5px;
+            font-weight: 900;
+        }
+        .outcomes-list {
+            margin: 10px 0 24px 0;
+            padding: 18px 24px 18px 18px;
+            background-color: #fafafa;
+            border: 1px solid #e4e4e4;
+            border-right: 3px solid #121212;
+            list-style-type: none;
+        }
+        .outcomes-list li {
+            font-size: 15.5px;
+            color: #1f1f1f;
+            line-height: 1.95;
+            margin-bottom: 12px;
+            text-align: right;
+        }
+        .outcomes-list li:last-child {
+            margin-bottom: 0;
+        }
+        .contributors-list {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 12px 0;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        .contributors-list li {
+            font-size: 13.5px;
+            color: #333333;
+        }
+        .contributors-list strong {
+            color: #121212;
+        }
+        .contributors-note {
+            font-size: 13px;
+            color: #5a5a5a;
+            line-height: 1.85;
+            padding-top: 8px;
+            border-top: 1px dashed #e0e0e0;
+        }
+
+
+        /* ========================================== */
+        /* بخش اخبار پیشنهادی زیر خط جداکننده         */
+        /* ========================================== */
+        .recommended-strip {
+            margin-top: 34px;
+            padding-top: 16px;
+            border-top: 2px solid #121212;
+        }
+        .recommended-heading {
+            font-size: 13px;
+            font-weight: 800;
+            color: #121212;
+            margin-bottom: 14px;
+            display: block;
+        }
+        .recommended-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 14px;
+        }
+        .rec-card {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            background-color: #ffffff;
+            transition: opacity 0.2s ease;
+            text-align: right;
+        }
+        .rec-card:hover {
+            opacity: 0.78;
+        }
+        .rec-thumb {
+            width: 100%;
+            aspect-ratio: 16 / 10;
+            overflow: hidden;
+            background-color: #f2f2f2;
+            border: 1px solid #eaeaea;
+            border-radius: 3px;
+        }
+        .rec-thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .rec-title {
+            font-size: 12.5px;
+            font-weight: 800;
+            color: #121212;
+            line-height: 1.55;
+        }
+        @media (max-width: 600px) {
+            .recommended-grid {
+                grid-template-columns: 1fr;
+                gap: 10px;
+            }
+            .rec-card {
+                flex-direction: row-reverse;
+                align-items: center;
+                justify-content: space-between;
+                gap: 12px;
+                padding-bottom: 10px;
+                border-bottom: 1px solid #ececec;
+            }
+            .rec-card:last-child {
+                border-bottom: none;
+                padding-bottom: 0;
+            }
+            .rec-thumb {
+                width: 78px;
+                height: 58px;
+                aspect-ratio: auto;
+                flex-shrink: 0;
+            }
+            .rec-title {
+                font-size: 13px;
+                flex: 1;
+            }
+        }
+
+
+        /* کادر نمودار آماری داخل مقاله */
+        .article-chart-block {
+            margin: 26px 0 28px 0;
+            padding: 18px 16px 14px 16px;
+            background-color: #ffffff;
+            border-top: 2px solid #121212;
+            border-bottom: 1px solid #d8d8d8;
+        }
+        .article-chart-title {
+            font-size: 16.5px;
+            font-weight: 800;
+            color: #121212;
+            line-height: 1.65;
+            margin-bottom: 14px;
+            text-align: right;
+        }
+        .article-chart-block img {
+            width: 100%;
+            height: auto;
+            display: block;
+            background-color: #f7f7f7;
+            border: 1px solid #ececec;
+        }
+        .article-chart-notes {
+            margin-top: 12px;
+            font-size: 12px;
+            color: #666666;
+            line-height: 1.85;
+            text-align: right;
+        }
+        .article-chart-sources {
+            display: block;
+            margin-top: 6px;
+            font-size: 11.5px;
+            color: #767676;
+            font-weight: 600;
+        }
+        .rec-thumb-svg {
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+
+
+        /* بلوک نویسنده با عکس دایره‌ای زوم‌شده روی چهره (سبک مینیمال روزنامه‌ای) */
+        .author-byline-block {
+            padding: 8px 0 10px 0;
+            margin: 6px 0 22px 0;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 10px;
+        }
+        .author-single-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .author-avatars-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .author-avatar-circle {
+            width: 52px;
+            height: 52px;
+            border-radius: 50%;
+            overflow: hidden;
+            background-color: #f0f0f0;
+            border: 1px solid #e6e6e6;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            position: relative;
+        }
+        .author-avatar-circle img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 20%;
+            transform: scale(1.28);
+            transform-origin: center 22%;
+            display: block;
+            position: relative;
+            z-index: 2;
+        }
+        .author-avatar-fallback {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            font-weight: 800;
+            color: #555555;
+            background-color: #efefef;
+            z-index: 1;
+        }
+        .author-byline-names {
+            font-size: 15px;
+            font-weight: 800;
+            color: #121212;
+            line-height: 1.5;
+        }
+        .author-byline-names span {
+            text-decoration: underline;
+            text-decoration-thickness: 1px;
+            text-decoration-color: #666666;
+            text-underline-offset: 4px;
+        }
+        .author-byline-date {
+            font-size: 13px;
+            color: #555555;
+            font-weight: 500;
+            line-height: 1.5;
+        }
+        @media (max-width: 600px) {
+            .author-avatar-circle {
+                width: 48px;
+                height: 48px;
+            }
+            .author-byline-names {
+                font-size: 14.5px;
+            }
+            .author-byline-date {
+                font-size: 12.5px;
+            }
+        }
+
+
+        .author-byline-bio {
+            font-size: 13.5px;
+            color: #444444;
+            line-height: 1.7;
+            margin-top: -2px;
+        }
+        /* بزرگ‌تر کردن متعادل بخش اخبار پیشنهادی */
+        .recommended-strip {
+            margin-top: 38px;
+            padding-top: 18px;
+        }
+        .recommended-heading {
+            font-size: 14.5px;
+            margin-bottom: 16px;
+        }
+        .recommended-grid {
+            gap: 16px;
+        }
+        .rec-card {
+            gap: 10px;
+        }
+        .rec-thumb {
+            border-radius: 4px;
+        }
+        .rec-title {
+            font-size: 14px;
+            line-height: 1.62;
+        }
+        @media (max-width: 600px) {
+            .recommended-grid {
+                gap: 13px;
+            }
+            .rec-card {
+                gap: 14px;
+                padding-bottom: 13px;
+            }
+            .rec-thumb {
+                width: 98px;
+                height: 72px;
+            }
+            .rec-title {
+                font-size: 14.5px;
+                line-height: 1.62;
+            }
+        }
+
+        .recommended-grid.four-items {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px 16px;
+        }
+        @media (max-width: 600px) {
+            .recommended-grid.four-items {
+                grid-template-columns: 1fr;
+                gap: 13px;
+            }
+        }
+
+
+        /* ========================================== */
+        /* کاور اختصاصی گزارش ویژه (تیتر سفید روی آسمان عکس) */
+        /* ========================================== */
+        .special-cover-figure {
+            margin: 0 0 22px 0;
+        }
+        .special-cover-stage {
+            position: relative;
+            width: 100%;
+            min-height: 540px;
+            background-color: #1e2430;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+        .special-cover-stage img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 45%;
+            display: block;
+        }
+        .special-cover-scrim {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            padding: 34px 24px 86px 24px;
+            background: linear-gradient(to bottom, rgba(16, 22, 34, 0.72) 0%, rgba(16, 22, 34, 0.44) 52%, rgba(16, 22, 34, 0) 100%);
+            text-align: center;
+        }
+        .special-cover-title {
+            font-family: 'Vazirmatn', 'IRANSans', Georgia, serif;
+            font-size: 32px;
+            font-weight: 900;
+            color: #ffffff;
+            line-height: 1.48;
+            text-shadow: 0 2px 14px rgba(0, 0, 0, 0.52);
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        @media (max-width: 600px) {
+            .special-cover-stage {
+                min-height: 460px;
+            }
+            .special-cover-scrim {
+                padding: 26px 16px 70px 16px;
+            }
+            .special-cover-title {
+                font-size: 24px;
+                line-height: 1.45;
+            }
+        }
+
+        /* باکس برچسب اختصاصی و ویژه */
+        .exclusive-feature-notice {
+            margin: 0 0 24px 0;
+            padding: 12px 16px;
+            background-color: #fbf7f7;
+            border: 1px solid #ecd9d9;
+            border-right: 3.5px solid #c02828;
+            font-size: 13.5px;
+            font-weight: 800;
+            color: #9e1e1e;
+            line-height: 1.75;
+        }
+        .author-avatars-row {
+            flex-wrap: wrap;
+        }
+
+        /* کارت‌های مقایسه پست‌های هماهنگ شبکه‌های اجتماعی */
+        .social-exhibit-group {
+            margin: 26px 0;
+            padding: 18px 16px;
+            background-color: #fafafa;
+            border: 1px solid #e4e4e4;
+            border-top: 2px solid #121212;
+        }
+        .social-exhibit-heading {
+            font-size: 16px;
+            font-weight: 900;
+            color: #121212;
+            margin-bottom: 6px;
+        }
+        .social-exhibit-desc {
+            font-size: 13.5px;
+            color: #555555;
+            line-height: 1.75;
+            margin-bottom: 14px;
+        }
+        .social-cards-pair {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+        }
+        .social-post-card {
+            background-color: #ffffff;
+            border: 1px solid #e2e2e2;
+            border-radius: 6px;
+            padding: 13px 14px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 10px;
+        }
+        .social-post-user {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            color: #121212;
+        }
+        .social-post-badge {
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            background-color: #e9eef3;
+            color: #2f4858;
+            font-size: 11px;
+            font-weight: 800;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+        }
+        .social-post-text {
+            font-size: 13.5px;
+            color: #2b2b2b;
+            line-height: 1.85;
+            text-align: right;
+        }
+        .social-post-time {
+            font-size: 11.5px;
+            color: #767676;
+            border-top: 1px solid #f0f0f0;
+            padding-top: 7px;
+        }
+        @media (max-width: 600px) {
+            .social-cards-pair {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* باکس برگزیده از بخش دیدگاه‌ها (اریک لیپتون) */
+        .featured-comment-box {
+            margin: 30px 0 24px 0;
+            padding: 18px 20px;
+            background-color: #f9fafb;
+            border: 1px solid #e2e6ea;
+            border-top: 2px solid #567b95;
+            border-radius: 4px;
+        }
+        .featured-comment-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            padding-bottom: 10px;
+            margin-bottom: 12px;
+            border-bottom: 1px solid #e6e6e6;
+        }
+        .featured-comment-label {
+            font-size: 13px;
+            font-weight: 900;
+            color: #121212;
+        }
+        .featured-comment-count {
+            font-size: 11.5px;
+            font-weight: 800;
+            color: #567b95;
+            background-color: #edf3f8;
+            padding: 2px 9px;
+            border-radius: 12px;
+        }
+        .featured-comment-author {
+            font-size: 14.5px;
+            font-weight: 900;
+            color: #121212;
+            margin-bottom: 2px;
+        }
+        .featured-comment-role {
+            font-size: 12px;
+            font-weight: 700;
+            color: #567b95;
+            margin-bottom: 12px;
+        }
+        .featured-comment-body p {
+            font-size: 14.5px;
+            color: #2b2b2b;
+            line-height: 1.95;
+            margin-bottom: 12px;
+            text-align: justify;
+        }
+        .featured-comment-body p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* باکس یادداشت اصالت گزارش گلهای رنگارنگ */
+        .editorial-integrity-note {
+            margin-top: 18px;
+            padding: 14px 16px;
+            background-color: #fafafa;
+            border: 1px solid #e2e2e2;
+            border-right: 3px solid #121212;
+            font-size: 13px;
+            color: #333333;
+            line-height: 1.9;
+        }
+
+        /* چیدمان ۵ خبر پیشنهادی */
+        .recommended-grid.five-items {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px 16px;
+        }
+        .recommended-grid.five-items .rec-card:last-child {
+            grid-column: span 2;
+            flex-direction: row-reverse;
+            align-items: center;
+            gap: 16px;
+            padding-top: 12px;
+            border-top: 1px solid #ececec;
+        }
+        .recommended-grid.five-items .rec-card:last-child .rec-thumb {
+            width: 170px;
+            aspect-ratio: 16 / 10;
+            flex-shrink: 0;
+        }
+        .recommended-grid.five-items .rec-card:last-child .rec-title {
+            flex: 1;
+            font-size: 15px;
+        }
+        @media (max-width: 600px) {
+            .recommended-grid.five-items {
+                grid-template-columns: 1fr;
+                gap: 13px;
+            }
+            .recommended-grid.five-items .rec-card:last-child {
+                grid-column: auto;
+                padding-top: 0;
+                border-top: none;
+                gap: 14px;
+            }
+            .recommended-grid.five-items .rec-card:last-child .rec-thumb {
+                width: 98px;
+                height: 72px;
+                aspect-ratio: auto;
+            }
+            .recommended-grid.five-items .rec-card:last-child .rec-title {
+                font-size: 14.5px;
+            }
+        }
+
+        /* فوتر مینیمال سفید */
+        footer {
+            background-color: #ffffff;
+            border-top: 3px double #d5d5d5;
+            padding: 28px 16px 24px 16px;
+            margin-top: auto;
+        }
+        .footer-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .footer-brand {
+            text-align: center;
+            font-size: 19px;
+            font-weight: 900;
+            color: #000000;
+            margin-bottom: 16px;
+        }
+        .footer-row {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 14px 24px;
+            margin-bottom: 18px;
+        }
+        .footer-row a {
+            color: #555555;
+            font-size: 12px;
+            white-space: nowrap;
+        }
+        .footer-row a:hover {
+            color: #000000;
+            text-decoration: underline;
+        }
+        .footer-row a.about-link {
+            font-weight: 700;
+            color: var(--ink);
+        }
+        .footer-copyright {
+            text-align: center;
+            color: var(--light-muted);
+            font-size: 11px;
+            line-height: 2;
+            padding-top: 14px;
+            border-top: 1px solid #ececec;
+        }
+
+        @media (max-width: 600px) {
+            .masthead-row {
+                grid-template-columns: 38px 1fr 38px;
+                padding: 10px 0 9px 0;
+            }
+            .masthead-logo {
+                width: 32px;
+                height: 32px;
+            }
+            .masthead-title {
+                font-size: 20px;
+            }
+            .article-container {
+                margin: 22px auto 40px auto;
+                padding: 0 16px;
+            }
+            .article-headline {
+                font-size: 24px;
+            }
+            .article-summary {
+                font-size: 15px;
+            }
+            .article-body {
+                font-size: 15.5px;
+                line-height: 1.98;
+            }
+            .article-body p {
+                text-align: right;
+            }
+        }
+    </style>
+    <script>
+        function tryNextImg(img) {
+            const base = img.getAttribute('data-base');
+            const dir = img.getAttribute('data-dir') || '../products/';
+            const altBases = (img.getAttribute('data-alt-bases') || '').split(',').map(s => s.trim()).filter(Boolean);
+            const hideFig = img.getAttribute('data-hide-figure') === '1';
+            if (!base) {
+                if (hideFig && img.closest('figure')) img.closest('figure').style.display = 'none';
+                else img.style.display = 'none';
+                return;
+            }
+            const exts = ['.jpg', '.jpeg', '.png', '.webp', '.JPG', '.JPEG', '.PNG'];
+            const capBase = base.charAt(0).toUpperCase() + base.slice(1);
+            const candidates = [];
+            exts.slice(1).forEach(ext => candidates.push(dir + base + ext));
+            candidates.push(dir + capBase + '.jpg', dir + capBase + '.jpeg', dir + capBase + '.png');
+            altBases.forEach((ab) => {
+                const capAb = ab.charAt(0).toUpperCase() + ab.slice(1);
+                exts.forEach(ext => candidates.push(dir + ab + ext));
+                candidates.push(dir + capAb + '.jpg', dir + capAb + '.jpeg', dir + capAb + '.png');
+            });
+            candidates.push('../' + base + '.jpg', '../' + base + '.jpeg', '../' + base + '.png');
+            let step = parseInt(img.getAttribute('data-try') || '0', 10);
+            if (step < candidates.length) {
+                img.setAttribute('data-try', String(step + 1));
+                img.src = candidates[step];
+            } else {
+                img.onerror = null;
+                if (hideFig && img.closest('figure')) img.closest('figure').style.display = 'none';
+                else img.style.display = 'none';
+            }
+        }
+        window.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('img[data-base]').forEach(function(img) {
+                if (img.complete && img.naturalWidth === 0) tryNextImg(img);
+            });
+        });
+        function tryAuthorImg(img) {
+            const code = img.getAttribute('data-author');
+            if (!code) { img.style.display = 'none'; return; }
+            const up = code.toUpperCase();
+            const cap = code.charAt(0).toUpperCase() + code.slice(1);
+            const dirs = ['../products%201/', '../products1/', '../products-1/', '../products/'];
+            const exts = ['.jpg', '.jpeg', '.png', '.webp', '.JPG', '.JPEG', '.PNG'];
+            const candidates = [];
+            dirs.forEach((d, di) => {
+                exts.forEach((e, ei) => {
+                    if (di === 0 && ei === 0) return;
+                    candidates.push(d + code + e);
+                });
+                candidates.push(d + up + '.jpg', d + up + '.png', d + cap + '.jpg', d + cap + '.png');
+            });
+            let step = parseInt(img.getAttribute('data-try') || '0', 10);
+            if (step < candidates.length) {
+                img.setAttribute('data-try', String(step + 1));
+                img.src = candidates[step];
+            } else {
+                img.onerror = null;
+                img.style.display = 'none';
+            }
+        }
+        window.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('img[data-author]').forEach(function(img) {
+                if (img.complete && img.naturalWidth === 0) tryAuthorImg(img);
+            });
+        });
+    </script>
+</head>
+<body>
+
+    <!-- هدر سایت -->
+    <header class="nyt-header">
+        <div class="nyt-header-inner">
+            <div class="masthead-row">
+                <button type="button" class="menu-trigger" id="menuBtn" onclick="openDrawer()" aria-label="باز کردن منو">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <a href="../index.html" class="masthead-center">
+                    <img src="../products/logo.png" alt="لوگو گلهای رنگارنگ" class="masthead-logo" onerror="this.style.display='none';">
+                    <span class="masthead-title">گُـلـهاےِ رَنگـارَنـگـــ</span>
+                </a>
+
+                <div aria-hidden="true"></div>
+            </div>
+
+            <div class="subbar-row">
+                <a href="../index.html" class="back-pill">← صفحه اصلی</a>
+                <div class="nyt-live-date" id="nytLiveDate" dir="ltr">Thursday, December 17, 2026</div>
+            </div>
+        </div>
+    </header>
+    <div class="nyt-double-rule" aria-hidden="true"></div>
+
+    <!-- منوی کشویی سمت راست -->
+    <div class="drawer-backdrop" id="drawerBackdrop" onclick="closeDrawer()"></div>
+    <aside class="nav-drawer" id="navDrawer" aria-label="منوی بخش‌ها">
+        <div class="drawer-head">
+            <div class="drawer-brand-wrap">
+                <img src="../products/logo.png" alt="لوگو گلهای رنگارنگ" class="drawer-logo" onerror="this.style.display='none';">
+                <span class="drawer-brand">گُـلـهاےِ رَنگـارَنـگـــ</span>
+            </div>
+            <button type="button" class="drawer-close" onclick="closeDrawer()" aria-label="بستن منو">×</button>
+        </div>
+
+        <div class="drawer-scroll">
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">آمریکا</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/us-news.html">اخبار آمریکا</a>
+                        <a href="../sections/government.html">دولت</a>
+                        <a href="../sections/elections.html">انتخابات</a>
+                        <a href="../sections/society.html">جامعه</a>
+                        <a href="../LASVENTRAS/index.html" class="active-link">اخبار ایالت لاسونتراس</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">جهان</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/world-news.html">اخبار کشورهای جهان</a>
+                        <a href="../sections/international.html">روابط بین‌الملل</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">اقتصاد و تجارت</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/economy.html">اقتصاد</a>
+                        <a href="../sections/markets.html">بازارهای مالی</a>
+                        <a href="../sections/companies.html">شرکت‌ها</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">هنر</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/arts.html">هنر</a>
+                        <a href="../sections/cinema.html">سینما</a>
+                        <a href="../sections/music.html">موسیقی</a>
+                        <a href="../sections/culture.html">فرهنگ</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">سبک زندگی</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/lifestyle.html">سبک زندگی</a>
+                        <a href="../sections/travel.html">سفر</a>
+                        <a href="../sections/fashion.html">مد</a>
+                        <a href="../sections/health.html">سلامت</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">دیدگاه‌ها</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/opinion.html">دیدگاه‌ها</a>
+                        <a href="../sections/notes.html">یادداشت‌ها</a>
+                        <a href="../sections/editorials.html">سرمقاله‌ها</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">برنامه‌ها</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/video-shows.html">برنامه‌های ویدیویی</a>
+                        <a href="../sections/interviews.html">مصاحبه‌ها</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">بازی و سرگرمی</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/games.html">بازی‌ها</a>
+                        <a href="../sections/entertainment.html">سرگرمی</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">آشپزی</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/food.html">غذا</a>
+                        <a href="../sections/cooking.html">آشپزی</a>
+                        <a href="../sections/recipes.html">دستور پخت</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">بررسی محصولات</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/reviews.html">بررسی محصولات</a>
+                        <a href="../sections/products-guide.html">معرفی محصولات</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">ورزش</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/sports.html">ورزش</a>
+                        <a href="../sections/matches.html">پوشش مسابقات</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- بدنه اصلی خبر -->
+    <main class="article-container">
+        <article>
+            <!-- کاور اختصاصی با تیتر سفید روی آسمان عکس: 29.jpg در پوشه products -->
+            <figure class="special-cover-figure">
+                <div class="special-cover-stage">
+                    <img src="../products/29.jpg" data-base="29" data-dir="../products/" alt="جنسن هوانگ مدیرعامل انویدیا هنگام ترک کنگره آمریکا" onerror="tryNextImg(this)">
+                    <div class="special-cover-scrim">
+                        <h1 class="special-cover-title">چگونه کارزار پنهانی و پرفشار نفوذ انویدیا، قواعد هوش مصنوعی را بازنویسی کرد</h1>
+                    </div>
+                </div>
+                <figcaption class="article-caption">
+                    جنسن هوانگ، مدیرعامل انویدیا، در حال ترک کنگره آمریکا پس از ادای شهادت در برابر کمیته دائمی منتخب اطلاعات مجلس نمایندگان در یک جلسه محرمانه و پشت درهای بسته در اوایل ماه جاری.
+                    <span class="article-credit">عکس: کنی هولستون / گلهای رنگارنگ</span>
+                </figcaption>
+            </figure>
+
+            <!-- بخش نویسندگان (۵ نویسنده): عکس دایره‌ای زوم‌شده روی چهره + نام‌ها + تاریخ -->
+            <div class="author-byline-block">
+                <div class="author-avatars-row">
+                    <div class="author-avatar-circle">
+                        <span class="author-avatar-fallback" aria-hidden="true">ر‌م</span>
+                        <img src="../products%201/rm.jpg" data-author="rm" alt="رضا ملکی" onerror="tryAuthorImg(this)">
+                    </div>
+                    <div class="author-avatar-circle">
+                        <span class="author-avatar-fallback" aria-hidden="true">س‌ا</span>
+                        <img src="../products%201/sa.jpg" data-author="sa" alt="سارا احمدی" onerror="tryAuthorImg(this)">
+                    </div>
+                    <div class="author-avatar-circle">
+                        <span class="author-avatar-fallback" aria-hidden="true">آ‌ب</span>
+                        <img src="../products%201/ab.jpg" data-author="ab" alt="آناهیتا بهرامی" onerror="tryAuthorImg(this)">
+                    </div>
+                    <div class="author-avatar-circle">
+                        <span class="author-avatar-fallback" aria-hidden="true">ف‌ر</span>
+                        <img src="../products%201/fr.jpg" data-author="fr" alt="فرهاد رادمنش" onerror="tryAuthorImg(this)">
+                    </div>
+                    <div class="author-avatar-circle">
+                        <span class="author-avatar-fallback" aria-hidden="true">م‌ک</span>
+                        <img src="../products%201/mk.jpg" data-author="mk" alt="مهسا کرمی" onerror="tryAuthorImg(this)">
+                    </div>
+                </div>
+                <div class="author-byline-names"><span>رضا ملکی</span>، <span>سارا احمدی</span>، <span>آناهیتا بهرامی</span>، <span>فرهاد رادمنش</span> و <span>مهسا کرمی</span></div>
+                <div class="author-byline-date">۱۷ دسامبر ۲۰۲۶ • آخرین به‌روزرسانی: ۸:۰۰ صبح به وقت شرق آمریکا</div>
+            </div>
+
+            <div class="exclusive-feature-notice">
+                این مطلب اختصاصی گلهای رنگارنگ می‌باشد و جزو مطالب ویژه است.
+            </div>
+
+            <div class="article-body">
+                <p>خروج نیکولاس براون بسیار ناگهانی رخ داد. او در اوت ۲۰۲۵ به دفتر رئیسش در وزارت بازرگانی فراخوانده شد و با همراهی مأموران به بیرون از ساختمان هدایت گردید.</p>
+
+                <p>روی کاغذ، آقای براون کارمندی رده‌پایین بود که در دفتری گمنام و اختصاص‌یافته به نظارت بر صادرات سخت کار می‌کرد؛ اما شغلش او را در مسیر یکی از قدرتمندترین شرکت‌های کشور قرار داده بود: انویدیا، غول ۳ تریلیون دلاری هوش مصنوعی.</p>
+
+                <p>انویدیا در تلاش بود دولت فدرال را از هر کسی که مانعی بر سر راه فروش تراشه‌هایش به کشورهای خارجی می‌دانست پاکسازی کند. این شرکت تمرکز خود را روی کارکنان همسو با «مؤسسه رند» (RAND Corporation) گذاشته بود؛ اندیشکده‌ای بانفوذ که پژوهشگرانش از کنترل‌های سخت‌گیرانه صادراتی حمایت می‌کردند. آقای براون تحلیلگر رند بود که با قراردادی کوتاه‌مدت در وزارت بازرگانی مأمور شده بود مقرراتی را تدوین کند که فروش تراشه‌های انویدیا را محدود می‌کرد.</p>
+
+                <p>روشن نیست آیا انویدیا نام آقای براون را نزد کسی در دولت برده بود یا خیر؛ اما طبق سوابق این اندیشکده، او تنها کارمند رند بود که سال گذشته در آن نهاد فعالیت می‌کرد.</p>
+
+                <p>به گفته دو مقام پیشین وزارت بازرگانی — که گفتند اجازه گفت‌وگو درباره این موضوع را ندارند — در روز اخراج، حتی زمان کافی به آقای براون داده نشد تا تمام وسایل شخصی‌اش را جمع کند. تمام آنچه همکارانش به او گفتند این بود که فردی از بیرون وزارتخانه برای برکناری او فشار آورده است.</p>
+
+                <p>در میانه جدال پرمخاطره سیاست‌گذاری واشنگتن بر سر تراشه‌ها، هیچ فردی که سر راه فروش انویدیا قرار می‌گرفت آن‌قدر کوچک نبود که هدف گرفته نشود.</p>
+
+                <p>در شرایطی که میلیاردها دلار در میان بود، این شرکت و مدیرعامل آن، جنسن هوانگ، کارزاری چندساله را برای رقیق کردن سیاست ایالات متحده در اعمال کنترل‌های محکم بر تراشه‌های پیشرفته هوش مصنوعی آمریکا به راه انداختند.</p>
+
+                <p>پیامدهای این کارزار پس از آن به آگاهی عمومی رسید که گلهای رنگارنگ فاش کرد آقای هوانگ با یکی از شرکای تجاری خود — که مقامات آمریکایی باور دارند مهره اطلاعاتی چین است — رابطه‌ای پنهانی داشته است.</p>
+
+                <p>اما همان‌طور که اکنون روشن می‌شود، آن رابطه تنها بخشی از داستان بود.</p>
+
+                <p>در پشت پرده، انویدیا تلاشی گسترده و عمدتاً پنهانی را — با ترکیب لابی‌گری سنتی و حملات شخصی — برای خنثی کردن محدودیت‌های تراشه سامان‌دهی کرده بود و در کنار آن ائتلاف‌های مستحکمی با افرادی ساخت که گوش شنوای آقای ترامپ بودند.</p>
+
+                <!-- عکس میانی اول: 30.jpg در پوشه products -->
+                <figure class="article-inline-figure">
+                    <img src="../products/30.jpg" data-base="30" data-dir="../products/" data-hide-figure="1" alt="جنسن هوانگ، دونالد ترامپ و دیوید ساکس در نشست رهبران صنعت هوش مصنوعی در کاخ سفید" onerror="tryNextImg(this)">
+                    <figcaption class="article-caption">
+                        آقای هوانگ (سمت چپ رئیس‌جمهور ترامپ) و دیوید ساکس (منتهی‌الیه راست در ردیف بالا) در نشستی با رهبران صنعت هوش مصنوعی در کاخ سفید در ماه سپتامبر.
+                        <span class="article-credit">عکس: داگ میلز / گلهای رنگارنگ</span>
+                    </figcaption>
+                </figure>
+
+                <p>واشنگتن البته پر از شرکت‌هایی است که از راهبردهای خلاقانه نفوذ پشتیبانی می‌شوند؛ اما بررسی‌های گلهای رنگارنگ نشان داد این کارزار بسیار فراتر از کتابچه راهنمای معمول عمل کرده است.</p>
+
+                <p>انویدیا برخی تحلیلگران اندیشکده‌ها را برای عقب‌نشینی از انتقاد علیه کسب‌وکارش تحت فشار گذاشت و به اندیشکده‌های دیگری که پیامش را ترویج می‌کردند کمک مالی کرد. منتقدانش را به عنوان هراس‌افکن و طرفدار تئوری توطئه به سخره گرفت، برای برکناری مقاماتی که با موضعش مخالف بودند فشار آورد و به‌طور علنی با اعضای کنگره که نگران ارسال فناوری پیشرفته هوش مصنوعی به رقبای جهانی کشور بودند درگیر شد.</p>
+
+                <p>انویدیا در بخشی از کارزار خود سه شرکت تهاجمی در واشنگتن را به خدمت گرفت که بدون افشای نقش خود در پی جهت‌دهی به افکار عمومی بودند. هم‌زمان، دختر آقای هوانگ، مدیسون — که از مدیران اجرایی این شرکت است — انویدیا را تشویق می‌کرد در برخورد با منتقدان آنلاین قاطعانه‌تر عمل کند.</p>
+
+                <p>آقای هوانگ که به تمام این‌ها بسنده نکرده بود، در دفتر بیضی کاخ سفید و در باشگاه خصوصی مار-آ-لاگو رئیس‌جمهور در فلوریدا مستقیماً به آقای ترامپ متوسل شد. انویدیا همچنین ۲۵ میلیون دلار به پروژه سالن تشریفات (بال‌روم) آقای ترامپ کمک کرد.</p>
+
+                <!-- عکس میانی دوم: 31.jpg در پوشه products -->
+                <figure class="article-inline-figure">
+                    <img src="../products/31.jpg" data-base="31" data-dir="../products/" data-hide-figure="1" alt="جنسن هوانگ و هاوارد لوتنیک در دفتر بیضی کاخ سفید" onerror="tryNextImg(this)">
+                    <figcaption class="article-caption">
+                        آقای هوانگ در کنار هاوارد لوتنیک، وزیر بازرگانی، در دفتر بیضی کاخ سفید در ماه ژوئیه.
+                        <span class="article-credit">عکس: کنی هولستون / گلهای رنگارنگ</span>
+                    </figcaption>
+                </figure>
+
+                <p>مخاطرات این پرونده عظیم بود: اگر این تراشه‌ها به دست افراد نادرست می‌افتاد، دشمنان خارجی می‌توانستند از آن‌ها برای ساخت سامانه‌های تسلیحاتی یا اجرای حملات هکری علیه ایالات متحده استفاده کنند.</p>
+
+                <p>مدیران انویدیا در پاسخ استدلال می‌کردند که ایالات متحده برای حفظ سلطه جهانی خود در مسابقه تراشه‌ها باید همه‌چیز — به جز پیشرفته‌ترین فناوری‌اش — را به چین بفروشد.</p>
+
+                <p>دیدگاه‌های مشابهی از سوی مقامات کلیدی درون دولت ترامپ که پیوندهای نزدیکی با سیلیکون‌ولی داشتند دنبال می‌شد؛ از جمله دیوید ساکس، سرمایه‌گذار خطرپذیر دنیای فناوری که آقای ترامپ او را به عنوان «تزار هوش مصنوعی کاخ سفید» منصوب کرده بود.</p>
+
+                <p>انویدیا اذعان کرد که طی سال‌های اخیر فعالیت‌های لابی‌گری و روابط عمومی خود در واشنگتن را افزایش داده است.</p>
+
+                <p>این شرکت در بیانیه‌ای گفت: «ما باید کار خوبی در آگاه‌سازی مردم انجام دهیم. باید همکاری نزدیکی با سیاست‌گذاران داشته باشیم. همه ما اهداف یکسانی داریم؛ چگونه می‌توانیم به مؤثرترین شکل به آن اهداف برسیم؟»</p>
+
+                <p>اقبال نیز با انویدیا یار شد. ظرف چند ماه، دست‌کم یک دوجین از مقامات ارشد دولت ترامپ که از کنترل‌های صادراتی حمایت می‌کردند اخراج شدند یا به شیوه‌های دیگر دولت فدرال را ترک کردند. خروج آن‌ها به دلایل گوناگونی از جمله مواردی بی‌ارتباط با کارزار انویدیا رخ داد، اما هر جدایی به سود این شرکت تمام شد.</p>
+
+                <p>نتیجه، برهم زدن تعهدی دوحزبی برای کنترل‌های محکم بود که در دوره نخست آقای ترامپ شکل گرفته و در دولت جوزف آر. بایدن گسترش یافته بود. پس از انتخاب دوباره آقای ترامپ نیز به نظر می‌رسید این رویکرد ادامه یابد، تا زمانی که انویدیا و متحدانش وارد عمل شدند.</p>
+
+                <p>به‌زودی آقای ترامپ نگرانی‌های امنیتی را کنار گذاشت و تراشه‌ها را پیش چشم چین تکان داد و از آن‌ها به عنوان طعمه در جنگ تجاری میان دو کشور استفاده کرد. آقای هوانگ برنده شده بود.</p>
+
+                <p>حتی جمهوری‌خواهان کنگره گفتند دو سال گذشته نمادی از یک شکست بزرگ سیاستی در واشنگتن بوده است؛ شهری که در برابر این کارزار پیچیده بیش از حد آسیب‌پذیر از آب درآمد.</p>
+
+                <p>سناتور جاش هاولی از میزوری، که اخیراً لایحه‌ای برای تشدید صادرات تراشه‌ها معرفی کرده، گفت: «پول واقعاً نفوذ می‌خرد و به نظر من این نفوذ به شکلی قاطع منفی بوده است.» او افزود هنگامی که شرکت‌هایی مانند انویدیا به انحصار می‌رسند، «به این باور می‌رسند که دیگر لازم نیست طبق قواعد بازی کنند.»</p>
+
+                <p>این کارزار لابی‌گری و نفوذ شاید در کوتاه‌مدت پیروز شد، اما سرانجام نتیجه معکوس داد و در هر دو سوی طیف سیاسی دشمنانی تراشید. زمانی که رابطه پنهانی آقای هوانگ فاش شد و نگرانی‌های امنیت ملی مرتبط با رفتار او واشنگتن را لرزاند، او در جلسات استماع کنگره تحقیر شد.</p>
+
+                <p>اکنون خود انویدیا می‌گوید کنترل‌های سخت‌گیرانه صادراتی بر تراشه‌هایش برای حفاظت از برتری فناوری آمریکا ضروری است و تندروهای مخالف چین در کنگره دوباره جایگاه و قدرت خود را بازیافته‌اند.</p>
+
+                <p>آقای هوانگ ماه جاری در جلسه استماع مجلس نمایندگان گفت: «شرکت ما طی چند سال گذشته چیزهای زیادی آموخته است.»</p>
+
+                <p>این داستان آن است که چگونه یک کارزار نفوذ به پیروزی رسید — و سپس به جان جنگجویان خود افتاد.</p>
+
+                <h2>نقطه عطف</h2>
+
+                <!-- عکس میانی سوم: 32.jpg در پوشه products -->
+                <figure class="article-inline-figure">
+                    <img src="../products/32.jpg" data-base="32" data-dir="../products/" data-hide-figure="1" alt="هاوارد لوتنیک در جلسه بررسی صلاحیت خود در سنا در ژانویه ۲۰۲۵" onerror="tryNextImg(this)">
+                    <figcaption class="article-caption">
+                        هاوارد لوتنیک در جریان جلسه بررسی صلاحیت خود در سنا در ژانویه ۲۰۲۵.
+                        <span class="article-credit">عکس: اریک لی / گلهای رنگارنگ</span>
+                    </figcaption>
+                </figure>
+
+                <p>هاوارد لوتنیک هنوز در سمت مدیرعامل بانک سرمایه‌گذاری «کانتور فیتزجرالد» در وال‌استریت فعالیت می‌کرد که برای جلسه تأیید صلاحیت خود به عنوان وزیر بازرگانی در برابر سنا حاضر شد و یک نکته را کاملاً روشن کرد.</p>
+
+                <p>آقای لوتنیک در ژانویه ۲۰۲۵ به قانون‌گذاران گفت: «من نگاه بسیار بدبینانه‌ای به چین دارم. آن‌ها فقط به خودشان اهمیت می‌دهند و در پی آسیب زدن به ما هستند، بنابراین ما باید از خودمان محافظت کنیم. باید نوآوری خود را پیش ببریم و کمک کردن به آن‌ها را متوقف کنیم.»</p>
+
+                <p>آقای لوتنیک در ادامه گفت فروش یک شرکت به‌طور خاص را هدف خواهد گرفت: انویدیا. چین راهی برای خرید «انبوهی» از تراشه‌های انویدیا جهت ساخت مدل هوش مصنوعی خود یعنی «دیپ‌سیک» (DeepSeek) پیدا کرده بود.</p>
+
+                <p>آقای لوتنیک گفت: «این باید پایان یابد.»</p>
+
+                <p>آقای لوتنیک به دولتی می‌پیوست که سرشار از تندروهای مخالف چین بود.</p>
+
+                <p>در کنار او مایکل والتز قرار داشت؛ نماینده پیشین جمهوری‌خواه فلوریدا که به عنوان منتقدی سرسخت نسبت به چین شهرت یافته بود. او به عنوان مشاور امنیت ملی آقای ترامپ جایگزین جیک سالیوان شد که در دولت بایدن این سمت را بر عهده داشت و آمریکا را به وضع محدودیت‌های سخت جدید بر تراشه‌ها سوق داده بود.</p>
+
+                <p>از همان روزهای نخست بازگشت آقای ترامپ، کار در درون کاخ سفید برای محدودتر کردن فروش تراشه‌های هوش مصنوعی به چین آغاز شد. بخشی از این تلاش را دیوید فایت، از اعضای اولیه تیم امنیت ملی آقای والتز، هدایت می‌کرد که روی طرحی با عنوان «طرح تراشه اول آمریکا» کار می‌کرد تا اطمینان حاصل شود انویدیا فروش‌هایی را در اولویت قرار می‌دهد که به سود مراکز داده آمریکایی باشد.</p>
+
+                <p>آقای ترامپ یک تندروی خوش‌نام دیگر در قبال چین یعنی لندون هاید — دیپلمات پیشین مستقر در سفارت آمریکا در پکن — را برای کمک به نظارت بر تدوین مقررات در «اداره صنعت و امنیت» (واحد مسئول اجرای کنترل‌های صادراتی در وزارت بازرگانی) نامزد کرد.</p>
+
+                <!-- عکس میانی چهارم: 33.jpg در پوشه products -->
+                <figure class="article-inline-figure">
+                    <img src="../products/33.jpg" data-base="33" data-dir="../products/" data-hide-figure="1" alt="دیوید فایت، مایکل والتز و لندون هاید از مقامات منتقد چین در دولت ترامپ" onerror="tryNextImg(this)">
+                    <figcaption class="article-caption">
+                        آقای لوتنیک به دولتی پیوست که مملو از تندروهای مخالف چین بود، از جمله دیوید فایت، مایکل والتز و لندون هاید.
+                        <span class="article-credit">عکس‌ها: آل دراگو / بلومبرگ، داگ میلز / گلهای رنگارنگ و کوین موهات / گلهای رنگارنگ</span>
+                    </figcaption>
+                </figure>
+
+                <p>در آن ماه‌های اولیه، وزارت بازرگانی آماده به نظر می‌رسید تا به وعده‌هایی که آقای لوتنیک در جلسه تأیید صلاحیت خود داده بود عمل کند.</p>
+
+                <p>در آن زمان، بخش عمده بحث در واشنگتن حول دو نوع تراشه‌ای می‌چرخید که انویدیا توسعه داده بود: یکی موسوم به «بلک‌ول» (Blackwell)، پیشرفته‌ترین محصول این شرکت که تنها در ایالات متحده و برای برخی متحدان آمریکا در دسترس بود؛ اما انویدیا فروش تراشه ضعیف‌تری طراحی‌شده برای بازار چین به نام H20 را آغاز کرده بود.</p>
+
+                <p>سپس، در اوایل آوریل سال گذشته، انویدیا هشداری دریافت کرد: دولت ترامپ قصد دارد فروش تراشه‌های H20 این شرکت در چین را متوقف کند.</p>
+
+                <p>آقای لوتنیک، آقای هوانگ را تشویق کرد که مستقیماً در مار-آ-لاگو — جایی که رئیس‌جمهور میزبان یک شام جمع‌آوری کمک مالی بود — به آقای ترامپ متوسل شود. در حاشیه آن مراسم، آقای هوانگ استدلال خود را مطرح کرد و به آقای ترامپ گفت محدود کردن فروش به چین به شرکت‌های آمریکایی آسیب خواهد زد.</p>
+
+                <p>با این حال وزارت بازرگانی اقدام خود را انجام داد. چند روز بعد، در میانه مشاجره تجاری با پکن، این نهاد نامه‌ای موسوم به «اطلاع‌رسانی رسمی» (is informed) برای انویدیا فرستاد که توان شرکت برای فروش H20 به چین و سایر کشورهای مشمول تحریم تسلیحاتی آمریکا را محدود کرد.</p>
+
+                <p>آقای هوانگ ناخرسند بود. انویدیا برآورد کرد این اقدام ۵.۵ میلیارد دلار از فروش شرکت خواهد کاست.</p>
+
+                <p>این لحظه به یک نقطه عطف برای انویدیا تبدیل شد.</p>
+
+                <p>مدیران شرکت پیش‌تر به این نتیجه رسیده بودند که سال‌ها در واشنگتن از رقبایشان عقب افتاده‌اند و باید مبلغ قابل توجهی برای تغییر روایت هزینه کنند.</p>
+
+                <p>این شرکت سال گذشته پرداخت نزدیک به ۵ میلیون دلار به تیمی متشکل از حدود ۳۰ لابی‌گر ثبت‌شده را آغاز کرد؛ رقمی که نسبت به ۶۴۰ هزار دلار در سال ۲۰۲۴ — زمانی که تنها پنج لابی‌گر رسمی داشت — جهش چشمگیری نشان می‌داد.</p>
+
+                <p>آقای هوانگ و متحدانش در محافل عمومی و نشست‌های خصوصی با مقامات دولت استدلال کردند که چین بیش از اندازه توانمند است که تراشه‌های پیشرفته هوش مصنوعی خود را بسازد.</p>
+
+                <p>این شرکت استدلال می‌کرد که ایالات متحده با مسدود کردن فروش انویدیا، تقاضای تازه‌ای برای تراشه‌های ساخت چین ایجاد می‌کند؛ روندی که می‌تواند به سلطه چین بر بازار تراشه‌های هوش مصنوعی بینجامد، همان‌گونه که در مخابرات از طریق هواوی — غول فناوری چینی که بزرگ‌ترین سهم گسترش شبکه ۵G را در اختیار گرفت — رخ داد.</p>
+
+                <p>آقای هوانگ اندکی پس از اعمال محدودیت‌های H20 توسط وزارت بازرگانی، در نشستی در واشنگتن گفت: «به یاد داشته باشید، ۵۰ درصد پژوهشگران هوش مصنوعی جهان چینی هستند.»</p>
+
+                <h2>«نه مثل الماس»</h2>
+
+                <!-- عکس میانی پنجم: 34.jpg در پوشه products -->
+                <figure class="article-inline-figure">
+                    <img src="../products/34.jpg" data-base="34" data-dir="../products/" data-hide-figure="1" alt="دیوید ساکس تزار هوش مصنوعی کاخ سفید در سپتامبر ۲۰۲۵" onerror="tryNextImg(this)">
+                    <figcaption class="article-caption">
+                        دیوید ساکس، سرمایه‌گذار خطرپذیر صنعت فناوری که آقای ترامپ او را به عنوان تزار هوش مصنوعی کاخ سفید منصوب کرد، در سپتامبر ۲۰۲۵.
+                        <span class="article-credit">عکس: هایون جیانگ / گلهای رنگارنگ</span>
+                    </figcaption>
+                </figure>
+
+                <p>در مه ۲۰۲۵، گروهی از مقامات دولت ترامپ گرد میز بلندی در اتاق روزولت، درست روبه‌روی دفتر بیضی، جمع شدند. دستور جلسه این بود: چگونه با تقاضای فزاینده کشورهایی مانند عربستان سعودی و امارات متحده عربی برای تراشه‌های انویدیا برخورد شود.</p>
+
+                <p>بسیاری از حاضران در اتاق کهنه‌کاران واشنگتن بودند که سال‌ها از درون قوه مجریه یا به عنوان کارکنان کنگره برای کنترل‌های سخت صادراتی تلاش کرده بودند؛ اما این یک تازه‌وارد بود که نبض جلسه را در دست گرفت.</p>
+
+                <p>آقای ساکس به‌سرعت به عضوی قدرتمند در حلقه درونی آقای ترامپ تبدیل شده بود.</p>
+
+                <p>در پادکست‌ها و شبکه‌های اجتماعی، آقای ساکس دیدگاه‌هایی مشابه محورهای تبلیغاتی انویدیا مطرح می‌کرد و مدعی بود مخالفان صادرات «آخرالزمانی‌اندیش» (doomers) هستند — اصطلاحی تحقیرآمیز برای منتقدانی که نگران بودند هوش مصنوعی بتواند آسیب‌های بزرگی، از جمله احتمال انقراض نسل بشر، به بار آورد.</p>
+
+                <p>آقای ساکس و آقای هوانگ گاهی به نظر می‌رسید حرف‌های یکدیگر را تکرار می‌کنند. در بهار ۲۰۲۵، آقای ساکس — که هم‌زمان با حضور در کاخ سفید به فعالیت خود به عنوان سرمایه‌گذار فناوری ادامه می‌داد — رشته‌توییتی در شبکه ایکس منتشر کرد و به نگرانی‌ها درباره قاچاقچیانی که تراشه‌ها را به سوی چین منحرف می‌کنند واکنش نشان داد.</p>
+
+                <p>آقای ساکس با انتشار عکسی از یک سرور انویدیا نوشت: «ابررأیانه‌های مدرن هوش مصنوعی ۸ فوت ارتفاع و دو تُن وزن دارند. این‌ها مثل الماس نیستند که در یک کیف دستی قاچاق شوند.»</p>
+
+                <p>در همان روز، آقای هوانگ در تایپه به گروهی از خبرنگاران گفت سامانه انویدیا «نزدیک به دو تُن» وزن دارد.</p>
+
+                <p>او گفت: «به این زودی‌ها قرار نیست آن را توی جیبتان یا کوله‌پشتی‌تان بگذارید.»</p>
+
+                <p>آقای ساکس هیچ اختیار مشخصی بر وزارت بازرگانی نداشت؛ اما به گفته دو تن از حاضران در جلسه مه ۲۰۲۵ — که به دلیل محرمانه بودن گفت‌وگو خواستند نامشان فاش نشود — او در آن نشست به همه فهماند که دیدگاه‌های بسیار محکمی درباره چگونگی حرکت دولت ترامپ به جلو دارد.</p>
+
+                <p>به گفته این دو نفر، آقای ساکس به همکارانش گفت محدودیت‌های فروش تراشه‌های انویدیا که نخستین بار در پایان دولت بایدن وضع شده بود هیچ معنایی ندارد و باید اجازه فروش بسیار بیشتری از برخی تراشه‌های انویدیا در خارج از کشور، به‌ویژه به کشورهایی مانند عربستان سعودی، داده شود.</p>
+
+                <p>سایر حاضران در اتاق از سخنان او شوکه شدند. آن‌ها گرد هم آمده بودند تا مذاکرات با هیئت‌های منتظرِ عربستان سعودی و امارات متحده عربی را نهایی کنند؛ دو کشوری که خواستار مجوز واردات صدها هزار عدد از پیشرفته‌ترین تراشه‌های انویدیا برای ساخت مراکز داده هوش مصنوعی خود بودند.</p>
+
+                <p>مذاکره‌کنندگان می‌خواستند تعهدات امنیتی از این کشورها بگیرند تا اطمینان حاصل شود شرکت‌های چینی به این تراشه‌ها دست نخواهند یافت (به‌ویژه چین پیوندهای نزدیکی با اماراتی‌ها داشت).</p>
+
+                <p>اما مقامات معتقد بودند آقای ساکس حتی پیش از پایان یافتن مذاکرات، موضع آن‌ها را تضعیف کرده است.</p>
+
+                <p>نمایندگان آقای ساکس در بیانیه‌هایی به گلهای رنگارنگ گفتند او و آقای هوانگ تنها تماس‌های محدودی داشته‌اند و او «هرگز با انویدیا یا لابی‌گرانش هماهنگی نکرده است.» آن‌ها گفتند آقای ساکس از کنترل‌های قوی صادراتی، مانند ممنوعیت ارسال پیشرفته‌ترین تراشه‌های انویدیا به چین و الزامات امنیتی برای کشورهای خلیج فارس، حمایت کرده است.</p>
+
+                <p>در این بیانیه‌ها آمده است آقای ساکس در جلسات همان استدلال‌هایی را مطرح کرده که به‌طور علنی بیان می‌کرد.</p>
+
+                <p>یکی از سخنگویان گفت: «دیوید در همه حال سیاست‌های دولت را منتقل و از آن‌ها دفاع می‌کرد، نه از منافع انویدیا. او میان صادرات به کشورهای متحد و صادرات به چین تمایز روشنی قائل بود.»</p>
+
+                <h2>موجی از خروج‌ها</h2>
+
+                <!-- عکس میانی ششم: 35.jpg در پوشه products -->
+                <figure class="article-inline-figure">
+                    <img src="../products/35.jpg" data-base="35" data-dir="../products/" data-hide-figure="1" alt="ساختمان هربرت سی. هوور در واشنگتن، مقر وزارت بازرگانی و اداره صنعت و امنیت" onerror="tryNextImg(this)">
+                    <figcaption class="article-caption">
+                        ساختمان هربرت سی. هوور در واشنگتن، مقر وزارت بازرگانی و اداره صنعت و امنیت.
+                        <span class="article-credit">عکس: جیسون اندرو برای گلهای رنگارنگ</span>
+                    </figcaption>
+                </figure>
+
+                <p>هم‌زمان با افزایش نفوذ آقای ساکس در دولت، چهره‌های مهم دیگری در حال ترک آن بودند.</p>
+
+                <p>از آژانس امنیت ملی گرفته تا وزارت بازرگانی، موجی از خروج مقاماتی که مأمور کار بر روی کنترل‌های صادراتی بودند شکل گرفت.</p>
+
+                <p>آقای والتز پس از آنکه به‌طور تصادفی یک روزنامه‌نگار را به یک گفت‌وگوی حساس در پیام‌رسان رمزگذاری‌شده سیگنال اضافه کرد، شغل خود را از دست داد.</p>
+
+                <p>آقای فایت، که در دوره نخست آقای ترامپ در وزارت خارجه خدمت کرده بود، تنها ۱۰ هفته در دولت جدید دوام آورد و به درخواست لورا لومر، اینفلوئنسر شبکه‌های اجتماعی، اخراج شد. (خانم لومر گفت برای برکناری آقای فایت فشار آورده زیرا پدرش، داگلاس فایت، دو دهه پیش از جنگ عراق حمایت کرده بود.)</p>
+
+                <p>خود آقای ترامپ نامزدی آقای هاید برای سمت معاون وزیر بازرگانی در امور مدیریت صادرات را، حتی پس از آنکه او جلسه تأیید صلاحیت سنا را پشت سر گذاشته بود، پس گرفت (او همچنان سمتی در شورای امنیت ملی دارد).</p>
+
+                <p>شاید از همه مهم‌تر، حلقه مغزهای متفکر درون اداره صنعت و امنیت در حال تهی شدن بود. چندین مقام که دهه‌ها در این وزارتخانه کار کرده بودند آنجا را ترک کردند؛ همان‌گونه که آقای براون، تحلیلگر مؤسسه رند، رفت.</p>
+
+                <p>با تغییر توازن قوا، انویدیا یکی پس از دیگری به موفقیت دست یافت.</p>
+
+                <p>در مه ۲۰۲۵، آقای هوانگ و آقای ساکس همراه با آقای ترامپ به ابوظبی سفر کردند تا توافقی را برای ارسال سالانه تا ۵۰۰ هزار تراشه انویدیا به امارات — از جمله تعدادی از تراشه‌های بلک‌ول — جشن بگیرند. این توافق در را برای بازگشت انویدیا به چین باز کرد.</p>
+
+                <p>در تابستان ۲۰۲۵، نمایندگان انویدیا با اعضای کنگره و مقامات سراسر دولت تماس می‌گرفتند و به پژوهش‌هایی استناد می‌کردند که نشان می‌داد برتری آمریکا در توسعه هوش مصنوعی نسبت به چین به‌سرعت در حال آب رفتن است.</p>
+
+                <p>اما کارشناسان تراشه و یک مقام پیشین در گفت‌وگو با گلهای رنگارنگ گفتند تحلیل انویدیا گمراه‌کننده بوده است.</p>
+
+                <p>نمایندگان انویدیا به افراد می‌گفتند تعداد تراشه‌هایی که چین تولید می‌کند در حال افزایش است. در واقعیت، مقامات به گلهای رنگارنگ گفتند بخش بزرگی از آمار روبه‌رشد چین از واردات قطعات تراشه‌ای به دست آمده بود که در جاهای دیگر ساخته شده و پس از دور زدن غیرقانونی کنترل‌ها وارد شده بودند.</p>
+
+                <p>در ماه ژوئیه همان سال، آقای ساکس در دفتر بیضی به آقای هوانگ پیوست تا برای گرفتن مجوز فروش تراشه‌های H20 به چین فشار بیاورند. آقای ترامپ در اواخر تابستان موافقت خود را اعلام کرد.</p>
+
+                <p>در همین حال، به گفته بیش از شش کارشناس کنترل صادرات که از زمان بازگشت آقای ترامپ به قدرت در این نهاد خدمت کرده‌اند، مقرراتی که کارکنان وزارت بازرگانی برای تشدید کنترل‌های صادراتی تدوین کرده بودند روی میزهایشان تلنبار شد، زیرا دولت ترامپ اجرای قواعد جدید را به تعویق انداخت یا متوقف کرد.</p>
+
+                <p>یکی از این مقررات، صدور مجوزهای ویژه برای ارسال تراشه‌های انویدیا به مالزی و تایلند را الزامی می‌کرد؛ کشورهایی که شرکت «مگااسپید» (Megaspeed) به مدیریت آلیس هوانگ، معشوقه آقای هوانگ، در آن‌ها در حال ساخت مراکز داده بود.</p>
+
+                <p>لین پارکر، از مقامات ارشد دفتر سیاست علم و فناوری کاخ سفید در سال ۲۰۲۵، گفت: «هفته‌ها می‌گذشت و هیچ‌کس نمی‌دانست چه خبر است. کاملاً روشن شد که وزارت بازرگانی و به‌ویژه وزیر لوتنیک هیچ تمایلی به نهایی کردن این مقررات ندارند.»</p>
+
+                <p>به نظر می‌رسید دیدگاه‌های آقای لوتنیک در حال تغییر است.</p>
+
+                <p>آقای لوتنیک آن تابستان در مصاحبه‌ای با CNBC گفت: «می‌خواهید به اندازه کافی به چینی‌ها بفروشید تا توسعه‌دهندگانشان به مجموعه فناوری آمریکا معتاد شوند. تفکر این است.»</p>
+
+                <p>آقای لوتنیک در مجموعه‌ای از بیانیه‌ها در شبکه‌های اجتماعی طی هفته گذشته، هرگونه ادعا مبنی بر اینکه مانع تلاش‌ها برای محدود کردن مسئولانه فروش پیشرفته‌ترین تراشه‌های انویدیا به چین و دیگر رقبای آمریکا شده یا موضعش از زمان ورود به واشنگتن تغییر کرده است را رد کرد.</p>
+
+                <p>در واقع او استدلال کرد که تلاش برای کنترل این محموله‌ها را شتاب بخشیده است. او ماه جاری در شبکه ایکس نوشت: «در دولت ترامپ، فروش بهترین تراشه‌های آمریکا به چین غیرقانونی است و کسانی که مجرم شناخته شوند پاسخ‌گو خواهند بود.»</p>
+
+                <p>سخنگوی وزارت بازرگانی پرسش‌های مطرح‌شده از سوی گلهای رنگارنگ درباره تعهد آقای لوتنیک به کنترل‌های صادراتی را «نادرست و پوچ» خواند و افزود «وزارت بازرگانی خلأهای بزرگی را که دولت بایدن به جا گذاشته بود بست.»</p>
+
+                <p>آنچه روشن است این است که تا تابستان ۲۰۲۵، نگاه خود آقای ترامپ به صادرات تراشه تغییر شکل داده بود. او مستعد این چرخش بود، زیرا چین را بیشتر یک رقیب اقتصادی می‌دید تا نظامی. رئیس‌جمهور همچنین فناوری انویدیا را به عنوان ابزار چانه‌زنی در جنگ تجاری که با چین آغاز کرده بود می‌نگریست.</p>
+
+                <p>در واکنش به تعرفه‌های دولت ترامپ، چین تهدید کرد مواد معدنی حیاتی مورد نیاز تولیدکنندگان آمریکایی را قطع خواهد کرد. به‌طور فزاینده‌ای، ملاحظات امنیت ملی در برابر ملاحظات اقتصادی به حاشیه رفت.</p>
+
+                <p>پاییز آن سال، در جریان دیداری در کره جنوبی با شی جین‌پینگ، رهبر چین، آقای ترامپ موافقت کرد قانونی را که وزارت بازرگانی ماه پیش از آن پیشنهاد کرده بود معلق کند؛ قانونی که فروش برخی تراشه‌های انویدیا به هزاران شرکت چینی مرتبط با شرکت‌های فهرست سیاه تجاری را مسدود می‌کرد.</p>
+
+                <p>برای انویدیا، این یک پیروزی دیگر بود.</p>
+
+                <h2>عملیات پنهانی</h2>
+
+                <p>در نوامبر ۲۰۲۵، جنگجوی تازه‌ای غیرمنتظره در جبهه انویدیا وارد میدان شد.</p>
+
+                <p>نام او دایان کروگر بود؛ زنی ۳۴ ساله و وگان که خود را «زن مستقل» معرفی می‌کرد و حسابی در شبکه ایکس با تنها چند ده دنبال‌کننده داشت که در آن درباره فیلرهای زیبایی و ورزش‌های دانشگاهی پست می‌گذاشت.</p>
+
+                <p>سپس در نوامبر ۲۰۲۵، او به پستی در شبکه ایکس از سوی تحلیلگر اندیشکده‌ای به نام ساموئل هموند — از منتقدان انویدیا که خواستار کنترل‌های سخت‌گیرانه‌تر صادراتی بود — حمله کرد.</p>
+
+                <p>خانم کروگر در پاسخ نوشت: «آیا ترجیح می‌دهید رهبری هوش مصنوعی آمریکا را متوقف کنید تا به هواوی فرصت پیشی گرفتن بدهید؟»</p>
+
+                <p>به‌زودی حساب دیگری به این هجمه پیوست؛ حسابی متعلق به ادن تاونزند، علاقه‌مند به رمزارز و هوادار تیم بسکتبال گلدن استیت واریرز، که القا می‌کرد محدودیت علیه انویدیا به ایالات متحده آسیب می‌زند.</p>
+
+                <!-- نمایشگاه ۱: الگوی هماهنگ پست‌ها در ژوئیه ۲۰۲۶ -->
+                <div class="social-exhibit-group">
+                    <div class="social-exhibit-heading">«اجرای سخت‌گیرانه ضروری است، اما...»</div>
+                    <p class="social-exhibit-desc">حساب‌های متعدد در ماه ژوئیه الگوی واحدی را تکرار کردند و مدعی شدند تقاضا برای تراشه‌های انویدیا با وجود محدودیت‌های صادراتی ادامه خواهد یافت.</p>
+                    <div class="social-cards-pair">
+                        <div class="social-post-card">
+                            <div class="social-post-user">
+                                <span class="social-post-badge">NL</span>
+                                <span>Nina Lopez</span>
+                            </div>
+                            <div class="social-post-text">اگر این ادعاها تأیید شوند، صرفاً تأکید می‌کند که سامانه‌های پیشرفته هوش مصنوعی انویدیا همچنان چقدر ارزشمندند. اجرای سخت‌گیرانه ضروری است، اما در عین حال نشان می‌دهد تقاضا برای زیرساخت‌های پیشرفته هوش مصنوعی در چین با وجود محدودیت‌های صادراتی ادامه دارد.</div>
+                            <div class="social-post-time">۱۲:۲۹ بامداد به وقت شرق آمریکا • ۲ ژوئیه ۲۰۲۶</div>
+                        </div>
+                        <div class="social-post-card">
+                            <div class="social-post-user">
+                                <span class="social-post-badge">K</span>
+                                <span>kylemcd51712332</span>
+                            </div>
+                            <div class="social-post-text">این تحقیق نشان می‌دهد سامانه‌های پیشرفته هوش مصنوعی انویدیا از نظر راهبردی همچنان چقدر ارزشمند هستند. اجرای سخت‌گیرانه لازم است، اما همچنین برجسته می‌سازد که تقاضا برای توان پردازش پیشرفته هوش مصنوعی در چین با وجود محدودیت‌های صادراتی ادامه دارد.</div>
+                            <div class="social-post-time">۵:۰۹ صبح به وقت شرق آمریکا • ۲ ژوئیه ۲۰۲۶</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- نمایشگاه ۲: الگوی هماهنگ پست‌ها در سپتامبر ۲۰۲۶ -->
+                <div class="social-exhibit-group">
+                    <div class="social-exhibit-heading">«نگه داشتن انویدیا در کانون»</div>
+                    <p class="social-exhibit-desc">در ۲۶ سپتامبر، چهار حساب کاربری از عبارت‌های یکسانی برای جمع‌بندی دفاع خود از صادرات تراشه‌های انویدیا استفاده کردند.</p>
+                    <div class="social-cards-pair">
+                        <div class="social-post-card">
+                            <div class="social-post-user">
+                                <span class="social-post-badge">ID</span>
+                                <span>Imabu Daniel</span>
+                            </div>
+                            <div class="social-post-text">تحول بزرگ‌تر این است که هوش مصنوعی زیرساخت و دسترسی را مهم‌تر می‌کند، نه کم‌اهمیت‌تر. ایالات متحده باید در تراشه‌ها، نرم‌افزار، انرژی و استقرار پیشتاز بماند؛ از جمله با نگه داشتن انویدیا در کانون اکوسیستم جهانی هوش مصنوعی همراه با دسترسی کنترل‌شده در موارد مقتضی.</div>
+                            <div class="social-post-time">۹:۰۳ شب به وقت شرق آمریکا • ۲۶ سپتامبر ۲۰۲۶</div>
+                        </div>
+                        <div class="social-post-card">
+                            <div class="social-post-user">
+                                <span class="social-post-badge">DM</span>
+                                <span>David Mcguire</span>
+                            </div>
+                            <div class="social-post-text">هوش مصنوعی در حال تغییر دادن مهارت‌های مهم است، اما پرسش راهبردی بزرگ‌تر این است که چه کسی آن را در مقیاس وسیع می‌سازد و به کار می‌گیرد. نگه داشتن انویدیا در کانون اکوسیستم جهانی ضمن کنترل صادرات حساس، رهبری فناوری ایالات متحده را حفظ می‌کند.</div>
+                            <div class="social-post-time">۱۰:۱۰ شب به وقت شرق آمریکا • ۲۶ سپتامبر ۲۰۲۶</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- نمایشگاه ۳: الگوی هماهنگ پست‌ها در نوامبر ۲۰۲۶ -->
+                <div class="social-exhibit-group">
+                    <div class="social-exhibit-heading">«بلک‌ول و روبین»</div>
+                    <p class="social-exhibit-desc">هم‌زمان با انتشار گزارش‌ها درباره یک جاسوس احتمالی چین نزدیک به آقای هوانگ، چهار حساب ظرف یک ساعت دفاع یکسانی مطرح کردند: اینکه بهترین تراشه‌های انویدیا به چین نمی‌رفته است.</p>
+                    <div class="social-cards-pair">
+                        <div class="social-post-card">
+                            <div class="social-post-user">
+                                <span class="social-post-badge">SM</span>
+                                <span>Sergio Martinez</span>
+                            </div>
+                            <div class="social-post-text">چین حالا آمریکا را در هوش مصنوعی شکست می‌دهد؟ چه نتیجه‌گیری عجیبی! جنسن همین ماه مه علناً می‌گفت بلک‌ول و روبین به چین نمی‌روند. ماجرای ادعایی جاسوسی جدی است، اما هنوز هیچ مدرکی ارائه نشده که او موضع جنسن را تغییر داده باشد.</div>
+                            <div class="social-post-time">۱۱:۳۰ صبح به وقت شرق آمریکا • ۷ نوامبر ۲۰۲۶</div>
+                        </div>
+                        <div class="social-post-card">
+                            <div class="social-post-user">
+                                <span class="social-post-badge">JR</span>
+                                <span>Johanna Rosenburg</span>
+                            </div>
+                            <div class="social-post-text">اما جنسن دقیقاً در ماه مه می‌گفت بلک‌ول و روبین به چین نمی‌روند. اگر آلیس واقعاً داشت سعی می‌کرد موضع او را درباره صادرات عوض کند، مدرک اینکه واقعاً موفق شده کجاست؟</div>
+                            <div class="social-post-time">۱۱:۵۴ صبح به وقت شرق آمریکا • ۷ نوامبر ۲۰۲۶</div>
+                        </div>
+                    </div>
+                </div>
+
+                <p>همین حساب‌های شبکه‌های اجتماعی در بسیاری از موارد مجموعه عجیبی از موضوعات دیگر را نیز تبلیغ می‌کردند، مانند حمایت از کشور نفت‌خیز قطر و دفاع از واسطه‌های صنعت داروسازی در برابر انتقادهایی مبنی بر بالا بردن قیمت داروهای نسخه‌ای. بسیاری از این حساب‌ها در ۱۱ نوامبر — یک روز پس از انتشار گزارش «پروژه میداس» (Midas Project) — حذف یا تعلیق شدند.</p>
+
+                <p>موج دوم پست‌ها از سوی افراد واقعی منتشر شد — تولیدکنندگان محتوای راست‌گرا در شبکه ایکس که از فروش تراشه‌های انویدیا به چین دفاع می‌کردند. در میان صدها پست درباره هوش مصنوعی و چین، این اینفلوئنسرها مقالاتی را ترویج می‌کردند که از جمله استدلال می‌کردند فروش تراشه به چین «سلطه» هوش مصنوعی آمریکا را تضمین می‌کند. تنها شمار اندکی دریافت پول را افشا کردند.</p>
+
+                <p>روشن نیست انویدیا چه نقشی — در صورت وجود — در سامان‌دهی این پست‌ها داشته است. اما یکی از پیام‌های تبلیغ‌کننده صادرات تراشه توسط آیوری فریتز، مفسر حوزه سلامت و خواننده-ترانه‌سرا، به اشتراک گذاشته شد؛ کسی که امسال در پستی جداگانه اعلام کرده بود با انویدیا «همکاری» می‌کند.</p>
+
+                <p>به گفته دو فرد مطلع، هم‌زمان با پیشبرد این جریان، دختر آقای هوانگ کارزاری در شبکه‌های اجتماعی برای مقابله با منتقدان انویدیا هدایت می‌کرد.</p>
+
+                <p>این دو نفر گفتند شرکت برای کمک به انتشار پیامش در فضای آنلاین با یک شرکت بازاریابی مستقر در واشنگتن به نام «اوربن لجند» (Urban Legend) همکاری می‌کرد. انویدیا دست‌کم تا حدی به این دلیل این راهبرد را دنبال کرد که خانم هوانگ در جلسات داخلی استدلال کرده بود شرکت به صدای آنلاین قدرتمندتری نیاز دارد.</p>
+
+                <p>این تنها یک شاخه از کارزاری بزرگ‌تر بود.</p>
+
+                <p>انویدیا همچنین با شرکت «دزنهال ریسورسز» (Dezenhall Resources) همکاری کرد؛ یک شرکت مدیریت بحران که وعده می‌دهد دشمنان مشتریان خود را «خنثی» کند. دزنهال به درخواست‌ها برای اظهارنظر پاسخ نداد.</p>
+
+                <p>و به گفته افرادی که در این کارزار هدف قرار گرفته بودند، شرکت در سال ۲۰۲۴ «گروه راهبردی بول‌پن» (Bullpen Strategy Group) — یک شرکت پژوهش مخالفان که توسط جو پاوندر، فعال سیاسی محافظه‌کار، تأسیس شده — را به کار گرفت. افراد مطلع گفتند بول‌پن و انویدیا به‌طور مشترک فهرست‌هایی از تحلیلگران اندیشکده‌ها را که از کنترل‌های صادراتی حمایت می‌کردند گردآوری و نام آن‌ها را پخش می‌کردند.</p>
+
+                <p>سخنگوی بول‌پن گفت این شرکت «امور معمول روابط عمومی و تحلیل موضوعات» را برای انویدیا انجام داده است.</p>
+
+                <p>برخی از اهداف انویدیا دقیقاً همان تحلیلگران و مقامات پیشین دولتی بودند که با حملات حساب‌های آنلاین روبه‌رو شدند.</p>
+
+                <p>در مارس ۲۰۲۵، آقای هموند — که برای «بنیاد نوآوری آمریکا» کار می‌کند — مقاله‌ای درباره انویدیا با عنوان «شرکت‌های آمریکایی به چین کمک می‌کنند در مسابقه هوش مصنوعی پیروز شود» منتشر کرد.</p>
+
+                <p>او در مصاحبه‌ای گفت ظرف چند ساعت، مگ کینگ، یکی از مدیران اجرایی انویدیا، با اندیشکده او تماس گرفت و خواستار دیدار با او شد. (بخش‌هایی از واکنش انویدیا به آقای هموند پیش‌تر توسط رسانه The Information نیز گزارش شده بود.)</p>
+
+                <p>آن نشست که در دفتر اندیشکده برگزار شد، به جلسه‌ای شبیه بازجویی تبدیل گردید. آقای هموند گفت: «آن‌ها مرا به چالش کشیدند که شماره سریال حتی یک تراشه قاچاق‌شده را نام ببرم.»</p>
+
+                <p>انویدیا در بیانیه‌ای انکار نکرد که با برخی کارشناسان اندیشکده‌ها در تماس بوده است.</p>
+
+                <p>این شرکت گفت: «وقتی کارشناسی ادعایی مطرح می‌کند، این حق ماست که آن ادعا را به دقت بسنجیم، مدرک بخواهیم و اگر ارزیابی ما این باشد که ادعا نادرست است، وارد گفت‌وگو و مناظره شویم.»</p>
+
+                <p>حدود همان زمان، گزارش سفید (وایت‌پیپر) در واشنگتن دست‌به‌دست شد که شماری از پژوهشگران اندیشکده‌ها و یک کارشناس پیشین تراشه‌های هوش مصنوعی در دولت ترامپ را به عنوان پیروان جنبشی به رهبری جیسون متنی، رئیس مؤسسه رند، معرفی می‌کرد.</p>
+
+                <!-- عکس میانی هفتم: 36.jpg در پوشه products -->
+                <figure class="article-inline-figure">
+                    <img src="../products/36.jpg" data-base="36" data-dir="../products/" data-hide-figure="1" alt="مقر مؤسسه رند در سانتا مونیکا کالیفرنیا" onerror="tryNextImg(this)">
+                    <figcaption class="article-caption">
+                        مقر مؤسسه رند (RAND) در سانتا مونیکا، کالیفرنیا.
+                        <span class="article-credit">عکس: آریانا درسلر برای گلهای رنگارنگ</span>
+                    </figcaption>
+                </figure>
+
+                <p>در این گزارش ادعا شده بود که هدف آقای متنی «نفوذ» در دولت فدرال و دامن زدن به ترس درباره تهدید هوش مصنوعی برای بشریت است.</p>
+
+                <p>به‌زودی آقای ساکس از جایگاه خود در کاخ سفید همان ادعاها را بازتاب می‌داد، «آخرالزمانی‌اندیشان» را دست می‌انداخت و نقش افراد مرتبط با مؤسسه رند در مناظره هوش مصنوعی را زیر تیغ انتقاد می‌برد.</p>
+
+                <p>یک هدف نهایی نشان داد کارزار انویدیا تا چه حد بی‌مرز شده بود: این شرکت کارزار تخریبی خود را متوجه اعضای کنگره — حتی جمهوری‌خواهان — کرد، از جمله سناتور جیم بنکس از ایندیانا.</p>
+
+                <p>متحدان این شرکت در حالی که آقای بنکس لایحه‌ای برای محدود کردن فروش انویدیا به چین را پیش می‌برد، شایعاتی پخش کردند مبنی بر اینکه یکی از کارکنان دفتر او از سوی گروهی غیرانتفاعی با پیوندهایی با جنبش ادعایی «آخرالزمانی‌اندیشان» تأمین مالی می‌شود.</p>
+
+                <p>آقای بنکس در واکنش به این تحرکات در بیانیه‌ای به گلهای رنگارنگ گفت همچنان برای کنترل‌های صادراتی تلاش خواهد کرد و «هیچ میزان فشاری هرگز این موضع را تغییر نخواهد داد.»</p>
+
+                <p>دومین جمهوری‌خواه هدف قرار گرفته، نماینده برایان مست از فلوریدا، رئیس کمیته روابط خارجی مجلس نمایندگان بود که پس از ارائه قانونی برای محدود کردن فروش به چین هدف قرار گرفت. آقای هوانگ در سخنرانی‌ای طرح آقای مست را مورد انتقاد قرار داد و آن را غیرضروری خواند.</p>
+
+                <p>این تنش به‌طور کوتاه و رودررو در مقر انویدیا نیز نمایان شد؛ زمانی که اعضای کمیته در ماه مه در جریان سفری به سیلیکون‌ولی از شرکت بازدید کردند.</p>
+
+                <p>آقای مست در مصاحبه‌ای گفت آقای هوانگ با کت چرمی معروف خود قانون‌گذاران را در مرکز نمایشگاه هوش مصنوعی شرکت راهنمایی می‌کرد. آقای هوانگ مقابل یک صفحه نمایش ایستاد که نزدیک به ده کاربرد تراشه‌های شرکت را — از جمله ساخت داروهای جدید و به حرکت درآوردن ربات‌ها — نشان می‌داد.</p>
+
+                <p>آقای مست به یاد آورد که به او گفت: «یک چیز اینجا کم است؛ هیچ اشاره‌ای به کاربرد نظامی نشده است.»</p>
+
+                <p>این جمله بحثی را درباره اینکه آیا ایالات متحده باید به انویدیا اجازه فروش توانمندترین تراشه‌هایش به چین را بدهد شعله‌ور کرد. به یادآوری آقای مست، آقای هوانگ هنگام استدلال درباره منطقی بودن فروش تراشه به چین از نظر رقابتی برآشفته شد.</p>
+
+                <p>آقای مست گفت: «همه کسانی که آنجا ایستاده بودند واقعاً باورشان نمی‌شد چه می‌شنوند. او پیوسته درباره تمام چیزهای فوق‌العاده چین حرف می‌زد و مردم با خودشان می‌گفتند: یک لحظه صبر کن!»</p>
+
+                <p>هفت ماه بعد، آقای مست فرصت دیگری برای پرسیدن سؤالاتش به دست آورد.</p>
+
+                <p>این بار آقای هوانگ برای یک جلسه استماع پشت درهای بسته در مجلس نمایندگان کت‌وشلوار بر تن داشت و تیمی از وکلا او را احاطه کرده بودند. او روبه‌روی آقای مست نشست که بازجویی ۱۱ ساعته‌ای درباره فروش‌های انویدیا به چین و کارزار مفصل برای ادامه جریان آن‌ها را هدایت می‌کرد.</p>
+
+                <!-- عکس میانی هشتم: 37.jpg در پوشه products -->
+                <figure class="article-inline-figure">
+                    <img src="../products/37.jpg" data-base="37" data-dir="../products/" data-hide-figure="1" alt="جنسن هوانگ در جلسات استماع کنگره آمریکا" onerror="tryNextImg(this)">
+                    <figcaption class="article-caption">
+                        رابطه پنهانی آقای هوانگ به جلسات استماع در برابر کنگره انجامید.
+                        <span class="article-credit">عکس: کنی هولستون / گلهای رنگارنگ</span>
+                    </figcaption>
+                </figure>
+            </div>
+
+            <div class="article-contributors">
+                لین سیبولسکیس و کیتی بنت در پژوهش این گزارش مشارکت داشته‌اند.
+            </div>
+
+            <!-- برگزیده از بخش دیدگاه‌ها -->
+            <section class="featured-comment-box" aria-label="از بخش دیدگاه‌ها">
+                <div class="featured-comment-top">
+                    <span class="featured-comment-label">از بخش دیدگاه‌ها</span>
+                    <span class="featured-comment-count">۲۹ دیدگاه</span>
+                </div>
+                <div class="featured-comment-author">اریک لیپتون</div>
+                <div class="featured-comment-role">خبرنگار تحقیقی</div>
+                <div class="featured-comment-body">
+                    <p>اکنون بیش از دو دهه است که درباره لابی‌گری و نفوذ در واشنگتن می‌نویسم. به‌ندرت کارزار لابی‌گری‌ای به این اندازه تهاجمی و گسترده دیده‌ام که امروز من و همکارانم در این گزارش درباره انویدیا و تلاش‌های آن برای تغییر شکل کنترل‌های صادراتی ایالات متحده مستند کرده‌ایم.</p>
+                    <p>صدها میلیارد دلار کسب‌وکار برای انویدیا در میان بود؛ اما امنیت ملی ایالات متحده نیز در معرض خطر قرار داشت، زیرا انویدیا مصمم بود فروش تراشه‌های هوش مصنوعی خود به چین را همچنان افزایش دهد. برای پیشبرد هدفش، این شرکت نه‌تنها لابی‌گران معمول خیابان K را به کار گرفت، بلکه شرکت‌های بیرونی را نیز برای فعالیت پنهانی جهت تغییر شکل بحث کنترل صادرات استخدام کرد. همچنین ائتلاف‌هایی در درون کاخ سفید ترامپ ساخت و از نفوذش برای تلاش جهت برکناری برخی مقامات فدرال که تهدیدی برای راهبردهای تجاری‌اش می‌دانست بهره برد. آن‌ها حتی مستقیماً با اعضای کنگره که برنامه‌های فروششان را به چالش می‌کشیدند روبه‌رو شدند.</p>
+                    <p>این داستانی دیوانه‌وار از لابی‌گری است و نشان می‌دهد ماجرای انویدیا بسیار پیچیده‌تر از صرفاً رابطه خارج از ازدواج مدیرعامل آن با شریک تجاری‌ای است که مقامات آمریکایی باور دارند مهره اطلاعاتی چین است؛ این یک بازی کلاسیک نفوذ در واشنگتن نیز بود.</p>
+                </div>
+            </section>
+
+            <div class="editorial-integrity-note">
+                نویسندگان گلهای رنگارنگ در تهیه این گزارش مشارکت داشته‌اند و این گزارش با همکاری خبرنگاران خارجی و بر پایه اطلاعات منابع موثق و صحیح نگارش شده است و هیچ‌گونه کپی‌برداری یا اطلاعات غلط و جعلی در آن وجود ندارد.
+            </div>
+
+            <!-- اخبار پیشنهادی زیر خط جداکننده (۵ خبر مرتبط) -->
+            <section class="recommended-strip" aria-label="اخبار پیشنهادی">
+                <span class="recommended-heading">اخبار پیشنهادی</span>
+                <div class="recommended-grid five-items">
+                    <a href="news25.html" class="rec-card">
+                        <div class="rec-thumb">
+                            <img src="../products/3.jpg" data-base="3" data-dir="../products/" alt="دموکرات‌ها ممکن است کمیته مجلس نمایندگان را که جنسن هوانگ را زیر فشار گذاشت حفظ نکنند" onerror="tryNextImg(this)">
+                        </div>
+                        <div class="rec-title">دموکرات‌ها ممکن است کمیته مجلس نمایندگان را که جنسن هوانگ را زیر فشار گذاشت، حفظ نکنند</div>
+                    </a>
+
+                    <a href="news30.html" class="rec-card">
+                        <div class="rec-thumb">
+                            <img src="../products/18.jpg" data-base="18" data-dir="../products/" alt="کمبود عناصر خاکی کمیاب حساسیت دیدار ترامپ و شی را افزایش داده است" onerror="tryNextImg(this)">
+                        </div>
+                        <div class="rec-title">کمبود عناصر خاکی کمیاب، حساسیت دیدار ترامپ و شی را افزایش داده است</div>
+                    </a>
+
+                    <a href="news33.html" class="rec-card">
+                        <div class="rec-thumb">
+                            <img src="../products/25.jpg" data-base="25" data-dir="../products/" alt="کارخانه‌های کوچک برای برآورده کردن استانداردهای سایبری وزارت دفاع در تقلا هستند" onerror="tryNextImg(this)">
+                        </div>
+                        <div class="rec-title">کارخانه‌های کوچک برای برآورده کردن استانداردهای سایبری وزارت دفاع در تقلا هستند</div>
+                    </a>
+
+                    <a href="news1.html" class="rec-card">
+                        <div class="rec-thumb">
+                            <svg class="rec-thumb-svg" viewBox="0 0 160 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ترفندهای فرار مالیاتی جنسن هوانگ مدیرعامل انویدیا">
+                                <rect width="160" height="100" fill="#f7f9fb"/>
+                                <rect x="10" y="10" width="140" height="80" rx="6" fill="#ffffff" stroke="#dce4ec" stroke-width="1"/>
+                                <text x="80" y="34" text-anchor="middle" fill="#567b95" font-size="8.5" font-weight="800" font-family="Vazirmatn, Tahoma, sans-serif">اختصاصی گلهای رنگارنگ</text>
+                                <line x1="48" y1="43" x2="112" y2="43" stroke="#567b95" stroke-width="1.5"/>
+                                <text x="80" y="62" text-anchor="middle" fill="#121212" font-size="10.5" font-weight="900" font-family="Vazirmatn, Tahoma, sans-serif">جنسن هوانگ • انویدیا</text>
+                                <text x="80" y="79" text-anchor="middle" fill="#555555" font-size="8.2" font-weight="700" font-family="Vazirmatn, Tahoma, sans-serif">ساختارهای مالیاتی و سهام میلیاردی</text>
+                            </svg>
+                        </div>
+                        <div class="rec-title">ترفندهای فرار مالیاتی جنسن هوانگ همگام با افزایش ثروتش بزرگ‌تر شده‌اند</div>
+                    </a>
+
+                    <a href="news2.html" class="rec-card">
+                        <div class="rec-thumb">
+                            <svg class="rec-thumb-svg" viewBox="0 0 160 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="نمودار انتقال تراشه‌های انویدیا و سرمایه آمریکایی به چین">
+                                <rect width="160" height="100" fill="#ffffff"/>
+                                <rect x="8" y="6" width="144" height="30" rx="6" fill="#dceefa" stroke="#b9dbf0" stroke-width="1"/>
+                                <text x="80" y="25" text-anchor="middle" fill="#121212" font-size="9.5" font-weight="800" font-family="Vazirmatn, Tahoma, sans-serif">انویدیا • ایالات متحده</text>
+                                <line x1="80" y1="36" x2="80" y2="62" stroke="#121212" stroke-width="1.8"/>
+                                <polygon points="76,58 84,58 80,64" fill="#121212"/>
+                                <text x="80" y="53" text-anchor="middle" fill="#444444" font-size="8" font-weight="700" font-family="Vazirmatn, Tahoma, sans-serif">مراکز داده آسیا</text>
+                                <rect x="8" y="64" width="144" height="30" rx="6" fill="#f9dfd8" stroke="#edc2b6" stroke-width="1"/>
+                                <text x="80" y="83" text-anchor="middle" fill="#121212" font-size="9.5" font-weight="800" font-family="Vazirmatn, Tahoma, sans-serif">شرکت‌های چینی</text>
+                            </svg>
+                        </div>
+                        <div class="rec-title">چین چگونه از یک خلأ قانونی برای دسترسی به تراشه‌های انویدیا و سرمایه آمریکایی بهره برد</div>
+                    </a>
+                </div>
+            </section>
+        </article>
+    </main>
+
+    <!-- فوتر مینیمال سفید -->
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-brand">گُـلـهاےِ رَنگـارَنـگـــ</div>
+            <div class="footer-row">
+                <a href="../pages/terms.html">Terms of Use</a>
+                <a href="../pages/privacy.html">Privacy Policy</a>
+                <a href="../pages/cookies.html">+Manage Cookies</a>
+                <a href="../pages/adchoices.html">Ad Choices</a>
+                <a href="../pages/accessibility.html">Accessibility & CC</a>
+                <a href="../pages/newsletters.html">Newsletters</a>
+                <a href="../pages/transcripts.html">Transcripts</a>
+                <a href="../pages/sitemap.html">Sitemap</a>
+                <a href="../pages/about.html" class="about-link">درباره ما</a>
+            </div>
+            <div class="footer-copyright">
+                <p dir="ltr">© 2026 Golhaye Rangarang Company</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        (function updateEnglishDate() {
+            const el = document.getElementById('nytLiveDate');
+            if (!el) return;
+            function renderDate() {
+                const now = new Date();
+                el.textContent = new Intl.DateTimeFormat('en-US', {
+                    weekday: 'long', month: 'long', day: 'numeric', year: 'numeric'
+                }).format(now);
+            }
+            renderDate();
+            setInterval(renderDate, 60000);
+        })();
+
+        function openDrawer() {
+            const drawer = document.getElementById('navDrawer');
+            const backdrop = document.getElementById('drawerBackdrop');
+            const btn = document.getElementById('menuBtn');
+            if (drawer.classList.contains('open')) {
+                closeDrawer();
+            } else {
+                drawer.classList.add('open');
+                backdrop.classList.add('open');
+                btn.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        function closeDrawer() {
+            document.getElementById('navDrawer').classList.remove('open');
+            document.getElementById('drawerBackdrop').classList.remove('open');
+            document.getElementById('menuBtn').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        function toggleAcc(button) {
+            const item = button.closest('.nav-acc-item');
+            const wasExpanded = item.classList.contains('expanded');
+            document.querySelectorAll('.nav-acc-item.expanded').forEach((openItem) => {
+                openItem.classList.remove('expanded');
+            });
+            if (!wasExpanded) item.classList.add('expanded');
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeDrawer();
+        });
+    </script>
+</body>
+</html>
