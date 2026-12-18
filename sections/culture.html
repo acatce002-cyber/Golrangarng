@@ -4,13 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#ffffff">
-    <meta name="description" content="فرهنگ - گُـلـهاےِ رَنگـارَنـگـــ">
+    <meta name="description" content="تازه‌ترین گزارش‌های فرهنگ و سبک زندگی به همراه آرشیو هفته قبل - گُـلـهاےِ رَنگـارَنـگـــ">
 
-    <link rel="icon" type="image/png" href="../products/Icon-512.png?v=2">
-    <link rel="apple-touch-icon" href="../products/Icon-512.png?v=2">
+    <link rel="icon" type="image/png" href="../products/icon-512.png?v=2">
+    <link rel="apple-touch-icon" href="../products/icon-512.png?v=2">
     <link rel="manifest" href="../manifest.json?v=2">
 
-    <title>فرهنگ | گُـلـهاےِ رَنگـارَنـگـــ</title>
+    <title>فرهنگ و سبک زندگی | گُـلـهاےِ رَنگـارَنـگـــ</title>
 
     <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
 
@@ -28,24 +28,26 @@
 
         :root {
             --ink: #121212;
-            --text: #2c2c2c;
-            --muted: #666666;
+            --text: #2b2b2b;
+            --muted: #5a5a5a;
             --light-muted: #767676;
             --bg: #ffffff;
+            --surface: #fafafa;
             --border: #e2e2e2;
             --border-dark: #121212;
-            --accent: #c02828;
+            --accent: #567b95;
         }
 
         * { box-sizing: border-box; margin: 0; padding: 0; }
 
+        html { scroll-behavior: smooth; }
         html, body {
             max-width: 100%;
             overflow-x: hidden;
             background-color: var(--bg);
             color: var(--ink);
             font-family: 'Vazirmatn', 'IRANSans', Tahoma, Arial, sans-serif;
-            line-height: 1.75;
+            line-height: 1.85;
             -webkit-font-smoothing: antialiased;
         }
 
@@ -57,7 +59,7 @@
 
         a { color: inherit; text-decoration: none; }
 
-        /* هدر مینیمال سبک نیویورک تایمز */
+        /* هدر مینیمال روزنامه‌ای */
         .nyt-header {
             background-color: #ffffff;
             width: 100%;
@@ -289,73 +291,548 @@
         .nav-sub-links a:hover { background-color: #ededed; color: #000000; }
         .nav-sub-links a.active-link { font-weight: 700; color: #000000; }
 
-        /* بدنه صفحه بخش */
-        .main-content {
-            max-width: 1200px;
+        /* بدنه اصلی صفحه */
+        .article-container {
+            max-width: 780px;
             width: 100%;
-            margin: 26px auto 40px auto;
-            padding: 0 16px;
+            margin: 26px auto 52px auto;
+            padding: 0 18px;
             flex: 1;
         }
         .breadcrumb {
             font-size: 12px;
             color: var(--muted);
-            margin-bottom: 10px;
+            margin-bottom: 12px;
             display: flex;
             align-items: center;
             gap: 6px;
             flex-wrap: wrap;
         }
         .breadcrumb a:hover { text-decoration: underline; color: var(--ink); }
-        .section-page-head {
-            padding-bottom: 18px;
-            margin-bottom: 26px;
-            border-bottom: 2px solid var(--border-dark);
-        }
-        .section-page-title {
+
+        .page-headline {
             font-size: 30px;
             font-weight: 900;
-            color: var(--ink);
-            line-height: 1.4;
-            margin-bottom: 6px;
+            color: #121212;
+            line-height: 1.42;
+            margin-bottom: 10px;
         }
-        .section-page-desc {
+        .page-subtitle {
+            font-size: 15.5px;
+            color: #4a4a4a;
+            line-height: 1.85;
+            margin-bottom: 18px;
+        }
+        .hero-figure {
+            margin: 0 0 20px 0;
+        }
+        .hero-figure img {
+            width: 100%;
+            max-height: 440px;
+            object-fit: cover;
+            display: block;
+            background-color: #f3f3f3;
+            border: 1px solid #eaeaea;
+        }
+        .article-meta {
+            padding: 13px 0;
+            margin-bottom: 26px;
+            border-top: 1px solid #e4e4e4;
+            border-bottom: 1px solid #e4e4e4;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px 16px;
+        }
+        .article-author {
             font-size: 14px;
-            color: var(--muted);
+            font-weight: 800;
+            color: #121212;
+        }
+        .article-update {
+            font-size: 12px;
+            color: var(--light-muted);
+            font-weight: 600;
         }
 
-        /* گرید آماده برای اخبار این بخش */
-        .news-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 22px;
-            margin-bottom: 24px;
-        }
-        .news-card {
+        
+        
+        .recipe-toc {
             display: flex;
-            flex-direction: column;
-            border-bottom: 1px solid #ececec;
-            padding-bottom: 16px;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 0 0 28px 0;
+            padding-bottom: 18px;
+            border-bottom: 1px solid #e4e4e4;
         }
-        .news-card-image {
+        .recipe-toc a {
+            display: inline-block;
+            padding: 6px 12px;
+            font-size: 13px;
+            font-weight: 700;
+            color: #121212;
+            background-color: #f6f6f6;
+            border: 1px solid #e0e0e0;
+            border-radius: 20px;
+            transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+        }
+        .recipe-toc a:hover,
+        .recipe-toc a.active-pill {
+            background-color: #121212;
+            color: #ffffff;
+            border-color: #121212;
+        }
+        .recipe-section.is-hidden {
+            display: none;
+        }
+        .show-all-wrap {
+            display: none;
+            margin-top: 22px;
+            padding-top: 18px;
+            border-top: 1px solid #e4e4e4;
+            text-align: center;
+        }
+        .show-all-wrap.visible {
+            display: block;
+        }
+        .show-all-btn {
+            display: inline-block;
+            padding: 9px 20px;
+            font-size: 13.5px;
+            font-weight: 700;
+            color: #121212;
+            background-color: #ffffff;
+            border: 1.5px solid #121212;
+            border-radius: 6px;
+            cursor: pointer;
+            font-family: 'Vazirmatn', 'IRANSans', sans-serif;
+            transition: background-color 0.2s, color 0.2s;
+        }
+        .show-all-btn:hover {
+            background-color: #121212;
+            color: #ffffff;
+        }
+        .recipe-section {
+            padding: 28px 0 34px 0;
+            border-bottom: 2px solid #121212;
+            scroll-margin-top: 118px;
+        }
+        .recipe-section:first-of-type {
+            padding-top: 6px;
+        }
+        .recipe-section:last-of-type {
+            border-bottom: none;
+        }
+        .recipe-head {
+            margin-bottom: 14px;
+        }
+        .recipe-title {
+            font-size: 24px;
+            font-weight: 900;
+            color: #121212;
+            line-height: 1.45;
+            margin-bottom: 3px;
+        }
+        .recipe-title-en {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+            font-size: 13px;
+            font-weight: 600;
+            color: #767676;
+            direction: ltr;
+            text-align: right;
+            display: block;
+        }
+        .recipe-photo-figure {
+            margin: 0 0 18px 0;
+        }
+        .recipe-photo-box {
             width: 100%;
             aspect-ratio: 16 / 10;
+            max-height: 430px;
             overflow: hidden;
-            background-color: #f0f0f0;
-            margin-bottom: 12px;
+            background-color: #f3f3f3;
+            border: 1px solid #eaeaea;
         }
-        .news-card-image img { width: 100%; height: 100%; object-fit: cover; display: block; }
-        .news-card-title { font-size: 15.5px; font-weight: 700; color: var(--ink); line-height: 1.6; margin-bottom: 8px; }
-        .news-card-meta { margin-top: auto; font-size: 11px; color: var(--light-muted); display: flex; justify-content: space-between; }
-
-        .empty-slot {
-            padding: 36px 20px;
-            border: 1px dashed #d8d8d8;
+        .recipe-photo-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .recipe-info-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 14px;
+            padding: 12px 14px;
+            margin-bottom: 20px;
+            background-color: #fafafa;
+            border: 1px solid #e6e6e6;
             border-radius: 6px;
-            background-color: #fcfcfc;
-            text-align: center;
-            color: var(--light-muted);
-            font-size: 13.5px;
+            font-size: 13px;
+            color: #333333;
+        }
+        .recipe-info-item strong {
+            color: #121212;
+            font-weight: 800;
+        }
+        .recipe-subhead {
+            font-size: 16.5px;
+            font-weight: 800;
+            color: #121212;
+            margin: 20px 0 10px 0;
+            padding-right: 10px;
+            border-right: 3px solid #121212;
+        }
+        .recipe-subhead.secondary {
+            font-size: 15px;
+            border-right-color: #567b95;
+            color: #2b2b2b;
+        }
+        .recipe-list {
+            list-style: disc;
+            padding-right: 22px;
+            margin-bottom: 14px;
+        }
+        .recipe-list li {
+            font-size: 15px;
+            color: var(--text);
+            line-height: 1.9;
+            margin-bottom: 6px;
+        }
+        .recipe-steps {
+            list-style: decimal;
+            padding-right: 22px;
+            margin-bottom: 16px;
+        }
+        .recipe-steps li {
+            font-size: 15.5px;
+            color: var(--text);
+            line-height: 1.95;
+            margin-bottom: 10px;
+        }
+        .recipe-note {
+            margin-top: 18px;
+            padding: 14px 16px;
+            background-color: #fafafa;
+            border: 1px solid #e2e2e2;
+            border-right: 3px solid #567b95;
+            font-size: 14.5px;
+            color: #333333;
+            line-height: 1.9;
+        }
+        .recipe-note strong {
+            color: #121212;
+        }
+        @media (max-width: 600px) {
+            .recipe-title { font-size: 20px; }
+            .recipe-list li, .recipe-steps li { font-size: 14.5px; }
+            .recipe-info-bar { font-size: 12.5px; padding: 10px 12px; }
+        }
+
+
+
+        .recipe-cat-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 0 0 14px 0;
+        }
+        .recipe-cat-btn {
+            padding: 7px 14px;
+            font-family: 'Vazirmatn', 'IRANSans', sans-serif;
+            font-size: 13px;
+            font-weight: 800;
+            color: #222222;
+            background-color: #ffffff;
+            border: 1.5px solid #d4d4d4;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+        }
+        .recipe-cat-btn:hover {
+            border-color: #121212;
+        }
+        .recipe-cat-btn.active {
+            background-color: #121212;
+            border-color: #121212;
+            color: #ffffff;
+        }
+        .recipe-group-banner {
+            margin: 10px 0 8px 0;
+            padding: 10px 14px;
+            background-color: #f7f7f7;
+            border-right: 3px solid #121212;
+            font-size: 14px;
+            font-weight: 800;
+            color: #121212;
+        }
+        .recipe-group-banner.archive {
+            margin-top: 26px;
+            border-right-color: #567b95;
+            color: #2c2c2c;
+        }
+        .recipe-group-banner.is-hidden {
+            display: none;
+        }
+        .recipe-cat-badge {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 800;
+            color: #567b95;
+            margin-bottom: 4px;
+        }
+
+
+        .brief-list {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+        .brief-item {
+            padding-bottom: 22px;
+            border-bottom: 1px solid #e4e4e4;
+        }
+        .brief-item:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+        .brief-kicker {
+            display: inline-block;
+            font-size: 11.5px;
+            font-weight: 800;
+            color: #567b95;
+            margin-bottom: 6px;
+        }
+        .brief-title {
+            font-size: 20px;
+            font-weight: 900;
+            color: #121212;
+            line-height: 1.5;
+            margin-bottom: 9px;
+        }
+        .brief-text {
+            font-size: 15.5px;
+            color: var(--text);
+            line-height: 2;
+            text-align: justify;
+        }
+        .brief-meta-line {
+            margin-top: 9px;
+            font-size: 12px;
+            color: #666666;
+            font-weight: 600;
+        }
+        .brief-subhead {
+            font-size: 17px;
+            font-weight: 900;
+            color: #121212;
+            margin: 8px 0 14px 0;
+            padding: 8px 12px;
+            background-color: #f7f7f7;
+            border-right: 3px solid #121212;
+        }
+        .score-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 12px;
+        }
+        .score-chip {
+            display: inline-block;
+            padding: 4px 10px;
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #121212;
+            background-color: #f4f4f4;
+            border: 1px solid #e0e0e0;
+            border-radius: 4px;
+        }
+        @media (max-width: 600px) {
+            .brief-title { font-size: 18px; }
+            .brief-text { font-size: 14.5px; text-align: right; }
+        }
+
+
+        /* تب‌های دسته‌بندی (این هفته / آرشیو) */
+        .cat-tabs-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 0 0 24px 0;
+            padding-bottom: 14px;
+            border-bottom: 1px solid #e2e2e2;
+        }
+        .cat-tab-btn {
+            font-family: 'Vazirmatn', 'IRANSans', sans-serif;
+            font-size: 13px;
+            font-weight: 700;
+            padding: 7px 15px;
+            border-radius: 20px;
+            border: 1px solid #d0d0d0;
+            background-color: #ffffff;
+            color: #333333;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .cat-tab-btn:hover {
+            border-color: #121212;
+            color: #121212;
+        }
+        .cat-tab-btn.active {
+            background-color: #121212;
+            border-color: #121212;
+            color: #ffffff;
+        }
+        .cat-tab-panel {
+            display: none;
+        }
+        .cat-tab-panel.active {
+            display: block;
+        }
+        .cat-panel-badge {
+            display: inline-block;
+            font-size: 11.5px;
+            font-weight: 800;
+            color: #567b95;
+            background-color: #f0f5f9;
+            padding: 3px 10px;
+            border-radius: 4px;
+            margin-bottom: 18px;
+        }
+        .longform-body {
+            font-size: 16px;
+            color: #262626;
+            line-height: 2.05;
+        }
+        .longform-body p {
+            margin-bottom: 18px;
+            text-align: justify;
+        }
+        .longform-body p:last-child {
+            margin-bottom: 0;
+        }
+        .cat-subhead {
+            font-size: 19.5px;
+            font-weight: 900;
+            color: #121212;
+            line-height: 1.5;
+            margin: 28px 0 12px 0;
+            padding-right: 10px;
+            border-right: 3px solid #121212;
+        }
+        .cat-subhead:first-child {
+            margin-top: 6px;
+        }
+
+        /* کارت‌های آرشیو خبرها در صفحات دسته‌بندی */
+        .archive-cards-list {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .archive-story-card {
+            display: block;
+            border: 1px solid #e2e2e2;
+            border-top: 2px solid #121212;
+            background-color: #ffffff;
+            padding: 18px 18px 20px 18px;
+            transition: opacity 0.2s ease;
+            text-align: right;
+        }
+        .archive-story-card:hover {
+            opacity: 0.86;
+        }
+        .archive-card-kicker {
+            display: inline-block;
+            font-size: 11.5px;
+            font-weight: 800;
+            color: #567b95;
+            margin-bottom: 6px;
+        }
+        .archive-card-title {
+            font-size: 20.5px;
+            font-weight: 900;
+            color: #121212;
+            line-height: 1.48;
+            margin-bottom: 8px;
+        }
+        .archive-card-excerpt {
+            font-size: 14.5px;
+            color: #555555;
+            line-height: 1.85;
+            margin-bottom: 10px;
+        }
+        .archive-card-meta {
+            display: inline-block;
+            font-size: 11.5px;
+            font-weight: 700;
+            color: #767676;
+        }
+        .archive-card-photo {
+            width: 100%;
+            overflow: hidden;
+            background-color: #f3f3f3;
+            margin-top: 14px;
+        }
+        .archive-card-photo img {
+            width: 100%;
+            height: auto;
+            max-height: 400px;
+            object-fit: cover;
+            display: block;
+        }
+        .archive-card-credit {
+            margin-top: 6px;
+            font-size: 11px;
+            color: #888888;
+            text-align: left;
+        }
+        .nyt-diagram-wrap {
+            margin-top: 16px;
+            width: 100%;
+            overflow: hidden;
+        }
+        .nyt-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Vazirmatn', 'IRANSans', Tahoma, Arial, sans-serif;
+        }
+        .nyt-diagram-credit {
+            font-size: 11px;
+            color: #888888;
+            text-align: left;
+            margin-top: 6px;
+        }
+        .brief-subhead {
+            font-size: 17px;
+            font-weight: 900;
+            color: #121212;
+            padding-bottom: 8px;
+            margin-bottom: 14px;
+            border-bottom: 2px solid #121212;
+        }
+        .brief-meta-line {
+            margin-top: 8px;
+            font-size: 12px;
+            color: #666666;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            .cat-tab-btn {
+                font-size: 12px;
+                padding: 6px 12px;
+            }
+            .archive-card-title {
+                font-size: 18px;
+            }
+            .longform-body {
+                font-size: 15px;
+            }
+            .longform-body p {
+                text-align: right;
+            }
         }
 
         /* فوتر مینیمال سفید */
@@ -373,17 +850,51 @@
         .footer-row a.about-link { font-weight: 700; color: var(--ink); }
         .footer-copyright { text-align: center; color: var(--light-muted); font-size: 11px; line-height: 2; padding-top: 14px; border-top: 1px solid #ececec; }
 
-        @media (max-width: 900px) {
-            .news-grid { grid-template-columns: repeat(2, 1fr); }
-        }
         @media (max-width: 600px) {
             .masthead-row { grid-template-columns: 38px 1fr 38px; padding: 10px 0 9px 0; }
             .masthead-logo { width: 32px; height: 32px; }
             .masthead-title { font-size: 20px; }
-            .section-page-title { font-size: 23px; }
-            .news-grid { grid-template-columns: 1fr; }
+            .article-container { margin: 20px auto 40px auto; padding: 0 15px; }
+            .page-headline { font-size: 23px; }
+            .page-subtitle { font-size: 14.5px; }
         }
     </style>
+    <script>
+        function tryNextImg(img) {
+            const base = img.getAttribute('data-base');
+            const dir = img.getAttribute('data-dir') || '../products/';
+            if (!base) { img.style.opacity = '0'; return; }
+            const capBase = base.charAt(0).toUpperCase() + base.slice(1);
+            const candidates = [
+                dir + base + '.jpeg',
+                dir + base + '.png',
+                dir + base + '.webp',
+                dir + base + '.JPG',
+                dir + base + '.JPEG',
+                dir + base + '.PNG',
+                dir + capBase + '.jpg',
+                dir + capBase + '.jpeg',
+                dir + capBase + '.png',
+                '../' + base + '.jpg',
+                '../' + base + '.jpeg',
+                '../' + base + '.png'
+            ];
+            let step = parseInt(img.getAttribute('data-try') || '0', 10);
+            if (step < candidates.length) {
+                img.setAttribute('data-try', String(step + 1));
+                img.src = candidates[step];
+            } else {
+                img.onerror = null;
+                if (img.closest('figure')) img.closest('figure').style.display = 'none';
+                else img.style.display = 'none';
+            }
+        }
+        window.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('img[data-base]').forEach(function(img) {
+                if (img.complete && img.naturalWidth === 0) tryNextImg(img);
+            });
+        });
+    </script>
 </head>
 <body>
 
@@ -406,7 +917,7 @@
 
             <div class="subbar-row">
                 <a href="../index.html" class="back-pill">← صفحه اصلی</a>
-                <div class="nyt-live-date" id="nytLiveDate" dir="ltr">Monday, December 7, 2026</div>
+                <div class="nyt-live-date" id="nytLiveDate" dir="ltr">Friday, December 18, 2026</div>
             </div>
         </div>
     </header>
@@ -578,24 +1089,120 @@
         </div>
     </aside>
 
-    <main class="main-content">
+    <main class="article-container">
         <nav class="breadcrumb" aria-label="مسیر صفحه">
             <a href="../index.html">صفحه اصلی</a>
             <span>/</span>
-            <span>هنر</span>
+            <span>هنر و فرهنگ</span>
             <span>/</span>
-            <strong>فرهنگ</strong>
+            <strong>فرهنگ و سبک زندگی</strong>
         </nav>
 
-        <div class="section-page-head">
-            <h1 class="section-page-title">فرهنگ</h1>
-            <p class="section-page-desc">گزارش‌های فرهنگی، کتاب و ادبیات</p>
-        </div>
+        <article>
+            <h1 class="page-headline">فرهنگ و سبک زندگی</h1>
+            <p class="page-subtitle">تازه‌ترین گزارش‌های تاریخ، سینما، هنر و سبک زندگی این هفته به همراه آرشیو کامل مطالب هفته قبل.</p>
 
-        <!-- خبرهای این بخش در اینجا قرار می‌گیرند -->
-        <div class="empty-slot">
-            بخش <strong>فرهنگ</strong> آماده انتشار اخبار جدید است.
-        </div>
+            <div class="article-meta">
+                <div class="article-author">تحریریه فرهنگ و سبک زندگی گُـلـهاےِ رَنگـارَنـگـــ</div>
+                <div class="article-update">به‌روزرسانی: جمعه ۱۸ دسامبر ۲۰۲۶</div>
+            </div>
+
+            <div class="cat-tabs-bar" role="tablist" aria-label="انتخاب بخش فرهنگ و سبک زندگی">
+                <button type="button" class="cat-tab-btn active" data-tab="latest" onclick="switchCatTab('latest')">مطالب این هفته (۱۸ دسامبر ۲۰۲۶)</button>
+                <button type="button" class="cat-tab-btn" data-tab="archive" onclick="switchCatTab('archive')">آرشیو هفته قبل (۴ گزارش)</button>
+            </div>
+
+            <div class="cat-tab-panel active" id="panel-latest">
+                <span class="cat-panel-badge">فرهنگ و سبک زندگی • ۱۸ دسامبر ۲۰۲۶</span>
+                <div class="archive-cards-list">
+                    <a href="../N1/news41.html" class="archive-story-card">
+                        <span class="archive-card-kicker">فرهنگ و تاریخ</span>
+                        <h3 class="archive-card-title">۵۰۰۰ سال تاریخ لندن در ۱۲ شیء</h3>
+                        <p class="archive-card-excerpt">دوازده اثر شاخص در موزه تازه‌بازگشایی‌شده لندن، سیر تحول این شهر را از یک گذرگاه رومی در کنار رودخانه تا کلان‌شهری جهانی روایت می‌کنند.</p>
+                        <span class="archive-card-meta">۶ دقیقه مطالعه</span>
+                        <div class="archive-card-photo">
+                            <img src="../products/48.jpg" data-base="48" data-dir="../products/" alt="۵۰۰۰ سال تاریخ لندن در ۱۲ شیء" onerror="tryNextImg(this)">
+                        </div>
+                        <div class="archive-card-credit">جوانا یی برای گلهای رنگارنگ</div>
+                    </a>
+
+                    <a href="../N1/news42.html" class="archive-story-card">
+                        <span class="archive-card-kicker">سینما</span>
+                        <h3 class="archive-card-title">۷ فیلم جدیدی که منتقدان ما این هفته درباره آن‌ها صحبت می‌کنند</h3>
+                        <p class="archive-card-excerpt">منتقدان ما معتقدند این فیلم‌ها ارزش آشنا شدن و تماشا را دارند.</p>
+                        <span class="archive-card-meta">۳ دقیقه مطالعه</span>
+                        <div class="archive-card-photo">
+                            <img src="../products/49.jpg" data-base="49" data-dir="../products/" alt="۷ فیلم جدید هفته" onerror="tryNextImg(this)">
+                        </div>
+                    </a>
+
+                    <a href="../N1/news43.html" class="archive-story-card">
+                        <span class="archive-card-kicker">سینما • راهنمای تماشا</span>
+                        <h3 class="archive-card-title">۵ نکته‌ای که پیش از تماشای «تلماسه: بخش سوم» باید به یاد داشته باشید</h3>
+                        <p class="archive-card-excerpt">پل اتریدیز اکنون امپراتور است، جنگی مقدس در جریان است و — صبر کنید، راستی چرا چانی رفت؟</p>
+                        <span class="archive-card-meta">۳ دقیقه مطالعه</span>
+                        <div class="archive-card-photo">
+                            <img src="../products/50.jpg" data-base="50" data-dir="../products/" alt="۵ نکته پیش از تماشای تلماسه بخش سوم" onerror="tryNextImg(this)">
+                        </div>
+                    </a>
+
+                    <a href="../N1/news44.html" class="archive-story-card">
+                        <span class="archive-card-kicker">هنر و صنایع دستی</span>
+                        <h3 class="archive-card-title">در فنلاند، توری‌بافی شکل‌های نامتعارفی به خود گرفته است</h3>
+                        <p class="archive-card-excerpt">یک استادکار در فن توری‌بافی با قرقره، آثاری از گرافیتی گرفته تا مضامین جسورانه و عاشقانه خلق کرده است.</p>
+                        <span class="archive-card-meta">۵ دقیقه مطالعه</span>
+                        <div class="archive-card-photo">
+                            <img src="../products/51.jpg" data-base="51" data-dir="../products/" alt="توری‌بافی در فنلاند" onerror="tryNextImg(this)">
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="cat-tab-panel" id="panel-archive">
+                <span class="cat-panel-badge">آرشیو فرهنگ و سبک زندگی هفته قبل (منتقل‌شده از صفحه اصلی)</span>
+                <div class="archive-cards-list">
+                    <a href="../N1/news12.html" class="archive-story-card">
+                        <span class="archive-card-kicker">سفر و سبک زندگی</span>
+                        <h3 class="archive-card-title">۵ مکان مورد علاقه بازیگر سوفی نلیس در مونترال</h3>
+                        <p class="archive-card-excerpt">ستاره سریال‌های «یلو جکتس» و «رقابت داغ» فاش می‌کند که در زادگاهش کجا می‌توان دونات، اجناس قدیمی ارزان یا آرامش زمستانی پیدا کرد.</p>
+                        <span class="archive-card-meta">۳ دقیقه مطالعه</span>
+                        <div class="archive-card-photo">
+                            <img src="../products/sophie.jpg" data-base="sophie" data-alt-bases="sophie-nelisse-montreal,montreal" data-dir="../products/" alt="۵ مکان مورد علاقه سوفی نلیس در مونترال" onerror="tryNextImg(this)">
+                        </div>
+                        <div class="archive-card-credit">الکسی هابز / گلهای رنگارنگ</div>
+                    </a>
+
+                    <a href="../N1/news13.html" class="archive-story-card">
+                        <span class="archive-card-kicker">سرگرمی و آزمون</span>
+                        <h3 class="archive-card-title">آیا می‌توانید نام شهرهایی را که این کارآگاهان پرونده‌هایشان را در آنجا حل کرده‌اند، ذکر کنید؟</h3>
+                        <p class="archive-card-excerpt">این آزمون را امتحان کنید تا ببینید چند مورد را می‌توانید شناسایی کنید.</p>
+                        <div class="archive-card-photo">
+                            <img src="../products/quiz.jpg" data-base="quiz" data-alt-bases="detective-quiz,detective" data-dir="../products/" alt="آزمون شهرهای کارآگاهان" onerror="tryNextImg(this)">
+                        </div>
+                    </a>
+
+                    <a href="../N1/news14.html" class="archive-story-card">
+                        <span class="archive-card-kicker">نقد کتاب</span>
+                        <h3 class="archive-card-title">جاسوسی آمریکایی همیشه بازی ثروتمندان بوده است</h3>
+                        <p class="archive-card-excerpt">هنری آر. شلزینگر در «عصر آماتورها» اطلاعات دولتی را به طبقه اجتماعی مرتبط می‌کند.</p>
+                        <span class="archive-card-meta">۳ دقیقه مطالعه</span>
+                        <div class="archive-card-photo">
+                            <img src="../products/book.jpg" data-base="book" data-alt-bases="american-spying-book,spy" data-dir="../products/" alt="نقد کتاب عصر آماتورها" onerror="tryNextImg(this)">
+                        </div>
+                    </a>
+
+                    <a href="../N1/news15.html" class="archive-story-card">
+                        <span class="archive-card-kicker">موسیقی و فرهنگ</span>
+                        <h3 class="archive-card-title">برای بسیاری از ارکسترهای آمریکایی، مبارزه برای ادامه حیات</h3>
+                        <p class="archive-card-excerpt">در شهرهای سراسر کشور، ارکسترها خود را در موقعیت‌های مالی متزلزلی می‌بینند.</p>
+                        <span class="archive-card-meta">۵ دقیقه مطالعه</span>
+                        <div class="archive-card-photo">
+                            <img src="../products/orchestra.jpg" data-base="orchestra" data-alt-bases="american-orchestras,music" data-dir="../products/" alt="ارکسترهای آمریکایی" onerror="tryNextImg(this)">
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </article>
     </main>
 
     <footer>
@@ -618,7 +1225,7 @@
         </div>
     </footer>
 
-    <script>
+            <script>
         (function updateEnglishDate() {
             const el = document.getElementById('nytLiveDate');
             if (!el) return;
@@ -661,6 +1268,23 @@
             });
             if (!wasExpanded) item.classList.add('expanded');
         }
+
+
+        function switchCatTab(tabId) {
+            document.querySelectorAll('.cat-tab-btn').forEach((b) => {
+                b.classList.toggle('active', b.getAttribute('data-tab') === tabId);
+            });
+            document.querySelectorAll('.cat-tab-panel').forEach((p) => {
+                p.classList.toggle('active', p.id === 'panel-' + tabId);
+            });
+        }
+        window.addEventListener('DOMContentLoaded', function() {
+            const params = new URLSearchParams(window.location.search);
+            const cat = params.get('cat');
+            if (cat && document.getElementById('panel-' + cat)) {
+                switchCatTab(cat);
+            }
+        });
 
         document.addEventListener('keydown', (e) => {
             if (e.key === 'Escape') closeDrawer();
