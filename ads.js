@@ -5,7 +5,7 @@
    راهنمای سریع ویرایش:
    - برای خاموش کردن هر تبلیغ: active را برابر false قرار دهید.
    - برای تغییر فاصله تبلیغات داخل خبرها: عدد articleParagraphInterval را عوض کنید
-     (۱ یعنی بعد از هر ۱ پاراگراف؛ برای خاموش کردن تزریق خودکار: autoArticleAds: false).
+     (۳ یعنی بعد از هر ۳ پاراگراف؛ برای خاموش کردن تزریق خودکار: autoArticleAds: false).
    - برای گذاشتن عکس خودتان به جای گرافیک متحرک داخلی: مسیر عکس را در فیلد image
      بنویسید (مثلاً 'products/ad1.jpg').
    ========================================================================== */
@@ -27,7 +27,7 @@ window.GR_ADS_LOADED = true;
 
     var GR_ADS_SETTINGS = {
         autoArticleAds: true,       // تزریق خودکار تبلیغات در تمام صفحه‌های خبر
-        articleParagraphInterval: 1 // نمایش یک تبلیغ بعد از هر ۱ پاراگراف در خبرها
+        articleParagraphInterval: 3 // نمایش یک تبلیغ بعد از هر ۳ پاراگراف تا انتهای خبر
     };
 
     var GR_ADS_CONFIG = {
@@ -756,10 +756,10 @@ window.GR_ADS_LOADED = true;
         wirePause(el);
     }
 
-    /* تزریق خودکار تبلیغات بعد از هر N پاراگراف در صفحه‌های خبر */
+    /* تزریق خودکار تبلیغات بعد از هر N پاراگراف تا انتهای خبر */
     function autoInjectArticleAds() {
         if (!GR_ADS_SETTINGS.autoArticleAds) return;
-        var interval = Math.max(1, parseInt(GR_ADS_SETTINGS.articleParagraphInterval || 1, 10));
+        var defaultInterval = Math.max(1, parseInt(GR_ADS_SETTINGS.articleParagraphInterval || 3, 10));
         var bodies = document.querySelectorAll('.article-body');
         if (!bodies.length) return;
 
@@ -769,7 +769,9 @@ window.GR_ADS_LOADED = true;
         if (!activeSlots.length) return;
 
         bodies.forEach(function (body) {
-            // حذف جایگاه‌های پراکنده قدیمی داخل بدنه متن برای جلوگیری از تکرار
+            var customAttr = parseInt(body.getAttribute('data-ad-interval') || '', 10);
+            var interval = (!isNaN(customAttr) && customAttr >= 1) ? customAttr : defaultInterval;
+
             body.querySelectorAll('[data-ad-slot]').forEach(function (oldSlot) {
                 oldSlot.parentNode.removeChild(oldSlot);
             });
@@ -780,11 +782,6 @@ window.GR_ADS_LOADED = true;
 
             var cycle = 0;
             paragraphs.forEach(function (p, idx) {
-                // بعد از آخرین پاراگراف اگر جایگاه انتهای خبر پایین‌تر وجود دارد، تکراری نگذاریم
-                var isLast = (idx === paragraphs.length - 1);
-                if (isLast && document.querySelector('main [data-ad-slot="slot3"], section ~ [data-ad-slot="slot3"]')) {
-                    return;
-                }
                 if ((idx + 1) % interval === 0) {
                     var slotName = activeSlots[cycle % activeSlots.length];
                     cycle++;
