@@ -3,13 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#8e1b1b">
-    <meta name="description" content="اخبار ایالت لاسونتراس - گلهای رنگارنگ | ویژه کریسمس ۲۰۲۶">
-    <title>اخبار ایالت لاسونتراس - گلهای رنگارنگ | Christmas 2026</title>
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="اخبار لوسانتوس و ایالت لاسونتراس | پایگاه خبری تحلیلی گُـلـهاےِ رَنگـارَنـگـــ">
+
+    <!-- آیکون وب‌سایت و اپلیکیشن (با v=2 برای دور زدن کش) -->
+    <link rel="icon" type="image/png" href="../products/icon-512.png?v=2">
+    <link rel="apple-touch-icon" href="../products/icon-512.png?v=2">
+
+    <!-- PWA Meta Tags -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="گلهای رنگارنگ">
+    <meta name="mobile-web-app-capable" content="yes">
+    <link rel="manifest" href="../manifest.json?v=2">
+
+    <title>اخبار لوسانتوس و ایالت لاسونتراس | گُـلـهاےِ رَنگـارَنـگـــ</title>
+
     <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+
     <style>
         @font-face {
             font-family: 'IRANSans';
@@ -21,1127 +35,2161 @@
             src: url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Bold.woff2') format('woff2');
             font-weight: bold; font-style: normal; font-display: swap;
         }
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-        
+
         :root {
-            --primary: #b82525;
-            --primary-dark: #781414;
-            --pine: #145a32;
-            --pine-dark: #0b351e;
-            --accent: #e5a93c;
-            --gold: #ffd700;
-            --dark: #131b26;
-            --gray: #5f6b7a;
-            --light: #f2f5f8;
-            --white: #ffffff;
-            --border: #e2e8ee;
+            --ink: #121212;
+            --text: #2c2c2c;
+            --muted: #666666;
+            --light-muted: #767676;
+            --bg: #ffffff;
+            --surface: #f7f7f7;
+            --border: #e2e2e2;
+            --border-dark: #121212;
+            --accent: #c02828;
         }
-        
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            max-width: 100%;
+            overflow-x: hidden;
+            background-color: var(--bg);
+            color: var(--ink);
+            font-family: 'Vazirmatn', 'IRANSans', Tahoma, Arial, sans-serif;
+            line-height: 1.75;
+            -webkit-font-smoothing: antialiased;
+        }
+
         body {
-            font-family: 'IRANSans', 'Vazirmatn', Tahoma, Arial, sans-serif;
-            background-color: #f2f6f9;
-            background-image:
-                radial-gradient(circle at 12% 18%, rgba(20, 90, 50, 0.065) 0%, transparent 38%),
-                radial-gradient(circle at 88% 12%, rgba(184, 37, 37, 0.065) 0%, transparent 36%),
-                radial-gradient(circle at 50% 85%, rgba(212, 175, 55, 0.055) 0%, transparent 45%),
-                radial-gradient(rgba(180, 205, 225, 0.28) 1px, transparent 1px);
-            background-size: 100% 100%, 100% 100%, 100% 100%, 34px 34px;
-            background-attachment: fixed;
-            color: #1a1a1a;
             min-height: 100vh;
             display: flex;
             flex-direction: column;
-            line-height: 1.7;
-            overflow-x: hidden;
-            position: relative;
         }
 
-        /* ============================ */
-        /* بارش برف بسیار ملایم و سبک   */
-        /* ============================ */
-        .snow-container {
-            position: fixed;
-            inset: 0;
-            pointer-events: none;
-            z-index: 1;
-            overflow: hidden;
-        }
-        .snowflake {
-            position: absolute;
-            top: -20px;
-            color: rgba(160, 195, 225, 0.55);
-            user-select: none;
-            animation: snowfall linear infinite;
-            text-shadow: 0 0 4px rgba(255, 255, 255, 0.9);
-        }
-        @keyframes snowfall {
-            0% {
-                transform: translateY(-10vh) translateX(0) rotate(0deg);
-                opacity: 0;
-            }
-            10% { opacity: 0.75; }
-            90% { opacity: 0.65; }
-            100% {
-                transform: translateY(108vh) translateX(35px) rotate(360deg);
-                opacity: 0;
-            }
+        a {
+            color: inherit;
+            text-decoration: none;
         }
 
-        .top-ad-wrapper,
-        .main-header,
-        .menu-dropdown,
-        .main-content,
-        footer {
-            position: relative;
-            z-index: 2;
-        }
-        
-        /* ============================ */
-        /* بنر کریسمسی《 شب ماندگار 》  */
-        /* ============================ */
-        .top-ad-wrapper {
-            max-width: 1100px;
+        /* ========================================== */
+        /* سربرگ مینیمال مینیمال و روزنامه‌ای     */
+        /* ========================================== */
+        .nyt-header {
+            background-color: #ffffff;
             width: 100%;
-            margin: 14px auto 0 auto;
-            padding: 0 20px;
+            position: sticky;
+            top: 0;
+            z-index: 120;
+            border-bottom: 1px solid var(--border);
         }
-        .top-ad {
-            position: relative;
-            width: 100%;
-            min-height: 104px;
-            border-radius: 16px;
-            overflow: hidden;
-            background: linear-gradient(125deg, #092017 0%, #123c2a 32%, #6e121a 72%, #29070d 100%);
-            box-shadow: 0 10px 30px rgba(18, 45, 32, 0.32), inset 0 0 0 1px rgba(255, 215, 0, 0.25);
-            border: 2px solid rgba(255, 215, 0, 0.45);
-            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+
+        .nyt-header-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 16px;
         }
-        .top-ad:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 14px 36px rgba(150, 25, 32, 0.38);
-            border-color: var(--gold);
+
+        /* ردیف اول: سمت راست سه خط سیاه | وسط: لوگو + نوشته مشکی گُـلـهاےِ رَنگـارَنـگـــ */
+        .masthead-row {
+            display: grid;
+            grid-template-columns: 44px 1fr 44px;
+            align-items: center;
+            padding: 13px 0 11px 0;
+            gap: 8px;
         }
-        .top-ad::before {
-            content: '';
-            position: absolute;
-            top: 0; left: -120%;
-            width: 70%; height: 100%;
-            background: linear-gradient(100deg, transparent, rgba(255, 235, 165, 0.14), transparent);
-            animation: bannerShimmer 5.5s infinite;
-            z-index: 2;
-            pointer-events: none;
+
+        .menu-trigger {
+            width: 40px;
+            height: 40px;
+            border: none;
+            background: transparent;
+            border-radius: 6px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+            justify-self: start;
         }
-        @keyframes bannerShimmer {
-            0% { left: -120%; }
-            45% { left: 140%; }
-            100% { left: 140%; }
+        .menu-trigger:hover {
+            background-color: #f3f3f3;
         }
-        .banner-xmas-pattern {
-            position: absolute;
-            inset: 0;
-            background-image:
-                radial-gradient(2px 2px at 14% 25%, rgba(255, 215, 0, 0.8), transparent),
-                radial-gradient(1.5px 1.5px at 28% 72%, rgba(255, 255, 255, 0.65), transparent),
-                radial-gradient(2.5px 2.5px at 48% 20%, rgba(255, 223, 128, 0.75), transparent),
-                radial-gradient(1.5px 1.5px at 66% 78%, rgba(255, 255, 255, 0.6), transparent),
-                radial-gradient(2px 2px at 82% 30%, rgba(255, 215, 0, 0.85), transparent),
-                radial-gradient(2px 2px at 93% 68%, rgba(255, 255, 255, 0.55), transparent);
-            z-index: 1;
-            pointer-events: none;
+        .menu-trigger span {
+            display: block;
+            width: 22px;
+            height: 2.2px;
+            background-color: #000000;
+            border-radius: 2px;
+            transition: transform 0.25s ease, opacity 0.2s ease;
         }
-        .top-ad a {
+        .menu-trigger.active span:nth-child(1) {
+            transform: translateY(7.2px) rotate(45deg);
+        }
+        .menu-trigger.active span:nth-child(2) {
+            opacity: 0;
+        }
+        .menu-trigger.active span:nth-child(3) {
+            transform: translateY(-7.2px) rotate(-45deg);
+        }
+
+        .masthead-center {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            justify-self: center;
+            text-align: center;
+            min-width: 0;
+        }
+
+        /* لوگو کمی بزرگ‌تر و متعادل (38px در دسکتاپ، 32px در موبایل) */
+        .masthead-logo {
+            width: 38px;
+            height: 38px;
+            object-fit: contain;
+            border-radius: 6px;
+            flex-shrink: 0;
+            display: block;
+        }
+
+        .masthead-title {
+            font-family: 'Vazirmatn', 'IRANSans', Georgia, serif;
+            font-size: 27px;
+            font-weight: 900;
+            color: #000000;
+            letter-spacing: 0;
+            line-height: 1.25;
+            white-space: nowrap;
+        }
+
+        /* ردیف دوم: سمت راست دانلود اپلیکیشن | سمت چپ تاریخ روز انگلیسی */
+        .subbar-row {
             display: flex;
             align-items: center;
             justify-content: space-between;
-            width: 100%;
-            min-height: 104px;
-            padding: 14px 28px;
-            position: relative;
-            z-index: 3;
-            text-decoration: none;
-            gap: 18px;
+            padding: 8px 0 10px 0;
+            border-top: 1px solid #ececec;
+            gap: 12px;
         }
-        .event-right {
+
+        .download-app-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background-color: #121212;
+            color: #ffffff;
+            border: 1px solid #121212;
+            border-radius: 4px;
+            padding: 5px 12px;
+            font-family: 'Vazirmatn', 'IRANSans', sans-serif;
+            font-size: 11.5px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background-color 0.2s ease, border-color 0.2s ease;
+            white-space: nowrap;
+        }
+        .download-app-btn:hover {
+            background-color: #333333;
+            border-color: #333333;
+        }
+        .download-app-btn svg {
+            width: 14px;
+            height: 14px;
+            stroke: currentColor;
+            fill: none;
+            stroke-width: 2;
+            flex-shrink: 0;
+        }
+
+        .nyt-live-date {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+            font-size: 12px;
+            font-weight: 600;
+            color: #222222;
+            direction: ltr;
+            text-align: left;
+            white-space: nowrap;
+        }
+
+        /* خط دوتایی روزنامه‌ای زیر هدر */
+        .nyt-double-rule {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+        .nyt-double-rule::after {
+            content: '';
+            display: block;
+            height: 3px;
+            border-top: 1px solid #121212;
+            border-bottom: 1px solid #121212;
+        }
+
+        /* ========================================== */
+        /* منوی کشویی سمت راست (ساده سفید + لوگو + ⌄) */
+        /* ========================================== */
+        .drawer-backdrop {
+            position: fixed;
+            inset: 0;
+            background-color: rgba(0, 0, 0, 0.42);
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.28s ease, visibility 0.28s ease;
+            z-index: 200;
+        }
+        .drawer-backdrop.open {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .nav-drawer {
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 330px;
+            max-width: 88vw;
+            height: 100vh;
+            background-color: #ffffff;
+            z-index: 210;
+            transform: translateX(100%);
+            transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+            display: flex;
+            flex-direction: column;
+            box-shadow: -8px 0 30px rgba(0, 0, 0, 0.14);
+        }
+        .nav-drawer.open {
+            transform: translateX(0);
+        }
+
+        .drawer-head {
             display: flex;
             align-items: center;
-            gap: 16px;
+            justify-content: space-between;
+            padding: 14px 18px;
+            border-bottom: 1px solid var(--border);
+            flex-shrink: 0;
+            gap: 10px;
         }
-        .event-emblem {
-            width: 58px;
-            height: 58px;
-            border-radius: 14px;
-            background: radial-gradient(circle at 30% 30%, rgba(255, 215, 0, 0.25), rgba(10, 30, 20, 0.7));
-            border: 1.5px solid rgba(255, 215, 0, 0.55);
+        .drawer-brand-wrap {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            min-width: 0;
+        }
+        .drawer-logo {
+            width: 32px;
+            height: 32px;
+            object-fit: contain;
+            border-radius: 5px;
+            flex-shrink: 0;
+            display: block;
+        }
+        .drawer-brand {
+            font-size: 16px;
+            font-weight: 800;
+            color: #000000;
+            white-space: nowrap;
+        }
+        .drawer-close {
+            width: 34px;
+            height: 34px;
+            border: 1px solid var(--border);
+            background: #ffffff;
+            border-radius: 6px;
+            font-size: 20px;
+            line-height: 1;
+            color: var(--ink);
+            cursor: pointer;
             display: flex;
             align-items: center;
             justify-content: center;
+            transition: background-color 0.2s;
             flex-shrink: 0;
-            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
         }
-        .event-titles {
+        .drawer-close:hover {
+            background-color: #f2f2f2;
+        }
+
+        .drawer-scroll {
+            flex: 1;
+            overflow-y: auto;
+            padding: 6px 0 28px 0;
+        }
+
+        .nav-acc-item {
+            border-bottom: 1px solid #efefef;
+        }
+        .nav-acc-btn {
+            width: 100%;
+            background: transparent;
+            border: none;
+            padding: 14px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            cursor: pointer;
+            text-align: right;
+            font-family: 'Vazirmatn', 'IRANSans', sans-serif;
+            transition: background-color 0.18s ease;
+        }
+        .nav-acc-btn:hover {
+            background-color: #f8f8f8;
+        }
+        .nav-acc-title {
+            font-size: 14.5px;
+            font-weight: 700;
+            color: var(--ink);
+        }
+        .nav-acc-chevron {
+            width: 18px;
+            height: 18px;
+            flex-shrink: 0;
+            color: #444444;
+            transition: transform 0.25s ease;
+        }
+        .nav-acc-item.expanded .nav-acc-chevron {
+            transform: rotate(180deg);
+            color: #000000;
+        }
+
+        .nav-acc-panel {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.28s ease;
+            background-color: #fafafa;
+        }
+        .nav-acc-item.expanded .nav-acc-panel {
+            max-height: 380px;
+        }
+        .nav-sub-links {
+            padding: 6px 26px 12px 20px;
             display: flex;
             flex-direction: column;
             gap: 2px;
         }
-        .event-main-title {
-            font-family: 'Lalezar', 'IRANSans', sans-serif;
-            font-size: 32px;
-            font-weight: normal;
-            letter-spacing: 0.5px;
-            line-height: 1.15;
-            background: linear-gradient(180deg, #fffbe6 0%, #ffd76a 55%, #e2a225 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.7));
+        .nav-sub-links a {
+            display: block;
+            padding: 8px 10px;
+            font-size: 13px;
+            font-weight: 500;
+            color: #2f2f2f;
+            border-radius: 6px;
+            transition: background-color 0.15s, color 0.15s;
         }
-        .event-subtitle {
-            font-size: 13.5px;
-            font-weight: bold;
-            color: #eef5f0;
-            text-shadow: 0 2px 6px rgba(0, 0, 0, 0.65);
+        .nav-sub-links a:hover {
+            background-color: #ededed;
+            color: #000000;
+        }
+        .nav-sub-links a.active-link {
+            font-weight: 700;
+            color: #000000;
+        }
+
+        /* ========================================== */
+        /* محتوای اصلی                                */
+        /* ========================================== */
+        .main-content {
+            max-width: 1200px;
+            width: 100%;
+            min-width: 0;
+            margin: 18px auto 34px auto;
+            padding: 0 16px;
+            flex: 1;
+        }
+
+        /* ========================================== */
+        /* شیار نئونی متحرک برنامه شب ماندگار         */
+        /* ========================================== */
+        .shab-promo-wrap {
+            max-width: 740px;
+            margin: 0 auto 12px auto;
+        }
+        .shab-promo-link {
+            display: block;
+            padding: 2px;
+            border-radius: 10px;
+            background: linear-gradient(90deg, #ff00cc, #00f0ff, #ffe600, #8b5cf6, #00ff9d, #ff00cc);
+            background-size: 300% 100%;
+            animation: shabNeonBorder 3.6s linear infinite;
+            box-shadow: 0 0 10px rgba(0, 240, 255, 0.28), 0 0 16px rgba(255, 0, 204, 0.2);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .shab-promo-link:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 0 14px rgba(0, 240, 255, 0.45), 0 0 22px rgba(255, 0, 204, 0.32);
+        }
+        .shab-promo-inner {
+            background: linear-gradient(135deg, #0b0d14 0%, #141826 100%);
+            border-radius: 8px;
+            min-height: 40px;
+            padding: 7px 12px;
             display: flex;
-            align-items: center;
-            gap: 8px;
             flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 4px 6px;
+            text-align: center;
+            overflow: hidden;
         }
-        .event-xmas-tag {
-            font-family: 'Playfair Display', Georgia, serif;
-            font-style: italic;
-            font-size: 11px;
-            color: #ffe28a;
-            background: rgba(255, 255, 255, 0.1);
-            padding: 1px 9px;
-            border-radius: 12px;
-            border: 1px solid rgba(255, 215, 0, 0.35);
+        .shab-w {
+            color: #ffffff;
+            font-size: 13.5px;
+            font-weight: 700;
+            line-height: 1;
+            opacity: 0;
+            display: inline-block;
+            will-change: opacity, transform;
+        }
+        .shab-w.w1 {
+            font-weight: 900;
+            text-shadow: 0 0 8px rgba(255, 255, 255, 0.55);
+            animation: shabWord1 8s ease-in-out infinite;
+        }
+        .shab-w.w2 {
+            font-weight: 800;
+            animation: shabWord2 8s ease-in-out infinite;
+        }
+        .shab-w.w3 {
+            font-weight: 700;
+            animation: shabWord3 8s ease-in-out infinite;
+        }
+        .shab-w.w4 {
+            font-weight: 700;
+            animation: shabWord4 8s ease-in-out infinite;
+        }
+        .shab-cta-gap {
+            margin-right: 8px;
+            font-weight: 800;
+            color: #e6f7ff;
+            text-shadow: 0 0 8px rgba(0, 240, 255, 0.55);
+        }
+        .shab-ltr {
             direction: ltr;
+            unicode-bidi: isolate;
+            display: inline-block;
         }
-        .event-left {
+
+        @keyframes shabNeonBorder {
+            0%   { background-position: 0% 50%; }
+            100% { background-position: 300% 50%; }
+        }
+        /* چرخه ۸ ثانیه‌ای: تا ۲.۴ ثانیه کامل می‌شود، دقیقاً ۵ ثانیه ثابت می‌ماند (تا ۷.۴ ثانیه)، سپس محو و از نو */
+        @keyframes shabWord1 {
+            0%, 2.5%    { opacity: 0; transform: translateY(6px); }
+            7.5%, 92.5% { opacity: 1; transform: translateY(0); }
+            97.5%, 100% { opacity: 0; transform: translateY(-4px); }
+        }
+        @keyframes shabWord2 {
+            0%, 10%     { opacity: 0; transform: translateY(6px); }
+            15%, 92.5%  { opacity: 1; transform: translateY(0); }
+            97.5%, 100% { opacity: 0; transform: translateY(-4px); }
+        }
+        @keyframes shabWord3 {
+            0%, 17.5%   { opacity: 0; transform: translateY(6px); }
+            22.5%, 92.5%{ opacity: 1; transform: translateY(0); }
+            97.5%, 100% { opacity: 0; transform: translateY(-4px); }
+        }
+        @keyframes shabWord4 {
+            0%, 25%     { opacity: 0; transform: translateY(6px); }
+            30%, 92.5%  { opacity: 1; transform: translateY(0); }
+            97.5%, 100% { opacity: 0; transform: translateY(-4px); }
+        }
+        /* ========================================== */
+        /* فوری | اخبار لحظه‌ای (جمع‌وجور با ارتفاع ثابت) */
+        /* ========================================== */
+        .urgent-news-section {
+            max-width: 740px;
+            margin: 0 auto 20px auto;
+        }
+        .urgent-news-card {
+            background-color: #ffffff;
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            padding: 8px 0 9px 0;
+        }
+        .urgent-header {
             display: flex;
             align-items: center;
-            gap: 12px;
-            flex-shrink: 0;
+            justify-content: flex-start;
+            gap: 8px;
+            margin-bottom: 4px;
         }
-        .coming-soon-pill {
-            display: inline-flex;
+        .urgent-label-group {
+            display: flex;
             align-items: center;
             gap: 7px;
-            background: linear-gradient(135deg, #ffd700 0%, #e59819 100%);
-            color: #24070a;
+        }
+        .urgent-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            color: var(--accent);
+            font-size: 11.5px;
+            font-weight: 800;
+        }
+        .urgent-badge::before {
+            content: '';
+            width: 6.5px;
+            height: 6.5px;
+            border-radius: 50%;
+            background-color: var(--accent);
+            animation: livePulse 1.6s infinite;
+        }
+        @keyframes livePulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.25; }
+        }
+        .urgent-title-header {
+            font-size: 11.5px;
+            color: var(--muted);
+            font-weight: 600;
+        }
+        .urgent-list {
+            position: relative;
+            height: 48px;
+            overflow: hidden;
+        }
+        .urgent-item {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(4px);
+            transition: opacity 0.35s ease, transform 0.35s ease, visibility 0.35s ease;
+            pointer-events: none;
+        }
+        .urgent-item.active {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+            pointer-events: auto;
+        }
+        .urgent-item-title {
             font-size: 13.5px;
-            font-weight: bold;
-            padding: 8px 20px;
-            border-radius: 30px;
-            box-shadow: 0 4px 18px rgba(255, 215, 0, 0.38);
-            white-space: nowrap;
-            animation: softGlow 2.4s ease-in-out infinite;
+            font-weight: 700;
+            color: var(--ink);
+            line-height: 1.6;
+            margin: 0;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
         }
-        @keyframes softGlow {
-            0%, 100% { box-shadow: 0 4px 16px rgba(255, 215, 0, 0.35); transform: scale(1); }
-            50% { box-shadow: 0 4px 24px rgba(255, 215, 0, 0.65); transform: scale(1.03); }
+        .urgent-dots {
+            display: flex;
+            justify-content: center;
+            gap: 5px;
+            margin-top: 7px;
+            flex-wrap: nowrap;
         }
-        .event-cta-hint {
+        .urgent-dot {
+            width: 5.5px;
+            height: 5.5px;
+            border-radius: 50%;
+            background: #d5d5d5;
+            cursor: pointer;
+            transition: all 0.25s;
+        }
+        .urgent-dot.active {
+            background: #121212;
+            width: 14px;
+            border-radius: 3px;
+        }
+        @media (max-width: 600px) {
+            .shab-promo-inner {
+                min-height: 36px;
+                padding: 6px 8px;
+                gap: 3px 5px;
+            }
+            .shab-w {
+                font-size: 11.5px;
+            }
+            .urgent-list {
+                height: 46px;
+            }
+            .urgent-item-title {
+                font-size: 12.5px;
+                line-height: 1.58;
+            }
+        }
+        @media (max-width: 400px) {
+            .shab-promo-inner {
+                gap: 4px;
+                padding: 0 6px;
+            }
+            .shab-w {
+                font-size: 10.5px;
+            }
+        }
+
+        
+        /* ========================================== */
+        /* باکس گزارش‌های برگزیده (سبک روزنامه‌ای)         */
+        /* ========================================== */
+        .nyt-feed-card {
+            max-width: 740px;
+            margin: 0 auto 36px auto;
+            background-color: #ffffff;
+            border: 1px solid #dfdfdf;
+            padding: 20px 22px 24px 22px;
+        }
+        .nyt-free-banner {
+            text-align: center;
+            font-size: 13.5px;
+            color: #121212;
+            padding-bottom: 12px;
+            margin-bottom: 22px;
+            position: relative;
+        }
+        .nyt-free-banner::after {
+            content: '';
+            display: block;
+            width: 58px;
+            height: 2px;
+            background-color: #567b95;
+            margin: 10px auto 0 auto;
+        }
+        .nyt-story-item {
+            display: block;
+            text-align: right;
+            transition: opacity 0.2s ease;
+        }
+        .nyt-story-item:hover .nyt-story-title {
+            opacity: 0.72;
+        }
+        .nyt-story-title {
+            font-family: 'Vazirmatn', 'IRANSans', Georgia, serif;
+            font-weight: 900;
+            color: #121212;
+            line-height: 1.48;
+            margin-bottom: 10px;
+            transition: opacity 0.2s ease;
+        }
+        .nyt-story-title.lead {
+            font-size: 26px;
+        }
+        .nyt-story-title.secondary {
+            font-size: 21px;
+        }
+        .nyt-story-excerpt {
+            font-size: 14.5px;
+            color: #5a5a5a;
+            line-height: 1.85;
+            margin-bottom: 12px;
+        }
+        .nyt-comment-meta {
             display: inline-flex;
             align-items: center;
             gap: 6px;
             font-size: 12px;
-            font-weight: bold;
-            color: #ffffff;
-            background: rgba(37, 211, 102, 0.2);
-            border: 1px solid rgba(37, 211, 102, 0.55);
-            padding: 7px 14px;
-            border-radius: 24px;
-            white-space: nowrap;
-            transition: background 0.25s;
+            color: #767676;
+            font-weight: 600;
         }
-        .top-ad:hover .event-cta-hint {
-            background: rgba(37, 211, 102, 0.38);
-        }
-        .event-cta-hint svg {
+        .nyt-comment-meta svg {
             width: 15px;
             height: 15px;
-            fill: #4ef086;
+            stroke: #666666;
+            fill: none;
+            stroke-width: 1.7;
         }
-        
-        /* ============================ */
-        /* هدر کریسمسی - Sticky         */
-        /* ============================ */
-        .main-header {
-            background: rgba(255, 255, 255, 0.94);
-            backdrop-filter: blur(12px);
-            box-shadow: 0 4px 20px rgba(15, 35, 30, 0.07);
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            margin-top: 14px;
-            border-bottom: 2px solid rgba(20, 90, 50, 0.14);
+                .nyt-live-row {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 6px;
         }
-        .xmas-lights-bar {
+        .nyt-live-pill {
+            font-size: 11px;
+            font-weight: 900;
+            color: #c02828;
+            letter-spacing: 0.3px;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .nyt-live-pill::before {
+            content: '';
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background-color: #c02828;
+            animation: livePulse 1.6s infinite;
+        }
+        .nyt-live-time {
+            font-size: 11px;
+            font-weight: 700;
+            color: #c02828;
+        }
+        .nyt-more-updates {
+            display: inline-block;
+            margin-top: 4px;
+            font-size: 11px;
+            font-weight: 800;
+            color: #555555;
+            letter-spacing: 0.2px;
+        }
+        .nyt-story-divider {
+            border: none;
+            border-top: 1px solid #e2e2e2;
+            margin: 22px 0;
+        }
+
+        /* اینفوگرافیک اختصاصی مسیر تراشه‌های انویدیا */
+        .nyt-diagram-wrap {
+            margin-top: 18px;
             width: 100%;
-            height: 4px;
-            background: linear-gradient(90deg, #b82525 0%, #ffd700 25%, #145a32 50%, #ffd700 75%, #b82525 100%);
-            background-size: 200% 100%;
-            animation: lightsFlow 8s linear infinite;
-            opacity: 0.85;
+            overflow: hidden;
         }
-        @keyframes lightsFlow {
-            0% { background-position: 0% 50%; }
-            100% { background-position: 200% 50%; }
+        .nyt-diagram-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Vazirmatn', 'IRANSans', Tahoma, Arial, sans-serif;
         }
-        .header-container {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 13px 20px;
+        .nyt-diagram-credit {
+            font-size: 11px;
+            color: #888888;
+            text-align: left;
+            margin-top: 6px;
+        }
+
+        @media (max-width: 600px) {
+            .nyt-feed-card {
+                padding: 18px 16px 20px 16px;
+            }
+            .nyt-story-title.lead {
+                font-size: 22px;
+            }
+            .nyt-story-title.secondary {
+                font-size: 18.5px;
+            }
+            .nyt-story-excerpt {
+                font-size: 13.5px;
+            }
+        }
+
+
+        /* ========================================== */
+        /* باکس خبر ویژه جدید (سبک روزنامه‌ای)     */
+        /* ========================================== */
+        .nyt-lead-package {
+            max-width: 740px;
+            margin: 0 auto 28px auto;
+            background-color: #ffffff;
+            border-top: 2px solid #121212;
+            border-bottom: 1px solid #dfdfdf;
+            padding: 18px 4px 20px 4px;
+            text-align: right;
+        }
+                        .nyt-section-kicker {
+            display: inline-block;
+            font-size: 11.5px;
+            font-weight: 800;
+            color: #444444;
+            letter-spacing: 0.2px;
+            margin-bottom: 6px;
+        }
+        .nyt-exclusive-kicker {
+            display: inline-block;
+            font-size: 11.5px;
+            font-weight: 800;
+            color: #c02828;
+            letter-spacing: 0.2px;
+            margin-bottom: 6px;
+        }
+        .nyt-read-meta {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 700;
+            color: #767676;
+            letter-spacing: 0.2px;
+            margin-top: 2px;
+        }
+        .nyt-lead-figure {
+            margin: 16px 0 0 0;
+        }
+        .nyt-lead-photo-box {
+            width: 100%;
+            overflow: hidden;
+            background-color: #f2f2f2;
+        }
+        .nyt-lead-photo-box img {
+            width: 100%;
+            height: auto;
+            max-height: 480px;
+            object-fit: cover;
+            display: block;
+            transition: opacity 0.25s ease;
+        }
+        .nyt-story-item:hover .nyt-lead-photo-box img {
+            opacity: 0.93;
+        }
+        .nyt-lead-caption {
+            margin-top: 9px;
+            font-size: 12.5px;
+            color: #555555;
+            line-height: 1.75;
+            text-align: right;
+        }
+        .nyt-lead-caption strong {
+            color: #121212;
+            font-weight: 800;
+        }
+        .nyt-lead-credit {
+            display: block;
+            margin-top: 3px;
+            font-size: 11px;
+            color: #888888;
+        }
+        .nyt-substory-list {
+            margin-top: 20px;
+            border-top: 1px solid #d8d8d8;
+        }
+        .nyt-substory-list article {
+            border-bottom: 1px solid #d8d8d8;
+        }
+        .nyt-substory-list article:last-child {
+            border-bottom: none;
+        }
+        .nyt-substory-item {
+            display: block;
+            padding: 16px 0;
+            text-align: right;
+            transition: opacity 0.2s ease;
+        }
+        .nyt-substory-item:hover {
+            opacity: 0.72;
+        }
+        .nyt-substory-title {
+            font-family: 'Vazirmatn', 'IRANSans', Georgia, serif;
+            font-size: 19px;
+            font-weight: 800;
+            color: #121212;
+            line-height: 1.55;
+            margin-bottom: 4px;
+        }
+        @media (max-width: 600px) {
+            .nyt-lead-package {
+                padding: 16px 2px 18px 2px;
+            }
+            .nyt-substory-title {
+                font-size: 17px;
+            }
+        }
+
+
+        /* ========================================== */
+        /* باکس اخبار امنیت ملی و هوش مصنوعی (NSA)     */
+        /* ========================================== */
+                .ideas-kicker {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 800;
+            color: #333333;
+            letter-spacing: 0.3px;
+            margin-bottom: 6px;
+        }
+        .nyt-feature-package {
+            max-width: 740px;
+            margin: 0 auto 30px auto;
+            background-color: #ffffff;
+            border-top: 2px solid #121212;
+            border-bottom: 1px solid #dfdfdf;
+            padding: 20px 4px 22px 4px;
+            text-align: right;
+        }
+        .nyt-feature-figure {
+            margin: 16px 0 0 0;
+        }
+        .nyt-feature-photo-box {
+            width: 100%;
+            overflow: hidden;
+            background-color: #f2f2f2;
+        }
+        .nyt-feature-photo-box img {
+            width: 100%;
+            height: auto;
+            max-height: 460px;
+            object-fit: cover;
+            display: block;
+            transition: opacity 0.25s ease;
+        }
+        .nyt-story-item:hover .nyt-feature-photo-box img {
+            opacity: 0.93;
+        }
+        .nyt-feature-credit {
+            margin-top: 6px;
+            font-size: 11px;
+            color: #888888;
+            text-align: left;
+        }
+
+        /* ========================================== */
+        /* بخش مرور هفته (ورزشی کوتاه و اتفاقات جهان)  */
+        /* ========================================== */
+        .editorial-band {
+            max-width: 740px;
+            margin: 0 auto 30px auto;
+            padding-top: 16px;
+            border-top: 2px solid #121212;
+            text-align: right;
+        }
+        .editorial-band-head {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 10px;
+            margin-bottom: 18px;
+            flex-wrap: wrap;
+        }
+        .editorial-band-title {
+            font-size: 18px;
+            font-weight: 900;
+            color: #121212;
+        }
+        .editorial-band-sub {
+            font-size: 12.5px;
+            color: #666666;
+            font-weight: 600;
+        }
+        .editorial-two-col {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+        .editorial-card {
+            display: flex;
+            flex-direction: column;
+            border-bottom: 1px solid #e6e6e6;
+            padding-bottom: 16px;
+            transition: opacity 0.2s ease;
+        }
+        .editorial-card:hover {
+            opacity: 0.84;
+        }
+        .editorial-card-kicker {
+            font-size: 11px;
+            font-weight: 800;
+            color: #567b95;
+            margin-bottom: 6px;
+        }
+        .editorial-card-heading {
+            font-size: 17px;
+            font-weight: 800;
+            color: #121212;
+            line-height: 1.5;
+            margin-bottom: 10px;
+        }
+        .editorial-card-media {
+            width: 100%;
+            aspect-ratio: 16 / 10;
+            overflow: hidden;
+            background-color: #f3f3f3;
+            border: 1px solid #eaeaea;
+            margin-bottom: 12px;
+            position: relative;
+        }
+        .editorial-card-media img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .editorial-card-text {
+            font-size: 13.5px;
+            color: #555555;
+            line-height: 1.8;
+        }
+
+        /* ========================================== */
+        /* بخش هواشناسی اسلایدی (۶ شهر)               */
+        /* ========================================== */
+        .weather-section-wrap {
+            max-width: 740px;
+            width: 100%;
+            min-width: 0;
+            border-top: 2px solid #121212;
+            padding-top: 18px;
+            margin: 6px auto 28px auto;
+            overflow: hidden;
+        }
+        .weather-top-bar {
             display: flex;
             align-items: center;
             justify-content: space-between;
-            gap: 14px;
-            flex-wrap: wrap;
-        }
-        .header-brand {
-            display: flex;
-            align-items: center;
-            gap: 14px;
-            text-decoration: none;
-            color: inherit;
-        }
-        .menu-btn {
-            background-color: white;
-            border: 2px solid #e0e5ea;
-            border-radius: 10px;
-            width: 46px; height: 46px;
-            display: flex; flex-direction: column;
-            justify-content: center; align-items: center;
-            gap: 5px; cursor: pointer;
-            transition: all 0.25s;
-            flex-shrink: 0;
-        }
-        .menu-btn:hover {
-            border-color: var(--primary);
-            background-color: #fff5f5;
-            transform: scale(1.04);
-        }
-        .menu-btn span {
-            display: block;
-            width: 22px; height: 2.5px;
-            background-color: #24303c;
-            border-radius: 3px;
-            transition: all 0.3s;
-        }
-        .menu-btn.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 6px); }
-        .menu-btn.active span:nth-child(2) { opacity: 0; }
-        .menu-btn.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -6px); }
-        
-        .brand-text {
-            display: flex;
-            flex-direction: column;
-            line-height: 1.2;
-        }
-        .brand-title-row {
-            display: flex;
-            align-items: center;
+            margin-bottom: 12px;
             gap: 8px;
         }
-        .brand-title {
-            position: relative;
-            display: inline-block;
-            font-size: 22px;
-            font-weight: bold;
-            color: var(--primary);
-            font-family: 'IRANSans', sans-serif;
-            letter-spacing: -0.3px;
-            padding-top: 2px;
+        .weather-heading {
+            font-size: 15.5px;
+            font-weight: 800;
+            color: var(--ink);
         }
-        /* کلاه قرمز کریسمس روی نام گلهای رنگارنگ */
-        .santa-hat-svg {
-            position: absolute;
-            top: -13px;
-            right: -9px;
-            width: 27px;
-            height: 23px;
-            transform: rotate(15deg);
-            filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.22));
-            pointer-events: none;
-            animation: hatBob 4s ease-in-out infinite;
-            transform-origin: bottom center;
-        }
-        @keyframes hatBob {
-            0%, 100% { transform: rotate(15deg) translateY(0); }
-            50% { transform: rotate(19deg) translateY(-1px); }
-        }
-        /* درخت کریسمس متحرک کوچک و مدرن جلوی نوشته */
-        .xmas-tree-svg {
-            width: 30px;
-            height: 34px;
+        .weather-nav-controls {
+            display: flex;
+            align-items: center;
+            gap: 5px;
             flex-shrink: 0;
-            filter: drop-shadow(0 2px 4px rgba(20, 90, 50, 0.25));
-            animation: treeSway 3.8s ease-in-out infinite;
-            transform-origin: bottom center;
         }
-        @keyframes treeSway {
-            0%, 100% { transform: rotate(0deg); }
-            35% { transform: rotate(2.5deg); }
-            70% { transform: rotate(-2.5deg); }
-        }
-        .tree-star {
-            animation: starPulse 1.8s ease-in-out infinite;
-            transform-origin: center;
-        }
-        @keyframes starPulse {
-            0%, 100% { opacity: 1; filter: drop-shadow(0 0 2px #ffd700); }
-            50% { opacity: 0.6; filter: drop-shadow(0 0 6px #ffd700); }
-        }
-        .ornament-1 { animation: twinkle 1.6s infinite 0s; }
-        .ornament-2 { animation: twinkle 1.6s infinite 0.4s; }
-        .ornament-3 { animation: twinkle 1.6s infinite 0.8s; }
-        .ornament-4 { animation: twinkle 1.6s infinite 1.2s; }
-        @keyframes twinkle {
-            0%, 100% { opacity: 1; }
-            50% { opacity: 0.25; }
-        }
-
-        .brand-subtitle {
-            font-size: 11px;
-            color: var(--gray);
-            margin-top: 2px;
+        .weather-arrow-btn {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            border: 1px solid #d8d8d8;
+            background-color: #ffffff;
+            color: var(--ink);
+            font-size: 15px;
+            cursor: pointer;
             display: flex;
             align-items: center;
-            gap: 6px;
+            justify-content: center;
+            transition: all 0.2s ease;
         }
-        .brand-subtitle::before {
-            content: '●';
-            color: #1e8449;
-            font-size: 8px;
-            animation: pulse 2s infinite;
+        .weather-arrow-btn:hover {
+            background-color: #121212;
+            border-color: #121212;
+            color: #ffffff;
         }
-        @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
-
-        .header-left-group {
+        .weather-track {
             display: flex;
-            align-items: center;
+            flex-wrap: nowrap;
             gap: 10px;
-            flex-wrap: wrap;
+            width: 100%;
+            max-width: 100%;
+            overflow-x: auto;
+            overflow-y: hidden;
+            scroll-snap-type: x mandatory;
+            scroll-behavior: smooth;
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: none;
+            padding: 2px 0 6px 0;
         }
-        /* نشان انگلیسی Christmas 2026 */
-        .christmas-2026-badge {
+        .weather-track::-webkit-scrollbar {
+            display: none;
+        }
+        .weather-card {
+            flex: 0 0 82%;
+            width: 82%;
+            max-width: 310px;
+            scroll-snap-align: start;
+            background-color: #ffffff;
+            border: 1px solid #dfdfdf;
+            border-radius: 10px;
+            padding: 14px 16px 12px 16px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .weather-card-top {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 10px;
+            margin-bottom: 8px;
+        }
+        .weather-title-area {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            min-width: 0;
+        }
+        .weather-city-line {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 13px;
+            white-space: nowrap;
+        }
+        .weather-label-bold {
+            font-weight: 700;
+            color: var(--ink);
+        }
+        .weather-city-name {
+            color: #555555;
+        }
+        .weather-chevron {
+            color: #888888;
+        }
+        .weather-temp {
+            font-size: 30px;
+            font-weight: 800;
+            color: var(--ink);
+            line-height: 1.1;
+        }
+        .weather-icon-box {
+            width: 42px;
+            height: 42px;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .weather-icon-box svg {
+            width: 40px;
+            height: 40px;
+        }
+        .weather-analysis {
+            font-size: 12px;
+            color: #333333;
+            line-height: 1.65;
+            margin-bottom: 10px;
+        }
+        .weather-footer-meta {
+            font-size: 10.5px;
+            color: var(--light-muted);
+        }
+        .weather-dots {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 7px;
+            margin-top: 8px;
+        }
+        .weather-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background-color: #d0d0d0;
+            border: none;
+            padding: 0;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .weather-dot.active {
+            width: 8px;
+            height: 8px;
+            background-color: #121212;
+        }
+
+        @media (max-width: 650px) {
+            .editorial-two-col {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .editorial-band-title {
+                font-size: 17px;
+            }
+            .editorial-card-heading {
+                font-size: 16px;
+            }
+        }
+
+
+        .nyt-substory-excerpt {
+            font-size: 14px;
+            color: #5a5a5a;
+            line-height: 1.85;
+            margin: 6px 0 8px 0;
+        }
+        .nyt-photo-credit {
+            margin-top: 7px;
+            font-size: 11px;
+            color: #888888;
+            text-align: left;
+        }
+
+        /* ========================================== */
+        /* بخش این هفته چی بپزیم؟ (جمع‌وجور ۴تایی)     */
+        /* ========================================== */
+        .cooking-band {
+            max-width: 740px;
+            margin: 0 auto 24px auto;
+            padding-top: 14px;
+            border-top: 2px solid #121212;
+            text-align: right;
+        }
+        .cooking-band .editorial-band-head {
+            margin-bottom: 12px;
+        }
+        .cooking-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+        }
+        .cooking-card {
+            display: flex;
+            flex-direction: column;
+            background-color: #ffffff;
+            transition: opacity 0.2s ease;
+        }
+        .cooking-card:hover {
+            opacity: 0.85;
+        }
+        .cooking-photo-box {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            background-color: #f3f3f3;
+            border: 1px solid #ececec;
+            border-radius: 4px;
+            overflow: hidden;
+            margin-bottom: 6px;
+        }
+        .cooking-photo-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .cooking-card-info {
+            padding: 0 2px;
+        }
+        .cooking-card-title {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #121212;
+            line-height: 1.45;
+            margin-bottom: 2px;
+        }
+                .cooking-card-time {
+            display: block;
+            font-size: 10.5px;
+            font-weight: 700;
+            color: #666666;
+            margin-top: 2px;
+        }
+        .cooking-archive-link {
+            display: inline-block;
+            margin-top: 12px;
+            font-size: 12px;
+            font-weight: 700;
+            color: #567b95;
+            transition: opacity 0.2s;
+        }
+        .cooking-archive-link:hover {
+            opacity: 0.75;
+            text-decoration: underline;
+        }
+        .cooking-card-en {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+            font-size: 10px;
+            color: #767676;
+            direction: ltr;
+            text-align: left;
+            display: block;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        @media (max-width: 600px) {
+            .cooking-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 10px;
+            }
+            .cooking-card-title {
+                font-size: 12px;
+            }
+            .cooking-card-en {
+                font-size: 9.5px;
+            }
+        }
+
+
+        /* ========================================== */
+        /* بخش فرهنگ و سبک زندگی (بالای بخش آشپزی)    */
+        /* ========================================== */
+        .culture-band {
+            max-width: 740px;
+            margin: 0 auto 28px auto;
+            padding-top: 16px;
+            border-top: 2px solid #121212;
+            text-align: right;
+        }
+        .culture-section-label {
+            font-size: 13.5px;
+            font-weight: 800;
+            color: #121212;
+            margin-bottom: 12px;
+            display: block;
+        }
+        .culture-lead-photo {
+            width: 100%;
+            overflow: hidden;
+            background-color: #f2f2f2;
+            margin-top: 14px;
+        }
+        .culture-lead-photo img {
+            width: 100%;
+            height: auto;
+            max-height: 490px;
+            object-fit: cover;
+            display: block;
+            transition: opacity 0.25s ease;
+        }
+        .nyt-story-item:hover .culture-lead-photo img {
+            opacity: 0.93;
+        }
+        .culture-list {
+            margin-top: 18px;
+            border-top: 1px solid #d8d8d8;
+        }
+        .culture-list article {
+            border-bottom: 1px solid #e2e2e2;
+        }
+        .culture-list article:last-child {
+            border-bottom: none;
+        }
+        .culture-row-card {
+            display: grid;
+            grid-template-columns: 1fr 112px;
+            gap: 16px;
+            align-items: start;
+            padding: 18px 0;
+            text-align: right;
+            transition: opacity 0.2s ease;
+        }
+        .culture-row-card:hover {
+            opacity: 0.78;
+        }
+        .culture-row-kicker {
+            display: block;
+            font-size: 11.5px;
+            font-weight: 800;
+            color: #444444;
+            margin-bottom: 5px;
+        }
+        .culture-row-title {
+            font-family: 'Vazirmatn', 'IRANSans', Georgia, serif;
+            font-size: 18px;
+            font-weight: 800;
+            color: #121212;
+            line-height: 1.5;
+            margin-bottom: 6px;
+        }
+        .culture-row-excerpt {
+            font-size: 13.5px;
+            color: #5a5a5a;
+            line-height: 1.8;
+            margin-bottom: 6px;
+        }
+        .culture-row-thumb {
+            width: 112px;
+            height: 112px;
+            background-color: #f2f2f2;
+            overflow: hidden;
+            flex-shrink: 0;
+            border: 1px solid #ececec;
+        }
+        .culture-row-thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        @media (max-width: 600px) {
+            .culture-row-card {
+                grid-template-columns: 1fr 94px;
+                gap: 12px;
+                padding: 15px 0;
+            }
+            .culture-row-title {
+                font-size: 16px;
+            }
+            .culture-row-excerpt {
+                font-size: 13px;
+            }
+            .culture-row-thumb {
+                width: 94px;
+                height: 94px;
+            }
+        }
+
+        .ad-slot-placeholder:empty { display: none; }
+
+
+        /* سربرگ اختصاصی نسخه لوسانتوس و ایالت لاسونتراس */
+        .ls-edition-banner {
+            margin: 6px 0 22px 0;
+            padding: 20px 18px 18px 18px;
+            border-top: 2.5px solid #121212;
+            border-bottom: 1px solid #d8d8d8;
+            background-color: #fafafa;
+            text-align: right;
+        }
+        .ls-edition-kicker {
             display: inline-flex;
             align-items: center;
             gap: 7px;
-            background: linear-gradient(135deg, #103c26 0%, #195938 55%, #8f1d1d 100%);
-            color: #fff8df;
+            font-size: 11.5px;
+            font-weight: 800;
+            color: #c02828;
+            margin-bottom: 6px;
+        }
+        .ls-live-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background-color: #c02828;
+            display: inline-block;
+            animation: lsPulse 1.8s ease-in-out infinite;
+        }
+        @keyframes lsPulse {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.35; transform: scale(1.3); }
+        }
+        .ls-edition-title {
+            font-size: 26px;
+            font-weight: 900;
+            color: #121212;
+            line-height: 1.4;
+            margin-bottom: 6px;
+        }
+        .ls-edition-desc {
+            font-size: 14px;
+            color: #4f4f4f;
+            line-height: 1.85;
+            margin-bottom: 14px;
+        }
+        .ls-desk-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .ls-desk-tag {
+            font-size: 12px;
+            font-weight: 700;
+            color: #222222;
+            background-color: #ffffff;
+            border: 1px solid #dcdcdc;
+            padding: 4px 12px;
+            border-radius: 20px;
+        }
+        .ls-ready-card {
+            margin: 18px 0 22px 0;
+            padding: 24px 20px;
+            background-color: #ffffff;
+            border: 1px solid #e2e2e2;
+            border-top: 2px solid #121212;
+            text-align: center;
+        }
+        .ls-ready-label {
+            display: inline-block;
+            font-size: 11.5px;
+            font-weight: 800;
+            color: #567b95;
+            background-color: #eef4f8;
+            padding: 3px 11px;
+            border-radius: 14px;
+            margin-bottom: 10px;
+        }
+        .ls-ready-title {
+            font-size: 19px;
+            font-weight: 900;
+            color: #121212;
+            margin-bottom: 8px;
+            line-height: 1.5;
+        }
+        .ls-ready-text {
+            font-size: 13.5px;
+            color: #555555;
+            line-height: 1.9;
+            max-width: 540px;
+            margin: 0 auto 14px auto;
+        }
+        .ls-home-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
             padding: 7px 15px;
-            border-radius: 26px;
-            border: 1.5px solid rgba(255, 215, 0, 0.55);
-            box-shadow: 0 4px 14px rgba(16, 60, 38, 0.22);
-            direction: ltr;
+            font-size: 12.5px;
+            font-weight: 800;
+            color: #121212;
+            border: 1px solid #121212;
+            border-radius: 4px;
+            transition: background-color 0.2s, color 0.2s;
+        }
+        .ls-home-btn:hover {
+            background-color: #121212;
+            color: #ffffff;
+        }
+        .ls-back-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 12px;
+            font-weight: 700;
+            color: #121212;
+            padding: 4px 10px;
+            border: 1px solid #d8d8d8;
+            border-radius: 4px;
             white-space: nowrap;
         }
-        .christmas-2026-badge .c-text {
-            font-family: 'Playfair Display', Georgia, serif;
+        .ls-back-pill:hover {
+            background-color: #f4f4f4;
+            border-color: #121212;
+        }
+        @media (max-width: 600px) {
+            .ls-edition-title { font-size: 21px; }
+        }
+
+        /* فوتر مینیمال سفید */
+        footer {
+            background-color: #ffffff;
+            border-top: 3px double #d5d5d5;
+            padding: 30px 16px 26px 16px;
+            margin-top: auto;
+        }
+        .footer-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .footer-brand {
+            text-align: center;
+            font-size: 19px;
+            font-weight: 900;
+            color: #000000;
+            margin-bottom: 18px;
+        }
+        .footer-row {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 14px 24px;
+            margin-bottom: 20px;
+        }
+        .footer-row a {
+            color: #555555;
+            font-size: 12px;
+            white-space: nowrap;
+            transition: color 0.2s;
+        }
+        .footer-row a:hover {
+            color: #000000;
+            text-decoration: underline;
+        }
+        .footer-row a.about-link {
+            font-weight: 700;
+            color: var(--ink);
+        }
+        .follow-section {
+            text-align: center;
+            padding: 16px 0;
+            border-top: 1px solid #ececec;
+            border-bottom: 1px solid #ececec;
+            margin-bottom: 16px;
+        }
+        .whatsapp-channel-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background-color: #121212;
+            color: #ffffff;
+            padding: 8px 20px;
+            border-radius: 24px;
+            font-size: 12.5px;
+            font-weight: 700;
+            transition: background-color 0.2s;
+        }
+        .whatsapp-channel-btn:hover {
+            background-color: #25D366;
+        }
+        .whatsapp-channel-btn svg {
+            width: 16px;
+            height: 16px;
+            fill: currentColor;
+        }
+        .footer-copyright {
+            text-align: center;
+            color: var(--light-muted);
+            font-size: 11px;
+            line-height: 2;
+        }
+
+        /* مودال راهنمای دانلود و نصب اپلیکیشن */
+        .install-modal-backdrop {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.45);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+            z-index: 300;
+        }
+        .install-modal-backdrop.open {
+            display: flex;
+        }
+        .install-modal {
+            background: #ffffff;
+            border-radius: 12px;
+            max-width: 380px;
+            width: 100%;
+            padding: 22px 20px;
+            border: 1px solid var(--border);
+            box-shadow: 0 18px 44px rgba(0, 0, 0, 0.18);
+            text-align: right;
+        }
+        .install-modal h3 {
+            font-size: 16px;
+            font-weight: 800;
+            color: var(--ink);
+            margin-bottom: 10px;
+        }
+        .install-modal p {
+            font-size: 13px;
+            color: #444444;
+            line-height: 1.8;
+            margin-bottom: 16px;
+        }
+        .install-modal-close {
+            width: 100%;
+            padding: 9px 14px;
+            background: #121212;
+            color: #ffffff;
+            border: none;
+            border-radius: 6px;
+            font-family: 'Vazirmatn', 'IRANSans', sans-serif;
             font-size: 13px;
             font-weight: 700;
-            letter-spacing: 0.7px;
-            color: #ffe58f;
+            cursor: pointer;
         }
-        .christmas-2026-badge .c-flake {
-            font-size: 13px;
-            animation: spinSlow 9s linear infinite;
-            display: inline-block;
-        }
-        @keyframes spinSlow {
-            from { transform: rotate(0deg); }
-            to { transform: rotate(360deg); }
-        }
-        
-        .header-live {
-            display: flex;
-            align-items: center;
-            gap: 7px;
-            background-color: #fff5f5;
-            border: 1.5px solid var(--primary);
-            padding: 6px 14px;
-            border-radius: 25px;
-            font-size: 11.5px;
-            font-weight: bold;
-            color: var(--primary);
-            white-space: nowrap;
-        }
-        .header-live::before {
-            content: '●';
-            color: var(--primary);
-            animation: blink 1.5s infinite;
-            font-size: 13px;
-        }
-        @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
-        
-        /* ============================ */
-        /* منوی بازشو                   */
-        /* ============================ */
-        .menu-dropdown {
-            max-width: 1100px; width: 100%; margin: 0 auto; padding: 0 20px;
-            max-height: 0; overflow: hidden; transition: max-height 0.5s ease;
-        }
-        .menu-dropdown.open { max-height: 1000px; }
-        .menu-inner {
-            background-color: white; border-radius: 16px; padding: 20px;
-            box-shadow: 0 10px 40px rgba(0,0,0,0.12); margin-top: 12px; border: 1px solid var(--border);
-        }
-        .menu-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 8px; margin-top: 12px; }
-        .menu-dropdown a {
-            display: flex; align-items: center; gap: 10px; padding: 12px 15px; color: #333; text-decoration: none;
-            font-size: 14px; border-radius: 10px; transition: all 0.25s; font-family: 'IRANSans', sans-serif; font-weight: bold;
-            background-color: #f8fafb;
-        }
-        .menu-dropdown a:hover {
-            background: linear-gradient(135deg, var(--primary), var(--pine)); color: white; transform: translateY(-2px);
-            box-shadow: 0 6px 18px rgba(184, 37, 37, 0.28);
-        }
-        .menu-dropdown a.back-to-home {
-            background: linear-gradient(135deg, var(--primary), var(--pine-dark)); color: white; justify-content: center;
-            margin-bottom: 10px; font-size: 15px; padding: 14px;
-            border: 1px solid rgba(255, 215, 0, 0.35);
-        }
-        .menu-icon { font-size: 18px; width: 24px; text-align: center; }
-        
-        /* ============================ */
-        /* محتوای اصلی                  */
-        /* ============================ */
-        .main-content {
-            max-width: 1100px; width: 100%; margin: 28px auto 30px auto; padding: 0 20px; flex: 1;
-        }
-        
-        /* Section Title */
-        .section-header {
-            display: flex; align-items: center; justify-content: space-between;
-            margin-bottom: 20px; padding-bottom: 12px;
-            border-bottom: 2.5px solid #163024;
-            margin-top: 38px;
-        }
-        .section-header:first-of-type { margin-top: 0; }
-        .section-header::after {
-            content: '❄';
-            font-size: 13px;
-            color: rgba(20, 90, 50, 0.45);
-        }
-        .section-title {
-            display: flex; align-items: center; gap: 10px; font-size: 21px; font-weight: bold;
-            color: #14221c; font-family: 'IRANSans', sans-serif;
-        }
-        .section-title::before {
-            content: ''; width: 6px; height: 26px;
-            background: linear-gradient(180deg, var(--primary), var(--pine));
-            border-radius: 3px;
-        }
-        
-        /* ============================ */
-        /* HERO - خبر بزرگ (تیتر روی عکس بدون کادر سفید) */
-        /* ============================ */
-        .hero-poster {
-            display: block;
-            position: relative;
-            width: 100%;
-            min-height: 430px;
-            border-radius: 20px;
-            overflow: hidden;
-            box-shadow: 0 10px 35px rgba(15, 35, 30, 0.22);
-            margin-bottom: 30px;
-            text-decoration: none;
-            border: 2px solid rgba(229, 169, 60, 0.45);
-            background: linear-gradient(135deg, #132820, #1f3344);
-            transition: transform 0.35s, box-shadow 0.35s, border-color 0.35s;
-        }
-        .hero-poster:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 18px 46px rgba(184, 37, 37, 0.28);
-            border-color: var(--gold);
-        }
-        .hero-poster img {
-            position: absolute;
-            top: 0; left: 0;
-            width: 100%; height: 100%;
-            object-fit: cover;
-            z-index: 1;
-            transition: transform 0.6s ease;
-        }
-        .hero-poster:hover img {
-            transform: scale(1.05);
-        }
-        .hero-poster-badge {
-            position: absolute;
-            top: 20px; right: 20px;
-            background: linear-gradient(135deg, var(--primary), var(--pine-dark));
-            color: white;
-            padding: 6px 18px;
-            border-radius: 25px;
-            font-size: 11.5px;
-            font-weight: bold;
-            z-index: 3;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.45);
-            border: 1px solid rgba(255, 215, 0, 0.4);
-        }
-        .hero-poster-overlay {
-            position: absolute;
-            bottom: 0; left: 0; right: 0;
-            padding: 130px 30px 28px 30px;
-            background: linear-gradient(to top, rgba(6, 16, 12, 0.98) 0%, rgba(10, 20, 18, 0.88) 32%, rgba(0, 0, 0, 0.4) 70%, transparent 100%);
-            z-index: 2;
-        }
-        .hero-poster-title {
-            color: #ffffff;
-            font-size: 21px;
-            font-weight: bold;
-            margin: 0;
-            line-height: 1.55;
-            text-shadow: 0 3px 10px rgba(0, 0, 0, 0.9);
-            font-family: 'IRANSans', sans-serif;
-        }
-        
-        /* ============================ */
-        /* کارت ۳:۴ (Featured)          */
-        /* ============================ */
-        .featured-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; margin-bottom: 36px; }
-        .featured-card {
-            display: block; position: relative; width: 100%; aspect-ratio: 3 / 4; border-radius: 18px; overflow: hidden;
-            box-shadow: 0 8px 25px rgba(15, 35, 30, 0.14); text-decoration: none;
-            transition: transform 0.35s, box-shadow 0.35s, border-color 0.35s;
-            background-color: #162420; border: 2px solid #dfe6ec;
-        }
-        .featured-card:hover { transform: translateY(-7px); box-shadow: 0 20px 46px rgba(184, 37, 37, 0.28); border-color: var(--accent); }
-        .featured-card img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.6s; }
-        .featured-card:hover img { transform: scale(1.06); }
-        .featured-topic {
-            position: absolute; top: 14px; right: 14px; z-index: 3; font-size: 11px; color: white; font-weight: bold;
-            background: linear-gradient(135deg, var(--primary), var(--pine-dark));
-            padding: 5px 14px; border-radius: 20px; font-family: 'IRANSans', sans-serif;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.4);
-            border: 1px solid rgba(255, 215, 0, 0.35);
-        }
-        .featured-overlay {
-            position: absolute; bottom: 0; left: 0; right: 0; padding: 70px 20px 20px 20px;
-            background: linear-gradient(to top, rgba(6, 16, 12, 0.98) 0%, rgba(10, 20, 18, 0.9) 35%, rgba(0,0,0,0.55) 65%, transparent 100%); z-index: 2;
-        }
-        .featured-title { margin: 0; color: #ffffff; font-size: 16px; font-weight: bold; line-height: 1.65; text-shadow: 0 2px 8px rgba(0,0,0,0.9); font-family: 'IRANSans', sans-serif; }
-        
-        /* ============================ */
-        /* Grid اخبار                  */
-        /* ============================ */
-        .news-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; margin-bottom: 35px; }
-        .news-grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 22px; margin-bottom: 35px; }
-        
-        /* کارت خبر معمولی */
-        .news-card {
-            display: flex; flex-direction: column;
-            background-color: rgba(255, 255, 255, 0.96);
-            border-radius: 16px; overflow: hidden;
-            text-decoration: none; color: inherit;
-            box-shadow: 0 3px 15px rgba(15, 35, 30, 0.06);
-            border: 1px solid var(--border);
-            transition: transform 0.35s, box-shadow 0.35s, border-color 0.35s;
-        }
-        .news-card:hover { transform: translateY(-6px); box-shadow: 0 15px 38px rgba(20, 90, 50, 0.14); border-color: var(--pine); }
-        .news-card-image { width: 100%; aspect-ratio: 16 / 10; overflow: hidden; background: linear-gradient(135deg, #132820, #233849); position: relative; }
-        .news-card-image img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s; }
-        .news-card:hover .news-card-image img { transform: scale(1.06); }
-        .news-card-badge {
-            position: absolute; top: 14px; right: 14px;
-            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
-            color: white; padding: 5px 14px; border-radius: 20px; font-size: 11px; font-weight: bold;
-            box-shadow: 0 3px 10px rgba(0,0,0,0.3); z-index: 2;
-        }
-        .news-card-content { padding: 20px; flex: 1; display: flex; flex-direction: column; }
-        .news-card-category { font-size: 11px; color: var(--pine); font-weight: bold; margin-bottom: 8px; letter-spacing: 0.5px; }
-        .news-card-title {
-            font-size: 16px; font-weight: bold; color: #1a1a1a; line-height: 1.65; margin: 0 0 12px 0; font-family: 'IRANSans', sans-serif;
-            display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; transition: color 0.2s;
-        }
-        .news-card:hover .news-card-title { color: var(--primary); }
-        .news-card-meta { margin-top: auto; padding-top: 12px; border-top: 1px solid #f0f3f6; display: flex; align-items: center; justify-content: space-between; font-size: 11px; color: #8c98a4; gap: 10px; flex-wrap: wrap; }
 
-        /* کارت‌های آخرین اخبار بدون عکس - نوار رنگی کریسمسی */
-        .news-grid-2 .news-card {
-            border-right: 4px solid var(--primary);
-        }
-        .news-grid-2 .news-card:hover {
-            border-right-color: var(--pine);
-        }
-        
-        /* ============================ */
-        /* فوتر کریسمسی شیک             */
-        /* ============================ */
-        footer {
-            background: linear-gradient(180deg, #0b1914 0%, #0d111d 100%);
-            padding: 40px 20px 25px 20px;
-            margin-top: auto;
-            border-top: 3px solid rgba(255, 215, 0, 0.35);
-        }
-        .footer-links { max-width: 1100px; margin: 0 auto 30px auto; display: flex; flex-direction: column; gap: 18px; }
-        .footer-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 25px 35px; }
-        .footer-row a { color: #b8c6c0; text-decoration: none; font-size: 13px; font-family: 'IRANSans', sans-serif; transition: color 0.25s; white-space: nowrap; }
-        .footer-row a:hover { color: #ffffff; }
-        .footer-row a.about-link { font-weight: bold; color: var(--gold); }
-        .footer-row a.about-link:hover { color: #fff0a8; }
-        .follow-section { max-width: 1100px; margin: 0 auto 25px auto; padding-top: 25px; border-top: 1px solid rgba(255, 255, 255, 0.1); text-align: center; }
-        .follow-title { color: #ffffff; font-size: 15px; font-weight: bold; margin-bottom: 15px; }
-        .whatsapp-channel-btn {
-            display: inline-flex; align-items: center; gap: 10px; background-color: #25D366; color: white; text-decoration: none;
-            padding: 12px 28px; border-radius: 30px; font-size: 14px; font-weight: bold; transition: all 0.3s; box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
-        }
-        .whatsapp-channel-btn:hover { background-color: #20b858; transform: translateY(-3px); box-shadow: 0 8px 22px rgba(37, 211, 102, 0.5); }
-        .whatsapp-channel-btn svg { width: 20px; height: 20px; fill: white; }
-        .footer-copyright { max-width: 1100px; margin: 0 auto; text-align: center; padding-top: 22px; border-top: 1px solid rgba(255, 255, 255, 0.1); color: #8c9c95; font-size: 12px; line-height: 2; font-family: 'IRANSans', sans-serif; }
-        .footer-copyright .network { font-size: 11px; color: #6c7d76; margin-top: 4px; }
-        .footer-xmas-edition {
-            font-family: 'Playfair Display', Georgia, serif;
-            font-size: 11.5px;
-            color: #e5c158;
-            letter-spacing: 1px;
-            margin-top: 6px;
-            direction: ltr;
-        }
-        
+        /* واکنش‌گرا */
         @media (max-width: 900px) {
-            .event-cta-hint { display: none; }
-            .hero-poster { min-height: 360px; }
+            .hero-card {
+                grid-template-columns: 1fr;
+                gap: 14px;
+            }
+            .hero-image { order: -1; }
+            .news-grid { grid-template-columns: repeat(2, 1fr); }
         }
-        
+
         @media (max-width: 600px) {
-            .top-ad-wrapper { padding: 0 14px; }
-            .top-ad { min-height: 92px; }
-            .top-ad a { padding: 12px 14px; gap: 10px; }
-            .event-emblem { width: 44px; height: 44px; border-radius: 10px; }
-            .event-emblem svg { width: 28px; height: 28px; }
-            .event-main-title { font-size: 22px; }
-            .event-subtitle { font-size: 11px; gap: 5px; }
-            .event-xmas-tag { font-size: 9.5px; padding: 1px 6px; }
-            .coming-soon-pill { font-size: 11px; padding: 6px 12px; }
+            .masthead-row {
+                grid-template-columns: 38px 1fr 38px;
+                padding: 10px 0 9px 0;
+            }
+            .masthead-logo {
+                width: 32px;
+                height: 32px;
+            }
+            .masthead-title {
+                font-size: 20px;
+            }
+            .subbar-row {
+                padding: 7px 0 9px 0;
+            }
+            .download-app-btn {
+                font-size: 10.5px;
+                padding: 4px 9px;
+            }
+            .nyt-live-date {
+                font-size: 11px;
+            }
 
-            .header-container { padding: 10px 14px; gap: 8px; }
-            .brand-title { font-size: 17px; }
-            .santa-hat-svg { width: 21px; height: 18px; top: -10px; right: -7px; }
-            .xmas-tree-svg { width: 24px; height: 28px; }
-            .brand-subtitle { font-size: 9.5px; }
-            .christmas-2026-badge { padding: 5px 10px; gap: 5px; }
-            .christmas-2026-badge .c-text { font-size: 10.5px; }
-            .christmas-2026-badge .c-flake { font-size: 10.5px; }
-            .header-live { display: none; }
-            .menu-btn { width: 40px; height: 40px; }
-            .menu-btn span { width: 18px; height: 2px; }
-
-            .main-content { padding: 0 14px; margin-top: 20px; }
-            .section-title { font-size: 17px; }
-            .hero-poster { min-height: 310px; border-radius: 16px; }
-            .hero-poster-overlay { padding: 90px 18px 20px 18px; }
-            .hero-poster-title { font-size: 17px; }
-            .news-grid, .news-grid-2, .featured-grid { grid-template-columns: 1fr; }
-            .footer-row { gap: 12px 18px; }
-            .footer-row a { font-size: 11px; }
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
         }
     </style>
+    <script>
+        /* تشخیص خودکار پسوند و نام‌های جایگزین عکس‌ها (اجرا قبل از بارگذاری بدنه) */
+        function tryNextImg(img) {
+            const base = img.getAttribute('data-base');
+            const dir = img.getAttribute('data-dir') || 'products/';
+            const altBases = (img.getAttribute('data-alt-bases') || '').split(',').map(s => s.trim()).filter(Boolean);
+            if (!base) { img.style.opacity = '0'; return; }
+            const exts = ['.jpg', '.jpeg', '.png', '.webp', '.JPG', '.JPEG', '.PNG'];
+            const capBase = base.charAt(0).toUpperCase() + base.slice(1);
+            const candidates = [];
+            exts.slice(1).forEach(ext => candidates.push(dir + base + ext));
+            candidates.push(dir + capBase + '.jpg', dir + capBase + '.jpeg', dir + capBase + '.png');
+            altBases.forEach((ab) => {
+                const capAb = ab.charAt(0).toUpperCase() + ab.slice(1);
+                exts.forEach(ext => candidates.push(dir + ab + ext));
+                candidates.push(dir + capAb + '.jpg', dir + capAb + '.jpeg', dir + capAb + '.png');
+            });
+            candidates.push(base + '.jpg', base + '.jpeg', base + '.png');
+            let step = parseInt(img.getAttribute('data-try') || '0', 10);
+            if (step < candidates.length) {
+                img.setAttribute('data-try', String(step + 1));
+                img.style.opacity = '1';
+                img.src = candidates[step];
+            } else {
+                img.onerror = null;
+                img.style.opacity = '0';
+            }
+        }
+        window.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('img[data-base]').forEach(function(img) {
+                if (img.complete && img.naturalWidth === 0) {
+                    tryNextImg(img);
+                }
+            });
+        });
+    </script>
 </head>
 <body>
 
-    <!-- لایه بارش برف بسیار ملایم و سبک -->
-    <div class="snow-container" id="snowContainer" aria-hidden="true"></div>
-
-    <!-- ============================================================ -->
-    <!-- بنر ویژه کریسمس《 شب ماندگار 》 - جایگزین تبلیغ بالایی       -->
-    <!-- لینک گروه واتس‌اپ خود را می‌توانید در href زیر جایگزین کنید -->
-    <!-- ============================================================ -->
-    <div class="top-ad-wrapper">
-        <div class="top-ad">
-            <div class="banner-xmas-pattern"></div>
-            <a href="https://chat.whatsapp.com/Ij0qPvO3twGH7AgHeAXwxX?s=cl&p=a&ilr=1" target="_blank" rel="noopener">
-                <div class="event-right">
-                    <div class="event-emblem" aria-hidden="true">
-                        <svg width="36" height="36" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <rect x="27" y="6" width="10" height="7" rx="2" fill="#FFD700"/>
-                            <path d="M32 2V6" stroke="#FFD700" stroke-width="2.5" stroke-linecap="round"/>
-                            <circle cx="32" cy="36" r="22" fill="url(#baubleGradLV)" stroke="#FFD700" stroke-width="2"/>
-                            <path d="M12 33C20 40 44 40 52 33" stroke="#FFD700" stroke-width="2" stroke-dasharray="4 3" opacity="0.85"/>
-                            <path d="M32 21L34.4 27.6L41.4 27.9L35.9 32.2L37.8 39L32 35.1L26.2 39L28.1 32.2L22.6 27.9L29.6 27.6L32 21Z" fill="#FFF4B8"/>
-                            <defs>
-                                <radialGradient id="baubleGradLV" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(24 27) rotate(45) scale(34)">
-                                    <stop stop-color="#E74C3C"/>
-                                    <stop offset="1" stop-color="#6B0F1A"/>
-                                </radialGradient>
-                            </defs>
-                        </svg>
-                    </div>
-                    <div class="event-titles">
-                        <div class="event-main-title">《 شب ماندگار 》</div>
-                        <div class="event-subtitle">
-                            <span>ویژه برنامه گلهای رنگارنگ</span>
-                            <span class="event-xmas-tag">Christmas 2026</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="event-left">
-                    <span class="coming-soon-pill">✨ به زودی</span>
-                    <span class="event-cta-hint">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
-                            <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157z"/>
-                        </svg>
-                        <span>عضویت در واتس‌اپ ←</span>
-                    </span>
-                </div>
-            </a>
-        </div>
-    </div>
-
-    <!-- هدر اصلی کریسمسی -->
-    <header class="main-header">
-        <div class="header-container">
-            <div class="header-brand">
-                <button class="menu-btn" id="menuBtn" onclick="toggleMenu()" aria-label="منو">
-                    <span></span><span></span><span></span>
+    <!-- ========================================== -->
+    <!-- هدر اصلی به سبک روزنامه‌ای              -->
+    <!-- ========================================== -->
+    <header class="nyt-header">
+        <div class="nyt-header-inner">
+            <!-- ردیف اول: سمت راست سه خط سیاه | وسط: لوگو + نوشته مشکی گُـلـهاےِ رَنگـارَنـگـــ -->
+            <div class="masthead-row">
+                <button type="button" class="menu-trigger" id="menuBtn" onclick="openDrawer()" aria-label="باز کردن منو">
+                    <span></span>
+                    <span></span>
+                    <span></span>
                 </button>
-                <div class="brand-text">
-                    <div class="brand-title-row">
-                        <div class="brand-title">
-                            <!-- کلاه قرمز کریسمس روی نام گلهای رنگارنگ -->
-                            <svg class="santa-hat-svg" viewBox="0 0 64 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                                <path d="M12 42C13 22 28 8 46 11C52 12 56 17 55 23C47 19 41 21 38 27C35 32 39 39 42 42H12Z" fill="url(#hatRedLV)"/>
-                                <rect x="7" y="38" width="40" height="10" rx="5" fill="#FFFFFF" stroke="#E8EDF2" stroke-width="1.5"/>
-                                <circle cx="55" cy="23" r="6" fill="#FFFFFF" stroke="#E8EDF2" stroke-width="1.5"/>
-                                <defs>
-                                    <linearGradient id="hatRedLV" x1="12" y1="10" x2="52" y2="42" gradientUnits="userSpaceOnUse">
-                                        <stop stop-color="#E53935"/>
-                                        <stop offset="1" stop-color="#8E0E0E"/>
-                                    </linearGradient>
-                                </defs>
-                            </svg>
-                            گلهای رنگارنگ
-                        </div>
 
-                        <!-- درخت کریسمس متحرک، کوچک و مدرن جلوی نوشته -->
-                        <svg class="xmas-tree-svg" viewBox="0 0 48 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                            <rect x="20.5" y="45" width="7" height="8" rx="2" fill="#7B4B2A"/>
-                            <path d="M24 23L42 46H6L24 23Z" fill="url(#pine3LV)"/>
-                            <path d="M24 15L38 35H10L24 15Z" fill="url(#pine2LV)"/>
-                            <path d="M24 8L34 24H14L24 8Z" fill="url(#pine1LV)"/>
-                            <path class="tree-star" d="M24 1.5L25.7 5.7L30.2 6L26.7 8.8L27.8 13.2L24 10.7L20.2 13.2L21.3 8.8L17.8 6L22.3 5.7L24 1.5Z" fill="#FFD700"/>
-                            <circle class="ornament-1" cx="21" cy="21" r="2" fill="#FF4D4D"/>
-                            <circle class="ornament-2" cx="28" cy="29" r="2.1" fill="#FFD700"/>
-                            <circle class="ornament-3" cx="18" cy="33" r="2" fill="#5CE1E6"/>
-                            <circle class="ornament-4" cx="31" cy="40" r="2.2" fill="#FF4D4D"/>
-                            <circle class="ornament-1" cx="19" cy="41" r="2" fill="#FFD700"/>
-                            <defs>
-                                <linearGradient id="pine1LV" x1="24" y1="8" x2="24" y2="24" gradientUnits="userSpaceOnUse">
-                                    <stop stop-color="#2ECC71"/>
-                                    <stop offset="1" stop-color="#1E8449"/>
-                                </linearGradient>
-                                <linearGradient id="pine2LV" x1="24" y1="15" x2="24" y2="35" gradientUnits="userSpaceOnUse">
-                                    <stop stop-color="#27AE60"/>
-                                    <stop offset="1" stop-color="#145A32"/>
-                                </linearGradient>
-                                <linearGradient id="pine3LV" x1="24" y1="23" x2="24" y2="46" gradientUnits="userSpaceOnUse">
-                                    <stop stop-color="#1E8449"/>
-                                    <stop offset="1" stop-color="#0B3B20"/>
-                                </linearGradient>
-                            </defs>
-                        </svg>
-                    </div>
-                    <div class="brand-subtitle">اخبار ایالت لاسونتراس</div>
-                </div>
+                <a href="../index.html" class="masthead-center">
+                    <img src="../products/logo.png" alt="لوگو گلهای رنگارنگ" class="masthead-logo" onerror="this.style.display='none';">
+                    <span class="masthead-title">گُـلـهاےِ رَنگـارَنـگـــ</span>
+                </a>
+
+                <div aria-hidden="true"></div>
             </div>
 
-            <div class="header-left-group">
-                <div class="christmas-2026-badge">
-                    <span class="c-flake">❄</span>
-                    <span class="c-text">Christmas 2026</span>
-                    <span class="c-flake">❄</span>
-                </div>
-                <div class="header-live">پوشش زنده</div>
+            <!-- ردیف دوم: سمت راست دانلود اپلیکیشن | سمت چپ تاریخ روز انگلیسی -->
+            <div class="subbar-row">
+                <button type="button" class="download-app-btn" id="installHeaderBtn" onclick="handleInstallClick()">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12 3v12m0 0l-4-4m4 4l4-4" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span>دانلود اپلیکیشن</span>
+                </button>
+
+                <div class="nyt-live-date" id="nytLiveDate" dir="ltr">Monday, December 21, 2026</div>
             </div>
         </div>
-        <div class="xmas-lights-bar"></div>
     </header>
+    <div class="nyt-double-rule" aria-hidden="true"></div>
 
-    <!-- منو -->
-    <div class="menu-dropdown" id="menuDropdown">
-        <div class="menu-inner">
-            <a href="../index.html" class="back-to-home">
-                <span class="menu-icon">🏠</span>
-                <span>بازگشت به صفحه اصلی سایت</span>
-            </a>
-            <div class="menu-grid">
-                <a href="#special-analysis"><span class="menu-icon">⭐</span><span>تحلیل ویژه</span></a>
-                <a href="#politics-news"><span class="menu-icon">🏛️</span><span>اخبار سیاسی</span></a>
-                <a href="#latest-news"><span class="menu-icon">📰</span><span>آخرین اخبار</span></a>
-                <a href="../bours.html"><span class="menu-icon">📊</span><span>تحلیل بورس</span></a>
-                <a href="../shop.html"><span class="menu-icon">🛍️</span><span>فروشگاه</span></a>
-                <a href="https://chat.whatsapp.com/Ij0qPvO3twGH7AgHeAXwxX?s=cl&p=a&ilr=1" target="_blank"><span class="menu-icon">💬</span><span>کانال واتس‌اپ</span></a>
+    <!-- ========================================== -->
+    <!-- منوی کشویی سمت راست (دارای لوگو + ۱۱ بخش فارسی) -->
+    <!-- ========================================== -->
+    <div class="drawer-backdrop" id="drawerBackdrop" onclick="closeDrawer()"></div>
+    <aside class="nav-drawer" id="navDrawer" aria-label="منوی بخش‌ها">
+        <div class="drawer-head">
+            <div class="drawer-brand-wrap">
+                <img src="../products/logo.png" alt="لوگو گلهای رنگارنگ" class="drawer-logo" onerror="this.style.display='none';">
+                <span class="drawer-brand">گُـلـهاےِ رَنگـارَنـگـــ</span>
+            </div>
+            <button type="button" class="drawer-close" onclick="closeDrawer()" aria-label="بستن منو">×</button>
+        </div>
+
+        <div class="drawer-scroll">
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">آمریکا</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/us-news.html">اخبار آمریکا</a>
+                        <a href="../sections/government.html">دولت</a>
+                        <a href="../sections/elections.html">انتخابات</a>
+                        <a href="../sections/society.html">جامعه</a>
+                        <a href="index.html" class="active-link">اخبار ایالت لاسونتراس</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">جهان</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/world-news.html">اخبار کشورهای جهان</a>
+                        <a href="../sections/international.html">روابط بین‌الملل</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">اقتصاد و تجارت</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/economy.html">اقتصاد</a>
+                        <a href="../sections/markets.html">بازارهای مالی</a>
+                        <a href="../sections/companies.html">شرکت‌ها</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">هنر</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/arts.html">هنر</a>
+                        <a href="../sections/cinema.html">سینما</a>
+                        <a href="../sections/music.html">موسیقی</a>
+                        <a href="../sections/culture.html">فرهنگ</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">سبک زندگی</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/lifestyle.html">سبک زندگی</a>
+                        <a href="../sections/travel.html">سفر</a>
+                        <a href="../sections/fashion.html">مد</a>
+                        <a href="../sections/health.html">سلامت</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">دیدگاه‌ها</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/opinion.html">دیدگاه‌ها</a>
+                        <a href="../sections/notes.html">یادداشت‌ها</a>
+                        <a href="../sections/editorials.html">سرمقاله‌ها</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">برنامه‌ها</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/video-shows.html">برنامه‌های ویدیویی</a>
+                        <a href="../sections/interviews.html">مصاحبه‌ها</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">بازی و سرگرمی</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/games.html">بازی‌ها</a>
+                        <a href="../sections/entertainment.html">سرگرمی</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">آشپزی</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/food.html">غذا</a>
+                        <a href="../sections/cooking.html">آشپزی</a>
+                        <a href="../sections/recipes.html">دستور پخت</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">بررسی محصولات</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/reviews.html">بررسی محصولات</a>
+                        <a href="../sections/products-guide.html">معرفی محصولات</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">ورزش</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/sports.html">ورزش</a>
+                        <a href="../sections/matches.html">پوشش مسابقات</a>
+                    </div>
+                </div>
             </div>
         </div>
-    </div>
+    </aside>
 
-    <!-- محتوای اصلی -->
-    <div class="main-content">
+    <!-- ========================================== -->
+    <!-- محتوای اصلی صفحه                            -->
+    <!-- ========================================== -->
+    <main class="main-content">
 
-        <!-- ==================================== -->
-        <!-- بخش ۱: تحلیل ویژه                   -->
-        <!-- ==================================== -->
-        <div class="section-header" id="special-analysis">
-            <h2 class="section-title">تحلیل ویژه</h2>
+        <!-- شیار نئونی متحرک برنامه شب ماندگار (هماهنگ با صفحه اصلی) -->
+        <div class="shab-promo-wrap">
+            <a href="https://chat.whatsapp.com/Ij0qPvO3twGH7AgHeAXwxX?s=cl&p=a&ilr=1" class="shab-promo-link" target="_blank" rel="noopener" aria-label="شب ماندگار قسمت چهارم به زودی کلیک کنید - کانال واتس‌اپ">
+                <div class="shab-promo-inner">
+                    <span class="shab-w w1">شب ماندگار</span>
+                    <span class="shab-w w2">"قسمت چهارم"</span>
+                    <span class="shab-w w3">به زودی</span>
+                    <span class="shab-w w4 shab-cta-gap">(کلیک کنید)</span>
+                </div>
+            </a>
         </div>
-        <!-- ========================================== -->
-<!-- تحلیل اختصاصی جدید لاسونتراس (news9)       -->
-<!-- ========================================== -->
-<style>
-    .lv-editorial-card {
-        display: block;
-        background-color: #ffffff;
-        border: 1px solid #e2e8ee;
-        border-top: 4px solid #b82525;
-        border-radius: 16px;
-        padding: 24px 26px 20px 26px;
-        margin-bottom: 28px;
-        text-decoration: none;
-        color: inherit;
-        box-shadow: 0 6px 24px rgba(15, 35, 30, 0.07);
-        transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
-    }
-    .lv-editorial-card:hover {
-        transform: translateY(-4px);
-        box-shadow: 0 14px 34px rgba(184, 37, 37, 0.14);
-        border-color: #d5dde5;
-        border-top-color: #145a32;
-    }
-    .lv-editorial-title {
-        font-family: 'IRANSans', 'Vazirmatn', Tahoma, sans-serif;
-        font-size: 22px;
-        font-weight: bold;
-        color: #14181c;
-        line-height: 1.65;
-        text-align: right;
-        letter-spacing: 0;
-        word-spacing: normal;
-        margin: 0 0 18px 0;
-        transition: color 0.2s ease;
-    }
-    .lv-editorial-title .lv-title-prefix {
-        color: #b82525;
-    }
-    .lv-editorial-title .lv-title-sep {
-        color: #b0b8c0;
-        margin: 0 4px;
-        font-weight: normal;
-    }
-    .lv-editorial-card:hover .lv-editorial-title {
-        color: #b82525;
-    }
-    .lv-editorial-img-wrap {
-        width: 100%;
-        border-radius: 12px;
-        overflow: hidden;
-        background: linear-gradient(135deg, #132820, #1f3344);
-        aspect-ratio: 16 / 9;
-        margin-bottom: 14px;
-    }
-    .lv-editorial-img-wrap img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        display: block;
-        transition: transform 0.5s ease;
-    }
-    .lv-editorial-card:hover .lv-editorial-img-wrap img {
-        transform: scale(1.04);
-    }
-    .lv-editorial-footer {
-        display: flex;
-        align-items: center;
-        justify-content: flex-start;
-        padding-top: 10px;
-        border-top: 1px solid #f0f3f6;
-    }
-    .lv-read-time {
-        display: inline-flex;
-        align-items: center;
-        gap: 6px;
-        font-family: 'IRANSans', 'Vazirmatn', Tahoma, sans-serif;
-        font-size: 12.5px;
-        font-weight: bold;
-        color: #5f6b7a;
-    }
-    @media (max-width: 600px) {
-        .lv-editorial-card {
-            padding: 18px 16px 15px 16px;
-            border-radius: 14px;
-        }
-        .lv-editorial-title {
-            font-size: 17.5px;
-            line-height: 1.6;
-            margin-bottom: 14px;
-        }
-        .lv-read-time {
-            font-size: 11.5px;
-        }
-    }
-</style>
 
-<a href="N2/news9.html" class="lv-editorial-card">
-    <h2 class="lv-editorial-title">
-        <span class="lv-title-prefix">تحلیل اختصاصی</span>
-        <span class="lv-title-sep">|</span>
-        آینده سیاسی، اقتصادی و امنیتی ایالت لاسونتراس؛ آزمون بزرگ فرماندار جدید
-    </h2>
-
-    <div class="lv-editorial-img-wrap">
-        <!-- عکس را با نام lasventras-future.jpg در پوشه products قرار دهید -->
-        <img src="../products/lasventras-future.jpg" alt="آینده سیاسی، اقتصادی و امنیتی ایالت لاسونتراس" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
-    </div>
-
-    <div class="lv-editorial-footer">
-        <span class="lv-read-time">⏱ ۵ دقیقه مطالعه</span>
-    </div>
-</a>
-
-
-        <!-- HERO - خبر بزرگ (تیتر روی عکس بدون کادر سفید) -->
-        <a href="N2/news8.html" class="hero-poster">
-            <img src="../products/lasventras-featured.jpg" alt="بازگشت محمد علی‌نیا" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
-            <div class="hero-poster-badge">سیاسی</div>
-            <div class="hero-poster-overlay">
-                <h2 class="hero-poster-title">بازگشت پرحاشیه محمد علی‌نیا؛ لاسونتراس با یک فرماندار پرسش‌برانگیز روبه‌روست؛ آیا تاریخ دوباره تکرار می‌شود؟</h2>
+        <!-- سربرگ اختصاصی نسخه لوسانتوس و ایالت لاسونتراس -->
+        <section class="ls-edition-banner" aria-label="معرفی بخش اخبار لوسانتوس و ایالت لاسونتراس">
+            <div class="ls-edition-kicker"><span class="ls-live-dot" aria-hidden="true"></span><span>تحریریه اختصاصی منطقه‌ای</span></div>
+            <h1 class="ls-edition-title">اخبار لوسانتوس و ایالت لاسونتراس</h1>
+            <p class="ls-edition-desc">پوشش مستقیم رویدادهای شهری، سیاسی، اقتصادی، امنیتی و فرهنگی کلان‌شهر لوسانتوس، لاسونتراس و سراسر ایالت با طراحی یکپارچه پایگاه خبری گُـلـهاےِ رَنگـارَنـگـــ.</p>
+            <div class="ls-desk-tags">
+                <span class="ls-desk-tag">اخبار فوری لوسانتوس</span>
+                <span class="ls-desk-tag">شهرداری و سیاست ایالتی</span>
+                <span class="ls-desk-tag">پلیس و امنیت شهری</span>
+                <span class="ls-desk-tag">اقتصاد و تجارت</span>
+                <span class="ls-desk-tag">فرهنگ و جامعه</span>
             </div>
-        </a>
+        </section>
 
-        <!-- سایر تحلیل‌ها (تمام اخبار قبلی بدون حذف حفظ شده‌اند) -->
-        <div class="featured-grid">
-            <a href="N2/news7.html" class="featured-card">
-                <div class="featured-topic">| تحلیل ویژه</div>
-                <img src="../products/lasventras-featured.jpg" alt="انتخابات لاسونتراس" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
-                <div class="featured-overlay">
-                    <h3 class="featured-title">شمارش معادلات انتخاباتی به سود علی‌نیا؛ آیا فرمانداری لاسونتراس از همین حالا تعیین شده است؟</h3>
+        <!-- نوار اخبار لحظه‌ای لوسانتوس (آماده درج خبرهای فوری جدید) -->
+        <div class="urgent-news-section">
+            <div class="urgent-news-card">
+                <div class="urgent-header">
+                    <div class="urgent-label-group">
+                        <span class="urgent-badge">فوری</span>
+                        <span class="urgent-title-header">اخبار لحظه‌ای لوسانتوس و لاسونتراس</span>
+                    </div>
                 </div>
-            </a>
-            <a href="N2/news1.html" class="featured-card">
-                <div class="featured-topic">| تحلیل</div>
-                <img src="../products/lasventras-featured.jpg" alt="اعلام پیروزی گارد ملی" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
-                <div class="featured-overlay">
-                    <h3 class="featured-title">اعلام پیروزی گارد ملی؛ آیا درگیری‌ها در لاسونتراس به پایان نزدیک شده است؟</h3>
+
+                <div class="urgent-list" id="urgentList">
+                    <div class="urgent-item active">
+                        <div class="urgent-item-title">نسخه جدید صفحه اختصاصی اخبار لوسانتوس و ایالت لاسونتراس با طراحی تازه راه‌اندازی شد.</div>
+                    </div>
+                    <div class="urgent-item">
+                        <div class="urgent-item-title">تحریریه لوسانتوس آماده انتشار تازه‌ترین گزارش‌ها، اخبار فوری و پرونده‌های ویژه ایالتی است.</div>
+                    </div>
+                    <div class="urgent-item">
+                        <div class="urgent-item-title">برای دریافت اعلان فوری خبرهای لوسانتوس و گلهای رنگارنگ به کانال رسمی واتس‌اپ بپیوندید.</div>
+                    </div>
                 </div>
-            </a>
-            <a href="N2/news5.html" class="featured-card">
-                <div class="featured-topic">| سیاسی</div>
-                <img src="../products/lasontras.jpg" alt="مذاکرات فرانسه و کره‌جنوبی" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
-                <div class="featured-overlay">
-                    <h3 class="featured-title">فرانسه و کره‌جنوبی در آستانه مذاکرات جدید با لاسونتراس</h3>
+
+                <div class="urgent-dots" id="urgentDots">
+                    <span class="urgent-dot active" onclick="urgentGo(0)"></span>
+                    <span class="urgent-dot" onclick="urgentGo(1)"></span>
+                    <span class="urgent-dot" onclick="urgentGo(2)"></span>
                 </div>
-            </a>
-            <a href="N2/news6.html" class="featured-card">
-                <div class="featured-topic">| سیاسی-اجتماعی</div>
-                <img src="../products/governor-budget.jpg" alt="فرماندار لاسونتراس" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
-                <div class="featured-overlay">
-                    <h3 class="featured-title">فرماندار لاسونتراس: بودجه ایالت برای بازسازی و حمایت اجتماعی افزایش می‌یابد</h3>
-                </div>
-            </a>
+            </div>
         </div>
 
-        <!-- ==================================== -->
-        <!-- بخش ۲: اخبار سیاسی                   -->
-        <!-- ==================================== -->
-        <div class="section-header" id="politics-news">
-            <h2 class="section-title">اخبار سیاسی</h2>
-        </div>
+        <!-- ================================================================ -->
+        <!-- محل درج خبرهای جدید لوسانتوس (پاکسازی‌شده از خبرها و عکس‌های قدیمی) -->
+        <!-- ================================================================ -->
+        <section class="ls-ready-card" aria-label="آماده انتشار خبرهای جدید لوسانتوس">
+            <span class="ls-ready-label">تحریریه لوسانتوس • به‌روزرسانی جدید</span>
+            <h2 class="ls-ready-title">گزارش‌های جدید لوسانتوس به‌زودی منتشر می‌شوند</h2>
+            <p class="ls-ready-text">آرشیو قبلی پاکسازی شده و این صفحه با قالب کاملاً هماهنگ با صفحه اصلی گلهای رنگارنگ برای انتشار بسته خبری تازه لوسانتوس و ایالت لاسونتراس آماده شده است.</p>
+            <a href="../index.html" class="ls-home-btn">← مشاهده صفحه اصلی گلهای رنگارنگ</a>
+        </section>
 
-        <div class="news-grid">
-            <a href="N2/news7.html" class="news-card">
-                <div class="news-card-image">
-                    <div class="news-card-badge">| ویژه</div>
-                    <img src="../products/lasventras-featured.jpg" alt="انتخابات لاسونتراس" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
+        <!-- جایگاه تبلیغ ۱: T-Mobile (متصل به فایل مرکزی ../ads.js) -->
+        <aside data-ad-slot="slot1" class="ad-slot-placeholder"></aside>
+
+        <!-- محل درج بسته خبری دوم لوسانتوس (خبرهای ۳ و ۴) -->
+
+        <!-- جایگاه تبلیغ ۲: CAVA (متصل به فایل مرکزی ../ads.js) -->
+        <aside data-ad-slot="slot2" class="ad-slot-placeholder"></aside>
+
+        <!-- محل درج بسته خبری سوم لوسانتوس (خبرهای ۵ و ۶) -->
+
+        <!-- جایگاه تبلیغ ۳: Verizon (متصل به فایل مرکزی ../ads.js) -->
+        <aside data-ad-slot="slot3" class="ad-slot-placeholder"></aside>
+
+        <section class="weather-section-wrap" id="weather-section" aria-label="هواشناسی امروز">
+            <div class="weather-top-bar">
+                <h2 class="weather-heading">هواشناسی امروز، ۲۱ دسامبر ۲۰۲۶ 🇺🇸</h2>
+                <div class="weather-nav-controls">
+                    <button type="button" class="weather-arrow-btn" onclick="weatherStep(-1)" aria-label="شهر قبلی">›</button>
+                    <button type="button" class="weather-arrow-btn" onclick="weatherStep(1)" aria-label="شهر بعدی">‹</button>
                 </div>
-                <div class="news-card-content">
-                    <div class="news-card-category">سیاسی - انتخابات</div>
-                    <h3 class="news-card-title">شمارش معادلات انتخاباتی به سود علی‌نیا؛ آیا فرمانداری لاسونتراس از همین حالا تعیین شده است؟</h3>
-                    <div class="news-card-meta">
-                        <span>✍️ آناهیتا بهرامی</span>
-                        <span>📅 ۱۳ نوامبر ۲۰۲۶</span>
+            </div>
+
+            <div class="weather-track" id="weatherTrack">
+                <article class="weather-card" data-windex="0">
+                    <div>
+                        <div class="weather-card-top">
+                            <div class="weather-title-area">
+                                <div class="weather-city-line">
+                                    <span class="weather-label-bold">هواشناسی</span>
+                                    <span class="weather-city-name">لوس سانتوس</span>
+                                    <span class="weather-chevron">‹</span>
+                                </div>
+                                <div class="weather-temp">۲۱°</div>
+                            </div>
+                            <div class="weather-icon-box" aria-hidden="true">
+                                <svg viewBox="0 0 64 64" fill="none">
+                                    <circle cx="32" cy="32" r="24" stroke="#F4C400" stroke-width="1.5" opacity="0.55"/>
+                                    <circle cx="32" cy="32" r="20" stroke="#F4C400" stroke-width="1.5" opacity="0.8"/>
+                                    <circle cx="32" cy="32" r="15" fill="#F4C400"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <p class="weather-analysis">آفتابی و گرم‌تر از میانگین فصل با آسمان صاف در سراسر ساحل. <strong>بیشینه ۲۳°</strong> در ساعت ۱۴.</p>
                     </div>
-                </div>
-            </a>
+                    <div class="weather-footer-meta">منبع: NWS</div>
+                </article>
 
-            <a href="N2/news1.html" class="news-card">
-                <div class="news-card-image">
-                    <div class="news-card-badge">| سیاسی</div>
-                    <img src="../products/lasventras-featured.jpg" alt="اعلام پیروزی گارد ملی" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
-                </div>
-                <div class="news-card-content">
-                    <div class="news-card-category">تحلیل</div>
-                    <h3 class="news-card-title">اعلام پیروزی گارد ملی؛ آیا درگیری‌ها در لاسونتراس به پایان نزدیک شده است؟</h3>
-                    <div class="news-card-meta">
-                        <span>✍️ آناهیتا بهرامی</span>
-                        <span>📅 ۱۷ سپتامبر</span>
+                <article class="weather-card" data-windex="1">
+                    <div>
+                        <div class="weather-card-top">
+                            <div class="weather-title-area">
+                                <div class="weather-city-line">
+                                    <span class="weather-label-bold">هواشناسی</span>
+                                    <span class="weather-city-name">سن فیرو</span>
+                                    <span class="weather-chevron">‹</span>
+                                </div>
+                                <div class="weather-temp">۱۲°</div>
+                            </div>
+                            <div class="weather-icon-box" aria-hidden="true">
+                                <svg viewBox="0 0 64 64" fill="none">
+                                    <circle cx="24" cy="24" r="11" fill="#F4C400"/>
+                                    <circle cx="24" cy="24" r="15" stroke="#F4C400" stroke-width="1.5" opacity="0.5"/>
+                                    <path d="M21 46H45C50.5 46 55 41.8 55 36.5C55 31.6 51.2 27.6 46.3 27.1C44.8 21.8 40 18 34.2 18C27.4 18 21.8 23.4 21.6 30.2C17.2 31.1 14 35 14 39.6C14 43.2 17.1 46 21 46Z" fill="#DFE6ED" stroke="#9AA8B6" stroke-width="1.5"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <p class="weather-analysis">نیمه‌ابری پس از پایان بارندگی‌های میانه هفته، همراه با نسیم خنک خلیج. <strong>بیشینه ۱۴°</strong> در ظهر.</p>
                     </div>
-                </div>
-            </a>
+                    <div class="weather-footer-meta">منبع: NWS</div>
+                </article>
 
-            <a href="N2/news5.html" class="news-card">
-                <div class="news-card-image">
-                    <div class="news-card-badge">| سیاسی</div>
-                    <img src="../products/lasontras.jpg" alt="مذاکرات فرانسه و کره‌جنوبی" onerror="this.style.background='linear-gradient(135deg,#132820,#1f3344)';this.removeAttribute('src');">
-                </div>
-                <div class="news-card-content">
-                    <div class="news-card-category">سیاسی</div>
-                    <h3 class="news-card-title">فرانسه و کره‌جنوبی در آستانه مذاکرات جدید با لاسونتراس</h3>
-                    <div class="news-card-meta">
-                        <span>✍️ آناهیتا بهرامی</span>
-                        <span>📅 ۱۷ سپتامبر</span>
+                <article class="weather-card" data-windex="2">
+                    <div>
+                        <div class="weather-card-top">
+                            <div class="weather-title-area">
+                                <div class="weather-city-line">
+                                    <span class="weather-label-bold">هواشناسی</span>
+                                    <span class="weather-city-name">لیبرتی سیتی</span>
+                                    <span class="weather-chevron">‹</span>
+                                </div>
+                                <div class="weather-temp">۳°</div>
+                            </div>
+                            <div class="weather-icon-box" aria-hidden="true">
+                                <svg viewBox="0 0 64 64" fill="none">
+                                    <path d="M18 39H45C50.2 39 54.5 34.9 54.5 29.8C54.5 25.1 50.9 21.2 46.2 20.6C44.6 15.4 39.7 11.5 33.8 11.5C26.9 11.5 21.3 16.8 21 23.5C16.5 24.3 13 28.1 13 32.8C13 36.2 15.2 39 18 39Z" fill="#C7D3DF" stroke="#7A8B9B" stroke-width="1.5"/>
+                                    <line x1="24" y1="44" x2="21" y2="53" stroke="#2D8CFF" stroke-width="2.4" stroke-linecap="round"/>
+                                    <line x1="34" y1="44" x2="31" y2="53" stroke="#2D8CFF" stroke-width="2.4" stroke-linecap="round"/>
+                                    <line x1="44" y1="44" x2="41" y2="53" stroke="#2D8CFF" stroke-width="2.4" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <p class="weather-analysis">هوای زمستانی سرد با بارش پراکنده باران و برف در حومه شمالی. <strong>بیشینه ۵°</strong> در بعدازظهر.</p>
                     </div>
-                </div>
-            </a>
+                    <div class="weather-footer-meta">منبع: NWS</div>
+                </article>
 
-            <a href="N2/news2.html" class="news-card">
-                <div class="news-card-image">
-                    <div class="news-card-badge">| سیاسی</div>
-                </div>
-                <div class="news-card-content">
-                    <div class="news-card-category">سیاسی</div>
-                    <h3 class="news-card-title">کشف و انهدام مواضع موشکی گروه مخالف در مناطق مرزی</h3>
-                    <div class="news-card-meta">
-                        <span>✍️ سارا تهماسبی</span>
-                        <span>📅 ۱۷ سپتامبر</span>
+                <article class="weather-card" data-windex="3">
+                    <div>
+                        <div class="weather-card-top">
+                            <div class="weather-title-area">
+                                <div class="weather-city-line">
+                                    <span class="weather-label-bold">هواشناسی</span>
+                                    <span class="weather-city-name">وای سیتی</span>
+                                    <span class="weather-chevron">‹</span>
+                                </div>
+                                <div class="weather-temp">۲۷°</div>
+                            </div>
+                            <div class="weather-icon-box" aria-hidden="true">
+                                <svg viewBox="0 0 64 64" fill="none">
+                                    <circle cx="32" cy="32" r="24" stroke="#F59E0B" stroke-width="1.5" opacity="0.5"/>
+                                    <circle cx="32" cy="32" r="20" stroke="#F59E0B" stroke-width="1.5" opacity="0.8"/>
+                                    <circle cx="32" cy="32" r="15" fill="#F59E0B"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <p class="weather-analysis">آفتابی و گرم با رطوبت متعادل در نوار ساحلی و شب‌های مطبوع. <strong>بیشینه ۲۹°</strong> در ساعات ظهر.</p>
                     </div>
-                </div>
-            </a>
-        </div>
+                    <div class="weather-footer-meta">منبع: NWS</div>
+                </article>
 
-        <!-- ==================================== -->
-        <!-- بخش ۳: آخرین اخبار                   -->
-        <!-- ==================================== -->
-        <div class="section-header" id="latest-news">
-            <h2 class="section-title">آخرین اخبار</h2>
-        </div>
-
-        <div class="news-grid-2">
-            <a href="N2/news3.html" class="news-card">
-                <div class="news-card-content">
-                    <div class="news-card-category">سیاسی</div>
-                    <h3 class="news-card-title">سخنگوی گارد ملی لاسونتراس: کره جنوبی در صورت حمله مجدد با پاسخ نظامی روبه‌رو می‌شود</h3>
-                    <div class="news-card-meta">
-                        <span>✍️ سارا تهماسبی</span>
-                        <span>📅 ۱۷ سپتامبر</span>
+                <article class="weather-card" data-windex="4">
+                    <div>
+                        <div class="weather-card-top">
+                            <div class="weather-title-area">
+                                <div class="weather-city-line">
+                                    <span class="weather-label-bold">هواشناسی</span>
+                                    <span class="weather-city-name">کارل سیتی</span>
+                                    <span class="weather-chevron">‹</span>
+                                </div>
+                                <div class="weather-temp">۰°</div>
+                            </div>
+                            <div class="weather-icon-box" aria-hidden="true">
+                                <svg viewBox="0 0 64 64" fill="none">
+                                    <circle cx="42" cy="21" r="8.5" fill="#F4C400" opacity="0.9"/>
+                                    <path d="M18 46H44C49.8 46 54.5 41.5 54.5 36C54.5 31 50.6 26.8 45.6 26.2C43.9 20.5 38.7 16.5 32.5 16.5C25.2 16.5 19.3 22.1 19 29.3C14.1 30.2 10.5 34.4 10.5 39.4C10.5 43.1 13.8 46 18 46Z" fill="#CBD5DF" stroke="#8595A5" stroke-width="1.5"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <p class="weather-analysis">یخبندان صبحگاهی با آسمان تمام‌ابری و سوز سرد شمالی در سراسر شهر. <strong>بیشینه ۳°</strong> در طول روز.</p>
                     </div>
-                </div>
-            </a>
+                    <div class="weather-footer-meta">منبع: NWS</div>
+                </article>
 
-            <a href="N2/news4.html" class="news-card">
-                <div class="news-card-content">
-                    <div class="news-card-category">سیاسی</div>
-                    <h3 class="news-card-title">نیروی هوایی لاسونتراس: چندین سایت موشکی و راداری در کره جنوبی هدف قرار گرفت</h3>
-                    <div class="news-card-meta">
-                        <span>✍️ سارا تهماسبی</span>
-                        <span>📅 ۱۷ سپتامبر</span>
+                <article class="weather-card" data-windex="5">
+                    <div>
+                        <div class="weather-card-top">
+                            <div class="weather-title-area">
+                                <div class="weather-city-line">
+                                    <span class="weather-label-bold">هواشناسی</span>
+                                    <span class="weather-city-name">لاسونتراس</span>
+                                    <span class="weather-chevron">‹</span>
+                                </div>
+                                <div class="weather-temp">۱۴°</div>
+                            </div>
+                            <div class="weather-icon-box" aria-hidden="true">
+                                <svg viewBox="0 0 64 64" fill="none">
+                                    <circle cx="32" cy="32" r="24" stroke="#F4C400" stroke-width="1.5" opacity="0.55"/>
+                                    <circle cx="32" cy="32" r="20" stroke="#F4C400" stroke-width="1.5" opacity="0.8"/>
+                                    <circle cx="32" cy="32" r="15" fill="#F4C400"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <p class="weather-analysis">آسمان صاف و آفتابی با هوای خشک ایالتی و دید افقی کامل. <strong>بیشینه ۱۶°</strong> و شب خنک.</p>
                     </div>
-                </div>
-            </a>
-        </div>
+                    <div class="weather-footer-meta">منبع: NWS</div>
+                </article>
+            </div>
 
-    </div>
+            <div class="weather-dots" id="weatherDots" role="tablist" aria-label="انتخاب شهر">
+                <button type="button" class="weather-dot active" onclick="weatherGo(0)" aria-label="لوس سانتوس"></button>
+                <button type="button" class="weather-dot" onclick="weatherGo(1)" aria-label="سن فیرو"></button>
+                <button type="button" class="weather-dot" onclick="weatherGo(2)" aria-label="لیبرتی سیتی"></button>
+                <button type="button" class="weather-dot" onclick="weatherGo(3)" aria-label="وای سیتی"></button>
+                <button type="button" class="weather-dot" onclick="weatherGo(4)" aria-label="کارل سیتی"></button>
+                <button type="button" class="weather-dot" onclick="weatherGo(5)" aria-label="لاسونتراس"></button>
+            </div>
+        </section>
 
-    <!-- فوتر -->
+    </main>
+
+    <!-- فوتر مینیمال سفید -->
     <footer>
-        <div class="footer-links">
+        <div class="footer-inner">
+            <div class="footer-brand">گُـلـهاےِ رَنگـارَنـگـــ</div>
             <div class="footer-row">
                 <a href="../pages/terms.html">Terms of Use</a>
                 <a href="../pages/privacy.html">Privacy Policy</a>
@@ -1153,50 +2201,220 @@
                 <a href="../pages/sitemap.html">Sitemap</a>
                 <a href="../pages/about.html" class="about-link">درباره ما</a>
             </div>
-        </div>
-        
-        <div class="follow-section">
-            <div class="follow-title">📱 ما را دنبال کنید</div>
-            <a href="https://chat.whatsapp.com/Ij0qPvO3twGH7AgHeAXwxX?s=cl&p=a&ilr=1" class="whatsapp-channel-btn" target="_blank">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
-                    <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zM223.9 438.2c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
-                </svg>
-                کانال واتس‌اپ
-            </a>
-        </div>
-        
-        <div class="footer-copyright">
-            <p>© ۲۰۲۶ گلهای رنگارنگ — متعلق به حامد صادقیان و محمد علی‌نیا می‌باشد و حقوق محفوظ است</p>
-            <p class="network">© ۲۰۲۶ شبکه خبر سان آندریاس ۲۰۱۹</p>
-            <p class="footer-xmas-edition">🎄 Christmas 2026 Special Edition 🎄</p>
+
+            <div class="follow-section">
+                <a href="https://chat.whatsapp.com/Ij0qPvO3twGH7AgHeAXwxX?s=cl&p=a&ilr=1" class="whatsapp-channel-btn" target="_blank" rel="noopener">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                        <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157z"/>
+                    </svg>
+                    <span>کانال واتس‌اپ</span>
+                </a>
+            </div>
+
+            <div class="footer-copyright">
+                <p dir="ltr">© 2026 Golhaye Rangarang Company</p>
+            </div>
         </div>
     </footer>
 
+    <!-- مودال راهنمای دانلود و نصب اپلیکیشن -->
+    <div class="install-modal-backdrop" id="installModal" onclick="if(event.target===this) closeInstallModal()">
+        <div class="install-modal">
+            <h3>دانلود و نصب اپلیکیشن گلهای رنگارنگ</h3>
+            <p id="installModalText">
+                برای نصب اپلیکیشن روی گوشی خود، از منوی مرورگر (سه نقطه بالا در کروم یا دکمه Share در سافاری) گزینه <strong>Add to Home screen</strong> یا <strong>نصب برنامه</strong> را انتخاب کنید.
+            </p>
+            <button type="button" class="install-modal-close" onclick="closeInstallModal()">متوجه شدم</button>
+        </div>
+    </div>
+
     <script>
-        function toggleMenu() {
+        /* ۱. به‌روزرسانی خودکار تاریخ روز انگلیسی */
+        (function updateEnglishDate() {
+            const el = document.getElementById('nytLiveDate');
+            if (!el) return;
+            function renderDate() {
+                const now = new Date();
+                const formatted = new Intl.DateTimeFormat('en-US', {
+                    weekday: 'long',
+                    month: 'long',
+                    day: 'numeric',
+                    year: 'numeric'
+                }).format(now);
+                el.textContent = formatted;
+            }
+            renderDate();
+            setInterval(renderDate, 60000);
+        })();
+
+        /* ۲. منوی کشویی سمت راست و آکاردئون درجا */
+        function openDrawer() {
+            const drawer = document.getElementById('navDrawer');
+            const backdrop = document.getElementById('drawerBackdrop');
             const btn = document.getElementById('menuBtn');
-            const dropdown = document.getElementById('menuDropdown');
-            btn.classList.toggle('active');
-            dropdown.classList.toggle('open');
+            const isOpen = drawer.classList.contains('open');
+            if (isOpen) {
+                closeDrawer();
+            } else {
+                drawer.classList.add('open');
+                backdrop.classList.add('open');
+                btn.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
         }
 
-        // ایجاد بارش برف بسیار ملایم و سبک
-        (function initSnow() {
-            const container = document.getElementById('snowContainer');
-            if (!container) return;
-            const flakes = ['❄', '❅', '•'];
-            const count = window.innerWidth < 600 ? 10 : 18;
-            for (let i = 0; i < count; i++) {
-                const el = document.createElement('span');
-                el.className = 'snowflake';
-                el.textContent = flakes[i % flakes.length];
-                el.style.left = Math.random() * 100 + 'vw';
-                el.style.fontSize = (Math.random() * 8 + 8) + 'px';
-                el.style.animationDuration = (Math.random() * 10 + 12) + 's';
-                el.style.animationDelay = -(Math.random() * 16) + 's';
-                container.appendChild(el);
+        function closeDrawer() {
+            document.getElementById('navDrawer').classList.remove('open');
+            document.getElementById('drawerBackdrop').classList.remove('open');
+            document.getElementById('menuBtn').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        function toggleAcc(button) {
+            const item = button.closest('.nav-acc-item');
+            const wasExpanded = item.classList.contains('expanded');
+            document.querySelectorAll('.nav-acc-item.expanded').forEach((openItem) => {
+                openItem.classList.remove('expanded');
+            });
+            if (!wasExpanded) {
+                item.classList.add('expanded');
+            }
+        }
+
+        document.querySelectorAll('.nav-sub-links a').forEach((link) => {
+            link.addEventListener('click', (e) => {
+                if (link.getAttribute('href') === '#') {
+                    e.preventDefault();
+                } else {
+                    closeDrawer();
+                }
+            });
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeDrawer();
+                closeInstallModal();
+            }
+        });
+
+        /* ۳. دانلود و نصب اپلیکیشن (PWA) */
+        let deferredPrompt = null;
+
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('../sw.js').catch(() => {});
+            });
+        }
+
+        window.addEventListener('beforeinstallprompt', (e) => {
+            e.preventDefault();
+            deferredPrompt = e;
+        });
+
+        async function handleInstallClick() {
+            if (deferredPrompt) {
+                deferredPrompt.prompt();
+                await deferredPrompt.userChoice;
+                deferredPrompt = null;
+            } else {
+                document.getElementById('installModal').classList.add('open');
+            }
+        }
+
+        function closeInstallModal() {
+            document.getElementById('installModal').classList.remove('open');
+        }
+
+        window.addEventListener('appinstalled', () => {
+            deferredPrompt = null;
+            const btn = document.getElementById('installHeaderBtn');
+            if (btn) btn.style.display = 'none';
+        });
+
+        if (window.matchMedia('(display-mode: standalone)').matches) {
+            const btn = document.getElementById('installHeaderBtn');
+            if (btn) btn.style.display = 'none';
+        }
+
+        /* ۴. اسلایدر اخبار فوری (۱۲ خبر - ارتفاع ثابت بدون فلش و عدد) */
+        let urgentIndex = 0;
+        const urgentItems = document.querySelectorAll('.urgent-item');
+        const urgentDots = document.querySelectorAll('.urgent-dot');
+        const urgentTotal = urgentItems.length;
+        let urgentTimer;
+
+        function urgentShow(index) {
+            urgentItems.forEach((item, i) => item.classList.toggle('active', i === index));
+            urgentDots.forEach((dot, i) => dot.classList.toggle('active', i === index));
+            urgentIndex = index;
+        }
+        function urgentNext() { urgentShow((urgentIndex + 1) % urgentTotal); }
+        function urgentPrev() { urgentShow((urgentIndex - 1 + urgentTotal) % urgentTotal); }
+        function urgentGo(index) { urgentShow(index); resetUrgentTimer(); }
+        function resetUrgentTimer() {
+            clearInterval(urgentTimer);
+            urgentTimer = setInterval(urgentNext, 4500);
+        }
+        resetUrgentTimer();
+
+        const urgentCard = document.querySelector('.urgent-news-card');
+        if (urgentCard) {
+            urgentCard.addEventListener('mouseenter', () => clearInterval(urgentTimer));
+            urgentCard.addEventListener('mouseleave', resetUrgentTimer);
+            let touchStartX = 0;
+            urgentCard.addEventListener('touchstart', (e) => {
+                touchStartX = e.changedTouches[0].clientX;
+            }, { passive: true });
+            urgentCard.addEventListener('touchend', (e) => {
+                const diff = e.changedTouches[0].clientX - touchStartX;
+                if (Math.abs(diff) > 40) {
+                    if (diff > 0) urgentNext(); else urgentPrev();
+                    resetUrgentTimer();
+                }
+            }, { passive: true });
+        }
+
+        /* ۵. اسلایدر هواشناسی */
+        (function initWeatherSlider() {
+            const track = document.getElementById('weatherTrack');
+            if (!track) return;
+            const cards = track.querySelectorAll('.weather-card');
+            const dots = document.querySelectorAll('#weatherDots .weather-dot');
+            let activeIdx = 0;
+
+            function setDot(idx) {
+                activeIdx = idx;
+                dots.forEach((d, i) => d.classList.toggle('active', i === idx));
+            }
+
+            window.weatherGo = function(idx) {
+                const safeIdx = Math.max(0, Math.min(cards.length - 1, idx));
+                const target = cards[safeIdx];
+                const delta = target.getBoundingClientRect().right - track.getBoundingClientRect().right;
+                track.scrollBy({ left: delta, behavior: 'smooth' });
+                setDot(safeIdx);
+            };
+
+            window.weatherStep = function(dir) {
+                const next = (activeIdx + dir + cards.length) % cards.length;
+                window.weatherGo(next);
+            };
+
+            if ('IntersectionObserver' in window) {
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach((entry) => {
+                        if (entry.isIntersecting) {
+                            const idx = parseInt(entry.target.getAttribute('data-windex'), 10);
+                            if (!isNaN(idx)) setDot(idx);
+                        }
+                    });
+                }, { root: track, threshold: 0.6 });
+                cards.forEach((c) => observer.observe(c));
             }
         })();
     </script>
+    <!-- سیستم مدیریت مرکزی تبلیغات (T-Mobile، CAVA، Verizon) -->
+    <script src="../ads.js" defer></script>
 </body>
 </html>
