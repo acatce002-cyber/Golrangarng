@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="تالار بازی‌ها و معماهای روزانه اختصاصی گُـلـهاےِ رَنگـارَنـگـــ">
+    <link rel="icon" type="image/png" href="../products/icon-512.png?v=2">
+    <link rel="apple-touch-icon" href="../products/icon-512.png?v=2">
+    <title>تالار بازی‌ها و معماهای روزانه | گُـلـهاےِ رَنگـارَنـگـــ</title>
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="games-core.css">
+    <style>
+        .hub-main { width:100%; padding:28px 34px 56px 34px; flex:1; }
+        .hub-hero {
+            border-radius:18px; padding:32px 28px; margin-bottom:28px;
+            background:linear-gradient(135deg, #111827 0%, #1e293b 60%, #0f172a 100%);
+            color:#ffffff; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:20px;
+            box-shadow:var(--shadow);
+        }
+        .hub-hero h1 { font-size:30px; font-weight:900; margin-bottom:8px; }
+        .hub-hero p { font-size:15px; color:#cbd5e1; max-width:600px; line-height:1.85; }
+        .hub-grid { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:22px; }
+        .hub-card {
+            background:var(--surface); border:1.5px solid var(--border); border-radius:16px;
+            overflow:hidden; display:flex; flex-direction:column; transition:transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+        }
+        .hub-card:hover { transform:translateY(-4px); box-shadow:var(--shadow); border-color:var(--ink); }
+        .hub-card-top {
+            padding:22px 18px 18px 18px; display:flex; flex-direction:column; align-items:center; position:relative;
+        }
+        .hub-card-top > span { position:absolute; top:12px; left:12px; }
+        [data-theme="dark"] .hub-card-top { background:var(--surface-2) !important; }
+        .hub-icon { width:78px; height:78px; }
+        .hub-icon svg { width:100%; height:100%; display:block; }
+        .hub-card-body { padding:18px; flex:1; display:flex; flex-direction:column; text-align:right; }
+        .hub-card-body h3 { font-size:20px; font-weight:900; margin-bottom:6px; }
+        .hub-card-body p { font-size:13.5px; color:var(--muted); line-height:1.75; margin-bottom:14px; flex:1; }
+        .hub-cta { font-size:13px; font-weight:900; color:var(--ink); }
+        @media (max-width:960px) { .hub-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .hub-main { padding:20px 16px 40px 16px; } }
+        @media (max-width:600px) { .hub-grid { grid-template-columns:1fr; } .hub-hero h1 { font-size:23px; } }
+    </style>
+</head>
+<body>
+    <div id="grChromeHost"></div>
+    <main class="hub-main">
+        <section class="hub-hero">
+            <div>
+                <div style="font-size:12px; font-weight:800; color:#fbbf24; margin-bottom:6px;">اختصاصی پایگاه خبری گُـلـهاےِ رَنگـارَنـگـــ</div>
+                <h1>تالار بازی‌ها و معماهای روزانه فارسی</h1>
+                <p>۶ بازی فکری، ادبی و روزانه؛ شامل ۳ بازی رایگان (واژه‌یاب، ضرب‌المثل‌چین، اسم‌فامیل) و ۳ بازی اشتراکی ویژه (کندوی واژه، جدول مینی و جدول بزرگ روزانه). امتیازات روزانه شما در تمام بازی‌ها ذخیره می‌شود.</p>
+            </div>
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+                <button type="button" class="gr-pill-primary" style="width:auto; background:#fbbf24; border-color:#fbbf24; color:#121212;" onclick="GRGames.openModal('sub')">👑 خرید اشتراک ویژه (۵ دلار ماهانه)</button>
+                <a href="../index.html" class="gr-pill-outline" style="width:auto; border-color:#fff; color:#fff; background:transparent;">← صفحه اصلی سایت</a>
+            </div>
+        </section>
+
+        <section class="hub-grid" aria-label="فهرست ۶ بازی روزانه">
+            <a href="vazheyab.html" class="hub-card">
+                <div class="hub-card-top" style="background:#ecfdf5;">
+                    <span class="gr-tag-free">رایگان</span>
+                    <div class="hub-icon"><svg viewBox="0 0 68 68" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect x="4" y="4" width="60" height="60" rx="16" fill="#0f5132" stroke="#0b3a24" stroke-width="2.5"/>
+    <rect x="11" y="13" width="13" height="13" rx="3.5" fill="#ffffff"/>
+    <rect x="27.5" y="13" width="13" height="13" rx="3.5" fill="#f5b82e"/>
+    <rect x="44" y="13" width="13" height="13" rx="3.5" fill="#2ea463"/>
+    <rect x="11" y="29" width="13" height="13" rx="3.5" fill="#2ea463"/>
+    <rect x="27.5" y="29" width="13" height="13" rx="3.5" fill="#2ea463"/>
+    <rect x="44" y="29" width="13" height="13" rx="3.5" fill="#ffffff"/>
+    <rect x="11" y="45" width="46" height="10" rx="5" fill="#f5b82e"/>
+    <circle cx="22" cy="50" r="2.2" fill="#0f5132"/>
+    <circle cx="34" cy="50" r="2.2" fill="#0f5132"/>
+    <circle cx="46" cy="50" r="2.2" fill="#0f5132"/>
+</svg></div>
+                </div>
+                <div class="hub-card-body">
+                    <h3>واژه‌یاب</h3>
+                    <p>کلمه ۵ حرفی فارسی را با ۶ شانس حدس بزنید.</p>
+                    <span class="hub-cta">ورود به بازی ←</span>
+                </div>
+            </a>
+            <a href="zarbolmasal.html" class="hub-card">
+                <div class="hub-card-top" style="background:#ecfeff;">
+                    <span class="gr-tag-free">رایگان</span>
+                    <div class="hub-icon"><svg viewBox="0 0 68 68" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect x="4" y="4" width="60" height="60" rx="16" fill="#0e7490" stroke="#0a4f63" stroke-width="2.5"/>
+    <path d="M34 11L40.5 19.5L51 17L48.5 27.5L57 34L48.5 40.5L51 51L40.5 48.5L34 57L27.5 48.5L17 51L19.5 40.5L11 34L19.5 27.5L17 17L27.5 19.5L34 11Z" fill="#ecfeff" stroke="#164e63" stroke-width="2.2" stroke-linejoin="round"/>
+    <circle cx="34" cy="34" r="10.5" fill="#f59e0b" stroke="#164e63" stroke-width="2.2"/>
+    <path d="M30 34H38M34 30V38" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"/>
+</svg></div>
+                </div>
+                <div class="hub-card-body">
+                    <h3>ضرب‌المثل‌چین</h3>
+                    <p>بازی اصیل ایرانی؛ واژه‌های گمشده ضرب‌المثل‌ها را بچینید.</p>
+                    <span class="hub-cta">ورود به بازی ←</span>
+                </div>
+            </a>
+            <a href="kandoo.html" class="hub-card">
+                <div class="hub-card-top" style="background:#fefce8;">
+                    <span class="gr-tag-vip">🔒 اشتراکی</span>
+                    <div class="hub-icon"><svg viewBox="0 0 68 68" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect x="4" y="4" width="60" height="60" rx="16" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+    <polygon points="34,21 43,26 43,36 34,41 25,36 25,26" fill="#f59e0b" stroke="#1f2937" stroke-width="2.3"/>
+    <polygon points="34,7 41.5,11.2 41.5,19.8 34,24 26.5,19.8 26.5,11.2" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+    <polygon points="48.5,15.5 56,19.8 56,28.2 48.5,32.5 41,28.2 41,19.8" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+    <polygon points="19.5,15.5 27,19.8 27,28.2 19.5,32.5 12,28.2 12,19.8" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+    <polygon points="48.5,35.5 56,39.8 56,48.2 48.5,52.5 41,48.2 41,39.8" fill="#fde68a" stroke="#1f2937" stroke-width="2"/>
+    <polygon points="19.5,35.5 27,39.8 27,48.2 19.5,52.5 12,48.2 12,39.8" fill="#fde68a" stroke="#1f2937" stroke-width="2"/>
+    <polygon points="34,44 41.5,48.2 41.5,56.8 34,61 26.5,56.8 26.5,48.2" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+    <circle cx="34" cy="31" r="3.4" fill="#1f2937"/>
+</svg></div>
+                </div>
+                <div class="hub-card-body">
+                    <h3>کندوی واژه</h3>
+                    <p>با ۷ حرف کندو و حرف طلایی وسط ده‌ها واژه بسازید.</p>
+                    <span class="hub-cta">ورود / باز کردن با اشتراک ←</span>
+                </div>
+            </a>
+            <a href="esm-famil.html" class="hub-card">
+                <div class="hub-card-top" style="background:#fff1f2;">
+                    <span class="gr-tag-free">رایگان</span>
+                    <div class="hub-icon"><svg viewBox="0 0 68 68" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect x="4" y="4" width="60" height="60" rx="16" fill="#fff1f2" stroke="#be123c" stroke-width="2.5"/>
+    <rect x="14" y="13" width="40" height="42" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="2.4"/>
+    <rect x="14" y="13" width="40" height="11" rx="5" fill="#be123c"/>
+    <circle cx="22" cy="18.5" r="2" fill="#ffffff"/>
+    <circle cx="34" cy="18.5" r="2" fill="#ffffff"/>
+    <circle cx="46" cy="18.5" r="2" fill="#ffffff"/>
+    <line x1="21" y1="32" x2="47" y2="32" stroke="#1f2937" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="21" y1="40" x2="42" y2="40" stroke="#e11d48" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="21" y1="48" x2="36" y2="48" stroke="#1f2937" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="47" cy="46" r="5" fill="#f59e0b" stroke="#1f2937" stroke-width="2"/>
+</svg></div>
+                </div>
+                <div class="hub-card-body">
+                    <h3>اسم‌فامیل روزانه</h3>
+                    <p>بازی محبوب ایرانی در ۶ دسته‌بندی با تایمر و امتیاز هوشمند.</p>
+                    <span class="hub-cta">ورود به بازی ←</span>
+                </div>
+            </a>
+            <a href="mini-jadval.html" class="hub-card">
+                <div class="hub-card-top" style="background:#eef2ff;">
+                    <span class="gr-tag-vip">🔒 اشتراکی</span>
+                    <div class="hub-icon"><svg viewBox="0 0 68 68" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect x="4" y="4" width="60" height="60" rx="16" fill="#eef2ff" stroke="#3730a3" stroke-width="2.5"/>
+    <rect x="13" y="13" width="20" height="20" rx="4" fill="#3730a3"/>
+    <rect x="35" y="13" width="20" height="20" rx="4" fill="#ffffff" stroke="#1f2937" stroke-width="2.2"/>
+    <rect x="13" y="35" width="20" height="20" rx="4" fill="#ffffff" stroke="#1f2937" stroke-width="2.2"/>
+    <rect x="35" y="35" width="20" height="20" rx="4" fill="#6366f1"/>
+    <circle cx="23" cy="23" r="4" fill="#fbbf24"/>
+    <circle cx="45" cy="45" r="4" fill="#ffffff"/>
+</svg></div>
+                </div>
+                <div class="hub-card-body">
+                    <h3>جدول مینی</h3>
+                    <p>جدول جمع‌وجور ۴×۴ را در چند دقیقه حل کنید.</p>
+                    <span class="hub-cta">ورود / باز کردن با اشتراک ←</span>
+                </div>
+            </a>
+            <a href="jadval-bozorg.html" class="hub-card">
+                <div class="hub-card-top" style="background:#f4f4f5;">
+                    <span class="gr-tag-vip">🔒 اشتراکی</span>
+                    <div class="hub-icon"><svg viewBox="0 0 68 68" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect x="4" y="4" width="60" height="60" rx="16" fill="#18181b" stroke="#09090b" stroke-width="2.5"/>
+    <rect x="11" y="11" width="13.5" height="13.5" rx="3" fill="#ffffff"/>
+    <rect x="27.2" y="11" width="13.5" height="13.5" rx="3" fill="#dc2626"/>
+    <rect x="43.5" y="11" width="13.5" height="13.5" rx="3" fill="#ffffff"/>
+    <rect x="11" y="27.2" width="13.5" height="13.5" rx="3" fill="#fbbf24"/>
+    <rect x="27.2" y="27.2" width="13.5" height="13.5" rx="3" fill="#ffffff"/>
+    <rect x="43.5" y="27.2" width="13.5" height="13.5" rx="3" fill="#fbbf24"/>
+    <rect x="11" y="43.5" width="13.5" height="13.5" rx="3" fill="#ffffff"/>
+    <rect x="27.2" y="43.5" width="13.5" height="13.5" rx="3" fill="#dc2626"/>
+    <rect x="43.5" y="43.5" width="13.5" height="13.5" rx="3" fill="#ffffff"/>
+</svg></div>
+                </div>
+                <div class="hub-card-body">
+                    <h3>جدول بزرگ روزانه</h3>
+                    <p>جدول کلاسیک ۷×۷ اختصاصی تحریریه گلهای رنگارنگ.</p>
+                    <span class="hub-cta">ورود / باز کردن با اشتراک ←</span>
+                </div>
+            </a>
+        </section>
+    </main>
+    <footer class="gr-game-footer">
+        <div>© 2026 تالار بازی‌های اختصاصی <strong>گُـلـهاےِ رَنگـارَنـگـــ</strong> • ماهانه ۵ دلار / سالانه ۵۵ دلار</div>
+    </footer>
+    <div id="grModalHost"></div>
+    <script src="games-core.js"></script>
+    <script>
+        GRGames.init({
+            id: 'hub',
+            name: 'تالار بازی‌ها',
+            premium: false,
+            tutorial: [
+                { html: '<p style="font-size:14.5px; line-height:1.9;">به تالار بازی‌های اختصاصی <strong>گُـلـهاےِ رَنگـارَنـگـــ</strong> خوش آمدید! ۳ بازی «واژه‌یاب»، «ضرب‌المثل‌چین» و «اسم‌فامیل روزانه» کاملاً رایگان هستند.</p>' },
+                { html: '<p style="font-size:14.5px; line-height:1.9;">۳ بازی ویژه «کندوی واژه»، «جدول مینی» و «جدول بزرگ روزانه» مخصوص اعضای اشتراک ویژه (ماهانه ۵ دلار / سالانه ۵۵ دلار) هستند که پس از خرید از واتساپ و دریافت کد فعال‌سازی فوراً باز می‌شوند.</p>' }
+            ],
+            tips: [
+                { title: 'جمع امتیاز روزانه مشترک', text: 'تمام امتیازاتی که در هر یک از بازی‌ها به دست می‌آورید در حساب کاربری امروز شما جمع می‌شود و از دکمه «امتیاز امروز» بالا قابل مشاهده است.' },
+                { title: 'حالت تاریک (Dark Mode) هماهنگ', text: 'با یک بار فعال کردن حالت شب از آیکون چرخ‌دنده (⚙️)، تمام ۶ بازی به‌صورت خودکار با تم شب اجرا می‌شوند.' }
+            ]
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="حدس کلمه ۵ حرفی فارسی در ۶ شانس | بازی‌های اختصاصی گُـلـهاےِ رَنگـارَنـگـــ">
+    <link rel="icon" type="image/png" href="../products/icon-512.png?v=2">
+    <link rel="apple-touch-icon" href="../products/icon-512.png?v=2">
+    <title>واژه‌یاب | بازی‌های گُـلـهاےِ رَنگـارَنـگـــ</title>
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="games-core.css">
+    <style>
+        :root { --splash-bg: linear-gradient(155deg, #d1fae5 0%, #6ee7b7 100%); --splash-ink: #064e3b; }
+        
+.vy-meta-bar { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; margin-bottom:14px; padding-bottom:12px; border-bottom:1px solid var(--border); }
+.vy-cat-pill { font-size:12.5px; font-weight:800; padding:4px 12px; border-radius:20px; background:rgba(46,164,99,0.14); color:#15803d; }
+[data-theme="dark"] .vy-cat-pill { color:#6ee7b7; }
+.vy-board { display:grid; grid-template-rows:repeat(6,1fr); gap:8px; max-width:340px; margin:0 auto 18px auto; }
+.vy-row { display:grid; grid-template-columns:repeat(5,1fr); gap:8px; }
+.vy-cell {
+    aspect-ratio:1/1; border:2px solid var(--border); border-radius:10px;
+    display:flex; align-items:center; justify-content:center;
+    font-size:25px; font-weight:900; color:var(--ink); background:var(--surface);
+    transition:transform 0.16s, background-color 0.28s, border-color 0.28s;
+}
+.vy-cell.filled { border-color:var(--ink); transform:scale(1.03); }
+.vy-cell.correct { background:var(--green); border-color:var(--green); color:#fff; }
+.vy-cell.present { background:var(--yellow); border-color:var(--yellow); color:#fff; }
+.vy-cell.absent  { background:var(--gray); border-color:var(--gray); color:#fff; }
+.vy-tut-demo { display:flex; gap:6px; justify-content:center; margin:12px 0; }
+.vy-tut-tile { width:44px; height:44px; border-radius:8px; display:flex; align-items:center; justify-content:center; font-size:20px; font-weight:900; border:2px solid var(--border); }
+.vy-tut-tile.g { background:var(--green); color:#fff; border-color:var(--green); }
+.vy-tut-tile.y { background:var(--yellow); color:#fff; border-color:var(--yellow); }
+.vy-tut-tile.x { background:var(--gray); color:#fff; border-color:var(--gray); }
+
+    </style>
+</head>
+<body>
+    <div id="grChromeHost"></div>
+
+    <!-- صفحه خوش‌آمدگویی پیش از ورود به بازی -->
+    <section class="gr-splash-screen" id="grSplashScreen">
+        <div class="gr-splash-center">
+            <span class="gr-splash-badge">بازی رایگان روزانه • شماره ۱</span>
+            <div class="gr-splash-icon"><svg viewBox="0 0 68 68" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect x="4" y="4" width="60" height="60" rx="16" fill="#0f5132" stroke="#0b3a24" stroke-width="2.5"/>
+    <rect x="11" y="13" width="13" height="13" rx="3.5" fill="#ffffff"/>
+    <rect x="27.5" y="13" width="13" height="13" rx="3.5" fill="#f5b82e"/>
+    <rect x="44" y="13" width="13" height="13" rx="3.5" fill="#2ea463"/>
+    <rect x="11" y="29" width="13" height="13" rx="3.5" fill="#2ea463"/>
+    <rect x="27.5" y="29" width="13" height="13" rx="3.5" fill="#2ea463"/>
+    <rect x="44" y="29" width="13" height="13" rx="3.5" fill="#ffffff"/>
+    <rect x="11" y="45" width="46" height="10" rx="5" fill="#f5b82e"/>
+    <circle cx="22" cy="50" r="2.2" fill="#0f5132"/>
+    <circle cx="34" cy="50" r="2.2" fill="#0f5132"/>
+    <circle cx="46" cy="50" r="2.2" fill="#0f5132"/>
+</svg></div>
+            <h1 class="gr-splash-title">واژه‌یاب</h1>
+            <p class="gr-splash-tagline">کلمه ۵ حرفی فارسی را با ۶ شانس حدس بزنید و مهارت واژه‌شناسی خود را بسنجید.</p>
+            <div class="gr-splash-btns">
+                <button type="button" class="gr-pill-primary" onclick="GRGames.enterGame()">ورود به بازی</button>
+                <button type="button" class="gr-pill-outline" onclick="GRGames.openModal('sub')">خرید اشتراک ویژه (۵ دلار ماهانه)</button>
+            </div>
+            <div class="gr-splash-meta">
+                <div>۲۲ سپتامبر ۲۰۲۶ • نسخه اختصاصی فارسی</div>
+                <div>طراحی و ویراستاری: تحریریه بازی‌های گُـلـهاےِ رَنگـارَنـگـــ</div>
+            </div>
+        </div>
+        <div class="gr-splash-bottom-bar" onclick="GRGames.openModal('sub')">
+            <div style="font-size:28px;">👑</div>
+            <div class="gr-splash-bottom-text">
+                <strong>آرشیو کامل + امکانات ویژه اشتراک گلهای رنگارنگ</strong>
+                <span>دسترسی به تمام ۶ بازی، بانک هزاران واژه و معما، تحلیلگر هوشمند و بازی بدون تبلیغات — ماهانه ۵ دلار / سالانه ۵۵ دلار ←</span>
+            </div>
+        </div>
+    </section>
+    
+
+    <!-- محیط اصلی بازی -->
+    <main class="gr-game-workspace" id="grGameWorkspace">
+        <div class="gr-workspace-inner">
+            
+<div class="vy-meta-bar">
+    <div>
+        <span style="font-size:20px; font-weight:900;">واژه‌یاب روزانه</span>
+        <span class="vy-cat-pill" id="vyCatPill">موضوع: طبیعت</span>
+    </div>
+    <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <button type="button" class="gr-btn" onclick="vyShowHint()">💡 راهنمایی (-۵ امتیاز)</button>
+        <button type="button" class="gr-btn" id="vyShareBtn" style="display:none;" onclick="vyShare()">📋 کپی نتیجه رنگی</button>
+        <button type="button" class="gr-btn primary" onclick="vyNextWord()">واژه بعدی ←</button>
+    </div>
+</div>
+<div class="gr-toast" id="vyToast">یک واژه ۵ حرفی فارسی وارد کنید (۶ شانس دارید).</div>
+<div class="vy-board" id="vyBoard"></div>
+<div class="fa-keyboard" id="vyKb"></div>
+
+        </div>
+    </main>
+
+    <footer class="gr-game-footer">
+        <div>بازی اختصاصی <strong>گُـلـهاےِ رَنگـارَنـگـــ</strong> • <a href="index.html" style="text-decoration:underline;">تالار همه بازی‌ها</a> • <a href="../index.html" style="text-decoration:underline;">صفحه اصلی سایت</a></div>
+    </footer>
+
+    <div id="grModalHost"></div>
+    <script src="games-core.js"></script>
+    <script>
+        
+const VY_WORDS = [{"word": "باران", "cat": "طبیعت", "hint": "بارش رحمت آسمان در پاییز و بهار"}, {"word": "آسمان", "cat": "طبیعت", "hint": "پهنه آبی و پرستاره بالای سر ما"}, {"word": "ستاره", "cat": "کیهان", "hint": "جرم درخشان شب‌های صاف"}, {"word": "پرنده", "cat": "حیوانات", "hint": "موجود بالدار و آوازخوان"}, {"word": "آفتاب", "cat": "طبیعت", "hint": "نور و گرمای روز"}, {"word": "پاییز", "cat": "فصل‌ها", "hint": "فصل برگ‌ریزان و رنگ‌های نارنجی"}, {"word": "فانوس", "cat": "اشیا", "hint": "چراغ دستی قدیمی و شیشه‌ای"}, {"word": "طوفان", "cat": "طبیعت", "hint": "باد و باران بسیار شدید"}, {"word": "شمشیر", "cat": "تاریخ", "hint": "سلاح سرد و باستانی پهلوانان"}, {"word": "تبریز", "cat": "شهرها", "hint": "شهر اولین‌ها در آذربایجان"}, {"word": "شیراز", "cat": "شهرها", "hint": "شهر شعر، حافظ و بهارنارنج"}, {"word": "تهران", "cat": "شهرها", "hint": "پایتخت در دامنه رشته‌کوه البرز"}, {"word": "ایران", "cat": "جغرافیا", "hint": "سرزمین کهن و پرآوازه ما"}, {"word": "کاشان", "cat": "شهرها", "hint": "شهر گلاب، فرش و خانه‌های تاریخی"}, {"word": "پنجره", "cat": "معماری", "hint": "روزنه نورگیر در دیوار خانه"}, {"word": "گلدان", "cat": "اشیا", "hint": "ظرف نگهداری گل و گیاه"}, {"word": "سنتور", "cat": "موسیقی", "hint": "ساز زهی و مضرابی اصیل ایرانی"}, {"word": "گیتار", "cat": "موسیقی", "hint": "ساز شش‌سیم پرطرفدار جهانی"}, {"word": "قناری", "cat": "حیوانات", "hint": "پرنده کوچک زردرنگ و خوش‌آواز"}, {"word": "کبوتر", "cat": "حیوانات", "hint": "پرنده نماد صلح و دوستی"}, {"word": "یاقوت", "cat": "سنگ‌ها", "hint": "گوهر سرخ و گران‌بها"}, {"word": "مرجان", "cat": "دریا", "hint": "ساختار زنده و رنگارنگ کف دریا"}, {"word": "جواهر", "cat": "اشیا", "hint": "سنگ‌های قیمتی و زیورآلات"}, {"word": "مهتاب", "cat": "طبیعت", "hint": "نور نقره‌ای ماه در شب"}, {"word": "نوروز", "cat": "فرهنگ", "hint": "جشن باستانی آغاز سال نو ایرانی"}, {"word": "خرداد", "cat": "ماه‌ها", "hint": "سومین ماه سال و پایان بهار"}, {"word": "لبخند", "cat": "احساس", "hint": "نشانه‌ای گرم از شادی بر چهره"}, {"word": "دوستی", "cat": "اخلاق", "hint": "پیوند صمیمی میان انسان‌ها"}, {"word": "صداقت", "cat": "اخلاق", "hint": "راست‌گویی و یکرنگی در رفتار"}, {"word": "عدالت", "cat": "اخلاق", "hint": "انصاف و برابری در قضاوت"}, {"word": "شجاعت", "cat": "اخلاق", "hint": "دلیری در برابر سختی‌ها"}, {"word": "انسان", "cat": "عمومی", "hint": "موجود اندیشمند روی زمین"}, {"word": "استاد", "cat": "آموزش", "hint": "آموزگار باتجربه در علم یا هنر"}, {"word": "مهندس", "cat": "مشاغل", "hint": "طراح و سازنده فنی و صنعتی"}, {"word": "مسافر", "cat": "سفر", "hint": "کسی که راهی سفری شده است"}, {"word": "مهمان", "cat": "فرهنگ", "hint": "کسی که به خانه شما دعوت شده است"}, {"word": "فرهنگ", "cat": "اجتماع", "hint": "مجموعه آداب، هنر و دانش یک ملت"}, {"word": "تاریخ", "cat": "دانش", "hint": "روایت رویدادهای گذشته بشر"}, {"word": "فلسفه", "cat": "دانش", "hint": "دانش پرسش‌های بنیادین درباره هستی"}, {"word": "کیهان", "cat": "کیهان", "hint": "مجموعه همه کهکشان‌ها و فضا"}, {"word": "سیاره", "cat": "کیهان", "hint": "جرمی که به دور یک ستاره می‌چرخد"}, {"word": "سینما", "cat": "هنر", "hint": "هنر هفتم و پرده نقره‌ای"}, {"word": "نقاشی", "cat": "هنر", "hint": "آفرینش تصویر با رنگ و قلم‌مو"}, {"word": "ترانه", "cat": "موسیقی", "hint": "آواز و شعر آهنگین"}, {"word": "نمایش", "cat": "هنر", "hint": "اجرای زنده روی صحنه تئاتر"}, {"word": "فنجان", "cat": "اشیا", "hint": "ظرف کوچک نوشیدن چای یا قهوه"}, {"word": "لیوان", "cat": "اشیا", "hint": "ظرف شیشه‌ای نوشیدن آب"}, {"word": "صندلی", "cat": "اشیا", "hint": "وسیله‌ای برای نشستن"}, {"word": "چمدان", "cat": "سفر", "hint": "کیف بزرگ وسایل سفر"}, {"word": "دیوار", "cat": "معماری", "hint": "سازه جداکننده فضاهای ساختمان"}, {"word": "باغچه", "cat": "طبیعت", "hint": "قطعه کوچک پر از گل در حیاط"}, {"word": "بستان", "cat": "طبیعت", "hint": "باغ سرسبز و پرعطر"}, {"word": "روستا", "cat": "جغرافیا", "hint": "آبادی کوچک و آرام در دل طبیعت"}, {"word": "بازار", "cat": "اقتصاد", "hint": "محل خرید و فروش کالاها"}, {"word": "میدان", "cat": "شهر", "hint": "فضای باز و مرکزی در شهر"}, {"word": "گزارش", "cat": "رسانه", "hint": "نوشته خبری درباره یک رویداد"}, {"word": "رسانه", "cat": "رسانه", "hint": "ابزار انتقال خبر و آگاهی"}, {"word": "مقاله", "cat": "رسانه", "hint": "نوشته تحلیلی در روزنامه یا مجله"}, {"word": "حقیقت", "cat": "مفاهیم", "hint": "واقعیت آشکار و بی‌نقاب"}, {"word": "خاطره", "cat": "مفاهیم", "hint": "یادگار شیرین از روزهای گذشته"}, {"word": "زندگی", "cat": "مفاهیم", "hint": "جریان زنده بودن و تجربه جهان"}, {"word": "سلامت", "cat": "تندرستی", "hint": "تندرستی جسم و آرامش روان"}, {"word": "قاصدک", "cat": "طبیعت", "hint": "گل سپید و سبکِ همراه باد"}, {"word": "هدفون", "cat": "فناوری", "hint": "وسیله گوش دادن به موسیقی و صدا"}];
+const FA_ROWS = [
+    ['ض','ص','ث','ق','ف','غ','ع','ه','خ','ح','ج','چ'],
+    ['ش','س','ی','ب','ل','ا','آ','ت','ن','م','ک','گ'],
+    ['ENTER','ظ','ط','ز','ژ','ر','ذ','د','پ','و','BACK']
+];
+
+let vyIdx = 0, vyRow = 0, vyGuess = '', vyOver = false, vyKeyState = {}, vyHistory = [], vyHintUsed = false;
+
+function normFa(c) { return c==='ي'?'ی':(c==='ك'?'ک':(c==='ة'?'ه':c)); }
+function vyToast(msg, cls) {
+    const el = document.getElementById('vyToast');
+    el.textContent = msg;
+    el.className = 'gr-toast' + (cls ? ' ' + cls : '');
+}
+
+function vyBuildKb() {
+    const kb = document.getElementById('vyKb');
+    kb.innerHTML = '';
+    FA_ROWS.forEach(row => {
+        const rDiv = document.createElement('div'); rDiv.className = 'fa-kb-row';
+        row.forEach(k => {
+            const b = document.createElement('button');
+            b.type = 'button';
+            b.className = 'fa-key' + (k==='ENTER' ? ' wide enter-key' : (k==='BACK' ? ' wide' : ''));
+            b.setAttribute('data-k', k);
+            b.textContent = k==='ENTER' ? 'ثبت' : (k==='BACK' ? '⌫' : k);
+            b.onclick = () => vyKey(k);
+            rDiv.appendChild(b);
+        });
+        kb.appendChild(rDiv);
+    });
+}
+
+function vyInit() {
+    vyRow = 0; vyGuess = ''; vyOver = false; vyKeyState = {}; vyHistory = []; vyHintUsed = false;
+    document.getElementById('vyShareBtn').style.display = 'none';
+    const item = VY_WORDS[vyIdx];
+    document.getElementById('vyCatPill').textContent = 'موضوع: ' + item.cat + ' • شماره ' + GRGames.toFaNum(vyIdx + 1) + ' از ' + GRGames.toFaNum(VY_WORDS.length);
+    const board = document.getElementById('vyBoard');
+    board.innerHTML = '';
+    for (let r = 0; r < 6; r++) {
+        const row = document.createElement('div'); row.className = 'vy-row';
+        for (let c = 0; c < 5; c++) {
+            const cell = document.createElement('div'); cell.className = 'vy-cell'; cell.id = 'vyc-' + r + '-' + c;
+            row.appendChild(cell);
+        }
+        board.appendChild(row);
+    }
+    vyBuildKb();
+    vyToast('واژه شماره ' + GRGames.toFaNum(vyIdx + 1) + ' — کلمه ۵ حرفی فارسی را حدس بزنید.');
+}
+
+function vyShowHint() {
+    const item = VY_WORDS[vyIdx];
+    vyHintUsed = true;
+    GRGames.playTone('tap');
+    vyToast('راهنمایی: ' + item.hint + ' (شروع با حرف «' + item.word[0] + '»)');
+}
+
+function vyNextWord() {
+    vyIdx = (vyIdx + 1) % VY_WORDS.length;
+    vyInit();
+    GRGames.playTone('tap');
+}
+
+function vyUpdateRow() {
+    for (let c = 0; c < 5; c++) {
+        const cell = document.getElementById('vyc-' + vyRow + '-' + c);
+        cell.textContent = vyGuess[c] || '';
+        cell.classList.toggle('filled', !!vyGuess[c]);
+    }
+}
+
+function vyKey(k) {
+    if (vyOver) return;
+    if (k === 'BACK') { vyGuess = vyGuess.slice(0, -1); vyUpdateRow(); GRGames.playTone('tap'); return; }
+    if (k === 'ENTER') {
+        if (vyGuess.length < 5) { vyToast('لطفاً هر ۵ حرف واژه را وارد کنید.', 'err'); GRGames.playTone('err'); return; }
+        const item = VY_WORDS[vyIdx];
+        const target = item.word;
+        const tA = target.split(''), gA = vyGuess.split('');
+        const res = new Array(5).fill('absent'), used = new Array(5).fill(false);
+        for (let i = 0; i < 5; i++) { if (gA[i] === tA[i]) { res[i] = 'correct'; used[i] = true; } }
+        for (let i = 0; i < 5; i++) {
+            if (res[i] === 'correct') continue;
+            const m = tA.findIndex((ch, ti) => !used[ti] && ch === gA[i]);
+            if (m !== -1) { res[i] = 'present'; used[m] = true; }
+        }
+        vyHistory.push(res);
+        const prio = { absent:1, present:2, correct:3 };
+        for (let i = 0; i < 5; i++) {
+            document.getElementById('vyc-' + vyRow + '-' + i).classList.add(res[i]);
+            const ch = gA[i];
+            if (!vyKeyState[ch] || prio[res[i]] > prio[vyKeyState[ch]]) vyKeyState[ch] = res[i];
+        }
+        document.querySelectorAll('#vyKb .fa-key').forEach(btn => {
+            const ch = btn.getAttribute('data-k');
+            if (vyKeyState[ch]) { btn.classList.remove('absent','present','correct'); btn.classList.add(vyKeyState[ch]); }
+        });
+        if (vyGuess === target) {
+            vyOver = true;
+            const pts = Math.max(10, (7 - vyRow) * 10 - (vyHintUsed ? 5 : 0));
+            GRGames.addScore('vazheyab', pts, true);
+            GRGames.playTone('win');
+            document.getElementById('vyShareBtn').style.display = 'inline-flex';
+            vyToast('آفرین! «' + target + '» (' + item.hint + ') را در تلاش ' + GRGames.toFaNum(vyRow + 1) + ' یافتید (+' + GRGames.toFaNum(pts) + ' امتیاز).', 'ok');
+            return;
+        }
+        vyRow++; vyGuess = '';
+        if (vyRow >= 6) {
+            vyOver = true;
+            GRGames.addScore('vazheyab', 0, false);
+            GRGames.playTone('err');
+            document.getElementById('vyShareBtn').style.display = 'inline-flex';
+            vyToast('شانس‌ها تمام شد! پاسخ درست «' + target + '» بود (' + item.hint + ').', 'err');
+        } else {
+            GRGames.playTone('tap');
+            vyToast('تلاش ' + GRGames.toFaNum(vyRow + 1) + ' از ۶ — از رنگ خانه‌ها کمک بگیرید.');
+        }
+        return;
+    }
+    if (vyGuess.length < 5 && /^[؀-ۿ]$/.test(k)) {
+        vyGuess += normFa(k);
+        vyUpdateRow();
+        GRGames.playTone('tap');
+    }
+}
+
+function vyShare() {
+    const map = { correct:'🟩', present:'🟨', absent:'⬜' };
+    const gridTxt = vyHistory.map(r => r.map(x => map[x]).join('')).join('\n');
+    const txt = 'واژه‌یاب گُـلـهاےِ رَنگـارَنـگـــ #' + (vyIdx + 1) + ' (' + vyHistory.length + '/6)\n' + gridTxt;
+    if (navigator.clipboard) navigator.clipboard.writeText(txt).then(() => vyToast('نتیجه رنگی کپی شد! می‌توانید در واتساپ بفرستید.', 'ok'));
+}
+
+document.addEventListener('keydown', (e) => {
+    if (document.getElementById('grGameWorkspace').style.display !== 'block') return;
+    if (document.querySelector('.gr-modal-backdrop.open')) return;
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    const k = e.key === 'Enter' ? 'ENTER' : (e.key === 'Backspace' ? 'BACK' : normFa(e.key));
+    if (k === 'ENTER' || k === 'BACK' || /^[؀-ۿ]$/.test(k)) { e.preventDefault(); vyKey(k); }
+});
+
+GRGames.init({
+    id: 'vazheyab',
+    name: 'واژه‌یاب',
+    premium: false,
+    onEnter: vyInit,
+    vipPerks: [
+        '<strong>آرشیو +۱٬۵۰۰ واژه در واژه‌یاب:</strong> دسترسی به آرشیو کامل ماه‌های گذشته و حالت چالشی ۶ و ۷ حرفی.',
+        '<strong>ربات تحلیلگر واژه‌یاب:</strong> بررسی هوشمند هر حدس شما و پیشنهاد بهترین واژه برای کم کردن احتمالات.'
+    ],
+    tutorial: [
+        {
+            html: '<p style="font-size:14.5px; margin-bottom:10px;">در بازی <strong>واژه‌یاب</strong> باید یک کلمه ۵ حرفی فارسی را حداکثر در <strong>۶ تلاش</strong> حدس بزنید. پس از ثبت هر کلمه، رنگ خانه‌ها به شما سرنخ می‌دهد:</p>' +
+                  '<div class="vy-tut-demo"><div class="vy-tut-tile g">ب</div><div class="vy-tut-tile">ا</div><div class="vy-tut-tile">ر</div><div class="vy-tut-tile">ا</div><div class="vy-tut-tile">ن</div></div>' +
+                  '<p style="font-size:13.5px; color:var(--muted); margin-bottom:10px;"><strong style="color:var(--green);">سبز:</strong> حرف «ب» در کلمه وجود دارد و دقیقاً در جای درست است.</p>' +
+                  '<div class="vy-tut-demo"><div class="vy-tut-tile">س</div><div class="vy-tut-tile y">ت</div><div class="vy-tut-tile">ا</div><div class="vy-tut-tile">ر</div><div class="vy-tut-tile">ه</div></div>' +
+                  '<p style="font-size:13.5px; color:var(--muted);"><strong style="color:var(--yellow);">زرد:</strong> حرف «ت» در کلمه هست اما باید در خانه دیگری قرار بگیرد. <strong style="color:var(--gray);">خاکستری:</strong> این حرف اصلاً در کلمه نیست.</p>'
+        },
+        {
+            html: '<p style="font-size:14.5px; margin-bottom:12px;"><strong>امتیازدهی و امکانات ویژه:</strong></p>' +
+                  '<ul style="padding-right:20px; font-size:14px; line-height:2; color:var(--text);">' +
+                  '<li>هرچه در تلاش‌های کمتری واژه را بیابید، امتیاز روزانه بیشتری (تا ۶۰ امتیاز برای هر کلمه) می‌گیرید.</li>' +
+                  '<li>موضوع کلمه بالای صفحه نمایش داده می‌شود و در صورت نیاز می‌توانید از دکمه <strong>راهنمایی</strong> کمک بگیرید.</li>' +
+                  '<li>از آیکون <strong>لامپ (💡)</strong> بالا می‌توانید ترفندهای حرفه‌ای انتخاب کلمه شروع را بخوانید و از <strong>تنظیمات (⚙️)</strong> حالت شب را فعال کنید.</li>' +
+                  '</ul>'
+        }
+    ],
+    tips: [
+        { title: '۱. بهترین واژه برای شروع کدام است؟', text: 'در زبان فارسی حروف «ا، ر، ن، د، ه، م، س، ت» بیشترین بسامد را دارند. شروع کردن با واژه‌هایی مانند «باران»، «ستاره»، «مهمان» یا «درخت» در همان حدس اول اطلاعات فوق‌العاده‌ای به شما می‌دهد.' },
+        { title: '۲. از تکرار حروف در حدس اول پرهیز کنید', text: 'تا حد امکان در تلاش اول و دوم ۵ حرف کاملاً متفاوت انتخاب کنید تا نیمی از حروف پرکاربرد الفبا را سریع‌تر بسنجید.' },
+        { title: '۳. مراقب «ا» و «آ» باشید', text: 'در واژه‌یاب، «آ» با کلاه (مثل آفتاب، آسمان) با «ا» ساده (مثل ایران، استاد) متفاوت است. اگر واژه موضوع طبیعت دارد، حواستان به «آ» باشد.' },
+        { title: '۴. به برچسب موضوع بالای صفحه دقت کنید', text: 'برچسب موضوع (مثلاً شهرها، موسیقی، کیهان یا اخلاق) دایره حدس‌های شما را به یک‌دهم کاهش می‌دهد.' },
+        { title: '۵. تکرار حروف در پاسخ ممکن است', text: 'برخی واژه‌ها مثل «باران» دو حرف «ا» دارند؛ اگر حرفی سبز شد، ممکن است دوباره در خانه دیگری هم تکرار شده باشد.' },
+        { title: '۶. از کلیدهای خاکستری کیبورد استفاده کنید', text: 'کیبورد پایین صفحه به‌طور خودکار حروف حذف‌شده را خاکستری و حروف قطعی را سبز می‌کند تا در تلاش‌های چهارم و پنجم تمرکز کامل داشته باشید.' }
+    ]
+});
+
+    </script>
+</body>
+</html>

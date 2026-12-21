@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="بازی اشتراکی ساخت واژه‌های فارسی با ۷ حرف کندو | بازی‌های اختصاصی گُـلـهاےِ رَنگـارَنـگـــ">
+    <link rel="icon" type="image/png" href="../products/icon-512.png?v=2">
+    <link rel="apple-touch-icon" href="../products/icon-512.png?v=2">
+    <title>کندوی واژه | بازی‌های گُـلـهاےِ رَنگـارَنـگـــ</title>
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="games-core.css">
+    <style>
+        :root { --splash-bg: linear-gradient(155deg, #fef08a 0%, #facc15 100%); --splash-ink: #422006; }
+        
+.kd-layout { display:grid; grid-template-columns:1fr 1fr; gap:28px; align-items:start; }
+.kd-play-col { display:flex; flex-direction:column; align-items:center; }
+.kd-display { min-height:52px; min-width:250px; padding:8px 18px; border-bottom:2.5px solid var(--ink); font-size:28px; font-weight:900; text-align:center; margin-bottom:18px; }
+.kd-display .ctr { color:#d97706; }
+.kd-svg { width:275px; height:260px; display:block; margin:0 auto 18px auto; user-select:none; }
+.kd-hex { cursor:pointer; transform-box:fill-box; transform-origin:center; transition:transform 0.12s; }
+.kd-hex:active { transform:scale(0.92); }
+.kd-hex polygon { fill:var(--surface-2); stroke:var(--surface); stroke-width:4; transition:fill 0.15s; }
+.kd-hex:hover polygon { filter:brightness(0.92); }
+.kd-hex.center polygon { fill:#f59e0b; }
+.kd-hex text { font-family:'Vazirmatn',Tahoma,sans-serif; font-size:25px; font-weight:900; fill:var(--ink); pointer-events:none; }
+.kd-hex.center text { fill:#121212; }
+.kd-box { background:var(--surface-2); border:1px solid var(--border); border-radius:12px; padding:18px; }
+.kd-bar { height:9px; background:var(--border); border-radius:6px; overflow:hidden; margin:10px 0 14px 0; }
+.kd-fill { height:100%; background:#f59e0b; width:0%; transition:width 0.3s; }
+.kd-chips { display:flex; flex-wrap:wrap; gap:8px; min-height:80px; align-content:flex-start; }
+.kd-chip { padding:4px 12px; border-radius:16px; background:var(--surface); border:1px solid var(--border); font-size:13.5px; font-weight:800; }
+@media (max-width:820px) { .kd-layout { grid-template-columns:1fr; } }
+
+    </style>
+</head>
+<body>
+    <div id="grChromeHost"></div>
+
+    <!-- صفحه خوش‌آمدگویی پیش از ورود به بازی اشتراکی -->
+    <section class="gr-splash-screen" id="grSplashScreen">
+        <div class="gr-splash-center">
+            <span class="gr-splash-badge">🔒 بازی اشتراکی ویژه • کندوی ۷ حرفی</span>
+            <div class="gr-splash-icon"><svg viewBox="0 0 68 68" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect x="4" y="4" width="60" height="60" rx="16" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+    <polygon points="34,21 43,26 43,36 34,41 25,36 25,26" fill="#f59e0b" stroke="#1f2937" stroke-width="2.3"/>
+    <polygon points="34,7 41.5,11.2 41.5,19.8 34,24 26.5,19.8 26.5,11.2" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+    <polygon points="48.5,15.5 56,19.8 56,28.2 48.5,32.5 41,28.2 41,19.8" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+    <polygon points="19.5,15.5 27,19.8 27,28.2 19.5,32.5 12,28.2 12,19.8" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+    <polygon points="48.5,35.5 56,39.8 56,48.2 48.5,52.5 41,48.2 41,39.8" fill="#fde68a" stroke="#1f2937" stroke-width="2"/>
+    <polygon points="19.5,35.5 27,39.8 27,48.2 19.5,52.5 12,48.2 12,39.8" fill="#fde68a" stroke="#1f2937" stroke-width="2"/>
+    <polygon points="34,44 41.5,48.2 41.5,56.8 34,61 26.5,56.8 26.5,48.2" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+    <circle cx="34" cy="31" r="3.4" fill="#1f2937"/>
+</svg></div>
+            <h1 class="gr-splash-title">کندوی واژه</h1>
+            <p class="gr-splash-tagline">با هفت حرف کندو و حرف طلایی مرکز، چند واژه اصیل فارسی می‌توانید کشف کنید؟</p>
+            <div class="gr-splash-btns">
+                <button type="button" class="gr-pill-primary" onclick="GRGames.enterGame()">🔓 ورود به بازی / وارد کردن کد</button>
+                <button type="button" class="gr-pill-outline" onclick="GRGames.openModal('sub')">خرید اشتراک ویژه (۵ دلار ماهانه)</button>
+            </div>
+            <div class="gr-splash-meta">
+                <div>۲۲ سپتامبر ۲۰۲۶ • نسخه اشتراکی اختصاصی فارسی</div>
+                <div>طراحی و ویراستاری: تحریریه بازی‌های گُـلـهاےِ رَنگـارَنـگـــ</div>
+            </div>
+        </div>
+        <div class="gr-splash-bottom-bar" onclick="GRGames.openModal('sub')">
+            <div style="font-size:28px;">🔒</div>
+            <div class="gr-splash-bottom-text">
+                <strong>این بازی بخشی از بسته اشتراک ویژه گُـلـهاےِ رَنگـارَنـگـــ است</strong>
+                <span>با اشتراک ماهانه ۵ دلار یا سالانه ۵۵ دلار، این بازی به همراه کندوی واژه، جدول مینی، جدول بزرگ و کل آرشیو باز می‌شود ←</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- صفحه قفل و وارد کردن کد فعال‌سازی (الهام از 23807.jpg) -->
+    <section class="gr-paywall-screen" id="grPaywallScreen">
+        <div class="gr-paywall-card">
+            <div class="gr-paywall-lock-pill">🔒 بازی اشتراکی اختصاصی گلهای رنگارنگ</div>
+            <div style="width:84px; height:84px; margin:0 auto 14px auto;"><svg viewBox="0 0 68 68" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect x="4" y="4" width="60" height="60" rx="16" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+    <polygon points="34,21 43,26 43,36 34,41 25,36 25,26" fill="#f59e0b" stroke="#1f2937" stroke-width="2.3"/>
+    <polygon points="34,7 41.5,11.2 41.5,19.8 34,24 26.5,19.8 26.5,11.2" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+    <polygon points="48.5,15.5 56,19.8 56,28.2 48.5,32.5 41,28.2 41,19.8" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+    <polygon points="19.5,15.5 27,19.8 27,28.2 19.5,32.5 12,28.2 12,19.8" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+    <polygon points="48.5,35.5 56,39.8 56,48.2 48.5,52.5 41,48.2 41,39.8" fill="#fde68a" stroke="#1f2937" stroke-width="2"/>
+    <polygon points="19.5,35.5 27,39.8 27,48.2 19.5,52.5 12,48.2 12,39.8" fill="#fde68a" stroke="#1f2937" stroke-width="2"/>
+    <polygon points="34,44 41.5,48.2 41.5,56.8 34,61 26.5,56.8 26.5,48.2" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+    <circle cx="34" cy="31" r="3.4" fill="#1f2937"/>
+</svg></div>
+            <h1 class="gr-paywall-title">برای بازی کردن «کندوی واژه» اشتراک تهیه کنید</h1>
+            <p class="gr-paywall-desc">این بازی یکی از ۳ بازی ویژه و حرفه‌ای تالار بازی‌های گُـلـهاےِ رَنگـارَنـگـــ است. اگر کد اشتراک دارید همین پایین وارد کنید تا بازی فوراً باز شود، یا از طریق واتساپ رسمی اشتراک ماهانه (۵ دلار) یا سالانه (۵۵ دلار) تهیه کنید.</p>
+            <div id="grPaywallBody"></div>
+        </div>
+    </section>
+
+    <!-- محیط کامل بازی (بلافاصله پس از وارد کردن کد معتبر باز می‌شود) -->
+    <main class="gr-game-workspace" id="grGameWorkspace">
+        <div class="gr-workspace-inner">
+            
+<div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; padding-bottom:14px; margin-bottom:18px; border-bottom:1px solid var(--border);">
+    <div>
+        <span style="font-size:20px; font-weight:900;" id="kdTitle">کندوی واژه</span>
+        <span style="font-size:12.5px; color:var(--muted); margin-right:8px;">۷ حرف • حرف طلایی وسط اجباری است</span>
+    </div>
+    <button type="button" class="gr-btn primary" onclick="kdNext()">کندوی بعدی ←</button>
+</div>
+<div class="gr-toast" id="kdToast">با ۷ حرف کندو واژه‌های دست‌کم ۳ حرفی فارسی بسازید.</div>
+<div class="kd-layout">
+    <div class="kd-play-col">
+        <div class="kd-display" id="kdDisplay">...</div>
+        <svg class="kd-svg" id="kdHive" viewBox="0 0 280 260"></svg>
+        <div class="gr-action-row">
+            <button type="button" class="gr-btn" onclick="kdDel()">پاک کردن</button>
+            <button type="button" class="gr-btn" onclick="kdShuffle()">جابه‌جایی حروف</button>
+            <button type="button" class="gr-btn primary" onclick="kdSubmit()">ثبت واژه</button>
+        </div>
+    </div>
+    <div class="kd-box">
+        <div style="display:flex; justify-content:space-between; font-size:14px; font-weight:900;">
+            <span id="kdRank">رتبه: تازه‌کار</span>
+            <span id="kdScore">۰ امتیاز (۰ واژه)</span>
+        </div>
+        <div class="kd-bar"><div class="kd-fill" id="kdFill"></div></div>
+        <div style="font-size:12.5px; color:var(--muted); font-weight:700; margin-bottom:10px;">واژه‌های کشف‌شده:</div>
+        <div class="kd-chips" id="kdChips"></div>
+    </div>
+</div>
+
+        </div>
+    </main>
+
+    <footer class="gr-game-footer">
+        <div>بازی اختصاصی <strong>گُـلـهاےِ رَنگـارَنـگـــ</strong> • <a href="index.html" style="text-decoration:underline;">تالار همه بازی‌ها</a> • <a href="../index.html" style="text-decoration:underline;">صفحه اصلی سایت</a></div>
+    </footer>
+
+    <div id="grModalHost"></div>
+    <script src="games-core.js"></script>
+    <script>
+        
+const KD_HIVES = [{"title": "کندوی اول • پاییز و باران", "center": "ا", "outer": ["ب", "ر", "ن", "د", "س", "ت"], "words": ["ادب", "اساس", "استاد", "استان", "استناد", "اسناد", "انار", "انبار", "باد", "بار", "باران", "باند", "برادر", "بستان", "تاب", "تابان", "تابستان", "تار", "تاس", "تراس", "تناسب", "داد", "دار", "دارا", "داربست", "داس", "داستان", "دان", "دانا", "دبستان", "دربار", "دربان", "دستان", "دندان", "راد", "راست", "راستا", "ران", "رسا", "رسان", "سادات", "سار", "ساربان", "ستار", "سراب", "سران", "سردار", "سنا", "سندان", "ناب", "نادان", "نادر", "نار", "نان", "نبات", "نباتات"]}, {"title": "کندوی دوم • مهتاب و مهر", "center": "م", "outer": ["ا", "ر", "ه", "ی", "ل", "ن"], "words": ["امام", "امیر", "ایام", "ایمان", "رام", "رامین", "رمال", "لام", "مار", "مال", "مالی", "ماه", "ماهر", "ماهی", "مایل", "مرام", "مرمر", "مرهم", "مریم", "ملا", "ملایم", "ملی", "مهار", "مهر", "مهرماه", "مهره", "مهم", "مهمان", "میل", "میله", "هرم", "هما", "همراه", "همه", "همیار", "هیمه"]}, {"title": "کندوی سوم • شهر و شعر", "center": "ش", "outer": ["ا", "ر", "ه", "ن", "ی", "ک"], "words": ["اشاره", "اشک", "رشک", "ریش", "ریشه", "شار", "شانه", "شاه", "شاهین", "شایان", "شراره", "شرک", "شریک", "شنا", "شهر", "شهری", "شهریار", "شهریه", "شکار", "شکر", "شکرانه", "شیر", "شیرین", "شیشه", "نشان", "نشانه", "نیش", "نیشکر", "هشیار", "کاش", "کاشان", "کاشانه", "کشان", "کشش"]}, {"title": "کندوی چهارم • گل و باغ", "center": "گ", "outer": ["ا", "ر", "ن", "د", "ز", "ل"], "words": ["ارگ", "ارگان", "انگار", "دگر", "رنگ", "رنگارنگ", "زنگ", "زنگار", "زنگدار", "لنگ", "لنگر", "لگد", "لگن", "ننگ", "نگار", "نگر", "نگران", "گارد", "گاز", "گدا", "گدار", "گراز", "گران", "گرد", "گردان", "گردن", "گرز", "گرگ", "گلدان", "گلزار", "گلنار", "گند", "گنگ"]}];
+let kdIdx = 0, kdOuter = [], kdInp = '', kdFound = [], kdScore = 0;
+
+function kdHexPts(cx, cy, r) {
+    const p = [];
+    for (let i=0; i<6; i++) { const a = Math.PI/3 * i; p.push((cx+r*Math.cos(a)).toFixed(1)+','+(cy+r*Math.sin(a)).toFixed(1)); }
+    return p.join(' ');
+}
+function kdToast(msg, cls) {
+    const el = document.getElementById('kdToast');
+    el.textContent = msg; el.className = 'gr-toast' + (cls ? ' '+cls : '');
+}
+function kdInit() {
+    const h = KD_HIVES[kdIdx];
+    kdOuter = [...h.outer]; kdInp = ''; kdFound = []; kdScore = 0;
+    document.getElementById('kdTitle').textContent = h.title;
+    kdRenderHive(); kdRenderStatus();
+    kdToast('حرف طلایی «' + h.center + '» باید در همه واژه‌ها وجود داشته باشد.');
+}
+function kdRenderHive() {
+    const h = KD_HIVES[kdIdx];
+    const svg = document.getElementById('kdHive'); svg.innerHTML = '';
+    const cx=140, cy=130, r=40, d=74, ns='http://www.w3.org/2000/svg';
+    const pts = [
+        {x:cx,y:cy,ch:h.center,c:true}, {x:cx,y:cy-d,ch:kdOuter[0]},
+        {x:cx+d*0.866,y:cy-d*0.5,ch:kdOuter[1]}, {x:cx+d*0.866,y:cy+d*0.5,ch:kdOuter[2]},
+        {x:cx,y:cy+d,ch:kdOuter[3]}, {x:cx-d*0.866,y:cy+d*0.5,ch:kdOuter[4]},
+        {x:cx-d*0.866,y:cy-d*0.5,ch:kdOuter[5]}
+    ];
+    pts.forEach(item => {
+        const g = document.createElementNS(ns,'g');
+        g.setAttribute('class','kd-hex'+(item.c?' center':''));
+        const poly = document.createElementNS(ns,'polygon');
+        poly.setAttribute('points', kdHexPts(item.x, item.y, r));
+        const txt = document.createElementNS(ns,'text');
+        txt.setAttribute('x',item.x); txt.setAttribute('y',item.y+8); txt.setAttribute('text-anchor','middle');
+        txt.textContent = item.ch;
+        g.appendChild(poly); g.appendChild(txt);
+        g.onclick = () => { if (kdInp.length < 12) { kdInp += item.ch; kdRenderDisp(); GRGames.playTone('tap'); } };
+        svg.appendChild(g);
+    });
+    kdRenderDisp();
+}
+function kdRenderDisp() {
+    const h = KD_HIVES[kdIdx];
+    const el = document.getElementById('kdDisplay');
+    if (!kdInp) { el.textContent = '...'; return; }
+    el.innerHTML = kdInp.split('').map(c => c===h.center ? '<span class="ctr">'+c+'</span>' : c).join('');
+}
+function kdRenderStatus() {
+    const h = KD_HIVES[kdIdx];
+    const maxP = h.words.reduce((s,w)=>s+(w.length===3?2:w.length),0);
+    const pct = Math.min(100, Math.round(kdScore / Math.max(1,maxP) * 100));
+    const rank = pct>=70?'نابغه کندو':pct>=45?'استاد واژه‌ها':pct>=25?'عالی':pct>=10?'خوب':'تازه‌کار';
+    document.getElementById('kdRank').textContent = 'رتبه: ' + rank;
+    document.getElementById('kdScore').textContent = GRGames.toFaNum(kdScore) + ' امتیاز (' + GRGames.toFaNum(kdFound.length) + ' از ' + GRGames.toFaNum(h.words.length) + ' واژه)';
+    document.getElementById('kdFill').style.width = pct + '%';
+    const c = document.getElementById('kdChips');
+    c.innerHTML = kdFound.length ? kdFound.map(w => '<span class="kd-chip">'+w+'</span>').join('') : '<span style="font-size:12.5px; color:var(--muted);">هنوز واژه‌ای پیدا نشده است.</span>';
+}
+function kdDel() { kdInp = kdInp.slice(0,-1); kdRenderDisp(); GRGames.playTone('tap'); }
+function kdShuffle() { kdOuter.sort(()=>Math.random()-0.5); kdRenderHive(); GRGames.playTone('tap'); }
+function kdNext() { kdIdx = (kdIdx+1)%KD_HIVES.length; kdInit(); GRGames.playTone('tap'); }
+function kdSubmit() {
+    const h = KD_HIVES[kdIdx], w = kdInp.trim();
+    if (w.length < 3) { kdToast('واژه باید حداقل ۳ حرف داشته باشد.','err'); GRGames.playTone('err'); return; }
+    if (!w.includes(h.center)) { kdToast('حرف طلایی وسط («'+h.center+'») الزامی است.','err'); kdInp=''; kdRenderDisp(); GRGames.playTone('err'); return; }
+    if (kdFound.includes(w)) { kdToast('این واژه را قبلاً ثبت کرده‌اید.','err'); kdInp=''; kdRenderDisp(); GRGames.playTone('err'); return; }
+    if (h.words.includes(w)) {
+        const pts = w.length === 3 ? 2 : w.length;
+        kdFound.unshift(w); kdScore += pts; kdInp = '';
+        GRGames.addScore('kandoo', pts, true);
+        GRGames.playTone('ok');
+        kdRenderDisp(); kdRenderStatus();
+        kdToast('آفرین! «' + w + '» ثبت شد (+' + GRGames.toFaNum(pts) + ' امتیاز).', 'ok');
+    } else {
+        kdToast('واژه «' + w + '» در فهرست معمای این کندو نیست.', 'err');
+        kdInp = ''; kdRenderDisp(); GRGames.playTone('err');
+    }
+}
+
+GRGames.init({
+    id: 'kandoo',
+    name: 'کندوی واژه',
+    premium: true,
+    onEnter: kdInit,
+    vipPerks: [
+        '<strong>دسترسی کامل به ۴ کندوی اختصاصی + آرشیو روزانه:</strong> بیش از ۱۵۰ واژه تأییدشده فارسی با رتبه‌بندی نابغه کندو.',
+        '<strong>نشان‌های افتخار کندو:</strong> با رسیدن به رتبه‌های بالا نشان‌های طلایی در کارنامه روزانه‌تان باز می‌شود.'
+    ],
+    tutorial: [
+        { html: '<p style="font-size:14.5px; line-height:1.9;">در بازی <strong>کندوی واژه</strong> هفت حرف در شکل کندو به شما داده می‌شود. باید با ترکیب آن‌ها واژه‌های دست‌کم ۳ حرفی فارسی بسازید.</p><p style="font-size:14px; color:var(--muted); margin-top:8px;">استفاده از <strong>حرف طلایی وسط</strong> در هر واژه اجباری است و هر حرف را می‌توانید چند بار تکرار کنید.</p>' },
+        { html: '<p style="font-size:14.5px; margin-bottom:8px;"><strong>امتیازدهی و رتبه‌ها:</strong></p><ul style="padding-right:20px; font-size:14px; line-height:2;"><li>واژه‌های ۳ حرفی ۲ امتیاز و واژه‌های بلندتر به تعداد حروفشان امتیاز دارند.</li><li>هرچه واژه‌های بیشتری بیابید، از رتبه تازه‌کار تا «نابغه کندو» صعود می‌کنید.</li></ul>' }
+    ],
+    tips: [
+        { title: '۱. مرتب دکمه جابه‌جایی حروف را بزنید', text: 'تغییر دادن چیدمان شش حرف بیرونی باعث می‌شود مغز ترکیب‌های تازه‌ای را ببیند که قبلاً به چشم نمی‌آمد.' },
+        { title: '۲. پسوندهای فارسی معدن امتیاز هستند', text: 'واژه‌هایی که به «ان»، «دار»، «بان» یا «ستان» ختم می‌شوند (مثل باران، سردار، دبستان، گلزار) امتیاز بسیار بالایی می‌دهند.' },
+        { title: '۳. تکرار حروف را فراموش نکنید', text: 'واژه‌هایی مانند «باران»، «دانا»، «اساس» یا «نان» با تکرار حروف ساخته می‌شوند و کاملاً مجاز هستند.' },
+        { title: '۴. به دنبال واژه‌های ۷ حرفی (پنگرام) بگردید', text: 'در هر کندو واژه‌های بلند و پرارزشی پنهان شده که نوار پیشرفت شما را به‌سرعت پر می‌کنند.' }
+    ]
+});
+
+    </script>
+</body>
+</html>

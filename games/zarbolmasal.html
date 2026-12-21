@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="بازی اصیل ایرانی تکمیل ضرب‌المثل‌ها و مثل‌های کهن فارسی | بازی‌های اختصاصی گُـلـهاےِ رَنگـارَنـگـــ">
+    <link rel="icon" type="image/png" href="../products/icon-512.png?v=2">
+    <link rel="apple-touch-icon" href="../products/icon-512.png?v=2">
+    <title>ضرب‌المثل‌چین | بازی‌های گُـلـهاےِ رَنگـارَنـگـــ</title>
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="games-core.css">
+    <style>
+        :root { --splash-bg: linear-gradient(155deg, #cffafe 0%, #67e8f9 100%); --splash-ink: #083344; }
+        
+.zm-stage { max-width: 760px; margin: 0 auto; text-align: center; }
+.zm-progress-row { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; padding-bottom:12px; margin-bottom:18px; border-bottom:1px solid var(--border); }
+.zm-card {
+    background: var(--surface-2);
+    border: 1.5px solid var(--border);
+    border-radius: 16px;
+    padding: 28px 22px;
+    margin-bottom: 22px;
+    line-height: 2.5;
+    font-size: 22px;
+    font-weight: 900;
+    color: var(--ink);
+}
+.zm-blank {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 96px;
+    height: 44px;
+    margin: 4px 5px;
+    padding: 0 14px;
+    border-radius: 10px;
+    border: 2px dashed #0e7490;
+    background: var(--surface);
+    color: #0e7490;
+    font-size: 19px;
+    font-weight: 900;
+    vertical-align: middle;
+    cursor: pointer;
+    transition: all 0.18s;
+}
+.zm-blank.filled { border-style: solid; background: #0e7490; color: #ffffff; }
+.zm-blank.ok { border-color: var(--green); background: var(--green); color: #fff; }
+.zm-blank.err { border-color: var(--danger); background: var(--danger); color: #fff; }
+.zm-bank {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 22px;
+}
+.zm-chip {
+    padding: 10px 20px;
+    border-radius: 12px;
+    border: 1.5px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+    transition: all 0.16s;
+}
+.zm-chip:hover { border-color: #0e7490; transform: translateY(-2px); }
+.zm-chip.used { opacity: 0.35; pointer-events: none; }
+.zm-meaning-box {
+    display: none;
+    text-align: right;
+    padding: 16px 18px;
+    border-radius: 12px;
+    background: rgba(14, 116, 144, 0.1);
+    border: 1px solid rgba(14, 116, 144, 0.3);
+    border-right: 4px solid #0e7490;
+    margin-bottom: 18px;
+    font-size: 14.5px;
+    line-height: 1.9;
+}
+.zm-meaning-box strong { display:block; margin-bottom:4px; color:#0e7490; }
+[data-theme="dark"] .zm-meaning-box strong { color:#67e8f9; }
+
+    </style>
+</head>
+<body>
+    <div id="grChromeHost"></div>
+
+    <!-- صفحه خوش‌آمدگویی پیش از ورود به بازی -->
+    <section class="gr-splash-screen" id="grSplashScreen">
+        <div class="gr-splash-center">
+            <span class="gr-splash-badge">بازی اصیل ایرانی • رایگان</span>
+            <div class="gr-splash-icon"><svg viewBox="0 0 68 68" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect x="4" y="4" width="60" height="60" rx="16" fill="#0e7490" stroke="#0a4f63" stroke-width="2.5"/>
+    <path d="M34 11L40.5 19.5L51 17L48.5 27.5L57 34L48.5 40.5L51 51L40.5 48.5L34 57L27.5 48.5L17 51L19.5 40.5L11 34L19.5 27.5L17 17L27.5 19.5L34 11Z" fill="#ecfeff" stroke="#164e63" stroke-width="2.2" stroke-linejoin="round"/>
+    <circle cx="34" cy="34" r="10.5" fill="#f59e0b" stroke="#164e63" stroke-width="2.2"/>
+    <path d="M30 34H38M34 30V38" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"/>
+</svg></div>
+            <h1 class="gr-splash-title">ضرب‌المثل‌چین</h1>
+            <p class="gr-splash-tagline">واژه‌های گمشده ضرب‌المثل‌های ماندگار ایرانی را از میان گزینه‌ها پیدا کنید و گنجینه ادب فارسی را زنده نگه دارید.</p>
+            <div class="gr-splash-btns">
+                <button type="button" class="gr-pill-primary" onclick="GRGames.enterGame()">ورود به بازی</button>
+                <button type="button" class="gr-pill-outline" onclick="GRGames.openModal('sub')">خرید اشتراک ویژه (۵ دلار ماهانه)</button>
+            </div>
+            <div class="gr-splash-meta">
+                <div>۲۲ سپتامبر ۲۰۲۶ • نسخه اختصاصی فارسی</div>
+                <div>طراحی و ویراستاری: تحریریه بازی‌های گُـلـهاےِ رَنگـارَنـگـــ</div>
+            </div>
+        </div>
+        <div class="gr-splash-bottom-bar" onclick="GRGames.openModal('sub')">
+            <div style="font-size:28px;">👑</div>
+            <div class="gr-splash-bottom-text">
+                <strong>آرشیو کامل + امکانات ویژه اشتراک گلهای رنگارنگ</strong>
+                <span>دسترسی به تمام ۶ بازی، بانک هزاران واژه و معما، تحلیلگر هوشمند و بازی بدون تبلیغات — ماهانه ۵ دلار / سالانه ۵۵ دلار ←</span>
+            </div>
+        </div>
+    </section>
+    
+
+    <!-- محیط اصلی بازی -->
+    <main class="gr-game-workspace" id="grGameWorkspace">
+        <div class="gr-workspace-inner">
+            
+<div class="zm-stage">
+    <div class="zm-progress-row">
+        <div>
+            <span style="font-size:20px; font-weight:900;">ضرب‌المثل‌چین ایرانی</span>
+            <span id="zmCounter" style="font-size:13px; color:var(--muted); font-weight:700; margin-right:8px;"></span>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button type="button" class="gr-btn" onclick="zmHint()">💡 نمایش معنی (راهنما)</button>
+            <button type="button" class="gr-btn primary" onclick="zmNext()">ضرب‌المثل بعدی ←</button>
+        </div>
+    </div>
+
+    <div class="gr-toast" id="zmToast">واژه‌های درست را به ترتیب از پایین انتخاب کنید تا ضرب‌المثل کامل شود.</div>
+
+    <div class="zm-card" id="zmCard"></div>
+
+    <div class="zm-meaning-box" id="zmMeaningBox">
+        <strong>معنی و کاربرد این ضرب‌المثل اصیل:</strong>
+        <span id="zmMeaningText"></span>
+    </div>
+
+    <div class="zm-bank" id="zmBank"></div>
+
+    <div class="gr-action-row">
+        <button type="button" class="gr-btn" onclick="zmClear()">پاک کردن جای‌خالی‌ها</button>
+        <button type="button" class="gr-btn primary" onclick="zmCheck()">بررسی پاسخ ✓</button>
+    </div>
+</div>
+
+        </div>
+    </main>
+
+    <footer class="gr-game-footer">
+        <div>بازی اختصاصی <strong>گُـلـهاےِ رَنگـارَنـگـــ</strong> • <a href="index.html" style="text-decoration:underline;">تالار همه بازی‌ها</a> • <a href="../index.html" style="text-decoration:underline;">صفحه اصلی سایت</a></div>
+    </footer>
+
+    <div id="grModalHost"></div>
+    <script src="games-core.js"></script>
+    <script>
+        
+const ZM_LIST = [{"parts": ["کبوتر", "با", "کبوتر،", "باز", "با", "باز"], "blanks": [3, 5], "decoys": ["عقاب", "شیر", "پرنده", "خروس"], "meaning": "هر کس به طور طبیعی با هم‌نوع و هم‌فکر خودش همنشین می‌شود."}, {"parts": ["آشپز", "که", "دو", "تا", "شد،", "آش", "یا", "شور", "می‌شود", "یا", "بی‌نمک"], "blanks": [5, 7, 10], "decoys": ["سوپ", "شیرین", "تند", "سرد"], "meaning": "وقتی یک کار به دست چند نفر بدون هماهنگی سپرده شود، نتیجه کار خراب می‌شود."}, {"parts": ["از", "کوزه", "همان", "برون", "تراود", "که", "در", "اوست"], "blanks": [1, 4], "decoys": ["چشمه", "می‌ریزد", "سبو", "بجوشد"], "meaning": "رفتار و گفتار هر فرد بازتاب درون، تربیت و شخصیت واقعی اوست."}, {"parts": ["جوجه", "را", "آخر", "پاییز", "می‌شمارند"], "blanks": [0, 3], "decoys": ["مرغ", "زمستان", "بهار", "پرنده"], "meaning": "نباید پیش از پایان کار درباره نتیجه نهایی قضاوت کرد؛ ارزش کار در پایان معلوم می‌شود."}, {"parts": ["دیگ", "به", "دیگ", "می‌گوید", "رویت", "سیاه"], "blanks": [0, 5], "decoys": ["کاسه", "سفید", "کثیف", "تیره"], "meaning": "وقتی کسی که خودش همان عیب را دارد، دیگران را به خاطر آن سرزنش می‌کند."}, {"parts": ["قطره", "قطره", "جمع", "گردد", "وانگهی", "دریا", "شود"], "blanks": [0, 5], "decoys": ["باران", "رودخانه", "چشمه", "اقیانوس"], "meaning": "تلاش‌ها و پس‌اندازهای کوچک اما پیوسته در نهایت به نتیجه‌ای بزرگ می‌رسند."}, {"parts": ["هر", "که", "بامش", "بیش،", "برفش", "بیشتر"], "blanks": [2, 4], "decoys": ["خانه‌اش", "بارانش", "باغش", "کارش"], "meaning": "هرچه ثروت، مقام یا مسئولیت کسی بیشتر باشد، دردسرها و دغدغه‌هایش هم بیشتر است."}, {"parts": ["نابرده", "رنج", "گنج", "میسر", "نمی‌شود"], "blanks": [1, 2], "decoys": ["زحمت", "ثروت", "تلاش", "طلا"], "meaning": "هیچ موفقیت و دستاورد ارزشمندی بدون کوشش و سختی به دست نمی‌آید."}, {"parts": ["درخت", "هرچه", "پربارتر،", "سربه‌زیرتر"], "blanks": [0, 2, 3], "decoys": ["شاخه", "بلندتر", "سرسبزتر", "تکبر"], "meaning": "انسان‌های هرچه داناتر و بزرگ‌تر باشند، فروتن‌تر و متواضع‌ترند."}, {"parts": ["دیوار", "موش", "دارد،", "موش", "هم", "گوش", "دارد"], "blanks": [0, 1, 5], "decoys": ["پنجره", "گربه", "چشم", "صدا"], "meaning": "هنگام گفتن راز باید احتیاط کرد، چون ممکن است کسی پنهانی حرف‌ها را بشنود."}, {"parts": ["آب", "در", "کوزه", "و", "ما", "تشنه", "لبان", "می‌گردیم"], "blanks": [0, 2, 5], "decoys": ["چای", "چاه", "گرسنه", "رود"], "meaning": "گاهی آنچه با زحمت زیاد در دوردست دنبالش هستیم، درست در کنار خودمان است."}, {"parts": ["یک", "دست", "صدا", "ندارد"], "blanks": [1, 2], "decoys": ["پا", "توان", "قدرت", "زور"], "meaning": "برای انجام کارهای بزرگ به همکاری و همیاری دیگران نیاز است."}, {"parts": ["ماهی", "را", "هر", "وقت", "از", "آب", "بگیری", "تازه", "است"], "blanks": [0, 5, 7], "decoys": ["صید", "دریا", "زنده", "خوب"], "meaning": "برای شروع یک کار درست یا ترک عادت اشتباه، هیچ‌وقت دیر نیست."}, {"parts": ["چراغی", "که", "به", "خانه", "رواست", "به", "مسجد", "حرام", "است"], "blanks": [0, 3, 6], "decoys": ["نوری", "کوچه", "بازار", "شمعی"], "meaning": "نخست باید نیاز خانواده و نزدیکان خود را برآورده کرد و سپس به دیگران بخشید."}, {"parts": ["سنگ", "بزرگ", "علامت", "نزدن", "است"], "blanks": [0, 1, 3], "decoys": ["چوب", "سنگین", "شکستن", "بردن"], "meaning": "کسی که شرط‌های ناممکن یا وعده‌های بیش‌ازحد بزرگ می‌دهد، قصد انجام کار را ندارد."}, {"parts": ["سیلی", "نقد", "به", "از", "حلوای", "نسیه", "است"], "blanks": [1, 4, 5], "decoys": ["سریع", "شیرینی", "فردا", "خرما"], "meaning": "چیز کوچک اما قطعی و در دسترس، بهتر از وعده بزرگ و نامطمئن آینده است."}, {"parts": ["آفتاب", "همیشه", "پشت", "ابر", "نمی‌ماند"], "blanks": [0, 3], "decoys": ["خورشید", "کوه", "ماه", "پرده"], "meaning": "حقیقت سرانجام آشکار می‌شود و روزهای سخت همیشگی نیستند."}, {"parts": ["باد", "آورده", "را", "باد", "می‌برد"], "blanks": [0, 3], "decoys": ["آب", "طوفان", "سیل", "زمان"], "meaning": "ثروتی که بدون زحمت و به آسانی به دست آید، به همان آسانی هم از دست می‌رود."}, {"parts": ["کوه", "به", "کوه", "نمی‌رسد،", "آدم", "به", "آدم", "می‌رسد"], "blanks": [0, 4], "decoys": ["دریا", "دوست", "دشت", "مردم"], "meaning": "دنیا کوچک است و انسان‌ها دوباره سر راه یکدیگر قرار می‌گیرند؛ پس باید خوش‌رفتار بود."}, {"parts": ["شنیدن", "کی", "بود", "مانند", "دیدن"], "blanks": [0, 4], "decoys": ["گفتن", "خواندن", "دانستن", "رفتن"], "meaning": "مشاهده مستقیم یک واقعیت بسیار مطمئن‌تر و اثرگذارتر از شنیدن وصف آن است."}, {"parts": ["از", "ماست", "که", "بر", "ماست"], "blanks": [1, 4], "decoys": ["باد", "خاک", "دست", "کار"], "meaning": "بسیاری از مشکلات و گرفتاری‌های ما نتیجه تصمیم‌ها و اشتباهات خودمان است."}, {"parts": ["تا", "تنور", "داغ", "است", "نان", "را", "بچسبان"], "blanks": [1, 2, 4], "decoys": ["آتش", "گرم", "خمیر", "چای"], "meaning": "باید از فرصت مناسب تا زمانی که فراهم است نهایت استفاده را برد."}, {"parts": ["پایت", "را", "به", "اندازه", "گلیمت", "دراز", "کن"], "blanks": [0, 4], "decoys": ["دستت", "فرشت", "اتاق", "جیب"], "meaning": "هر کس باید به اندازه توان مالی و امکانات واقعی خود خرج کند و توقع داشته باشد."}, {"parts": ["مار", "گزیده", "از", "ریسمان", "سیاه", "و", "سفید", "می‌ترسد"], "blanks": [0, 3, 4], "decoys": ["عقرب", "طناب", "سبز", "چوب"], "meaning": "کسی که یک بار آسیب جدی دیده، پس از آن حتی از چیزهای بی‌خطرِ شبیه به آن هم می‌ترسد."}, {"parts": ["عقل", "سالم", "در", "بدن", "سالم", "است"], "blanks": [0, 3], "decoys": ["ذهن", "روح", "قلب", "فکر"], "meaning": "تندرستی جسم نقش مستقیمی در شادابی، هوشیاری و آرامش ذهن دارد."}];
+let zmIdx = 0, zmFilled = [], zmSolved = false, zmOptions = [];
+
+function zmToast(msg, cls) {
+    const el = document.getElementById('zmToast');
+    el.textContent = msg;
+    el.className = 'gr-toast' + (cls ? ' ' + cls : '');
+}
+
+function zmInit() {
+    const pr = ZM_LIST[zmIdx];
+    zmSolved = false;
+    zmFilled = pr.blanks.map(() => null);
+    document.getElementById('zmCounter').textContent = 'معمای ' + GRGames.toFaNum(zmIdx + 1) + ' از ' + GRGames.toFaNum(ZM_LIST.length);
+    document.getElementById('zmMeaningBox').style.display = 'none';
+    const correctWords = pr.blanks.map(bi => pr.parts[bi]);
+    zmOptions = [...correctWords, ...pr.decoys].sort(() => Math.random() - 0.5);
+    zmRender();
+    zmToast('جای‌خالی‌ها را با واژه‌های درست پر کنید. برای حذف یک واژه روی همان جای‌خالی کلیک کنید.');
+}
+
+function zmRender(stateMode) {
+    const pr = ZM_LIST[zmIdx];
+    const card = document.getElementById('zmCard');
+    card.innerHTML = '';
+    pr.parts.forEach((word, pi) => {
+        const bPos = pr.blanks.indexOf(pi);
+        if (bPos === -1) {
+            const sp = document.createElement('span');
+            sp.textContent = word + ' ';
+            card.appendChild(sp);
+        } else {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            const val = zmFilled[bPos];
+            let cls = 'zm-blank' + (val !== null ? ' filled' : '');
+            if (stateMode === 'check' && val !== null) {
+                cls += (zmOptions[val] === word ? ' ok' : ' err');
+            }
+            btn.className = cls;
+            btn.textContent = val !== null ? zmOptions[val] : '.....';
+            btn.onclick = () => {
+                if (zmSolved) return;
+                if (zmFilled[bPos] !== null) {
+                    zmFilled[bPos] = null;
+                    GRGames.playTone('tap');
+                    zmRender();
+                }
+            };
+            card.appendChild(btn);
+            card.appendChild(document.createTextNode(' '));
+        }
+    });
+
+    const bank = document.getElementById('zmBank');
+    bank.innerHTML = '';
+    zmOptions.forEach((opt, oi) => {
+        const chip = document.createElement('button');
+        chip.type = 'button';
+        chip.className = 'zm-chip' + (zmFilled.includes(oi) ? ' used' : '');
+        chip.textContent = opt;
+        chip.onclick = () => {
+            if (zmSolved) return;
+            const nextEmpty = zmFilled.indexOf(null);
+            if (nextEmpty === -1) { zmToast('تمام جای‌خالی‌ها پر شده‌اند؛ «بررسی پاسخ» را بزنید.', 'err'); return; }
+            zmFilled[nextEmpty] = oi;
+            GRGames.playTone('tap');
+            zmRender();
+        };
+        bank.appendChild(chip);
+    });
+}
+
+function zmClear() {
+    if (zmSolved) return;
+    zmFilled = zmFilled.map(() => null);
+    GRGames.playTone('tap');
+    zmRender();
+}
+
+function zmHint() {
+    const pr = ZM_LIST[zmIdx];
+    document.getElementById('zmMeaningText').textContent = pr.meaning;
+    document.getElementById('zmMeaningBox').style.display = 'block';
+    GRGames.playTone('tap');
+}
+
+function zmCheck() {
+    if (zmSolved) return;
+    if (zmFilled.includes(null)) { zmToast('لطفاً ابتدا همه جای‌خالی‌ها را پر کنید.', 'err'); GRGames.playTone('err'); return; }
+    const pr = ZM_LIST[zmIdx];
+    const allOk = pr.blanks.every((pi, bi) => zmOptions[zmFilled[bi]] === pr.parts[pi]);
+    zmRender('check');
+    if (allOk) {
+        zmSolved = true;
+        GRGames.addScore('zarbolmasal', 25, true);
+        GRGames.playTone('win');
+        document.getElementById('zmMeaningText').textContent = pr.meaning;
+        document.getElementById('zmMeaningBox').style.display = 'block';
+        zmToast('آفرین! ضرب‌المثل را کاملاً درست ساختید (+۲۵ امتیاز).', 'ok');
+    } else {
+        GRGames.playTone('err');
+        zmToast('یک یا چند واژه اشتباه (قرمز) است؛ روی جای‌خالی قرمز بزنید تا عوضش کنید.', 'err');
+    }
+}
+
+function zmNext() {
+    zmIdx = (zmIdx + 1) % ZM_LIST.length;
+    zmInit();
+    GRGames.playTone('tap');
+}
+
+GRGames.init({
+    id: 'zarbolmasal',
+    name: 'ضرب‌المثل‌چین',
+    premium: false,
+    onEnter: zmInit,
+    vipPerks: [
+        '<strong>آرشیو ۵۰۰ ضرب‌المثل کهن ایرانی:</strong> شامل ضرب‌المثل‌های آذربایجانی، شیرازی، خراسانی و ادبیات کلاسیک.',
+        '<strong>حالت مسابقه زمانی و داستان ریشه:</strong> روایت تاریخی پیدایش هر ضرب‌المثل همراه با جدول رده‌بندی روزانه.'
+    ],
+    tutorial: [
+        {
+            html: '<p style="font-size:14.5px; margin-bottom:12px;">در بازی اصیل <strong>ضرب‌المثل‌چین</strong>، یکی از ضرب‌المثل‌های ماندگار فارسی با ۲ یا ۳ جای‌خالی نمایش داده می‌شود.</p>' +
+                  '<p style="font-size:14px; color:var(--text); line-height:1.9;">از میان واژه‌های پیشنهادی پایین صفحه (که چند واژه فریبنده و هم‌معنی هم بین آن‌هاست)، کلمات دقیق ضرب‌المثل را به ترتیب لمس کنید تا در جای‌خالی‌ها قرار گیرند.</p>'
+        },
+        {
+            html: '<p style="font-size:14.5px; margin-bottom:10px;"><strong>نحوه ویرایش و امتیازگیری:</strong></p>' +
+                  '<ul style="padding-right:20px; font-size:14px; line-height:2; color:var(--text);">' +
+                  '<li>اگر خواستید واژه‌ای را عوض کنید، کافی است روی همان کادر رنگی در متن بزنید تا به پایین برگردد.</li>' +
+                  '<li>با هر پاسخ درست <strong>۲۵ امتیاز روزانه</strong> می‌گیرید و توضیح کامل و کاربرد ضرب‌المثل برایتان باز می‌شود.</li>' +
+                  '<li>اگر در ضرب‌المثلی تردید داشتید، دکمه «نمایش معنی» شما را به جواب درست راهنمایی می‌کند.</li>' +
+                  '</ul>'
+        }
+    ],
+    tips: [
+        { title: '۱. به آهنگ و قافیه ضرب‌المثل دقت کنید', text: 'بخش بزرگی از ضرب‌المثل‌های ایرانی سجع و قافیه دارند (مانند «رنج و گنج»، «موش و گوش»، «بامش بیش و برفش بیشتر»). گوش دادن به آهنگ جمله اغلب سریع‌ترین راه یافتن کلمه درست است.' },
+        { title: '۲. مراقب واژه‌های مترادف فریبنده باشید', text: 'در بانک کلمات معمولاً یک مترادف نزدیک قرار داده شده (مثلاً «خورشید» به جای «آفتاب» یا «طناب» به جای «ریسمان»). دقیقاً شکل رایج و اصیل مثل را انتخاب کنید.' },
+        { title: '۳. ابتدا جای‌خالی قطعی را پر کنید', text: 'اگر جای‌خالی دوم یا سوم را مطمئن هستید، می‌توانید کل جمله را در ذهن تکرار کنید تا واژه اول خودش را نشان دهد.' },
+        { title: '۴. از دکمه نمایش معنی کمک بگیرید', text: 'خواندن معنی ضرب‌المثل بدون کم کردن امتیاز، تصویر ذهنی مثل را در خاطرتان زنده می‌کند.' },
+        { title: '۵. گنجینه فرهنگ عامه را مرور کنید', text: 'این بازی شامل ۲۵ ضرب‌المثل پرکاربرد فارسی است؛ پس از حل هر کدام می‌توانید برای مرور با دوستان در واتساپ به اشتراک بگذارید.' }
+    ]
+});
+
+    </script>
+</body>
+</html>

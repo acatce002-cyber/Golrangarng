@@ -1,0 +1,686 @@
+@font-face {
+    font-family: 'IRANSans';
+    src: url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Regular.woff2') format('woff2');
+    font-weight: normal; font-style: normal; font-display: swap;
+}
+@font-face {
+    font-family: 'IRANSans';
+    src: url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Bold.woff2') format('woff2');
+    font-weight: bold; font-style: normal; font-display: swap;
+}
+
+:root {
+    --bg: #f6f7f9;
+    --surface: #ffffff;
+    --surface-2: #f1f3f6;
+    --ink: #121212;
+    --text: #2a2d34;
+    --muted: #616773;
+    --border: #e1e4ea;
+    --accent: #121212;
+    --brand-gold: #d97706;
+    --green: #2ea463;
+    --yellow: #e0a81e;
+    --gray: #71767d;
+    --danger: #d93025;
+    --shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+    --splash-bg: linear-gradient(145deg, #ecfdf5 0%, #d1fae5 100%);
+    --splash-ink: #0c2c1d;
+    --game-bg-pattern: radial-gradient(circle at 12% 15%, rgba(16, 185, 129, 0.07) 0%, transparent 42%), radial-gradient(circle at 88% 85%, rgba(245, 158, 11, 0.07) 0%, transparent 45%);
+}
+
+[data-theme="dark"] {
+    --bg: #0f1115;
+    --surface: #181c23;
+    --surface-2: #222833;
+    --ink: #f3f5f8;
+    --text: #d6dbe3;
+    --muted: #98a2b3;
+    --border: #2c3340;
+    --accent: #f3f5f8;
+    --gray: #4b525e;
+    --shadow: 0 14px 36px rgba(0, 0, 0, 0.48);
+    --game-bg-pattern: radial-gradient(circle at 14% 16%, rgba(56, 189, 248, 0.08) 0%, transparent 42%), radial-gradient(circle at 86% 84%, rgba(245, 158, 11, 0.08) 0%, transparent 45%);
+}
+
+[data-contrast="high"] {
+    --green: #0066cc;
+    --yellow: #f97316;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+    background-color: var(--bg);
+    background-image: var(--game-bg-pattern);
+    background-attachment: fixed;
+    color: var(--ink);
+    font-family: 'Vazirmatn', 'IRANSans', Tahoma, Arial, sans-serif;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+body { min-height: 100vh; display: flex; flex-direction: column; }
+a { color: inherit; text-decoration: none; }
+button, input { font-family: inherit; }
+
+/* ========================================== */
+/* نوار تبلیغ اشتراک بالای صفحه (مانند نمونه) */
+/* ========================================== */
+.gr-promo-ribbon {
+    background: linear-gradient(90deg, #166534, #15803d, #166534);
+    color: #ffffff;
+    font-size: 12.5px;
+    font-weight: 800;
+    text-align: center;
+    padding: 8px 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: filter 0.2s;
+}
+.gr-promo-ribbon:hover { filter: brightness(1.08); }
+.gr-promo-ribbon .rib-badge {
+    background: #fbbf24;
+    color: #121212;
+    padding: 1px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 900;
+}
+
+/* ========================================== */
+/* نوار ابزار بالای بازی (امتیاز، اشتراک، لامپ، راهنما، تنظیمات) */
+/* ========================================== */
+.gr-game-topbar {
+    position: sticky;
+    top: 0;
+    z-index: 120;
+    background-color: var(--surface);
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+}
+.gr-topbar-inner {
+    width: 100%;
+    padding: 10px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+.gr-top-right, .gr-top-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.gr-top-center {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-width: 0;
+}
+.gr-top-logo {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+    border-radius: 6px;
+}
+.gr-top-brand {
+    font-size: 17px;
+    font-weight: 900;
+    color: var(--ink);
+    white-space: nowrap;
+}
+.gr-top-sep { color: var(--border); font-weight: 400; }
+.gr-top-game-name {
+    font-size: 15px;
+    font-weight: 800;
+    color: var(--muted);
+    white-space: nowrap;
+}
+
+.gr-icon-btn {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background-color: var(--surface-2);
+    color: var(--ink);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.18s ease;
+    position: relative;
+}
+.gr-icon-btn:hover {
+    border-color: var(--ink);
+    transform: translateY(-1px);
+}
+.gr-icon-btn svg { width: 19px; height: 19px; stroke: currentColor; fill: none; stroke-width: 2; }
+.gr-icon-btn.lamp-btn { color: #d97706; border-color: rgba(217, 119, 6, 0.35); background: rgba(251, 191, 36, 0.12); }
+
+.gr-score-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    height: 38px;
+    padding: 0 12px;
+    border-radius: 20px;
+    border: 1px solid var(--border);
+    background-color: var(--surface-2);
+    color: var(--ink);
+    font-size: 12.5px;
+    font-weight: 800;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.18s;
+}
+.gr-score-pill:hover { border-color: var(--ink); }
+.gr-score-pill .star { color: #f59e0b; font-size: 14px; }
+
+.gr-sub-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    height: 38px;
+    padding: 0 14px;
+    border-radius: 20px;
+    border: 1.5px solid var(--ink);
+    background-color: var(--ink);
+    color: var(--surface);
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.2s;
+}
+.gr-sub-pill:hover { opacity: 0.86; transform: translateY(-1px); }
+.gr-sub-pill.vip-active {
+    background: linear-gradient(135deg, #d97706, #f59e0b);
+    border-color: #d97706;
+    color: #121212;
+}
+
+/* منوی کشویی بازی‌ها */
+.gr-drawer-bg {
+    position: fixed; inset: 0; background: rgba(0,0,0,0.48);
+    opacity: 0; visibility: hidden; transition: 0.25s; z-index: 300;
+}
+.gr-drawer-bg.open { opacity: 1; visibility: visible; }
+.gr-drawer {
+    position: fixed; top: 0; right: 0; width: 320px; max-width: 88vw; height: 100vh;
+    background: var(--surface); color: var(--ink); z-index: 310;
+    transform: translateX(100%); transition: transform 0.28s cubic-bezier(0.22,1,0.36,1);
+    display: flex; flex-direction: column; box-shadow: -10px 0 36px rgba(0,0,0,0.22);
+}
+.gr-drawer.open { transform: translateX(0); }
+.gr-drawer-head {
+    padding: 16px 18px; border-bottom: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: space-between;
+}
+.gr-drawer-body { flex: 1; overflow-y: auto; padding: 12px; display: flex; flex-direction: column; gap: 6px; }
+.gr-drawer-link {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    padding: 11px 12px; border-radius: 10px; border: 1px solid transparent;
+    font-size: 14px; font-weight: 800; transition: all 0.16s;
+}
+.gr-drawer-link:hover { background: var(--surface-2); border-color: var(--border); }
+.gr-drawer-link.current { background: var(--surface-2); border-color: var(--ink); }
+.gr-tag-free { font-size: 10.5px; font-weight: 800; padding: 2px 8px; border-radius: 12px; background: rgba(46,164,99,0.16); color: #15803d; }
+.gr-tag-vip  { font-size: 10.5px; font-weight: 800; padding: 2px 8px; border-radius: 12px; background: rgba(245,158,11,0.18); color: #b45309; }
+[data-theme="dark"] .gr-tag-free { color: #6ee7b7; }
+[data-theme="dark"] .gr-tag-vip  { color: #fcd34d; }
+
+/* ========================================== */
+/* صفحه خوش‌آمدگویی رنگی پیش از ورود (الهام از 23801.jpg) */
+/* ========================================== */
+.gr-splash-screen {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: var(--splash-bg);
+    color: var(--splash-ink);
+    min-height: calc(100vh - 96px);
+    position: relative;
+    overflow: hidden;
+}
+.gr-splash-center {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 42px 20px 30px 20px;
+    max-width: 640px;
+    margin: 0 auto;
+    width: 100%;
+}
+.gr-splash-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 800;
+    background: rgba(255,255,255,0.72);
+    color: #121212;
+    margin-bottom: 16px;
+    border: 1px solid rgba(0,0,0,0.08);
+}
+.gr-splash-icon {
+    width: 92px;
+    height: 92px;
+    margin-bottom: 18px;
+    filter: drop-shadow(0 10px 18px rgba(0,0,0,0.14));
+}
+.gr-splash-icon svg { width: 100%; height: 100%; display: block; }
+.gr-splash-title {
+    font-size: 38px;
+    font-weight: 900;
+    line-height: 1.3;
+    margin-bottom: 10px;
+}
+.gr-splash-tagline {
+    font-size: 18px;
+    font-weight: 600;
+    opacity: 0.9;
+    line-height: 1.7;
+    margin-bottom: 28px;
+    max-width: 480px;
+}
+.gr-splash-btns {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    max-width: 310px;
+    margin-bottom: 24px;
+}
+.gr-pill-primary {
+    width: 100%;
+    padding: 14px 24px;
+    border-radius: 999px;
+    border: 2px solid #121212;
+    background-color: #121212;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 900;
+    cursor: pointer;
+    transition: transform 0.18s, box-shadow 0.18s, opacity 0.18s;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.16);
+}
+.gr-pill-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 26px rgba(0,0,0,0.22); }
+.gr-pill-outline {
+    width: 100%;
+    padding: 13px 24px;
+    border-radius: 999px;
+    border: 2px solid #121212;
+    background-color: rgba(255,255,255,0.45);
+    color: #121212;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: background-color 0.18s, transform 0.18s;
+}
+.gr-pill-outline:hover { background-color: rgba(255,255,255,0.85); transform: translateY(-1px); }
+
+.gr-splash-meta {
+    font-size: 13px;
+    font-weight: 700;
+    opacity: 0.82;
+    line-height: 1.8;
+}
+.gr-splash-bottom-bar {
+    background-color: var(--surface);
+    color: var(--ink);
+    border-top: 1px solid var(--border);
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+.gr-splash-bottom-bar:hover { background-color: var(--surface-2); }
+.gr-splash-bottom-text { text-align: right; max-width: 580px; }
+.gr-splash-bottom-text strong { display: block; font-size: 14.5px; color: var(--ink); }
+.gr-splash-bottom-text span { font-size: 13px; color: var(--muted); }
+
+/* ========================================== */
+/* صفحه قفل اشتراک (ویژه ۳ بازی پولی — الهام از 23807.jpg) */
+/* ========================================== */
+.gr-paywall-screen {
+    display: none;
+    flex: 1;
+    background: var(--surface);
+    padding: 36px 20px 56px 20px;
+}
+.gr-paywall-card {
+    max-width: 780px;
+    margin: 0 auto;
+    text-align: center;
+}
+.gr-paywall-lock-pill {
+    display: inline-flex; align-items: center; gap: 7px;
+    padding: 5px 15px; border-radius: 20px;
+    background: rgba(245,158,11,0.16); color: #b45309;
+    font-size: 12.5px; font-weight: 900; margin-bottom: 14px;
+}
+[data-theme="dark"] .gr-paywall-lock-pill { color: #fcd34d; }
+.gr-paywall-title { font-size: 32px; font-weight: 900; margin-bottom: 10px; line-height: 1.35; }
+.gr-paywall-desc { font-size: 16px; color: var(--muted); max-width: 600px; margin: 0 auto 26px auto; line-height: 1.85; }
+
+/* جعبه کد فعال‌سازی اشتراک */
+.gr-code-box {
+    max-width: 480px;
+    margin: 0 auto 28px auto;
+    padding: 20px;
+    border-radius: 14px;
+    background: var(--surface-2);
+    border: 1.5px dashed var(--border);
+    text-align: right;
+}
+.gr-code-box label { display: block; font-size: 13.5px; font-weight: 800; margin-bottom: 8px; color: var(--ink); }
+.gr-code-row { display: flex; gap: 8px; }
+.gr-code-input {
+    flex: 1; padding: 11px 14px; border-radius: 8px;
+    border: 1.5px solid var(--border); background: var(--surface); color: var(--ink);
+    font-size: 14px; font-weight: 700; direction: ltr; text-align: center;
+}
+.gr-code-input:focus { outline: none; border-color: var(--ink); }
+.gr-code-btn {
+    padding: 11px 18px; border-radius: 8px; border: none;
+    background: var(--ink); color: var(--surface); font-size: 13.5px; font-weight: 800; cursor: pointer;
+    white-space: nowrap;
+}
+.gr-code-msg { margin-top: 9px; font-size: 12.5px; font-weight: 700; min-height: 20px; }
+.gr-code-msg.err { color: var(--danger); }
+.gr-code-msg.ok  { color: var(--green); }
+
+/* کارت‌های تعرفه ۵ دلار ماهانه / ۵۵ دلار سالانه */
+.gr-plans-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin: 18px 0 22px 0;
+    text-align: right;
+}
+.gr-plan-card {
+    padding: 18px;
+    border-radius: 14px;
+    border: 1.5px solid var(--border);
+    background: var(--surface);
+    position: relative;
+}
+.gr-plan-card.best {
+    border-color: #d97706;
+    background: linear-gradient(155deg, rgba(251,191,36,0.12), var(--surface));
+}
+.gr-plan-ribbon {
+    position: absolute; top: -11px; left: 16px;
+    background: #d97706; color: #fff; font-size: 11px; font-weight: 900;
+    padding: 2px 10px; border-radius: 12px;
+}
+.gr-plan-name { font-size: 15px; font-weight: 900; margin-bottom: 4px; }
+.gr-plan-price { font-size: 26px; font-weight: 900; color: var(--ink); line-height: 1.2; margin-bottom: 4px; }
+.gr-plan-price small { font-size: 13px; font-weight: 700; color: var(--muted); }
+.gr-plan-note { font-size: 12.5px; color: var(--muted); line-height: 1.65; }
+
+.gr-benefits-list {
+    list-style: none;
+    text-align: right;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 16px;
+    margin: 16px 0 22px 0;
+    padding: 18px;
+    border-radius: 12px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+}
+.gr-benefits-list li {
+    font-size: 13.5px;
+    color: var(--text);
+    line-height: 1.7;
+    padding-right: 22px;
+    position: relative;
+}
+.gr-benefits-list li::before {
+    content: '✓';
+    position: absolute; right: 0; top: 0;
+    color: var(--green); font-weight: 900;
+}
+
+.gr-whatsapp-buy-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    max-width: 440px;
+    padding: 15px 24px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #16a34a, #15803d);
+    color: #ffffff !important;
+    font-size: 15.5px;
+    font-weight: 900;
+    box-shadow: 0 10px 24px rgba(22, 163, 74, 0.28);
+    transition: transform 0.18s, filter 0.18s;
+}
+.gr-whatsapp-buy-btn:hover { transform: translateY(-2px); filter: brightness(1.06); }
+.gr-whatsapp-buy-btn svg { width: 20px; height: 20px; fill: currentColor; }
+
+/* ========================================== */
+/* محیط اصلی بازی (فول‌عرض دسکتاپ + بهینه موبایل) */
+/* ========================================== */
+.gr-game-workspace {
+    display: none;
+    flex: 1;
+    width: 100%;
+    padding: 24px 28px 44px 28px;
+}
+.gr-workspace-inner {
+    max-width: 1040px;
+    margin: 0 auto;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px 28px 30px 28px;
+    box-shadow: var(--shadow);
+}
+.gr-toast {
+    min-height: 40px;
+    max-width: 640px;
+    margin: 0 auto 16px auto;
+    padding: 8px 16px;
+    border-radius: 10px;
+    font-size: 13.5px;
+    font-weight: 800;
+    text-align: center;
+    background: var(--surface-2);
+    color: var(--ink);
+    border: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.gr-toast.ok  { background: rgba(46,164,99,0.14); color: #166534; border-color: rgba(46,164,99,0.35); }
+.gr-toast.err { background: rgba(217,48,37,0.12); color: #b91c1c; border-color: rgba(217,48,37,0.35); }
+[data-theme="dark"] .gr-toast.ok  { color: #6ee7b7; }
+[data-theme="dark"] .gr-toast.err { color: #fca5a5; }
+
+.gr-action-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+.gr-btn {
+    padding: 9px 16px;
+    border-radius: 8px;
+    border: 1.5px solid var(--border);
+    background: var(--surface-2);
+    color: var(--ink);
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: all 0.16s;
+}
+.gr-btn:hover { border-color: var(--ink); transform: translateY(-1px); }
+.gr-btn.primary { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+
+/* کیبورد فارسی مشترک */
+.fa-keyboard { max-width: 720px; margin: 16px auto 0 auto; display: flex; flex-direction: column; gap: 7px; }
+.fa-kb-row { display: flex; justify-content: center; gap: 5px; }
+.fa-key {
+    min-width: 28px; height: 46px; padding: 0 6px; border: 1px solid var(--border);
+    border-radius: 8px; background: var(--surface-2); color: var(--ink);
+    font-size: 15px; font-weight: 800; cursor: pointer; flex: 1; max-width: 54px;
+    display: inline-flex; align-items: center; justify-content: center;
+    transition: transform 0.1s, background-color 0.18s;
+}
+.fa-key:active { transform: scale(0.94); }
+.fa-key.wide { max-width: 96px; flex: 1.8; font-size: 13px; }
+.fa-key.enter-key { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+.fa-key.correct { background: var(--green); border-color: var(--green); color: #fff; }
+.fa-key.present { background: var(--yellow); border-color: var(--yellow); color: #fff; }
+.fa-key.absent  { background: var(--gray); border-color: var(--gray); color: #fff; }
+
+/* ========================================== */
+/* مودال‌های استاندارد (آموزش ۲ مرحله‌ای، نکات لامپ، تنظیمات، آمار، اشتراک) */
+/* ========================================== */
+.gr-modal-backdrop {
+    position: fixed; inset: 0; background: rgba(10, 14, 22, 0.62);
+    backdrop-filter: blur(3px);
+    display: none; align-items: center; justify-content: center;
+    padding: 16px; z-index: 400;
+}
+.gr-modal-backdrop.open { display: flex; }
+.gr-modal {
+    background: var(--surface);
+    color: var(--ink);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    max-width: 580px;
+    width: 100%;
+    max-height: 88vh;
+    overflow-y: auto;
+    padding: 24px 24px 22px 24px;
+    box-shadow: 0 24px 60px rgba(0,0,0,0.34);
+    text-align: right;
+    position: relative;
+}
+.gr-modal.wide { max-width: 720px; }
+.gr-modal-head {
+    display: flex; align-items: center; justify-content: space-between;
+    padding-bottom: 12px; margin-bottom: 16px; border-bottom: 1px solid var(--border);
+}
+.gr-modal-title { font-size: 19px; font-weight: 900; display: inline-flex; align-items: center; gap: 8px; }
+.gr-modal-close {
+    width: 34px; height: 34px; border-radius: 8px; border: 1px solid var(--border);
+    background: var(--surface-2); color: var(--ink); font-size: 20px; cursor: pointer;
+    display: inline-flex; align-items: center; justify-content: center;
+}
+
+/* سوییچ‌های تنظیمات */
+.gr-setting-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 14px;
+    padding: 14px 0; border-bottom: 1px solid var(--border);
+}
+.gr-setting-row:last-child { border-bottom: none; }
+.gr-setting-info strong { display: block; font-size: 14.5px; margin-bottom: 2px; }
+.gr-setting-info span { font-size: 12.5px; color: var(--muted); }
+.gr-toggle {
+    position: relative; width: 48px; height: 26px; flex-shrink: 0;
+}
+.gr-toggle input { opacity: 0; width: 0; height: 0; }
+.gr-toggle-slider {
+    position: absolute; inset: 0; border-radius: 999px;
+    background: #cbd5e1; cursor: pointer; transition: 0.25s;
+}
+.gr-toggle-slider::before {
+    content: ''; position: absolute; width: 20px; height: 20px; border-radius: 50%;
+    left: 3px; top: 3px; background: #fff; transition: 0.25s;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+.gr-toggle input:checked + .gr-toggle-slider { background: #16a34a; }
+.gr-toggle input:checked + .gr-toggle-slider::before { transform: translateX(22px); }
+
+/* آمار و امتیازات روزانه */
+.gr-stats-grid {
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px;
+    margin-bottom: 18px;
+}
+.gr-stat-card {
+    background: var(--surface-2); border: 1px solid var(--border);
+    border-radius: 12px; padding: 14px 8px; text-align: center;
+}
+.gr-stat-num { font-size: 24px; font-weight: 900; line-height: 1.2; color: var(--ink); }
+.gr-stat-lbl { font-size: 11.5px; color: var(--muted); font-weight: 700; margin-top: 4px; }
+
+.gr-badges-grid {
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px;
+    margin-top: 12px;
+}
+.gr-badge-item {
+    padding: 12px 10px; border-radius: 10px; text-align: center;
+    border: 1px solid var(--border); background: var(--surface-2);
+    opacity: 0.45;
+}
+.gr-badge-item.earned { opacity: 1; border-color: #f59e0b; background: rgba(251,191,36,0.12); }
+.gr-badge-emoji { font-size: 24px; display: block; margin-bottom: 4px; }
+.gr-badge-name { font-size: 12px; font-weight: 800; }
+
+/* نکات لامپ */
+.gr-tip-card {
+    padding: 13px 15px; border-radius: 10px; background: var(--surface-2);
+    border: 1px solid var(--border); border-right: 4px solid #d97706;
+    margin-bottom: 10px;
+}
+.gr-tip-card strong { display: block; font-size: 14px; margin-bottom: 3px; color: var(--ink); }
+.gr-tip-card p { font-size: 13px; color: var(--text); line-height: 1.75; }
+
+/* آموزش ۲ مرحله‌ای */
+.gr-tut-step-dots { display: flex; justify-content: center; gap: 8px; margin-bottom: 14px; }
+.gr-tut-dot { width: 28px; height: 5px; border-radius: 4px; background: var(--border); }
+.gr-tut-dot.active { background: var(--ink); }
+.gr-tut-footer { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--border); }
+
+/* فوتر مینیمال بازی‌ها */
+.gr-game-footer {
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    padding: 18px 24px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: auto;
+}
+
+/* واکنش‌گرا موبایل */
+@media (max-width: 720px) {
+    .gr-topbar-inner { padding: 8px 12px; gap: 6px; }
+    .gr-top-brand { font-size: 14px; }
+    .gr-top-game-name, .gr-top-sep { display: none; }
+    .gr-score-pill { padding: 0 9px; font-size: 11.5px; height: 34px; }
+    .gr-sub-pill { padding: 0 10px; font-size: 11px; height: 34px; }
+    .gr-icon-btn { width: 34px; height: 34px; }
+    .gr-game-workspace { padding: 14px 10px 30px 10px; }
+    .gr-workspace-inner { padding: 16px 12px 22px 12px; border-radius: 12px; }
+    .gr-splash-title { font-size: 28px; }
+    .gr-splash-tagline { font-size: 15px; }
+    .gr-plans-grid, .gr-benefits-list { grid-template-columns: 1fr; }
+    .gr-stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .gr-badges-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .fa-key { height: 42px; font-size: 13px; padding: 0 2px; min-width: 23px; }
+}

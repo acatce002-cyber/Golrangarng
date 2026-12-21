@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="بازی محبوب و خاطره‌انگیز ایرانی اسم‌فامیل در ۶ دسته‌بندی با امتیازدهی هوشمند | بازی‌های اختصاصی گُـلـهاےِ رَنگـارَنـگـــ">
+    <link rel="icon" type="image/png" href="../products/icon-512.png?v=2">
+    <link rel="apple-touch-icon" href="../products/icon-512.png?v=2">
+    <title>اسم‌فامیل روزانه | بازی‌های گُـلـهاےِ رَنگـارَنـگـــ</title>
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="games-core.css">
+    <style>
+        :root { --splash-bg: linear-gradient(155deg, #ffe4e6 0%, #fda4af 100%); --splash-ink: #4c0519; }
+        
+.ef-top-strip {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px;
+    padding-bottom: 16px; margin-bottom: 20px; border-bottom: 1px solid var(--border);
+}
+.ef-letter-badge {
+    display: inline-flex; align-items: center; gap: 12px;
+}
+.ef-letter-circle {
+    width: 62px; height: 62px; border-radius: 16px;
+    background: linear-gradient(135deg, #be123c, #e11d48);
+    color: #fff; font-size: 32px; font-weight: 900;
+    display: inline-flex; align-items: center; justify-content: center;
+    box-shadow: 0 8px 20px rgba(190, 18, 60, 0.25);
+}
+.ef-timer-pill {
+    font-size: 16px; font-weight: 900; padding: 8px 16px; border-radius: 10px;
+    background: var(--surface-2); border: 1.5px solid var(--border); min-width: 110px; text-align: center;
+}
+.ef-timer-pill.low { color: #dc2626; border-color: #dc2626; background: rgba(220,38,38,0.1); }
+.ef-form-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px;
+    margin-bottom: 22px;
+}
+.ef-field {
+    background: var(--surface-2); border: 1.5px solid var(--border);
+    border-radius: 12px; padding: 13px 14px; text-align: right;
+    transition: border-color 0.2s;
+}
+.ef-field.ok  { border-color: var(--green); background: rgba(46,164,99,0.08); }
+.ef-field.mid { border-color: var(--yellow); background: rgba(224,168,30,0.09); }
+.ef-field.err { border-color: var(--danger); background: rgba(217,48,37,0.07); }
+.ef-field label {
+    display: flex; align-items: center; justify-content: space-between;
+    font-size: 14px; font-weight: 900; margin-bottom: 8px;
+}
+.ef-field input {
+    width: 100%; padding: 10px 12px; border-radius: 8px;
+    border: 1.5px solid var(--border); background: var(--surface); color: var(--ink);
+    font-size: 15px; font-weight: 700;
+}
+.ef-field input:focus { outline: none; border-color: #be123c; }
+.ef-field-note { margin-top: 6px; font-size: 12px; font-weight: 700; color: var(--muted); min-height: 18px; }
+@media (max-width: 640px) { .ef-form-grid { grid-template-columns: 1fr; } }
+
+    </style>
+</head>
+<body>
+    <div id="grChromeHost"></div>
+
+    <!-- صفحه خوش‌آمدگویی پیش از ورود به بازی -->
+    <section class="gr-splash-screen" id="grSplashScreen">
+        <div class="gr-splash-center">
+            <span class="gr-splash-badge">بازی محبوب ایرانی • رایگان</span>
+            <div class="gr-splash-icon"><svg viewBox="0 0 68 68" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect x="4" y="4" width="60" height="60" rx="16" fill="#fff1f2" stroke="#be123c" stroke-width="2.5"/>
+    <rect x="14" y="13" width="40" height="42" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="2.4"/>
+    <rect x="14" y="13" width="40" height="11" rx="5" fill="#be123c"/>
+    <circle cx="22" cy="18.5" r="2" fill="#ffffff"/>
+    <circle cx="34" cy="18.5" r="2" fill="#ffffff"/>
+    <circle cx="46" cy="18.5" r="2" fill="#ffffff"/>
+    <line x1="21" y1="32" x2="47" y2="32" stroke="#1f2937" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="21" y1="40" x2="42" y2="40" stroke="#e11d48" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="21" y1="48" x2="36" y2="48" stroke="#1f2937" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="47" cy="46" r="5" fill="#f59e0b" stroke="#1f2937" stroke-width="2"/>
+</svg></div>
+            <h1 class="gr-splash-title">اسم‌فامیل روزانه</h1>
+            <p class="gr-splash-tagline">با حرف امروز، هر ۶ خانه اسم، فامیل، شهر، میوه، حیوان و اشیا را پیش از پایان زمان پر کنید و استپ بزنید!</p>
+            <div class="gr-splash-btns">
+                <button type="button" class="gr-pill-primary" onclick="GRGames.enterGame()">ورود به بازی</button>
+                <button type="button" class="gr-pill-outline" onclick="GRGames.openModal('sub')">خرید اشتراک ویژه (۵ دلار ماهانه)</button>
+            </div>
+            <div class="gr-splash-meta">
+                <div>۲۲ سپتامبر ۲۰۲۶ • نسخه اختصاصی فارسی</div>
+                <div>طراحی و ویراستاری: تحریریه بازی‌های گُـلـهاےِ رَنگـارَنـگـــ</div>
+            </div>
+        </div>
+        <div class="gr-splash-bottom-bar" onclick="GRGames.openModal('sub')">
+            <div style="font-size:28px;">👑</div>
+            <div class="gr-splash-bottom-text">
+                <strong>آرشیو کامل + امکانات ویژه اشتراک گلهای رنگارنگ</strong>
+                <span>دسترسی به تمام ۶ بازی، بانک هزاران واژه و معما، تحلیلگر هوشمند و بازی بدون تبلیغات — ماهانه ۵ دلار / سالانه ۵۵ دلار ←</span>
+            </div>
+        </div>
+    </section>
+    
+
+    <!-- محیط اصلی بازی -->
+    <main class="gr-game-workspace" id="grGameWorkspace">
+        <div class="gr-workspace-inner">
+            
+<div class="ef-top-strip">
+    <div class="ef-letter-badge">
+        <div class="ef-letter-circle" id="efLetterChar">ب</div>
+        <div>
+            <div style="font-size:19px; font-weight:900;">اسم‌فامیل روزانه</div>
+            <div style="font-size:13px; color:var(--muted); font-weight:700;" id="efRoundLabel">دور ۱ از ۸ • همه پاسخ‌ها باید با حرف «ب» شروع شوند</div>
+        </div>
+    </div>
+    <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+        <div class="ef-timer-pill" id="efTimer">⏱ ۰۱:۳۰</div>
+        <button type="button" class="gr-btn primary" onclick="efNextRound()">حرف بعدی ←</button>
+    </div>
+</div>
+
+<div class="gr-toast" id="efToast">تمام ۶ خانه را با واژه‌هایی که با حرف مشخص‌شده شروع می‌شوند پر کنید و «استپ! ثبت امتیاز» را بزنید.</div>
+
+<div class="ef-form-grid" id="efFormGrid"></div>
+
+<div class="gr-action-row">
+    <button type="button" class="gr-btn" onclick="efFillExample()">💡 نمایش نمونه پاسخ‌های تحریریه</button>
+    <button type="button" class="gr-btn primary" id="efStopBtn" onclick="efSubmit()">✋ استپ! ثبت و محاسبه امتیاز</button>
+</div>
+
+        </div>
+    </main>
+
+    <footer class="gr-game-footer">
+        <div>بازی اختصاصی <strong>گُـلـهاےِ رَنگـارَنـگـــ</strong> • <a href="index.html" style="text-decoration:underline;">تالار همه بازی‌ها</a> • <a href="../index.html" style="text-decoration:underline;">صفحه اصلی سایت</a></div>
+    </footer>
+
+    <div id="grModalHost"></div>
+    <script src="games-core.js"></script>
+    <script>
+        
+const EF_ROUNDS = [{"letter": "ب", "display": "ب", "cats": {"اسم": ["بهرام", "بابک", "بهزاد", "بهاره", "بیتا", "باران", "بنیامین", "برسام", "بهنام", "بهروز", "بردیا", "بهنوش", "بشیر", "باقر", "بهار", "بنفشه"], "فامیل": ["بهرامی", "باقری", "برزگر", "بیات", "بختیاری", "بروجردی", "بهشتی", "بهادری", "بابایی", "برهانی", "بصیری", "بهزادی", "بنیادی", "بیگدلی"], "شهر": ["بوشهر", "بندرعباس", "بجنورد", "بیرجند", "بابل", "بم", "بانه", "برلین", "بغداد", "بیروت", "بمبئی", "بارسلونا", "بروکسل", "بندر انزلی"], "میوه": ["بادام", "به", "بلوبری", "باقالی", "بامیه", "بلال", "برنج", "بادمجان", "باقلا", "بیسکویت", "بستنی"], "حیوان": ["ببر", "بز", "بزغاله", "بلبل", "بوقلمون", "بوفالو", "بید", "بزمجه", "باز", "بره"], "اشیا": ["بالش", "بطری", "بیل", "برس", "بخاری", "بشقاب", "بوق", "بادکنک", "باند", "بسته", "برگه", "بند"]}}, {"letter": "س", "display": "س", "cats": {"اسم": ["سارا", "سهراب", "سعید", "سینا", "سپیده", "سمیرا", "سحر", "سلمان", "ساسان", "سیاوش", "سروش", "سهیلا", "سودابه", "ستاره", "سجاد", "سامان"], "فامیل": ["سعیدی", "سلیمانی", "سهرابی", "سجادی", "سادات", "ستاری", "سراج", "سلطانی", "سیفی", "سالمی", "سنایی", "ساروی", "سنگسری"], "شهر": ["ساری", "سمنان", "سنندج", "سیرجان", "ساوه", "سبزوار", "سقز", "سردشت", "سئول", "سیدنی", "سوئد", "سوریه", "سوئیس", "سنگاپور", "سن‌دیگو"], "میوه": ["سیب", "سنجد", "سماق", "سیر", "سبزی", "ساقه کرفس", "سوپ", "سمنو", "سوهان", "ساندویچ", "سالاد"], "حیوان": ["سگ", "سمور", "سنجاب", "سوسمار", "سوسک", "سار", "سهره", "سفره‌ماهی", "سگ آبی", "سالمون"], "اشیا": ["ساعت", "سوزن", "سینی", "سبد", "سطل", "سکه", "سنگ", "سشوار", "سفره", "سمعک", "ساک", "سنتور", "سیم"]}}, {"letter": "م", "display": "م", "cats": {"اسم": ["محمد", "مریم", "مهدی", "مینا", "مهسا", "محسن", "مسعود", "میلاد", "مرجان", "مژگان", "مهرداد", "مازیار", "میترا", "مانا", "مهتاب", "مجید"], "فامیل": ["محمدی", "موسوی", "مرادی", "میرزایی", "محمودی", "مهدوی", "ملکی", "منصوری", "مظفری", "مقدم", "مدنی", "معینی", "مظاهری", "مختاری"], "شهر": ["مشهد", "ملایر", "مراغه", "مهاباد", "مرودشت", "ماسوله", "ماکو", "مادرید", "مسکو", "میلان", "مونیخ", "مصر", "مکزیک", "مالزی", "میامی"], "میوه": ["موز", "مویز", "مارچوبه", "ماست", "ماکارونی", "مرغ", "مربا", "ماهی", "میرزاقاسمی", "مسقطی"], "حیوان": ["مار", "ماهی", "موش", "میمون", "مرغ", "مرغابی", "ملخ", "مورچه", "مگس", "مارمولک", "میش", "مرال", "ماکائو"], "اشیا": ["مداد", "میز", "مبل", "ماشین", "موبایل", "مسواک", "میخ", "مهره", "مجله", "مقوا", "ملافه", "متکا", "منقل"]}}, {"letter": "ک", "display": "ک", "cats": {"اسم": ["کامران", "کورش", "کوروش", "کیمیا", "کتایون", "کیان", "کیارش", "کاوه", "کامیار", "کیوان", "کریم", "کاظم", "کبری", "کمال", "کیانا"], "فامیل": ["کریمی", "کاظمی", "کمالی", "کاشانی", "کیانی", "کبیری", "کلهر", "کوهستانی", "کردستانی", "کشاورز", "کامرانی", "کمیلی", "کاوه"], "شهر": ["کرمان", "کرج", "کاشان", "کرمانشاه", "کیش", "کازرون", "کلاله", "کابل", "کانادا", "کره", "کویت", "کلمبیا", "کالیفرنیا", "کپنهاگ"], "میوه": ["کیوی", "کدو", "کرفس", "کاهو", "کلم", "کشمش", "کباب", "کوکو", "کیک", "کلوچه", "کله‌پاچه", "کتلت", "کنجد", "کامکوات"], "حیوان": ["کبوتر", "کلاغ", "کوسه", "کانگورو", "کفتار", "کبک", "کرگدن", "کرم", "کفشدوزک", "کرکس", "کوالا", "کپور"], "اشیا": ["کتاب", "کیف", "کلید", "کفش", "کلاه", "کمد", "کاسه", "کارد", "کبریت", "کابل", "کارت", "کشتی", "کاغذ", "کولر"]}}, {"letter": "ت", "display": "ت", "cats": {"اسم": ["تینا", "تارا", "توحید", "تورج", "تهمینه", "تیمور", "ترانه", "تقی", "تکتم", "تیرداد", "توانا", "تبسم", "تندیس"], "فامیل": ["تهرانی", "تبریزی", "توکلی", "تاجیک", "ترابی", "تقوی", "توفیقی", "تحویلداری", "تمیمی", "توحیدی", "توسلی", "تیموری"], "شهر": ["تهران", "تبریز", "تایباد", "تربت حیدریه", "تفرش", "تویسرکان", "تالش", "توکیو", "تورنتو", "ترکیه", "تونس", "تایلند", "تگزاس"], "میوه": ["توت", "توت‌فرنگی", "ترب", "تربچه", "تره", "تخمه", "تخم‌مرغ", "ته‌چین", "ته‌دیگ", "تمر هندی", "تافی", "تمشک"], "حیوان": ["تمساح", "توله", "تیهو", "تذرو", "تشی", "تارانتولا", "تنبل", "تک‌شاخ"], "اشیا": ["تخت", "تلفن", "تلویزیون", "تشت", "تبر", "ترازو", "تابلو", "توپ", "تار", "تیر", "تراش", "تسبیح", "توری", "تنگ"]}}, {"letter": "ش", "display": "ش", "cats": {"اسم": ["شیرین", "شهاب", "شایان", "شادی", "شبنم", "شیوا", "شهرزاد", "شهرام", "شهریار", "شکیبا", "شیدا", "شروین", "شقایق", "شعله", "شمس"], "فامیل": ["شریفی", "شاکری", "شجاعی", "شعبانی", "شیرازی", "شمس", "شفیعی", "شهبازی", "شهابی", "شوشتری", "شیرانی", "شاملو", "شاهین"], "شهر": ["شیراز", "شاهرود", "شهرکرد", "شوش", "شوشتر", "شهرضا", "شلمچه", "شیکاگو", "شانگهای", "شمیران", "شیلی"], "میوه": ["شفتالو", "شلیل", "شلغم", "شاه‌توت", "شوید", "شیر", "شیرینی", "شله‌زرد", "شربت", "شکلات", "شامی", "شکر"], "حیوان": ["شیر", "شتر", "شترمرغ", "شغال", "شاهین", "شاپرک", "شمپانزه", "شپش", "شته", "شاه‌میگو"], "اشیا": ["شانه", "شمع", "شیشه", "شلوار", "شال", "شیلنگ", "شیر آب", "شمشیر", "شومینه", "شیرینی‌خوری", "شارژر", "شطرنج"]}}, {"letter": "ر", "display": "ر", "cats": {"اسم": ["رضا", "رامین", "رها", "رویا", "رعنا", "رسول", "رحیم", "رحمان", "رشید", "رستم", "رامتین", "روزبه", "ریما", "ریحانه", "رادین", "رکسانا"], "فامیل": ["رضایی", "رحیمی", "رحمانی", "راد", "رادمنش", "رستمی", "رسولی", "رشیدی", "رفیعی", "روحانی", "رنجبر", "رضوی", "رمضانی"], "شهر": ["رشت", "رفسنجان", "رامسر", "رودسر", "رودبار", "ری", "رم", "روسیه", "رومانی", "ریاض", "ریو"], "میوه": ["ریواس", "رطب", "رزماری", "رشته", "رشته‌پلو", "رولت", "رب", "روغن", "رازیانه"], "حیوان": ["روباه", "راسو", "راکون", "رتیل", "رنگین‌کمان ماهی", "رخ"], "اشیا": ["رادیو", "رخت", "روبان", "رنده", "رنگ", "ربات", "رومیزی", "رختخواب", "ریش‌تراش", "ریکشا", "ریل", "روزنامه"]}}, {"letter": "د", "display": "د", "cats": {"اسم": ["داریوش", "دنیا", "داوود", "دانیال", "دریا", "دلارام", "دیبا", "دلسا", "درسا", "دانا", "داود", "دیاکو", "دلشاد", "درویش"], "فامیل": ["دولتی", "درویشی", "دانایی", "دهقان", "دهقانی", "دلیری", "داوودی", "دباغ", "دشتی", "دارابی", "دماوندی", "دری"], "شهر": ["دزفول", "دامغان", "دماوند", "داراب", "درود", "دبی", "دمشق", "دهلی", "دانمارک", "دالاس", "دیترویت", "دوشنبه"], "میوه": ["دارچین", "دلمه", "دیزی", "دوغ", "دسر", "دونات", "دانه انار", "دمپختک"], "حیوان": ["دلفین", "دایناسور", "دارکوب", "درنا", "دلیجه", "دیو تاسمانی"], "اشیا": ["دفتر", "در", "دستکش", "دمپایی", "دیگ", "دوربین", "دستمال", "دکمه", "داس", "دف", "دولاب", "دسته"]}}];
+const EF_CATS = [
+    { key: 'اسم',   label: '👤 اسم (نام کوچک)',         ph: 'مثلاً بهرام، سارا...' },
+    { key: 'فامیل', label: '🏠 فامیل (نام خانوادگی)',   ph: 'مثلاً بهرامی، سعیدی...' },
+    { key: 'شهر',   label: '🌍 شهر یا کشور',            ph: 'مثلاً بوشهر، برلین...' },
+    { key: 'میوه',  label: '🍎 میوه یا غذا',            ph: 'مثلاً بادام، سیب...' },
+    { key: 'حیوان', label: '🦁 حیوان',                  ph: 'مثلاً ببر، سگ...' },
+    { key: 'اشیا',  label: '🎒 اشیا و وسایل',           ph: 'مثلاً بالش، ساعت...' }
+];
+
+let efIdx = 0, efSeconds = 90, efTimerId = null, efDone = false;
+
+function efClean(str) {
+    return (str || '').trim().replace(/ي/g,'ی').replace(/ك/g,'ک').replace(/آ/g,'ا').replace(/\s+/g,' ');
+}
+function efToast(msg, cls) {
+    const el = document.getElementById('efToast');
+    el.textContent = msg;
+    el.className = 'gr-toast' + (cls ? ' ' + cls : '');
+}
+
+function efStartTimer() {
+    clearInterval(efTimerId);
+    const tEl = document.getElementById('efTimer');
+    if (!GRGames.getPrefs().timer) {
+        tEl.textContent = '⏱ بدون محدودیت';
+        tEl.classList.remove('low');
+        return;
+    }
+    efSeconds = 90;
+    function tick() {
+        const m = Math.floor(efSeconds / 60), s = efSeconds % 60;
+        tEl.textContent = '⏱ ' + GRGames.toFaNum(String(m).padStart(2,'0') + ':' + String(s).padStart(2,'0'));
+        tEl.classList.toggle('low', efSeconds <= 15);
+        if (efSeconds <= 0) {
+            clearInterval(efTimerId);
+            if (!efDone) efSubmit(true);
+        }
+        efSeconds--;
+    }
+    tick();
+    efTimerId = setInterval(tick, 1000);
+}
+
+function efInit() {
+    efDone = false;
+    const rd = EF_ROUNDS[efIdx];
+    document.getElementById('efLetterChar').textContent = rd.display;
+    document.getElementById('efRoundLabel').textContent = 'دور ' + GRGames.toFaNum(efIdx + 1) + ' از ' + GRGames.toFaNum(EF_ROUNDS.length) + ' • همه واژه‌ها با حرف «' + rd.display + '»';
+    const grid = document.getElementById('efFormGrid');
+    grid.innerHTML = '';
+    EF_CATS.forEach(c => {
+        const box = document.createElement('div');
+        box.className = 'ef-field';
+        box.id = 'eff-' + c.key;
+        box.innerHTML = '<label><span>' + c.label + '</span><span id="efp-' + c.key + '" style="font-size:12px; color:var(--muted);"></span></label>' +
+            '<input type="text" id="efi-' + c.key + '" placeholder="با حرف «' + rd.display + '» بنویسید..." autocomplete="off">' +
+            '<div class="ef-field-note" id="efn-' + c.key + '"></div>';
+        grid.appendChild(box);
+    });
+    document.getElementById('efStopBtn').disabled = false;
+    efToast('با حرف «' + rd.display + '» ۶ خانه را پر کنید و دکمه «استپ!» را بزنید.');
+    efStartTimer();
+}
+
+function efSubmit(timeout) {
+    if (efDone) return;
+    efDone = true;
+    clearInterval(efTimerId);
+    const rd = EF_ROUNDS[efIdx];
+    const targetL = efClean(rd.letter);
+    let score = 0, validCount = 0;
+
+    EF_CATS.forEach(c => {
+        const box = document.getElementById('eff-' + c.key);
+        const inp = document.getElementById('efi-' + c.key);
+        const note = document.getElementById('efn-' + c.key);
+        const ptsEl = document.getElementById('efp-' + c.key);
+        inp.disabled = true;
+
+        const val = efClean(inp.value);
+        const dict = rd.cats[c.key].map(efClean);
+        const samples = rd.cats[c.key].slice(0, 3).join('، ');
+
+        if (!val) {
+            box.className = 'ef-field err';
+            ptsEl.textContent = '۰ امتیاز';
+            note.textContent = 'خالی ماند • نمونه: ' + samples;
+        } else if (val[0] !== targetL || val.length < 2) {
+            box.className = 'ef-field err';
+            ptsEl.textContent = '۰ امتیاز';
+            note.textContent = 'باید با حرف «' + rd.display + '» شروع شود • نمونه: ' + samples;
+        } else if (dict.includes(val)) {
+            score += 10; validCount++;
+            box.className = 'ef-field ok';
+            ptsEl.textContent = '+۱۰ امتیاز ✓';
+            note.textContent = 'عالی! تأییدشده در فرهنگ لغت گلهای رنگارنگ.';
+        } else {
+            score += 5; validCount++;
+            box.className = 'ef-field mid';
+            ptsEl.textContent = '+۵ امتیاز';
+            note.textContent = 'شروع درست با «' + rd.display + '» (پذیرفته‌شده) • نمونه‌های رایج: ' + samples;
+        }
+    });
+
+    const speedBonus = (!timeout && validCount === 6 && GRGames.getPrefs().timer && efSeconds > 20) ? 10 : 0;
+    const total = score + speedBonus;
+    GRGames.addScore('esm-famil', total, validCount >= 4);
+    GRGames.playTone(validCount >= 4 ? 'win' : 'ok');
+    efToast((timeout ? 'زمان تمام شد! ' : 'استپ! ') + 'امتیاز این دور: ' + GRGames.toFaNum(total) + (speedBonus ? ' (شامل +۱۰ امتیاز سرعت!)' : '') + ' — ' + GRGames.toFaNum(validCount) + ' از ۶ خانه درست.', validCount >= 4 ? 'ok' : 'err');
+}
+
+function efFillExample() {
+    const rd = EF_ROUNDS[efIdx];
+    EF_CATS.forEach(c => {
+        document.getElementById('efn-' + c.key).textContent = 'پیشنهاد تحریریه: ' + rd.cats[c.key].slice(0, 3).join('، ');
+    });
+    GRGames.playTone('tap');
+}
+
+function efNextRound() {
+    efIdx = (efIdx + 1) % EF_ROUNDS.length;
+    efInit();
+    GRGames.playTone('tap');
+}
+
+GRGames.init({
+    id: 'esm-famil',
+    name: 'اسم‌فامیل روزانه',
+    premium: false,
+    onEnter: efInit,
+    vipPerks: [
+        '<strong>تمام ۳۲ حرف الفبای فارسی + ۱۵ دسته‌بندی ویژه:</strong> شامل فیلم و سریال، رنگ، شغل، گل، ماشین، کشور و ورزشکار.',
+        '<strong>حالت دوئل دوستانه و کارنامه پیشرفت:</strong> ذخیره رکورد سرعت شما در هر حرف و مقایسه با میانگین بازیکنان.'
+    ],
+    tutorial: [
+        {
+            html: '<p style="font-size:14.5px; margin-bottom:12px;">بازی خاطره‌انگیز <strong>اسم‌فامیل</strong> حالا در نسخه روزانه و هوشمند گلهای رنگارنگ! در هر دور یک حرف فارسی (مثل «ب» یا «س») به شما داده می‌شود.</p>' +
+                  '<p style="font-size:14px; color:var(--text); line-height:1.9;">شما ۹۰ ثانیه فرصت دارید تا هر ۶ خانه (اسم، فامیل، شهر یا کشور، میوه یا غذا، حیوان و اشیا) را با واژه‌هایی که با همان حرف شروع می‌شوند پر کنید.</p>'
+        },
+        {
+            html: '<p style="font-size:14.5px; margin-bottom:10px;"><strong>سیستم امتیازدهی هوشمند:</strong></p>' +
+                  '<ul style="padding-right:20px; font-size:14px; line-height:2; color:var(--text);">' +
+                  '<li><strong>۱۰ امتیاز کامل:</strong> برای هر پاسخ دقیق که در فرهنگ لغت داخلی بازی تأیید شود.</li>' +
+                  '<li><strong>۵ امتیاز:</strong> برای هر واژه معتبر دیگر که با حرف درست شروع شده باشد.</li>' +
+                  '<li><strong>+۱۰ امتیاز جایزه سرعت:</strong> اگر هر ۶ خانه را پیش از ۲۰ ثانیه پایانی کامل کنید! (در تنظیمات می‌توانید تایمر را خاموش کنید.)</li>' +
+                  '</ul>'
+        }
+    ],
+    tips: [
+        { title: '۱. از خانه‌های سخت‌تر شروع کنید', text: 'در اسم‌فامیل معمولاً «حیوان» و «میوه یا غذا» بیشتر از اسم و فامیل زمان می‌برند؛ اول آن‌ها را پر کنید تا زیر فشار ثانیه‌های آخر غافلگیر نشوید.' },
+        { title: '۲. از کلمات مرکب و شهرهای جهان غافل نشوید', text: 'در خانه «شهر یا کشور» علاوه بر شهرهای ایران (مثل تبریز، ساری، بوشهر)، نام شهرها و کشورهای جهان (مثل برلین، توکیو، کانادا) هم ۱۰ امتیاز کامل دارد.' },
+        { title: '۳. غذای ایرانی هم در خانه میوه پذیرفته است', text: 'اگر میوه‌ای با حرف روز به ذهنتان نرسید (مثلاً با حرف د یا م)، غذاهای ایرانی مثل دیزی، دلمه، میرزاقاسمی یا ماست هم امتیاز کامل می‌گیرند.' },
+        { title: '۴. حالت آرام بدون استرس زمان', text: 'اگر دوست دارید بدون فشار تایمر بازی کنید، از آیکون تنظیمات (⚙️) بالای صفحه گزینه «نمایش زمان‌سنج» را خاموش کنید.' },
+        { title: '۵. جایزه ۱۰ امتیازی سرعت را شکار کنید', text: 'اگر هر ۶ خانه را درست پر کنید و بیش از ۲۰ ثانیه در تایمر وقت اضافه داشته باشید، به‌طور خودکار ۱۰ امتیاز جایزه سرعت به جمع امتیاز امروزتان اضافه می‌شود.' }
+    ]
+});
+
+    </script>
+</body>
+</html>

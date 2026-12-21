@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="جدول کلمات متقاطع کلاسیک ۷×۷ اختصاصی تحریریه گلهای رنگارنگ | بازی‌های اختصاصی گُـلـهاےِ رَنگـارَنـگـــ">
+    <link rel="icon" type="image/png" href="../products/icon-512.png?v=2">
+    <link rel="apple-touch-icon" href="../products/icon-512.png?v=2">
+    <title>جدول بزرگ روزانه | بازی‌های گُـلـهاےِ رَنگـارَنـگـــ</title>
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="games-core.css">
+    <style>
+        :root { --splash-bg: linear-gradient(155deg, #27272a 0%, #18181b 100%); --splash-ink: #fafafa; } .gr-pill-primary { background:#f59e0b; border-color:#f59e0b; color:#121212; } .gr-pill-outline { border-color:#ffffff; color:#ffffff; background:rgba(255,255,255,0.08); } .gr-pill-outline:hover { background:rgba(255,255,255,0.2); }
+        
+.cw-top { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; padding-bottom:14px; margin-bottom:16px; border-bottom:1px solid var(--border); }
+.cw-wrap { display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); gap:26px; align-items:start; }
+.cw-left { display:flex; flex-direction:column; align-items:center; }
+.cw-active-bar { width:100%; max-width:460px; padding:10px 14px; border-radius:8px; background:rgba(55,48,163,0.1); border:1px solid rgba(55,48,163,0.28); border-right:4px solid #4f46e5; font-size:14px; font-weight:800; margin-bottom:14px; text-align:right; }
+.cw-grid { display:grid; border:3px solid var(--ink); background:var(--ink); gap:2px; width:100%; max-width:420px; margin-bottom:14px; }
+.cw-cell { position:relative; aspect-ratio:1/1; background:var(--surface); display:flex; align-items:center; justify-content:center; cursor:pointer; user-select:none; }
+.cw-cell.blk { background:#111318; cursor:default; }
+.cw-cell.word { background:rgba(99,102,241,0.16); }
+.cw-cell.act  { background:#fde047; color:#121212; }
+.cw-cell.act .cw-ch, .cw-cell.act .cw-n { color:#121212; }
+.cw-cell.ok   { background:rgba(46,164,99,0.28); }
+.cw-cell.err  { background:rgba(217,48,37,0.25); }
+.cw-n { position:absolute; top:2px; right:4px; font-size:10px; font-weight:800; color:var(--muted); line-height:1; }
+.cw-ch { font-size:21px; font-weight:900; color:var(--ink); }
+.cw-clues { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+.cw-box { background:var(--surface-2); border:1px solid var(--border); border-radius:10px; padding:14px; }
+.cw-box h4 { font-size:14.5px; font-weight:900; padding-bottom:8px; margin-bottom:10px; border-bottom:2px solid var(--ink); }
+.cw-list { list-style:none; display:flex; flex-direction:column; gap:5px; }
+.cw-item { padding:6px 8px; border-radius:6px; font-size:13px; cursor:pointer; line-height:1.6; }
+.cw-item:hover { background:var(--surface); }
+.cw-item.act { background:rgba(99,102,241,0.18); font-weight:800; }
+@media (max-width:900px) { .cw-wrap { grid-template-columns:1fr; } }
+@media (max-width:560px) { .cw-clues { grid-template-columns:1fr; } .cw-ch { font-size:17px; } }
+
+    </style>
+</head>
+<body>
+    <div id="grChromeHost"></div>
+
+    <!-- صفحه خوش‌آمدگویی پیش از ورود به بازی اشتراکی -->
+    <section class="gr-splash-screen" id="grSplashScreen">
+        <div class="gr-splash-center">
+            <span class="gr-splash-badge">🔒 بازی اشتراکی ویژه • جدول کلاسیک ۷×۷</span>
+            <div class="gr-splash-icon"><svg viewBox="0 0 68 68" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect x="4" y="4" width="60" height="60" rx="16" fill="#18181b" stroke="#09090b" stroke-width="2.5"/>
+    <rect x="11" y="11" width="13.5" height="13.5" rx="3" fill="#ffffff"/>
+    <rect x="27.2" y="11" width="13.5" height="13.5" rx="3" fill="#dc2626"/>
+    <rect x="43.5" y="11" width="13.5" height="13.5" rx="3" fill="#ffffff"/>
+    <rect x="11" y="27.2" width="13.5" height="13.5" rx="3" fill="#fbbf24"/>
+    <rect x="27.2" y="27.2" width="13.5" height="13.5" rx="3" fill="#ffffff"/>
+    <rect x="43.5" y="27.2" width="13.5" height="13.5" rx="3" fill="#fbbf24"/>
+    <rect x="11" y="43.5" width="13.5" height="13.5" rx="3" fill="#ffffff"/>
+    <rect x="27.2" y="43.5" width="13.5" height="13.5" rx="3" fill="#dc2626"/>
+    <rect x="43.5" y="43.5" width="13.5" height="13.5" rx="3" fill="#ffffff"/>
+</svg></div>
+            <h1 class="gr-splash-title">جدول بزرگ روزانه</h1>
+            <p class="gr-splash-tagline">جدول بزرگ و کلاسیک روزانه با طراحی اختصاصی تحریریه گلهای رنگارنگ برای علاقه‌مندان حرفه‌ای جدول.</p>
+            <div class="gr-splash-btns">
+                <button type="button" class="gr-pill-primary" onclick="GRGames.enterGame()">🔓 ورود به بازی / وارد کردن کد</button>
+                <button type="button" class="gr-pill-outline" onclick="GRGames.openModal('sub')">خرید اشتراک ویژه (۵ دلار ماهانه)</button>
+            </div>
+            <div class="gr-splash-meta">
+                <div>۲۲ سپتامبر ۲۰۲۶ • نسخه اشتراکی اختصاصی فارسی</div>
+                <div>طراحی و ویراستاری: تحریریه بازی‌های گُـلـهاےِ رَنگـارَنـگـــ</div>
+            </div>
+        </div>
+        <div class="gr-splash-bottom-bar" onclick="GRGames.openModal('sub')">
+            <div style="font-size:28px;">🔒</div>
+            <div class="gr-splash-bottom-text">
+                <strong>این بازی بخشی از بسته اشتراک ویژه گُـلـهاےِ رَنگـارَنـگـــ است</strong>
+                <span>با اشتراک ماهانه ۵ دلار یا سالانه ۵۵ دلار، این بازی به همراه کندوی واژه، جدول مینی، جدول بزرگ و کل آرشیو باز می‌شود ←</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- صفحه قفل و وارد کردن کد فعال‌سازی (الهام از 23807.jpg) -->
+    <section class="gr-paywall-screen" id="grPaywallScreen">
+        <div class="gr-paywall-card">
+            <div class="gr-paywall-lock-pill">🔒 بازی اشتراکی اختصاصی گلهای رنگارنگ</div>
+            <div style="width:84px; height:84px; margin:0 auto 14px auto;"><svg viewBox="0 0 68 68" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect x="4" y="4" width="60" height="60" rx="16" fill="#18181b" stroke="#09090b" stroke-width="2.5"/>
+    <rect x="11" y="11" width="13.5" height="13.5" rx="3" fill="#ffffff"/>
+    <rect x="27.2" y="11" width="13.5" height="13.5" rx="3" fill="#dc2626"/>
+    <rect x="43.5" y="11" width="13.5" height="13.5" rx="3" fill="#ffffff"/>
+    <rect x="11" y="27.2" width="13.5" height="13.5" rx="3" fill="#fbbf24"/>
+    <rect x="27.2" y="27.2" width="13.5" height="13.5" rx="3" fill="#ffffff"/>
+    <rect x="43.5" y="27.2" width="13.5" height="13.5" rx="3" fill="#fbbf24"/>
+    <rect x="11" y="43.5" width="13.5" height="13.5" rx="3" fill="#ffffff"/>
+    <rect x="27.2" y="43.5" width="13.5" height="13.5" rx="3" fill="#dc2626"/>
+    <rect x="43.5" y="43.5" width="13.5" height="13.5" rx="3" fill="#ffffff"/>
+</svg></div>
+            <h1 class="gr-paywall-title">برای بازی کردن «جدول بزرگ روزانه» اشتراک تهیه کنید</h1>
+            <p class="gr-paywall-desc">این بازی یکی از ۳ بازی ویژه و حرفه‌ای تالار بازی‌های گُـلـهاےِ رَنگـارَنـگـــ است. اگر کد اشتراک دارید همین پایین وارد کنید تا بازی فوراً باز شود، یا از طریق واتساپ رسمی اشتراک ماهانه (۵ دلار) یا سالانه (۵۵ دلار) تهیه کنید.</p>
+            <div id="grPaywallBody"></div>
+        </div>
+    </section>
+
+    <!-- محیط کامل بازی (بلافاصله پس از وارد کردن کد معتبر باز می‌شود) -->
+    <main class="gr-game-workspace" id="grGameWorkspace">
+        <div class="gr-workspace-inner">
+            
+<div class="cw-top">
+    <div>
+        <span style="font-size:20px; font-weight:900;" id="cwTitle">جدول بزرگ روزانه</span>
+        <span id="cwTimer" style="font-size:13px; font-weight:800; color:var(--muted); margin-right:10px;">⏱ ۰۰:۰۰</span>
+    </div>
+    <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <button type="button" class="gr-btn" onclick="cwCheck()">بررسی پاسخ‌ها</button>
+        <button type="button" class="gr-btn" onclick="cwHintCell()">💡 راهنمای ۱ حرف</button>
+        <button type="button" class="gr-btn" onclick="cwReveal()">نمایش حل</button>
+        <button type="button" class="gr-btn primary" onclick="cwNext()">جدول بعدی ←</button>
+    </div>
+</div>
+<div class="gr-toast" id="cwToast">روی هر خانه کلیک کنید و حروف فارسی را وارد نمایید. کلیک دوباره جهت افقی/عمودی را عوض می‌کند.</div>
+<div class="cw-wrap">
+    <div class="cw-left">
+        <div class="cw-active-bar" id="cwActiveBar">سرنخ فعال</div>
+        <div class="cw-grid" id="cwGrid"></div>
+        <div class="fa-keyboard" id="cwKb"></div>
+    </div>
+    <div class="cw-clues">
+        <div class="cw-box"><h4>افقی ←</h4><ul class="cw-list" id="cwAcross"></ul></div>
+        <div class="cw-box"><h4>عمودی ↓</h4><ul class="cw-list" id="cwDown"></ul></div>
+    </div>
+</div>
+
+        </div>
+    </main>
+
+    <footer class="gr-game-footer">
+        <div>بازی اختصاصی <strong>گُـلـهاےِ رَنگـارَنـگـــ</strong> • <a href="index.html" style="text-decoration:underline;">تالار همه بازی‌ها</a> • <a href="../index.html" style="text-decoration:underline;">صفحه اصلی سایت</a></div>
+    </footer>
+
+    <div id="grModalHost"></div>
+    <script src="games-core.js"></script>
+    <script>
+        
+const CW_PUZZLES = [{"title": "جدول بزرگ روزانه شماره ۱ • کلاسیک ۷×۷", "grid": ["خاک#ماه", "و#ا#ه#و", "بارانها", "##گ#د##", "داروساز", "ا#ا#ا#ی", "دان#نار"], "across": {"1": "بستر رشد گیاهان در زمین", "3": "قمر درخشان شب‌های زمین", "5": "جمع باران، بارش‌های پی‌درپی", "6": "متخصص تهیه و تجویز دارو", "8": "دانه پرندگان", "9": "نام کوتاه و شاعرانه انار"}, "down": {"1": "متضاد بد، نیکو", "2": "زحمتکشان کارخانه‌ها و کارگاه‌ها", "3": "طراحان و سازندگان فنی و صنعتی", "4": "آنچه تنفس می‌کنیم", "6": "فریاد؛ عدالت و انصاف", "7": "متضاد رو و بالا"}}, {"title": "جدول بزرگ روزانه شماره ۲ • فرهنگ و سفر ۷×۷", "grid": ["داد#سار", "ر#و#ت#ا", "دوستانه", "##ت#ر##", "گردشگری", "ا#ا#ا#ا", "زیر#نار"], "across": {"1": "عدالت و انصاف؛ فریاد", "3": "پرنده سیاه و پرآواز", "5": "صمیمی و رفاقت‌آمیز", "6": "سفر و سیاحت در شهرها و کشورها", "8": "متضاد رو و بالا", "9": "انار در شعر فارسی"}, "down": {"1": "رنج و ناراحتی جسمی", "2": "علاقه‌مند و هوادار", "3": "اجرام درخشان آسمان شب (جمع)", "4": "مسیر و جاده", "6": "حالت سوم ماده پس از جامد و مایع", "7": "دوست و همراه صمیمی"}}];
+const FA_ROWS = [
+    ['ض','ص','ث','ق','ف','غ','ع','ه','خ','ح','ج','چ'],
+    ['ش','س','ی','ب','ل','ا','آ','ت','ن','م','ک','گ'],
+    ['ENTER','ظ','ط','ز','ژ','ر','ذ','د','پ','و','BACK']
+];
+let cwIdx=0, R=0, C=0, sol=[], usr=[], nums=[], cmap={across:{},down:{}}, sel={r:0,c:0,dir:'across'}, sec=0, tId=null, won=false;
+
+function normFa(c){ return c==='ي'?'ی':(c==='ك'?'ک':(c==='ة'?'ه':c)); }
+function cwToast(m,c){ const e=document.getElementById('cwToast'); e.textContent=m; e.className='gr-toast'+(c?' '+c:''); }
+
+function cwBuildKb(){
+    const kb = document.getElementById('cwKb'); kb.innerHTML='';
+    FA_ROWS.forEach(row=>{
+        const d=document.createElement('div'); d.className='fa-kb-row';
+        row.forEach(k=>{
+            const b=document.createElement('button'); b.type='button';
+            b.className='fa-key'+(k==='ENTER'?' wide enter-key':(k==='BACK'?' wide':''));
+            b.textContent=k==='ENTER'?'بررسی':(k==='BACK'?'⌫':k);
+            b.onclick=()=>cwKey(k);
+            d.appendChild(b);
+        });
+        kb.appendChild(d);
+    });
+}
+
+function cwInit(){
+    clearInterval(tId); sec=0; won=false;
+    const p = CW_PUZZLES[cwIdx];
+    document.getElementById('cwTitle').textContent = p.title;
+    sol = p.grid.map(r=>r.split('')); R=sol.length; C=sol[0].length;
+    usr = Array.from({length:R},(_,r)=>Array.from({length:C},(_,c)=>sol[r][c]==='#'?'#':''));
+    nums = Array.from({length:R},()=>new Array(C).fill(0));
+    cmap = {across:{},down:{}};
+    let n=0, first=null;
+    for(let r=0;r<R;r++){
+        for(let c=0;c<C;c++){
+            if(sol[r][c]==='#') continue;
+            if(!first) first={r,c};
+            const sa=(c===0||sol[r][c-1]==='#')&&(c+1<C&&sol[r][c+1]!=='#');
+            const sd=(r===0||sol[r-1][c]==='#')&&(r+1<R&&sol[r+1][c]!=='#');
+            if(sa||sd){
+                n++; nums[r][c]=n;
+                if(sa){ const cells=[]; for(let cc=c;cc<C&&sol[r][cc]!=='#';cc++) cells.push([r,cc]); cmap.across[n]={num:n,cells,text:p.across[String(n)]||''}; }
+                if(sd){ const cells=[]; for(let rr=r;rr<R&&sol[rr][c]!=='#';rr++) cells.push([rr,c]); cmap.down[n]={num:n,cells,text:p.down[String(n)]||''}; }
+            }
+        }
+    }
+    sel = {r:first.r, c:first.c, dir:'across'};
+    if(!cwActiveObj()) sel.dir='down';
+    cwBuildKb(); cwRenderClues(); cwRenderGrid();
+    const tEl = document.getElementById('cwTimer');
+    if (GRGames.getPrefs().timer) {
+        tEl.textContent = '⏱ ۰۰:۰۰';
+        tId = setInterval(()=>{ sec++; const m=Math.floor(sec/60), s=sec%60; tEl.textContent='⏱ '+GRGames.toFaNum(String(m).padStart(2,'0')+':'+String(s).padStart(2,'0')); },1000);
+    } else { tEl.textContent = ''; }
+}
+function cwActiveObj(){ return Object.values(cmap[sel.dir]).find(o=>o.cells.some(([r,c])=>r===sel.r&&c===sel.c))||null; }
+function cwRenderGrid(chk){
+    const g = document.getElementById('cwGrid'); g.style.gridTemplateColumns='repeat('+C+',1fr)'; g.innerHTML='';
+    const ao = cwActiveObj(), aset = new Set(ao?ao.cells.map(([r,c])=>r+','+c):[]);
+    for(let r=0;r<R;r++){
+        for(let c=0;c<C;c++){
+            const el = document.createElement('div');
+            if(sol[r][c]==='#'){ el.className='cw-cell blk'; }
+            else {
+                let cls='cw-cell';
+                if(aset.has(r+','+c)) cls+=' word';
+                if(r===sel.r&&c===sel.c) cls+=' act';
+                if(chk&&usr[r][c]) cls+=(usr[r][c]===sol[r][c]?' ok':' err');
+                el.className=cls;
+                if(nums[r][c]){ const s=document.createElement('span'); s.className='cw-n'; s.textContent=GRGames.toFaNum(nums[r][c]); el.appendChild(s); }
+                const l=document.createElement('span'); l.className='cw-ch'; l.textContent=usr[r][c]; el.appendChild(l);
+                el.onclick=()=>{
+                    if(sel.r===r&&sel.c===c){
+                        const oth=sel.dir==='across'?'down':'across';
+                        if(Object.values(cmap[oth]).some(o=>o.cells.some(([rr,cc])=>rr===r&&cc===c))) sel.dir=oth;
+                    } else { sel.r=r; sel.c=c; if(!cwActiveObj()) sel.dir=sel.dir==='across'?'down':'across'; }
+                    GRGames.playTone('tap'); cwRenderGrid();
+                };
+            }
+            g.appendChild(el);
+        }
+    }
+    document.querySelectorAll('.cw-item.act').forEach(x=>x.classList.remove('act'));
+    if(ao){
+        document.getElementById('cwActiveBar').textContent = GRGames.toFaNum(ao.num) + ' ' + (sel.dir==='across'?'افقی':'عمودی') + ': ' + ao.text;
+        const li = document.querySelector('[data-cwc="'+sel.dir+'-'+ao.num+'"]');
+        if(li) li.classList.add('act');
+    }
+}
+function cwRenderClues(){
+    ['across','down'].forEach(dir=>{
+        const ul=document.getElementById(dir==='across'?'cwAcross':'cwDown'); ul.innerHTML='';
+        Object.values(cmap[dir]).forEach(o=>{
+            const li=document.createElement('li'); li.className='cw-item'; li.setAttribute('data-cwc',dir+'-'+o.num);
+            li.innerHTML='<strong>'+GRGames.toFaNum(o.num)+'.</strong> '+o.text;
+            li.onclick=()=>{ sel={r:o.cells[0][0],c:o.cells[0][1],dir}; GRGames.playTone('tap'); cwRenderGrid(); };
+            ul.appendChild(li);
+        });
+    });
+}
+function cwKey(k){
+    if(k==='ENTER'){ cwCheck(); return; }
+    const ao = cwActiveObj();
+    if(k==='BACK'){
+        if(usr[sel.r][sel.c]) usr[sel.r][sel.c]='';
+        else if(ao){ const p=ao.cells.findIndex(([r,c])=>r===sel.r&&c===sel.c); if(p>0){ sel.r=ao.cells[p-1][0]; sel.c=ao.cells[p-1][1]; usr[sel.r][sel.c]=''; } }
+        GRGames.playTone('tap'); cwRenderGrid(); return;
+    }
+    if(/^[؀-ۿ]$/.test(k)){
+        usr[sel.r][sel.c]=normFa(k);
+        if(ao){ const p=ao.cells.findIndex(([r,c])=>r===sel.r&&c===sel.c); if(p!==-1&&p+1<ao.cells.length){ sel.r=ao.cells[p+1][0]; sel.c=ao.cells[p+1][1]; } }
+        GRGames.playTone('tap'); cwRenderGrid(); cwCheckSilent();
+    }
+}
+function cwCheckSilent(){
+    if(won) return;
+    for(let r=0;r<R;r++) for(let c=0;c<C;c++) if(sol[r][c]!=='#'&&usr[r][c]!==sol[r][c]) return;
+    won=true; clearInterval(tId);
+    GRGames.addScore('jadval-bozorg', 60, true);
+    GRGames.playTone('win'); cwRenderGrid(true);
+    cwToast('تبریک! تمام جدول را به درستی حل کردید (+'+GRGames.toFaNum(60)+' امتیاز).','ok');
+}
+function cwCheck(){
+    let w=0,e=0;
+    for(let r=0;r<R;r++) for(let c=0;c<C;c++){ if(sol[r][c]==='#') continue; if(!usr[r][c]) e++; else if(usr[r][c]!==sol[r][c]) w++; }
+    cwRenderGrid(true);
+    if(w===0&&e===0) cwCheckSilent();
+    else if(w===0) cwToast('تمام حروف واردشده درست هستند! '+GRGames.toFaNum(e)+' خانه باقی مانده.','ok');
+    else { GRGames.playTone('err'); cwToast(GRGames.toFaNum(w)+' حرف اشتباه (قرمز) و '+GRGames.toFaNum(e)+' خانه خالی دارید.','err'); }
+}
+function cwHintCell(){ if(sol[sel.r][sel.c]!=='#'){ usr[sel.r][sel.c]=sol[sel.r][sel.c]; GRGames.playTone('ok'); cwRenderGrid(true); cwCheckSilent(); } }
+function cwReveal(){ for(let r=0;r<R;r++) for(let c=0;c<C;c++) if(sol[r][c]!=='#') usr[r][c]=sol[r][c]; clearInterval(tId); cwRenderGrid(true); cwToast('پاسخ کامل جدول نمایش داده شد.','ok'); }
+function cwNext(){ cwIdx=(cwIdx+1)%CW_PUZZLES.length; cwInit(); GRGames.playTone('tap'); }
+
+document.addEventListener('keydown',(e)=>{
+    if(document.getElementById('grGameWorkspace').style.display!=='block') return;
+    if(document.querySelector('.gr-modal-backdrop.open')) return;
+    if(e.ctrlKey||e.metaKey||e.altKey) return;
+    const k=e.key==='Enter'?'ENTER':(e.key==='Backspace'?'BACK':normFa(e.key));
+    if(k==='ENTER'||k==='BACK'||/^[؀-ۿ]$/.test(k)){ e.preventDefault(); cwKey(k); }
+});
+
+GRGames.init({
+    id: 'jadval-bozorg',
+    name: 'جدول بزرگ روزانه',
+    premium: true,
+    onEnter: cwInit,
+    vipPerks: ["<strong>جدول‌های روزانه ۷×۷، ۹×۹ و ۱۱×۱۱ تحریریه:</strong> شامل سرنخ‌های تاریخ، سینما، ورزش، جغرافیا و ادبیات فارسی.", "<strong>آرشیو کامل تمام شماره‌های گذشته:</strong> به همراه امکان ذخیره پیشرفت جدول روی دستگاه شما."],
+    tutorial: [
+        { html: '<p style="font-size:14.5px; line-height:1.9;">روی هر خانه سفید جدول یا روی هر یک از سرنخ‌های <strong>افقی</strong> و <strong>عمودی</strong> کلیک کنید تا کل واژه با رنگ آبی ملایم مشخص شود.</p><p style="font-size:14px; color:var(--muted); margin-top:8px;">برای جابه‌جا شدن بین جهت افقی و عمودی، کافی است یک بار دیگر روی همان خانه زردرنگ کلیک کنید.</p>' },
+        { html: '<p style="font-size:14.5px; margin-bottom:8px;"><strong>ابزارهای کمک‌رسان:</strong></p><ul style="padding-right:20px; font-size:14px; line-height:2;"><li>هم با کیبورد فارسی پایین صفحه و هم با کیبورد فیزیکی گوشی/لپ‌تاپ می‌توانید تایپ کنید.</li><li>دکمه «بررسی پاسخ‌ها» حروف درست را سبز و حروف اشتباه را قرمز می‌کند.</li></ul>' }
+    ],
+    tips: [{"title": "۱. با کلمات ۳ حرفی گوشه‌ها شروع کنید", "text": "در جدول ۷×۷، گوشه‌ها شامل واژه‌های ۳ حرفی ساده هستند که کلید باز کردن ۴ واژه ۷ حرفی مرکزی به شمار می‌روند."}, {"title": "۲. به نشانه‌های جمع (ها / ان) در سرنخ‌ها توجه کنید", "text": "هرگاه در سرنخ عبارت «جمع» یا اسم جمع آمد، معمولاً پایان واژه به «ها» یا «ان» ختم می‌شود (مثل بارانها، ستارگان، کارگران)."}, {"title": "۳. از راهنمای تک‌حرف هوشمندانه استفاده کنید", "text": "به جای نمایش کل جدول، روی خانه گره‌ای که دو واژه ۷ حرفی به هم می‌رسند بزنید و فقط همان یک حرف را آشکار کنید."}]
+});
+
+    </script>
+</body>
+</html>
