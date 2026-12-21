@@ -1605,6 +1605,136 @@
             }
         }
 
+
+        /* ========================================== */
+        /* بخش بازی‌ها و معماهای روزانه (پایین صفحه اصلی) */
+        /* ========================================== */
+        .games-hub-band {
+            max-width: 100%;
+            width: 100%;
+            border-top: 2.5px solid #121212;
+            padding-top: 16px;
+            margin: 10px auto 20px auto;
+            text-align: right;
+        }
+        .games-hub-header {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 10px;
+        }
+        .games-hub-title-group {
+            display: inline-flex;
+            align-items: baseline;
+            gap: 10px;
+        }
+        .games-hub-title {
+            font-size: 20px;
+            font-weight: 900;
+            color: #121212;
+        }
+        .games-hub-subtitle {
+            font-size: 16px;
+            font-weight: 500;
+            font-style: italic;
+            color: #3a3a3a;
+        }
+        .games-hub-all-link {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #567b95;
+            white-space: nowrap;
+        }
+        .games-hub-all-link:hover {
+            text-decoration: underline;
+        }
+        .games-hub-list {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 0 32px;
+        }
+        .game-hub-card {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 18px;
+            padding: 22px 0;
+            border-bottom: 1px solid #e2e2e2;
+            text-align: right;
+            transition: opacity 0.2s ease;
+        }
+        .game-hub-card:hover {
+            opacity: 0.78;
+        }
+        .game-hub-card:hover .game-hub-icon {
+            transform: scale(1.05);
+        }
+        .game-hub-info {
+            flex: 1;
+            min-width: 0;
+        }
+        .game-hub-name {
+            font-family: 'Vazirmatn', 'IRANSans', Georgia, serif;
+            font-size: 19px;
+            font-weight: 900;
+            color: #121212;
+            line-height: 1.4;
+            margin-bottom: 6px;
+        }
+        .game-hub-desc {
+            font-size: 14px;
+            color: #555555;
+            line-height: 1.7;
+            margin: 0;
+        }
+        .game-hub-icon {
+            width: 64px;
+            height: 64px;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.22s ease;
+        }
+        .game-hub-icon svg {
+            width: 60px;
+            height: 60px;
+            display: block;
+        }
+        @media (min-width: 960px) {
+            .games-hub-list .game-hub-card:nth-child(n+4) {
+                border-bottom: none;
+            }
+        }
+        @media (max-width: 959px) {
+            .games-hub-list {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+            .game-hub-card {
+                padding: 20px 2px;
+            }
+            .games-hub-list .game-hub-card:last-child {
+                border-bottom: none;
+            }
+            .game-hub-name {
+                font-size: 18px;
+            }
+            .game-hub-desc {
+                font-size: 13.5px;
+            }
+            .game-hub-icon {
+                width: 62px;
+                height: 62px;
+            }
+            .game-hub-icon svg {
+                width: 58px;
+                height: 58px;
+            }
+        }
+
         /* فوتر مینیمال سفید */
         footer {
             background-color: #ffffff;
@@ -3053,6 +3183,133 @@
         </section>
 
     
+    
+        <!-- ========================================== -->
+        <!-- بخش بازی‌ها و معماهای روزانه (پایین صفحه اصلی) -->
+        <!-- ========================================== -->
+        <section class="games-hub-band" id="games-section" aria-label="بازی‌ها و معماهای روزانه">
+            <div class="games-hub-header">
+                <div class="games-hub-title-group">
+                    <h2 class="games-hub-title">بازی‌ها</h2>
+                    <span class="games-hub-subtitle">معماهای روزانه</span>
+                </div>
+                <a href="sections/games.html" class="games-hub-all-link">ورود به تالار بازی‌ها ←</a>
+            </div>
+
+            <div class="games-hub-list">
+                <a href="sections/games.html?game=wordle" class="game-hub-card">
+                    <div class="game-hub-info">
+                        <h3 class="game-hub-name">وردل</h3>
+                        <p class="game-hub-desc">کلمه ۵ حرفی را با ۶ شانس حدس بزنید.</p>
+                    </div>
+                    <div class="game-hub-icon"><svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect x="4" y="4" width="56" height="56" rx="9" fill="#ffffff" stroke="#121212" stroke-width="3.6"/>
+    <rect x="23" y="23" width="18" height="18" fill="#dfb326"/>
+    <rect x="41" y="23" width="18" height="18" fill="#5aa852"/>
+    <path d="M5.5 41H58.5V51C58.5 55.1 55.1 58.5 51 58.5H13C8.9 58.5 5.5 55.1 5.5 51V41Z" fill="#5aa852"/>
+    <line x1="23" y1="5" x2="23" y2="59" stroke="#121212" stroke-width="3.2"/>
+    <line x1="41" y1="5" x2="41" y2="59" stroke="#121212" stroke-width="3.2"/>
+    <line x1="5" y1="23" x2="59" y2="23" stroke="#121212" stroke-width="3.2"/>
+    <line x1="5" y1="41" x2="59" y2="41" stroke="#121212" stroke-width="3.2"/>
+    <rect x="4" y="4" width="56" height="56" rx="9" stroke="#121212" stroke-width="3.6"/>
+</svg></div>
+                </a>
+
+                <a href="sections/games.html?game=connections" class="game-hub-card">
+                    <div class="game-hub-info">
+                        <h3 class="game-hub-name">پیوندها</h3>
+                        <p class="game-hub-desc">واژه‌هایی را که وجه مشترک دارند در یک گروه بچینید.</p>
+                    </div>
+                    <div class="game-hub-icon"><svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect x="4" y="4" width="56" height="56" rx="9" fill="#b974d8" stroke="#121212" stroke-width="3.6"/>
+    <rect x="33" y="5" width="13" height="13.5" fill="#ffffff"/>
+    <rect x="46" y="18.5" width="12.5" height="13.5" fill="#ffffff"/>
+    <rect x="18" y="32" width="15" height="13.5" fill="#ffffff"/>
+    <path d="M5.5 45.5H18V58.5H13C8.9 58.5 5.5 55.1 5.5 51V45.5Z" fill="#ffffff"/>
+    <line x1="5" y1="18.5" x2="59" y2="18.5" stroke="#121212" stroke-width="3.2"/>
+    <line x1="5" y1="32" x2="59" y2="32" stroke="#121212" stroke-width="3.2"/>
+    <line x1="5" y1="45.5" x2="59" y2="45.5" stroke="#121212" stroke-width="3.2"/>
+    <line x1="33" y1="5" x2="33" y2="18.5" stroke="#121212" stroke-width="3.2"/>
+    <line x1="46" y1="5" x2="46" y2="32" stroke="#121212" stroke-width="3.2"/>
+    <line x1="18" y1="32" x2="18" y2="59" stroke="#121212" stroke-width="3.2"/>
+    <line x1="33" y1="32" x2="33" y2="45.5" stroke="#121212" stroke-width="3.2"/>
+    <rect x="4" y="4" width="56" height="56" rx="9" stroke="#121212" stroke-width="3.6"/>
+</svg></div>
+                </a>
+
+                <a href="sections/games.html?game=bee" class="game-hub-card">
+                    <div class="game-hub-info">
+                        <h3 class="game-hub-name">زنبور واژه‌ساز</h3>
+                        <p class="game-hub-desc">با ۷ حرف چند واژه می‌توانید بسازید؟</p>
+                    </div>
+                    <div class="game-hub-icon"><svg viewBox="0 0 68 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <circle cx="24" cy="20" r="11.5" fill="#ffffff" stroke="#121212" stroke-width="3.4"/>
+    <circle cx="44" cy="20" r="11.5" fill="#ffffff" stroke="#121212" stroke-width="3.4"/>
+    <line x1="3" y1="42" x2="10" y2="42" stroke="#121212" stroke-width="3.6" stroke-linecap="round"/>
+    <rect x="9" y="25" width="52" height="33" rx="16.5" fill="#f7ca18" stroke="#121212" stroke-width="3.6"/>
+    <line x1="23" y1="26" x2="23" y2="57" stroke="#121212" stroke-width="3.6"/>
+    <line x1="35" y1="26" x2="35" y2="57" stroke="#121212" stroke-width="3.6"/>
+    <circle cx="47.5" cy="37.5" r="2.8" fill="#121212"/>
+    <path d="M46.5 47C50.5 48.2 54.5 46.8 57.5 44.2" stroke="#121212" stroke-width="3.2" stroke-linecap="round"/>
+</svg></div>
+                </a>
+
+                <a href="sections/games.html?game=mini" class="game-hub-card">
+                    <div class="game-hub-info">
+                        <h3 class="game-hub-name">جدول کوچک</h3>
+                        <p class="game-hub-desc">این جدول جمع‌وجور را در چند دقیقه حل کنید.</p>
+                    </div>
+                    <div class="game-hub-icon"><svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect x="4" y="4" width="56" height="56" rx="9" fill="#ffffff" stroke="#121212" stroke-width="3.6"/>
+    <path d="M5.5 32H32V58.5H13C8.9 58.5 5.5 55.1 5.5 51V32Z" fill="#121212"/>
+    <line x1="32" y1="5" x2="32" y2="59" stroke="#121212" stroke-width="3.4"/>
+    <line x1="5" y1="32" x2="59" y2="32" stroke="#121212" stroke-width="3.4"/>
+    <rect x="4" y="4" width="56" height="56" rx="9" stroke="#121212" stroke-width="3.6"/>
+</svg></div>
+                </a>
+
+                <a href="sections/games.html?game=midi" class="game-hub-card">
+                    <div class="game-hub-info">
+                        <h3 class="game-hub-name">جدول میانی</h3>
+                        <p class="game-hub-desc">آیا می‌توانید این جدول خوش‌اندازه را حل کنید؟</p>
+                    </div>
+                    <div class="game-hub-icon"><svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect x="4" y="4" width="56" height="56" rx="9" fill="#ffffff" stroke="#121212" stroke-width="3.6"/>
+    <path d="M41 5.5H51C55.1 5.5 58.5 8.9 58.5 13V23H41V5.5Z" fill="#121212"/>
+    <rect x="23" y="23" width="18" height="18" fill="#121212"/>
+    <path d="M5.5 41H23V58.5H13C8.9 58.5 5.5 55.1 5.5 51V41Z" fill="#121212"/>
+    <line x1="23" y1="5" x2="23" y2="59" stroke="#121212" stroke-width="3.2"/>
+    <line x1="41" y1="5" x2="41" y2="59" stroke="#121212" stroke-width="3.2"/>
+    <line x1="5" y1="23" x2="59" y2="23" stroke="#121212" stroke-width="3.2"/>
+    <line x1="5" y1="41" x2="59" y2="41" stroke="#121212" stroke-width="3.2"/>
+    <rect x="4" y="4" width="56" height="56" rx="9" stroke="#121212" stroke-width="3.6"/>
+</svg></div>
+                </a>
+
+                <a href="sections/games.html?game=crossword" class="game-hub-card">
+                    <div class="game-hub-info">
+                        <h3 class="game-hub-name">جدول روزانه</h3>
+                        <p class="game-hub-desc">هر روز با سرنخ‌ها و بازی با کلمات ذهنتان را بسنجید.</p>
+                    </div>
+                    <div class="game-hub-icon"><svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect x="4" y="4" width="56" height="56" rx="9" fill="#ffffff" stroke="#121212" stroke-width="3.6"/>
+    <path d="M45.5 5.5H51C55.1 5.5 58.5 8.9 58.5 13V18.5H45.5V5.5Z" fill="#121212"/>
+    <rect x="18.5" y="18.5" width="13.5" height="13.5" fill="#121212"/>
+    <rect x="32" y="32" width="13.5" height="13.5" fill="#121212"/>
+    <path d="M5.5 45.5H18.5V58.5H13C8.9 58.5 5.5 55.1 5.5 51V45.5Z" fill="#121212"/>
+    <rect x="45.5" y="45.5" width="13" height="13" fill="#121212"/>
+    <line x1="18.5" y1="5" x2="18.5" y2="59" stroke="#121212" stroke-width="2.8"/>
+    <line x1="32" y1="5" x2="32" y2="59" stroke="#121212" stroke-width="2.8"/>
+    <line x1="45.5" y1="5" x2="45.5" y2="59" stroke="#121212" stroke-width="2.8"/>
+    <line x1="5" y1="18.5" x2="59" y2="18.5" stroke="#121212" stroke-width="2.8"/>
+    <line x1="5" y1="32" x2="59" y2="32" stroke="#121212" stroke-width="2.8"/>
+    <line x1="5" y1="45.5" x2="59" y2="45.5" stroke="#121212" stroke-width="2.8"/>
+    <rect x="4" y="4" width="56" height="56" rx="9" stroke="#121212" stroke-width="3.6"/>
+</svg></div>
+                </a>
+            </div>
+        </section>
+
     </main>
 
     <!-- فوتر مینیمال سفید -->
