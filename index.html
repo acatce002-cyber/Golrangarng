@@ -1402,6 +1402,8 @@
             }
         }
 
+        .ad-slot-placeholder:empty { display: none; }
+
         /* فوتر مینیمال سفید */
         footer {
             background-color: #ffffff;
@@ -1632,7 +1634,7 @@
                     <span>دانلود اپلیکیشن</span>
                 </button>
 
-                <div class="nyt-live-date" id="nytLiveDate" dir="ltr">Friday, December 18, 2026</div>
+                <div class="nyt-live-date" id="nytLiveDate" dir="ltr">Monday, December 21, 2026</div>
             </div>
         </div>
     </header>
@@ -1992,6 +1994,9 @@
             </article>
         </section>
 
+        <!-- جایگاه تبلیغ صفحه اصلی ۱: T-Mobile (بعد از دو بسته خبری اول) -->
+        <aside data-ad-slot="slot1" class="ad-slot-placeholder"></aside>
+
         <!-- ========================================== -->
         <!-- بسته خبری جدید بالا: کارخانه‌های کوچک و استانداردهای سایبری پنتاگون -->
         <!-- ========================================== -->
@@ -2050,6 +2055,9 @@
             </article>
         </section>
 
+        <!-- جایگاه تبلیغ صفحه اصلی ۲: CAVA (بعد از دو بسته خبری دوم) -->
+        <aside data-ad-slot="slot2" class="ad-slot-placeholder"></aside>
+
         <!-- ========================================== -->
         <!-- بسته خبری جدید: هشدار فرمانده ارتش بریتانیا درباره خرابکاری روسیه (زیر خبر ۳۱) -->
         <!-- ========================================== -->
@@ -2096,6 +2104,9 @@
                 </a>
             </article>
         </section>
+
+        <!-- جایگاه تبلیغ صفحه اصلی ۳: Verizon (بعد از دو بسته خبری سوم) -->
+        <aside data-ad-slot="slot3" class="ad-slot-placeholder"></aside>
 
         <!-- ========================================== -->
         <!-- بسته خبری جدید بالا: جنگ ایران و نظم نوین انرژی -->
@@ -2644,7 +2655,7 @@
         <!-- ========================================== -->
         <section class="weather-section-wrap" id="weather-section" aria-label="هواشناسی امروز">
             <div class="weather-top-bar">
-                <h2 class="weather-heading">هواشناسی امروز، ۱۸ دسامبر ۲۰۲۶ 🇺🇸</h2>
+                <h2 class="weather-heading">هواشناسی امروز، ۲۱ دسامبر ۲۰۲۶ 🇺🇸</h2>
                 <div class="weather-nav-controls">
                     <button type="button" class="weather-arrow-btn" onclick="weatherStep(-1)" aria-label="شهر قبلی">›</button>
                     <button type="button" class="weather-arrow-btn" onclick="weatherStep(1)" aria-label="شهر بعدی">‹</button>
@@ -3037,5 +3048,7 @@
             }
         })();
     </script>
+    <!-- سیستم مدیریت مرکزی تبلیغات (T-Mobile، CAVA، Verizon) -->
+    <script src="ads.js" defer></script>
 </body>
-            </html>
+</html>
