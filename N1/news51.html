@@ -1,0 +1,2216 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="پیش از بیگ‌بنگ چه بود؟ و ۱۰ معمای بزرگ دیگر کیهان - Kenneth Chang, Katrina Miller and K. R. Callaway - گُـلـهاےِ رَنگـارَنـگـــ">
+
+    <link rel="icon" type="image/png" href="../products/icon-512.png?v=2">
+    <link rel="apple-touch-icon" href="../products/icon-512.png?v=2">
+    <link rel="manifest" href="../manifest.json?v=2">
+
+    <title>پیش از بیگ‌بنگ چه بود؟ و ۱۰ معمای بزرگ دیگر کیهان | گُـلـهاےِ رَنگـارَنـگـــ</title>
+
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+
+    <style>
+        @font-face {
+            font-family: 'IRANSans';
+            src: url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Regular.woff2') format('woff2');
+            font-weight: normal; font-style: normal; font-display: swap;
+        }
+        @font-face {
+            font-family: 'IRANSans';
+            src: url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Bold.woff2') format('woff2');
+            font-weight: bold; font-style: normal; font-display: swap;
+        }
+
+        :root {
+            --ink: #121212;
+            --text: #2b2b2b;
+            --muted: #5a5a5a;
+            --light-muted: #767676;
+            --bg: #ffffff;
+            --border: #e2e2e2;
+            --border-dark: #121212;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            max-width: 100%;
+            overflow-x: hidden;
+            background-color: var(--bg);
+            color: var(--ink);
+            font-family: 'Vazirmatn', 'IRANSans', Tahoma, Arial, sans-serif;
+            line-height: 1.85;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* ========================================== */
+        /* سربرگ مینیمال مینیمال و روزنامه‌ای     */
+        /* ========================================== */
+        .nyt-header {
+            background-color: #ffffff;
+            width: 100%;
+            position: sticky;
+            top: 0;
+            z-index: 120;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .nyt-header-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+
+        .masthead-row {
+            display: grid;
+            grid-template-columns: 44px 1fr 44px;
+            align-items: center;
+            padding: 13px 0 11px 0;
+            gap: 8px;
+        }
+
+        .menu-trigger {
+            width: 40px;
+            height: 40px;
+            border: none;
+            background: transparent;
+            border-radius: 6px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+            justify-self: start;
+        }
+        .menu-trigger:hover {
+            background-color: #f3f3f3;
+        }
+        .menu-trigger span {
+            display: block;
+            width: 22px;
+            height: 2.2px;
+            background-color: #000000;
+            border-radius: 2px;
+            transition: transform 0.25s ease, opacity 0.2s ease;
+        }
+        .menu-trigger.active span:nth-child(1) { transform: translateY(7.2px) rotate(45deg); }
+        .menu-trigger.active span:nth-child(2) { opacity: 0; }
+        .menu-trigger.active span:nth-child(3) { transform: translateY(-7.2px) rotate(-45deg); }
+
+        .masthead-center {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            justify-self: center;
+            text-align: center;
+            min-width: 0;
+        }
+        .masthead-logo {
+            width: 38px;
+            height: 38px;
+            object-fit: contain;
+            border-radius: 6px;
+            flex-shrink: 0;
+            display: block;
+        }
+        .masthead-title {
+            font-size: 27px;
+            font-weight: 900;
+            color: #000000;
+            line-height: 1.25;
+            white-space: nowrap;
+        }
+
+        .subbar-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 8px 0 10px 0;
+            border-top: 1px solid #ececec;
+            gap: 12px;
+        }
+        .back-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 12px;
+            font-weight: 700;
+            color: #121212;
+            padding: 4px 10px;
+            border: 1px solid #d8d8d8;
+            border-radius: 4px;
+            transition: background-color 0.2s, border-color 0.2s;
+            white-space: nowrap;
+        }
+        .back-pill:hover {
+            background-color: #f4f4f4;
+            border-color: #121212;
+        }
+        .nyt-live-date {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+            font-size: 12px;
+            font-weight: 600;
+            color: #222222;
+            direction: ltr;
+            text-align: left;
+            white-space: nowrap;
+        }
+
+        .nyt-double-rule {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+        .nyt-double-rule::after {
+            content: '';
+            display: block;
+            height: 3px;
+            border-top: 1px solid #121212;
+            border-bottom: 1px solid #121212;
+        }
+
+        /* منوی کشویی سمت راست */
+        .drawer-backdrop {
+            position: fixed;
+            inset: 0;
+            background-color: rgba(0, 0, 0, 0.42);
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.28s ease, visibility 0.28s ease;
+            z-index: 200;
+        }
+        .drawer-backdrop.open { opacity: 1; visibility: visible; }
+
+        .nav-drawer {
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 330px;
+            max-width: 88vw;
+            height: 100vh;
+            background-color: #ffffff;
+            z-index: 210;
+            transform: translateX(100%);
+            transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+            display: flex;
+            flex-direction: column;
+            box-shadow: -8px 0 30px rgba(0, 0, 0, 0.14);
+        }
+        .nav-drawer.open { transform: translateX(0); }
+
+        .drawer-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 18px;
+            border-bottom: 1px solid var(--border);
+            flex-shrink: 0;
+            gap: 10px;
+        }
+        .drawer-brand-wrap {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            min-width: 0;
+        }
+        .drawer-logo {
+            width: 32px;
+            height: 32px;
+            object-fit: contain;
+            border-radius: 5px;
+            flex-shrink: 0;
+            display: block;
+        }
+        .drawer-brand {
+            font-size: 16px;
+            font-weight: 800;
+            color: #000000;
+            white-space: nowrap;
+        }
+        .drawer-close {
+            width: 34px;
+            height: 34px;
+            border: 1px solid var(--border);
+            background: #ffffff;
+            border-radius: 6px;
+            font-size: 20px;
+            line-height: 1;
+            color: var(--ink);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .drawer-scroll { flex: 1; overflow-y: auto; padding: 6px 0 28px 0; }
+        .nav-acc-item { border-bottom: 1px solid #efefef; }
+        .nav-acc-btn {
+            width: 100%;
+            background: transparent;
+            border: none;
+            padding: 14px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            cursor: pointer;
+            text-align: right;
+            font-family: 'Vazirmatn', 'IRANSans', sans-serif;
+        }
+        .nav-acc-btn:hover { background-color: #f8f8f8; }
+        .nav-acc-title { font-size: 14.5px; font-weight: 700; color: var(--ink); }
+        .nav-acc-chevron {
+            width: 18px;
+            height: 18px;
+            flex-shrink: 0;
+            color: #444444;
+            transition: transform 0.25s ease;
+        }
+        .nav-acc-item.expanded .nav-acc-chevron { transform: rotate(180deg); color: #000000; }
+        .nav-acc-panel { max-height: 0; overflow: hidden; transition: max-height 0.28s ease; background-color: #fafafa; }
+        .nav-acc-item.expanded .nav-acc-panel { max-height: 380px; }
+        .nav-sub-links { padding: 6px 26px 12px 20px; display: flex; flex-direction: column; gap: 2px; }
+        .nav-sub-links a {
+            display: block;
+            padding: 8px 10px;
+            font-size: 13px;
+            font-weight: 500;
+            color: #2f2f2f;
+            border-radius: 6px;
+        }
+        .nav-sub-links a:hover { background-color: #ededed; color: #000000; }
+        .nav-sub-links a.active-link { font-weight: 700; color: #000000; }
+
+        /* ========================================== */
+        /* بدنه اختصاصی مقاله (سبک مینیمال روزنامه‌ای)       */
+        /* ========================================== */
+        .article-container {
+            max-width: 720px;
+            width: 100%;
+            margin: 30px auto 52px auto;
+            padding: 0 18px;
+            flex: 1;
+        }
+
+        .article-kicker {
+            font-size: 12px;
+            font-weight: 800;
+            color: var(--muted);
+            margin-bottom: 10px;
+            letter-spacing: 0;
+        }
+
+        .article-headline {
+            font-size: 31px;
+            font-weight: 900;
+            color: #121212;
+            line-height: 1.42;
+            margin-bottom: 14px;
+        }
+
+        .article-summary {
+            font-size: 17px;
+            font-weight: 400;
+            color: #4a4a4a;
+            line-height: 1.8;
+            margin-bottom: 22px;
+        }
+
+        .article-figure {
+            margin: 0 0 22px 0;
+        }
+        .article-figure img {
+            width: 100%;
+            height: auto;
+            display: block;
+            background-color: #f3f3f3;
+        }
+        .article-caption {
+            margin-top: 9px;
+            font-size: 12.5px;
+            color: #666666;
+            line-height: 1.75;
+        }
+        .article-credit {
+            display: inline-block;
+            color: #888888;
+            font-size: 11.5px;
+            margin-right: 4px;
+        }
+
+        .article-meta {
+            padding: 14px 0;
+            margin-bottom: 24px;
+            border-top: 1px solid #e6e6e6;
+            border-bottom: 1px solid #e6e6e6;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        .article-author {
+            font-size: 14px;
+            font-weight: 800;
+            color: #121212;
+        }
+        .article-date {
+            font-size: 12px;
+            color: var(--light-muted);
+        }
+
+        .article-body {
+            font-size: 16.5px;
+            color: var(--text);
+            line-height: 2.05;
+        }
+        .article-body p {
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+        .article-body p:last-child {
+            margin-bottom: 0;
+        }
+
+
+
+        .article-body h2 {
+            font-size: 21px;
+            font-weight: 900;
+            color: #121212;
+            line-height: 1.5;
+            margin: 30px 0 14px 0;
+            padding-top: 8px;
+            border-top: 1px solid #ececec;
+        }
+        .article-read-time {
+            display: inline-block;
+            font-size: 11.5px;
+            font-weight: 700;
+            color: #767676;
+            margin-bottom: 16px;
+        }
+
+        .article-inline-figure {
+            margin: 26px 0;
+        }
+        .article-inline-figure img {
+            width: 100%;
+            height: auto;
+            display: block;
+            background-color: #f3f3f3;
+        }
+        .article-contributors {
+            margin-top: 28px;
+            padding-top: 16px;
+            border-top: 1px solid #e6e6e6;
+            font-size: 13px;
+            color: #666666;
+            line-height: 1.85;
+        }
+
+
+        /* ========================================== */
+        /* کارت تیتر داخل عکس (ویژه فرهنگ و سبک زندگی) */
+        /* ========================================== */
+        .feature-hero-figure {
+            margin: 0 0 22px 0;
+        }
+        .feature-hero-box {
+            position: relative;
+            width: 100%;
+            min-height: 360px;
+            background-color: #1c2228;
+            overflow: hidden;
+            display: flex;
+            align-items: flex-end;
+        }
+        .feature-hero-box img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .feature-hero-scrim {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            padding: 72px 24px 24px 24px;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.86) 0%, rgba(0, 0, 0, 0.52) 55%, rgba(0, 0, 0, 0) 100%);
+            text-align: right;
+        }
+        .feature-hero-kicker {
+            display: inline-block;
+            font-size: 11.5px;
+            font-weight: 800;
+            color: #f0f0f0;
+            background-color: rgba(255, 255, 255, 0.16);
+            border: 1px solid rgba(255, 255, 255, 0.28);
+            padding: 2px 10px;
+            border-radius: 3px;
+            margin-bottom: 10px;
+        }
+        .feature-hero-title {
+            font-size: 28px;
+            font-weight: 900;
+            color: #ffffff;
+            line-height: 1.48;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+        }
+        .article-exclusive-tag {
+            font-size: 12px;
+            font-weight: 800;
+            color: #567b95;
+            margin-top: 2px;
+        }
+        @media (max-width: 600px) {
+            .feature-hero-box {
+                min-height: 290px;
+            }
+            .feature-hero-scrim {
+                padding: 54px 16px 18px 16px;
+            }
+            .feature-hero-title {
+                font-size: 21px;
+            }
+        }
+
+
+        .book-fact-box {
+            margin: 6px 0 26px 0;
+            padding: 16px 18px;
+            background-color: #fafafa;
+            border: 1px solid #e2e2e2;
+            border-right: 3px solid #121212;
+            font-size: 13.5px;
+            color: #333333;
+            line-height: 1.9;
+        }
+        .book-fact-box strong {
+            color: #121212;
+        }
+        .pull-quote {
+            margin: 26px 0;
+            padding: 16px 20px;
+            border-right: 3px solid #567b95;
+            background-color: #f9fafb;
+            font-size: 17px;
+            font-weight: 700;
+            color: #121212;
+            line-height: 1.9;
+        }
+
+
+        .article-kicker.exclusive {
+            color: #c02828;
+            font-size: 12.5px;
+            font-weight: 900;
+        }
+        .outcomes-list {
+            margin: 10px 0 24px 0;
+            padding: 18px 24px 18px 18px;
+            background-color: #fafafa;
+            border: 1px solid #e4e4e4;
+            border-right: 3px solid #121212;
+            list-style-type: none;
+        }
+        .outcomes-list li {
+            font-size: 15.5px;
+            color: #1f1f1f;
+            line-height: 1.95;
+            margin-bottom: 12px;
+            text-align: right;
+        }
+        .outcomes-list li:last-child {
+            margin-bottom: 0;
+        }
+        .contributors-list {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 12px 0;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        .contributors-list li {
+            font-size: 13.5px;
+            color: #333333;
+        }
+        .contributors-list strong {
+            color: #121212;
+        }
+        .contributors-note {
+            font-size: 13px;
+            color: #5a5a5a;
+            line-height: 1.85;
+            padding-top: 8px;
+            border-top: 1px dashed #e0e0e0;
+        }
+
+
+        /* ========================================== */
+        /* بخش اخبار پیشنهادی زیر خط جداکننده         */
+        /* ========================================== */
+        .recommended-strip {
+            margin-top: 34px;
+            padding-top: 16px;
+            border-top: 2px solid #121212;
+        }
+        .recommended-heading {
+            font-size: 13px;
+            font-weight: 800;
+            color: #121212;
+            margin-bottom: 14px;
+            display: block;
+        }
+        .recommended-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 14px;
+        }
+        .rec-card {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            background-color: #ffffff;
+            transition: opacity 0.2s ease;
+            text-align: right;
+        }
+        .rec-card:hover {
+            opacity: 0.78;
+        }
+        .rec-thumb {
+            width: 100%;
+            aspect-ratio: 16 / 10;
+            overflow: hidden;
+            background-color: #f2f2f2;
+            border: 1px solid #eaeaea;
+            border-radius: 3px;
+        }
+        .rec-thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .rec-title {
+            font-size: 12.5px;
+            font-weight: 800;
+            color: #121212;
+            line-height: 1.55;
+        }
+        @media (max-width: 600px) {
+            .recommended-grid {
+                grid-template-columns: 1fr;
+                gap: 10px;
+            }
+            .rec-card {
+                flex-direction: row-reverse;
+                align-items: center;
+                justify-content: space-between;
+                gap: 12px;
+                padding-bottom: 10px;
+                border-bottom: 1px solid #ececec;
+            }
+            .rec-card:last-child {
+                border-bottom: none;
+                padding-bottom: 0;
+            }
+            .rec-thumb {
+                width: 78px;
+                height: 58px;
+                aspect-ratio: auto;
+                flex-shrink: 0;
+            }
+            .rec-title {
+                font-size: 13px;
+                flex: 1;
+            }
+        }
+
+
+        /* کادر نمودار آماری داخل مقاله */
+        .article-chart-block {
+            margin: 26px 0 28px 0;
+            padding: 18px 16px 14px 16px;
+            background-color: #ffffff;
+            border-top: 2px solid #121212;
+            border-bottom: 1px solid #d8d8d8;
+        }
+        .article-chart-title {
+            font-size: 16.5px;
+            font-weight: 800;
+            color: #121212;
+            line-height: 1.65;
+            margin-bottom: 14px;
+            text-align: right;
+        }
+        .article-chart-block img {
+            width: 100%;
+            height: auto;
+            display: block;
+            background-color: #f7f7f7;
+            border: 1px solid #ececec;
+        }
+        .article-chart-notes {
+            margin-top: 12px;
+            font-size: 12px;
+            color: #666666;
+            line-height: 1.85;
+            text-align: right;
+        }
+        .article-chart-sources {
+            display: block;
+            margin-top: 6px;
+            font-size: 11.5px;
+            color: #767676;
+            font-weight: 600;
+        }
+        .rec-thumb-svg {
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+
+
+        /* بلوک نویسنده با عکس دایره‌ای زوم‌شده روی چهره (سبک مینیمال روزنامه‌ای) */
+        .author-byline-block {
+            padding: 8px 0 10px 0;
+            margin: 6px 0 22px 0;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 10px;
+        }
+        .author-single-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .author-avatars-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .author-avatar-circle {
+            width: 52px;
+            height: 52px;
+            border-radius: 50%;
+            overflow: hidden;
+            background-color: #f0f0f0;
+            border: 1px solid #e6e6e6;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            position: relative;
+        }
+        .author-avatar-circle img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 20%;
+            transform: scale(1.28);
+            transform-origin: center 22%;
+            display: block;
+            position: relative;
+            z-index: 2;
+        }
+        .author-avatar-fallback {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            font-weight: 800;
+            color: #555555;
+            background-color: #efefef;
+            z-index: 1;
+        }
+        .author-byline-names {
+            font-size: 15px;
+            font-weight: 800;
+            color: #121212;
+            line-height: 1.5;
+        }
+        .author-byline-names span {
+            text-decoration: underline;
+            text-decoration-thickness: 1px;
+            text-decoration-color: #666666;
+            text-underline-offset: 4px;
+        }
+        .author-byline-date {
+            font-size: 13px;
+            color: #555555;
+            font-weight: 500;
+            line-height: 1.5;
+        }
+        @media (max-width: 600px) {
+            .author-avatar-circle {
+                width: 48px;
+                height: 48px;
+            }
+            .author-byline-names {
+                font-size: 14.5px;
+            }
+            .author-byline-date {
+                font-size: 12.5px;
+            }
+        }
+
+
+        .author-byline-bio {
+            font-size: 13.5px;
+            color: #444444;
+            line-height: 1.7;
+            margin-top: -2px;
+        }
+        /* بزرگ‌تر کردن متعادل بخش اخبار پیشنهادی */
+        .recommended-strip {
+            margin-top: 38px;
+            padding-top: 18px;
+        }
+        .recommended-heading {
+            font-size: 14.5px;
+            margin-bottom: 16px;
+        }
+        .recommended-grid {
+            gap: 16px;
+        }
+        .rec-card {
+            gap: 10px;
+        }
+        .rec-thumb {
+            border-radius: 4px;
+        }
+        .rec-title {
+            font-size: 14px;
+            line-height: 1.62;
+        }
+        @media (max-width: 600px) {
+            .recommended-grid {
+                gap: 13px;
+            }
+            .rec-card {
+                gap: 14px;
+                padding-bottom: 13px;
+            }
+            .rec-thumb {
+                width: 98px;
+                height: 72px;
+            }
+            .rec-title {
+                font-size: 14.5px;
+                line-height: 1.62;
+            }
+        }
+
+        .recommended-grid.four-items {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px 16px;
+        }
+        @media (max-width: 600px) {
+            .recommended-grid.four-items {
+                grid-template-columns: 1fr;
+                gap: 13px;
+            }
+        }
+
+
+        /* ========================================== */
+        /* کاور اختصاصی گزارش ویژه (تیتر سفید روی آسمان عکس) */
+        /* ========================================== */
+        .special-cover-figure {
+            margin: 0 0 22px 0;
+        }
+        .special-cover-stage {
+            position: relative;
+            width: 100%;
+            min-height: 540px;
+            background-color: #1e2430;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+        .special-cover-stage img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 45%;
+            display: block;
+        }
+        .special-cover-scrim {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            padding: 34px 24px 86px 24px;
+            background: linear-gradient(to bottom, rgba(16, 22, 34, 0.72) 0%, rgba(16, 22, 34, 0.44) 52%, rgba(16, 22, 34, 0) 100%);
+            text-align: center;
+        }
+        .special-cover-title {
+            font-family: 'Vazirmatn', 'IRANSans', Georgia, serif;
+            font-size: 32px;
+            font-weight: 900;
+            color: #ffffff;
+            line-height: 1.48;
+            text-shadow: 0 2px 14px rgba(0, 0, 0, 0.52);
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        @media (max-width: 600px) {
+            .special-cover-stage {
+                min-height: 460px;
+            }
+            .special-cover-scrim {
+                padding: 26px 16px 70px 16px;
+            }
+            .special-cover-title {
+                font-size: 24px;
+                line-height: 1.45;
+            }
+        }
+
+        /* باکس برچسب اختصاصی و ویژه */
+        .exclusive-feature-notice {
+            margin: 0 0 24px 0;
+            padding: 12px 16px;
+            background-color: #fbf7f7;
+            border: 1px solid #ecd9d9;
+            border-right: 3.5px solid #c02828;
+            font-size: 13.5px;
+            font-weight: 800;
+            color: #9e1e1e;
+            line-height: 1.75;
+        }
+        .author-avatars-row {
+            flex-wrap: wrap;
+        }
+
+        /* کارت‌های مقایسه پست‌های هماهنگ شبکه‌های اجتماعی */
+        .social-exhibit-group {
+            margin: 26px 0;
+            padding: 18px 16px;
+            background-color: #fafafa;
+            border: 1px solid #e4e4e4;
+            border-top: 2px solid #121212;
+        }
+        .social-exhibit-heading {
+            font-size: 16px;
+            font-weight: 900;
+            color: #121212;
+            margin-bottom: 6px;
+        }
+        .social-exhibit-desc {
+            font-size: 13.5px;
+            color: #555555;
+            line-height: 1.75;
+            margin-bottom: 14px;
+        }
+        .social-cards-pair {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+        }
+        .social-post-card {
+            background-color: #ffffff;
+            border: 1px solid #e2e2e2;
+            border-radius: 6px;
+            padding: 13px 14px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 10px;
+        }
+        .social-post-user {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            color: #121212;
+        }
+        .social-post-badge {
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            background-color: #e9eef3;
+            color: #2f4858;
+            font-size: 11px;
+            font-weight: 800;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+        }
+        .social-post-text {
+            font-size: 13.5px;
+            color: #2b2b2b;
+            line-height: 1.85;
+            text-align: right;
+        }
+        .social-post-time {
+            font-size: 11.5px;
+            color: #767676;
+            border-top: 1px solid #f0f0f0;
+            padding-top: 7px;
+        }
+        @media (max-width: 600px) {
+            .social-cards-pair {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* باکس برگزیده از بخش دیدگاه‌ها (اریک لیپتون) */
+        .featured-comment-box {
+            margin: 30px 0 24px 0;
+            padding: 18px 20px;
+            background-color: #f9fafb;
+            border: 1px solid #e2e6ea;
+            border-top: 2px solid #567b95;
+            border-radius: 4px;
+        }
+        .featured-comment-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            padding-bottom: 10px;
+            margin-bottom: 12px;
+            border-bottom: 1px solid #e6e6e6;
+        }
+        .featured-comment-label {
+            font-size: 13px;
+            font-weight: 900;
+            color: #121212;
+        }
+        .featured-comment-count {
+            font-size: 11.5px;
+            font-weight: 800;
+            color: #567b95;
+            background-color: #edf3f8;
+            padding: 2px 9px;
+            border-radius: 12px;
+        }
+        .featured-comment-author {
+            font-size: 14.5px;
+            font-weight: 900;
+            color: #121212;
+            margin-bottom: 2px;
+        }
+        .featured-comment-role {
+            font-size: 12px;
+            font-weight: 700;
+            color: #567b95;
+            margin-bottom: 12px;
+        }
+        .featured-comment-body p {
+            font-size: 14.5px;
+            color: #2b2b2b;
+            line-height: 1.95;
+            margin-bottom: 12px;
+            text-align: justify;
+        }
+        .featured-comment-body p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* باکس یادداشت اصالت گزارش گلهای رنگارنگ */
+        .editorial-integrity-note {
+            margin-top: 18px;
+            padding: 14px 16px;
+            background-color: #fafafa;
+            border: 1px solid #e2e2e2;
+            border-right: 3px solid #121212;
+            font-size: 13px;
+            color: #333333;
+            line-height: 1.9;
+        }
+
+        /* چیدمان ۵ خبر پیشنهادی */
+        .recommended-grid.five-items {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px 16px;
+        }
+        .recommended-grid.five-items .rec-card:last-child {
+            grid-column: span 2;
+            flex-direction: row-reverse;
+            align-items: center;
+            gap: 16px;
+            padding-top: 12px;
+            border-top: 1px solid #ececec;
+        }
+        .recommended-grid.five-items .rec-card:last-child .rec-thumb {
+            width: 170px;
+            aspect-ratio: 16 / 10;
+            flex-shrink: 0;
+        }
+        .recommended-grid.five-items .rec-card:last-child .rec-title {
+            flex: 1;
+            font-size: 15px;
+        }
+        @media (max-width: 600px) {
+            .recommended-grid.five-items {
+                grid-template-columns: 1fr;
+                gap: 13px;
+            }
+            .recommended-grid.five-items .rec-card:last-child {
+                grid-column: auto;
+                padding-top: 0;
+                border-top: none;
+                gap: 14px;
+            }
+            .recommended-grid.five-items .rec-card:last-child .rec-thumb {
+                width: 98px;
+                height: 72px;
+                aspect-ratio: auto;
+            }
+            .recommended-grid.five-items .rec-card:last-child .rec-title {
+                font-size: 14.5px;
+            }
+        }
+
+
+        /* جایگاه‌های آماده تبلیغات مرکزی (تا پیش از فعال‌سازی ads.js نامرئی می‌مانند) */
+        .ad-slot-placeholder:empty {
+            display: none;
+        }
+
+        /* بزرگ‌تر و خواناتر کردن ۵ خبر پیشنهادی */
+        .recommended-strip.rec-large {
+            margin-top: 42px;
+            padding-top: 20px;
+            border-top: 2.5px solid #121212;
+        }
+        .recommended-strip.rec-large .recommended-heading {
+            font-size: 16.5px;
+            font-weight: 900;
+            margin-bottom: 18px;
+        }
+        .recommended-strip.rec-large .recommended-grid.five-items {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px 18px;
+        }
+        .recommended-strip.rec-large .rec-card {
+            gap: 11px;
+        }
+        .recommended-strip.rec-large .rec-thumb {
+            aspect-ratio: 16 / 10;
+            border-radius: 5px;
+        }
+        .recommended-strip.rec-large .rec-title {
+            font-size: 15.5px;
+            font-weight: 800;
+            line-height: 1.65;
+        }
+        .recommended-strip.rec-large .recommended-grid.five-items .rec-card:last-child {
+            grid-column: span 2;
+            flex-direction: row-reverse;
+            align-items: center;
+            gap: 18px;
+            padding-top: 16px;
+            border-top: 1px solid #e6e6e6;
+        }
+        .recommended-strip.rec-large .recommended-grid.five-items .rec-card:last-child .rec-thumb {
+            width: 210px;
+            aspect-ratio: 16 / 10;
+        }
+        .recommended-strip.rec-large .recommended-grid.five-items .rec-card:last-child .rec-title {
+            font-size: 16.5px;
+        }
+        @media (max-width: 600px) {
+            .recommended-strip.rec-large .recommended-grid.five-items {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+            .recommended-strip.rec-large .rec-card {
+                flex-direction: row-reverse;
+                align-items: center;
+                gap: 14px;
+                padding-bottom: 15px;
+                border-bottom: 1px solid #ececec;
+            }
+            .recommended-strip.rec-large .rec-card:last-child {
+                grid-column: auto;
+                padding-top: 0;
+                border-top: none;
+                border-bottom: none;
+                padding-bottom: 0;
+            }
+            .recommended-strip.rec-large .rec-thumb,
+            .recommended-strip.rec-large .recommended-grid.five-items .rec-card:last-child .rec-thumb {
+                width: 112px;
+                height: 82px;
+                aspect-ratio: auto;
+                flex-shrink: 0;
+            }
+            .recommended-strip.rec-large .rec-title,
+            .recommended-strip.rec-large .recommended-grid.five-items .rec-card:last-child .rec-title {
+                font-size: 15px;
+                line-height: 1.62;
+            }
+        }
+
+        /* بخش چند خبر از جهان این هفته */
+        .world-week-box {
+            margin-top: 38px;
+            padding-top: 20px;
+            border-top: 2px solid #121212;
+            text-align: right;
+        }
+        .world-week-head {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 16px;
+        }
+        .world-week-title {
+            font-size: 16.5px;
+            font-weight: 900;
+            color: #121212;
+        }
+        .world-week-more {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #567b95;
+        }
+        .world-week-more:hover {
+            text-decoration: underline;
+        }
+        .world-week-list {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+        .world-week-item {
+            padding: 13px 15px;
+            background-color: #fafafa;
+            border: 1px solid #e6e6e6;
+            border-right: 3px solid #121212;
+            border-radius: 4px;
+        }
+        .world-week-kicker {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 800;
+            color: #567b95;
+            margin-bottom: 4px;
+        }
+        .world-week-item-title {
+            font-size: 15px;
+            font-weight: 800;
+            color: #121212;
+            line-height: 1.55;
+            margin-bottom: 4px;
+        }
+        .world-week-item-desc {
+            font-size: 13.5px;
+            color: #4f4f4f;
+            line-height: 1.8;
+        }
+
+
+        /* بهینه‌سازی نمایش تصویر اصلی و متن در موبایل و دسکتاپ */
+        .article-figure img {
+            width: 100%;
+            height: auto;
+            max-height: 520px;
+            object-fit: cover;
+            border-radius: 4px;
+            border: 1px solid #ececec;
+        }
+        @media (max-width: 600px) {
+            .article-figure {
+                margin: 0 -4px 20px -4px;
+            }
+            .article-figure img {
+                max-height: 360px;
+                border-radius: 3px;
+            }
+            .article-body h2 {
+                font-size: 18.5px;
+                margin: 24px 0 12px 0;
+            }
+        }
+
+
+        /* ========================================== */
+        /* بخش گسترده پایین خبر (الگوی ۲ستونه دسکتاپ + موبایل 23676.jpg) */
+        /* ========================================== */
+        .editorial-discovery-wrap {
+            max-width: 1120px;
+            width: 100%;
+            margin: 12px auto 44px auto;
+            padding: 0 18px;
+        }
+        .editorial-discovery-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 315px;
+            gap: 34px;
+            align-items: start;
+            padding-top: 22px;
+            border-top: 2px solid #121212;
+        }
+        .disc-main-col {
+            min-width: 0;
+        }
+        .disc-side-col {
+            min-width: 0;
+            padding-right: 26px;
+            border-right: 1px solid #e2e2e2;
+        }
+        .disc-section-head {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 10px;
+            margin-bottom: 18px;
+        }
+        .disc-section-title {
+            font-size: 16px;
+            font-weight: 900;
+            color: #121212;
+        }
+        .disc-section-link {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #567b95;
+            white-space: nowrap;
+        }
+        .disc-section-link:hover {
+            text-decoration: underline;
+        }
+        .disc-cards-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px 22px;
+        }
+        .disc-photo-card {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            text-align: right;
+            transition: opacity 0.2s ease;
+        }
+        .disc-photo-card:hover {
+            opacity: 0.8;
+        }
+        .disc-card-img-box {
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            overflow: hidden;
+            background-color: #f2f2f2;
+            border: 1px solid #ececec;
+        }
+        .disc-card-img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.35s ease;
+        }
+        .disc-photo-card:hover .disc-card-img-box img {
+            transform: scale(1.025);
+        }
+        .disc-card-title {
+            font-family: 'Vazirmatn', 'IRANSans', Georgia, serif;
+            font-size: 16px;
+            font-weight: 800;
+            color: #121212;
+            line-height: 1.58;
+        }
+        .disc-card-meta {
+            font-size: 11.5px;
+            color: #767676;
+            font-weight: 600;
+            margin-top: -4px;
+        }
+        .disc-editors-block {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #d8d8d8;
+        }
+        .disc-trending-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+        }
+        .disc-trending-item {
+            padding: 13px 0;
+            border-top: 1px solid #e6e6e6;
+            text-align: right;
+        }
+        .disc-trending-item:first-child {
+            border-top: 1px solid #d4d4d4;
+        }
+        .disc-trending-link {
+            display: block;
+            transition: opacity 0.2s ease;
+        }
+        .disc-trending-link:hover {
+            opacity: 0.72;
+        }
+        .disc-trending-kicker {
+            display: block;
+            font-size: 11px;
+            font-weight: 800;
+            color: #567b95;
+            margin-bottom: 3px;
+        }
+        .disc-trending-headline {
+            font-size: 14.5px;
+            font-weight: 700;
+            color: #121212;
+            line-height: 1.65;
+        }
+        @media (max-width: 900px) {
+            .editorial-discovery-grid {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+            .disc-side-col {
+                padding-right: 0;
+                border-right: none;
+                padding-top: 22px;
+                border-top: 2px solid #121212;
+            }
+        }
+        @media (max-width: 560px) {
+            .editorial-discovery-wrap {
+                padding: 0 15px;
+            }
+            .disc-cards-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .disc-card-img-box {
+                aspect-ratio: 16 / 10;
+            }
+            .disc-card-title {
+                font-size: 15.5px;
+            }
+            .disc-trending-headline {
+                font-size: 14.5px;
+            }
+        }
+
+
+        /* ========================================== */
+        /* ابعاد تمام‌عرض (فول) در دسکتاپ + بهینه در موبایل */
+        /* ========================================== */
+        .nyt-header-inner,
+        .nyt-double-rule,
+        .article-container,
+        .editorial-discovery-wrap,
+        .footer-inner {
+            max-width: 100%;
+            width: 100%;
+            padding-left: 34px;
+            padding-right: 34px;
+        }
+        .article-figure img,
+        .article-inline-figure img {
+            width: 100%;
+            height: auto;
+            max-height: 620px;
+            object-fit: cover;
+            border-radius: 4px;
+            border: 1px solid #ececec;
+        }
+        .article-headline {
+            font-size: 36px;
+            line-height: 1.38;
+        }
+        .article-summary {
+            font-size: 18.5px;
+            line-height: 1.85;
+        }
+        .article-body {
+            font-size: 17px;
+            line-height: 2.1;
+        }
+        .article-byline-names-only {
+            padding: 12px 0 14px 0;
+            margin: 8px 0 24px 0;
+            border-top: 1px solid #e6e6e6;
+            border-bottom: 1px solid #e6e6e6;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+        .article-byline-names-only .byline-fa {
+            font-size: 15.5px;
+            font-weight: 800;
+            color: #121212;
+        }
+        .article-byline-names-only .byline-en {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+            font-size: 12.5px;
+            font-weight: 600;
+            color: #5a5a5a;
+            direction: ltr;
+            text-align: right;
+        }
+        @media (max-width: 959px) {
+            .nyt-header-inner,
+            .nyt-double-rule,
+            .article-container,
+            .editorial-discovery-wrap,
+            .footer-inner {
+                padding-left: 16px;
+                padding-right: 16px;
+            }
+            .article-headline {
+                font-size: 25px;
+            }
+            .article-summary {
+                font-size: 15.5px;
+            }
+            .article-body {
+                font-size: 15.5px;
+                line-height: 2;
+            }
+            .article-figure img,
+            .article-inline-figure img {
+                max-height: 380px;
+            }
+        }
+
+        /* فوتر مینیمال سفید */
+        footer {
+            background-color: #ffffff;
+            border-top: 3px double #d5d5d5;
+            padding: 28px 16px 24px 16px;
+            margin-top: auto;
+        }
+        .footer-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .footer-brand {
+            text-align: center;
+            font-size: 19px;
+            font-weight: 900;
+            color: #000000;
+            margin-bottom: 16px;
+        }
+        .footer-row {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 14px 24px;
+            margin-bottom: 18px;
+        }
+        .footer-row a {
+            color: #555555;
+            font-size: 12px;
+            white-space: nowrap;
+        }
+        .footer-row a:hover {
+            color: #000000;
+            text-decoration: underline;
+        }
+        .footer-row a.about-link {
+            font-weight: 700;
+            color: var(--ink);
+        }
+        .footer-copyright {
+            text-align: center;
+            color: var(--light-muted);
+            font-size: 11px;
+            line-height: 2;
+            padding-top: 14px;
+            border-top: 1px solid #ececec;
+        }
+
+        @media (max-width: 600px) {
+            .masthead-row {
+                grid-template-columns: 38px 1fr 38px;
+                padding: 10px 0 9px 0;
+            }
+            .masthead-logo {
+                width: 32px;
+                height: 32px;
+            }
+            .masthead-title {
+                font-size: 20px;
+            }
+            .article-container {
+                margin: 22px auto 40px auto;
+                padding: 0 16px;
+            }
+            .article-headline {
+                font-size: 24px;
+            }
+            .article-summary {
+                font-size: 15px;
+            }
+            .article-body {
+                font-size: 15.5px;
+                line-height: 1.98;
+            }
+            .article-body p {
+                text-align: right;
+            }
+        }
+    </style>
+    <script>
+        function tryNextImg(img) {
+            const base = img.getAttribute('data-base');
+            const dir = img.getAttribute('data-dir') || '../products/';
+            const altBases = (img.getAttribute('data-alt-bases') || '').split(',').map(s => s.trim()).filter(Boolean);
+            const hideFig = img.getAttribute('data-hide-figure') === '1';
+            if (!base) {
+                if (hideFig && img.closest('figure')) img.closest('figure').style.display = 'none';
+                else img.style.display = 'none';
+                return;
+            }
+            const exts = ['.jpg', '.jpeg', '.png', '.webp', '.JPG', '.JPEG', '.PNG'];
+            const capBase = base.charAt(0).toUpperCase() + base.slice(1);
+            const candidates = [];
+            exts.slice(1).forEach(ext => candidates.push(dir + base + ext));
+            candidates.push(dir + capBase + '.jpg', dir + capBase + '.jpeg', dir + capBase + '.png');
+            altBases.forEach((ab) => {
+                const capAb = ab.charAt(0).toUpperCase() + ab.slice(1);
+                exts.forEach(ext => candidates.push(dir + ab + ext));
+                candidates.push(dir + capAb + '.jpg', dir + capAb + '.jpeg', dir + capAb + '.png');
+            });
+            candidates.push('../' + base + '.jpg', '../' + base + '.jpeg', '../' + base + '.png');
+            let step = parseInt(img.getAttribute('data-try') || '0', 10);
+            if (step < candidates.length) {
+                img.setAttribute('data-try', String(step + 1));
+                img.src = candidates[step];
+            } else {
+                img.onerror = null;
+                if (hideFig && img.closest('figure')) img.closest('figure').style.display = 'none';
+                else img.style.display = 'none';
+            }
+        }
+        window.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('img[data-base]').forEach(function(img) {
+                if (img.complete && img.naturalWidth === 0) tryNextImg(img);
+            });
+        });
+        function tryAuthorImg(img) {
+            const code = img.getAttribute('data-author');
+            if (!code) { img.style.display = 'none'; return; }
+            const up = code.toUpperCase();
+            const cap = code.charAt(0).toUpperCase() + code.slice(1);
+            const dirs = ['../products%201/', '../products1/', '../products-1/', '../products/'];
+            const exts = ['.jpg', '.jpeg', '.png', '.webp', '.JPG', '.JPEG', '.PNG'];
+            const candidates = [];
+            dirs.forEach((d, di) => {
+                exts.forEach((e, ei) => {
+                    if (di === 0 && ei === 0) return;
+                    candidates.push(d + code + e);
+                });
+                candidates.push(d + up + '.jpg', d + up + '.png', d + cap + '.jpg', d + cap + '.png');
+            });
+            let step = parseInt(img.getAttribute('data-try') || '0', 10);
+            if (step < candidates.length) {
+                img.setAttribute('data-try', String(step + 1));
+                img.src = candidates[step];
+            } else {
+                img.onerror = null;
+                img.style.display = 'none';
+            }
+        }
+        window.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('img[data-author]').forEach(function(img) {
+                if (img.complete && img.naturalWidth === 0) tryAuthorImg(img);
+            });
+        });
+    </script>
+</head>
+<body>
+
+    <!-- هدر سایت -->
+    <header class="nyt-header">
+        <div class="nyt-header-inner">
+            <div class="masthead-row">
+                <button type="button" class="menu-trigger" id="menuBtn" onclick="openDrawer()" aria-label="باز کردن منو">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <a href="../index.html" class="masthead-center">
+                    <img src="../products/logo.png" alt="لوگو گلهای رنگارنگ" class="masthead-logo" onerror="this.style.display='none';">
+                    <span class="masthead-title">گُـلـهاےِ رَنگـارَنـگـــ</span>
+                </a>
+
+                <div aria-hidden="true"></div>
+            </div>
+
+            <div class="subbar-row">
+                <a href="../index.html" class="back-pill">← صفحه اصلی</a>
+                <div class="nyt-live-date" id="nytLiveDate" dir="ltr">Monday, December 21, 2026</div>
+            </div>
+        </div>
+    </header>
+    <div class="nyt-double-rule" aria-hidden="true"></div>
+
+    <!-- منوی کشویی سمت راست -->
+    <div class="drawer-backdrop" id="drawerBackdrop" onclick="closeDrawer()"></div>
+    <aside class="nav-drawer" id="navDrawer" aria-label="منوی بخش‌ها">
+        <div class="drawer-head">
+            <div class="drawer-brand-wrap">
+                <img src="../products/logo.png" alt="لوگو گلهای رنگارنگ" class="drawer-logo" onerror="this.style.display='none';">
+                <span class="drawer-brand">گُـلـهاےِ رَنگـارَنـگـــ</span>
+            </div>
+            <button type="button" class="drawer-close" onclick="closeDrawer()" aria-label="بستن منو">×</button>
+        </div>
+
+        <div class="drawer-scroll">
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">آمریکا</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/us-news.html">اخبار آمریکا</a>
+                        <a href="../sections/government.html">دولت</a>
+                        <a href="../sections/elections.html">انتخابات</a>
+                        <a href="../sections/society.html">جامعه</a>
+                        <a href="../LASVENTRAS/index.html" class="active-link">اخبار ایالت لاسونتراس</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">جهان</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/world-news.html">اخبار کشورهای جهان</a>
+                        <a href="../sections/international.html">روابط بین‌الملل</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">اقتصاد و تجارت</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/economy.html">اقتصاد</a>
+                        <a href="../sections/markets.html">بازارهای مالی</a>
+                        <a href="../sections/companies.html">شرکت‌ها</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">هنر</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/arts.html">هنر</a>
+                        <a href="../sections/cinema.html">سینما</a>
+                        <a href="../sections/music.html">موسیقی</a>
+                        <a href="../sections/culture.html">فرهنگ</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">سبک زندگی</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/lifestyle.html">سبک زندگی</a>
+                        <a href="../sections/travel.html">سفر</a>
+                        <a href="../sections/fashion.html">مد</a>
+                        <a href="../sections/health.html">سلامت</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">دیدگاه‌ها</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/opinion.html">دیدگاه‌ها</a>
+                        <a href="../sections/notes.html">یادداشت‌ها</a>
+                        <a href="../sections/editorials.html">سرمقاله‌ها</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">برنامه‌ها</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/video-shows.html">برنامه‌های ویدیویی</a>
+                        <a href="../sections/interviews.html">مصاحبه‌ها</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">بازی و سرگرمی</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/games.html">بازی‌ها</a>
+                        <a href="../sections/entertainment.html">سرگرمی</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">آشپزی</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/food.html">غذا</a>
+                        <a href="../sections/cooking.html">آشپزی</a>
+                        <a href="../sections/recipes.html">دستور پخت</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">بررسی محصولات</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/reviews.html">بررسی محصولات</a>
+                        <a href="../sections/products-guide.html">معرفی محصولات</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">ورزش</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/sports.html">ورزش</a>
+                        <a href="../sections/matches.html">پوشش مسابقات</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- بدنه اصلی خبر -->
+    <main class="article-container">
+        <article>
+            <div class="article-kicker">علم و فضا • فیزیک، نجوم و کیهان‌شناسی</div>
+
+            <h1 class="article-headline">پیش از بیگ‌بنگ چه بود؟ و ۱۰ معمای بزرگ دیگر کیهان</h1>
+
+            <p class="article-summary">کیهان آکنده از پرسش‌های بی‌پاسخ است؛ تلاش برای گشودن این رازها می‌تواند حقایق ژرفی درباره ماهیت واقعیت، آغاز زمان و جایگاه ما در آن آشکار سازد.</p>
+            <div class="article-read-time">۱۵ دقیقه مطالعه</div>
+
+            <!-- عکس اصلی (دقیقاً همان عکس صفحه اصلی): 63.jpg در پوشه products -->
+            <figure class="article-figure">
+                <img src="../products/63.jpg" data-base="63" data-dir="../products/" alt="پیش از بیگ‌بنگ چه بود؟ و ۱۰ معمای بزرگ دیگر کیهان" onerror="tryNextImg(this)">
+                <figcaption class="article-caption">
+                    کیهان آکنده از معماهای بنیادین است؛ از راز لحظه پیش از بیگ‌بنگ و ماهیت ماده و انرژی تاریک گرفته تا سرنوشت اطلاعات درون سیاه‌چاله‌ها.
+                    <span class="article-credit">تصویرسازی: آیریس ویلدروس (Iris Wildros)</span>
+                </figcaption>
+            </figure>
+
+            <!-- بخش نویسندگان (فقط نام، مطابق درخواست) -->
+            <div class="article-byline-names-only">
+                <div class="byline-fa">نویسندگان: کنت چنگ، کاترینا میلر و کی. آر. کالاوِی</div>
+                <div class="byline-en">By Kenneth Chang, Katrina Miller and K. R. Callaway</div>
+                <div class="author-byline-date">۲۱ دسامبر ۲۰۲۶ • ساعت ۵:۰۰ صبح به وقت شرق آمریکا (Dec. 21, 2026, 5:00 a.m. ET)</div>
+            </div>
+
+            <div class="article-body" data-ad-interval="3">
+                <p>در شبی صاف و دور از نور شهرها، وقتی سر به آسمان بلند می‌کنید، تنها کسر ناچیزی از داستان واقعی جهان را می‌بینید. آنچه چشم ما به عنوان ستارگان، سحابی‌ها و کهکشان‌ها ثبت می‌کند، کمتر از پنج درصد تمام آن چیزی است که کیهان از آن ساخته شده است؛ باقی ۹۵ درصد در تاریکی و ابهامی عمیق پنهان مانده است.</p>
+                <p>طی یک قرن گذشته — از زمانی که ادوین هابل کشف کرد کهکشان‌ها از یکدیگر دور می‌شوند تا امروز که تلسکوپ فضایی جیمز وب، رصدخانه ورا روبین و آشکارسازهای موج گرانشی به عمیق‌ترین لایه‌های زمان و فضا چشم دوخته‌اند — دانش بشر درباره کیهان جهشی خیره‌کننده داشته است.</p>
+                <p>اما هر کشف بزرگ، به جای آنکه کتاب علم را ببندد، درِ تالار تازه‌ای از پرسش‌های سرگیجه‌آور را به روی ما گشوده است. فیزیکدانان نظری و اخترشناسان امروز بیش از هر زمان دیگری به این واقعیت اذعان دارند که بهترین نظریه‌های ما — یعنی نسبیت عام اینشتین و مکانیک کوانتومی — در بنیادی‌ترین نقاط جهان هنوز با یکدیگر آشتی نکرده‌اند.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ads.js) -->
+                <aside data-ad-slot="slot1" class="ad-slot-placeholder"></aside>
+                <p>از راز آغاز زمان پیش از بیگ‌بنگ گرفته تا ماهیت ماده تاریک، سرنوشت اطلاعات بلعیده‌شده در سیاه‌چاله‌ها، شتاب مرموز انبساط کیهان و این پرسش کهن که آیا در این اقیانوس بیکران تنها هستیم یا نه؛ در این گزارش ویژه، یازده معمای بزرگ کیهان را مرور می‌کنیم که پاسخ به هر یک از آن‌ها می‌تواند درک ما از واقعیت و جایگاه انسان در جهان را برای همیشه دگرگون سازد.</p>
+                <h2>۱. پیش از بیگ‌بنگ چه بود؟</h2>
+                <p>در تصور عمومی، بیگ‌بنگ (انفجار بزرگ) مانند انفجار یک بمب در وسط فضایی خالی و تاریک مجسم می‌شود؛ اما فیزیک مدرن می‌گوید بیگ‌بنگ انفجاری «در فضا» نبود، بلکه پیدایش و انبساط ناگهانی خودِ فضا و زمان حدود ۱۳٫۸ میلیارد سال پیش بود.</p>
+                <p>اگر زمان خودش در لحظه بیگ‌بنگ آغاز شده باشد، برخی فیزیکدانان — از جمله استیون هاوکینگ فقید — استدلال می‌کردند پرسیدن اینکه «پیش از بیگ‌بنگ چه بود؟» درست شبیه آن است که بپرسید «شمالِ قطب شمال کجاست؟»؛ یعنی پرسشی که در چارچوب هندسه فضا-زمان کلاسیک اصلاً معنایی ندارد.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ads.js) -->
+                <aside data-ad-slot="slot2" class="ad-slot-placeholder"></aside>
+                <p>با این حال، بسیاری از کیهان‌شناسان امروزی دیگر به این پاسخ بسنده نمی‌کنند. معادلات نسبیت عام در نقطه صفر به «تکینگی» (چگالی و دمای بی‌نهایت) می‌رسند؛ و در تاریخ فیزیک، هرگاه یک معادله به عدد بی‌نهایت می‌رسد، معمولاً به این معنا نیست که طبیعت بی‌نهایت است، بلکه نشان می‌دهد نظریه ما در آن مقیاس ناتمام است.</p>
+                <p>نظریه «کیهان جهشی» (Big Bounce) یکی از رقبای جدی این دیدگاه است. بر پایه گرانش کوانتومی حلقه‌ای، جهان پیش از بیگ‌بنگ در حال انقباض و فروپاشی بوده، اما پیش از رسیدن به نقطه صفر، نیروی دافعه کوانتومی مانع نابودی کامل شده و آن را دوباره به بیرون پرتاب کرده است — گویی جهان ما فصل تازه‌ای از چرخه‌ای بی‌انتهاست.</p>
+                <p>رویکرد دیگر از نظریه «تورم ابدی» سرچشمه می‌گیرد؛ بر اساس این ایده، پیش از بیگ‌بنگِ جهانِ ما، میدان انرژی عظیمی در حال انبساط سریع بوده و نواحی کوچکی از آن پیوسته متوقف شده و به جهان‌های حبابی جداگانه تبدیل می‌شوند. به این ترتیب، بیگ‌بنگِ ما نه آغاز کل هستی، بلکه تنها تولد محله کیهانی خودمان بوده است.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ads.js) -->
+                <aside data-ad-slot="slot3" class="ad-slot-placeholder"></aside>
+                <p>کلید آزمودن این فرضیه‌ها ممکن است در «امواج گرانشی نخستین» نهفته باشد؛ چین‌وچروک‌های فوق‌العاده ظریفی در بافت فضا-زمان که در نخستین کسرهای ثانیه به جا مانده‌اند و نسل جدید تلسکوپ‌های قطب جنوب و رصدخانه‌های فضایی در سال‌های آینده به دنبال شکار اثر انگشت آن‌ها هستند.</p>
+                <h2>۲. ماده تاریک دقیقاً از چه ساخته شده است؟</h2>
+                <p>در دهه ۱۹۷۰، اخترشناس پیشگام ورا روبین هنگام اندازه‌گیری سرعت چرخش کهکشان‌های مارپیچی با شگفتی بزرگی روبه‌رو شد: ستارگان لبه‌های بیرونی کهکشان‌ها آن‌قدر سریع می‌چرخیدند که بر پایه قوانین گرانش نیوتن و اینشتین، باید مدت‌ها پیش مانند قطرات آب از یک چرخ خیس به فضا پرتاب می‌شدند.</p>
+                <p>تنها توضیح منطقی آن بود که هاله‌ای عظیم و نامرئی از ماده‌ای ناشناخته کهکشان‌ها را در آغوش گرفته و با گرانش خود آن‌ها را کنار هم نگه داشته است. امروز می‌دانیم این «ماده تاریک» حدود ۲۷ درصد کل محتوای کیهان و بیش از پنج برابر تمام ماده معمولی (ستارگان، سیارات و بدن ما) را تشکیل می‌دهد.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ads.js) -->
+                <aside data-ad-slot="slot1" class="ad-slot-placeholder"></aside>
+                <p>عجیب‌ترین ویژگی ماده تاریک این است که نه نور می‌تاباند، نه نور را جذب می‌کند و نه آن را بازتاب می‌دهد. میلیاردها ذره ماده تاریک ممکن است همین لحظه بدون آنکه کوچک‌ترین برخوردی با اتم‌های بدن شما داشته باشند، از درون شما عبور کنند.</p>
+                <p>برای دهه‌ها، محبوب‌ترین نامزد فیزیکدانان ذراتی سنگین با برهم‌کنش ضعیف موسوم به «ویمپ‌ها» (WIMPs) بود؛ اما آشکارسازهای عظیم زیرزمینی که در دل معادن عمیق ایتالیا، آمریکا و چین با تُن‌ها زنون مایع ساخته شدند، هنوز هیچ سیگنال قطعی از آن‌ها ثبت نکرده‌اند.</p>
+                <p>این سکوت طولانی باعث شده پژوهشگران به سراغ نامزدهای شگفت‌انگیزتری بروند: از ذرات فوق‌سبکی به نام «آکسیون» که مانند امواج نامرئی در فضا نوسان می‌کنند تا «سیاه‌چاله‌های نخستین» که در همان ثانیه‌های اول پیدایش کیهان شکل گرفته‌اند. گروه کوچکی از فیزیکدانان نیز همچنان این احتمال جسورانه را بررسی می‌کنند که شاید ماده تاریکی در کار نباشد و خودِ قوانین گرانش در مقیاس‌های بسیار بزرگ نیازمند بازنویسی باشند.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ads.js) -->
+                <aside data-ad-slot="slot2" class="ad-slot-placeholder"></aside>
+                <h2>۳. انرژی تاریک چیست و آیا در حال تغییر است؟</h2>
+                <p>اگر ماده تاریک مانند چسبی کیهانی کهکشان‌ها را به هم نزدیک نگه می‌دارد، نیروی مرموزتری در مقیاس کل کیهان دقیقاً کارِ برعکس را انجام می‌دهد. در سال ۱۹۹۸، دو تیم اخترشناسی که فاصله ابرنواخترهای دوردست را اندازه می‌گرفتند به کشفی تکان‌دهنده رسیدند: انبساط جهان نه تنها کند نمی‌شود، بلکه هر روز سریع‌تر و شتاب‌دارتر می‌شود.</p>
+                <p>دانشمندان عامل این شتاب را «انرژی تاریک» نامیدند؛ نیرویی که حدود ۶۸ درصد تمام انرژی و جرم کیهان را تشکیل می‌دهد. ساده‌ترین توضیح اینشتینی آن بود که انرژی تاریک «ثابت کیهان‌شناختی» است — یعنی انرژی ذاتی و تغییرناپذیرِ خودِ فضای خالی.</p>
+                <p>اما در محاسبه این انرژی خلأ از طریق مکانیک کوانتومی، بزرگ‌ترین خطای عددی تاریخ علم رخ می‌دهد: عدد پیش‌بینی‌شده توسط فیزیک کوانتوم ۱۲۰ مرتبه بزرگ‌تر از مقداری است که در رصد آسمان می‌بینیم! هیچ‌کس هنوز نمی‌داند چه مکانیسمی این انرژی عظیم را تا این حد مهار کرده است.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ads.js) -->
+                <aside data-ad-slot="slot3" class="ad-slot-placeholder"></aside>
+                <p>هیجان‌انگیزتر آنکه در سال‌های ۲۰۲۴ تا ۲۰۲۶، داده‌های تازه دستگاه طیف‌سنج انرژی تاریک (DESI) و تلسکوپ فضایی اقلیدس سرنخ‌هایی غیرمنتظره نشان داده‌اند مبنی بر اینکه قدرت انرژی تاریک شاید اصلاً ثابت نباشد و در طول میلیاردها سال به آرامی در حال تضعیف شدن باشد. اگر این یافته به طور قطعی تأیید شود، تمام کتاب‌های درسی کیهان‌شناسی باید از نو نوشته شوند.</p>
+                <!-- عکس میانی داخل خبر: 64.jpg در پوشه products -->
+                <figure class="article-inline-figure">
+                    <img src="../products/64.jpg" data-base="64" data-dir="../products/" data-hide-figure="1" alt="نمایی از کهکشان‌های دوردست و خوشه‌های کیهانی در ژرفای فضا" onerror="tryNextImg(this)">
+                    <figcaption class="article-caption">
+                        تصاویر میدان عمیق تلسکوپ فضایی جیمز وب نشان می‌دهد نخستین کهکشان‌ها بسیار زودتر، درخشان‌تر و پرجرم‌تر از پیش‌بینی مدل‌های کلاسیک کیهان‌شناسی شکل گرفته‌اند.
+                        <span class="article-credit">عکس: ناسا / آژانس فضایی اروپا (آرشیو علمی)</span>
+                    </figcaption>
+                </figure>
+                <h2>۴. چرا جهان به جای هیچ، از «ماده» پر شده است؟</h2>
+                <p>بر اساس قوانین شناخته‌شده فیزیک ذرات، در لحظه پیدایش کیهان باید مقادیر کاملاً برابری از «ماده» و «پادماده» خلق شده باشد. ذرات پادماده دقیقاً مانند همتایان مادی خود هستند، جز آنکه بار الکتریکی معکوس دارند؛ و هرگاه یک ذره ماده با پادماده برخورد کند، هر دو در جرقه‌ای از انرژی خالص یکدیگر را نابود می‌کنند.</p>
+                <p>اگر این تقارن کامل بود، تمام ماده و پادماده کیهان نخستین در همان کسری از ثانیه اول یکدیگر را نابود می‌کردند و امروز جهانی باقی می‌ماند که چیزی جز اقیانوسی رقیق از نور در آن نبود؛ نه ستاره‌ای، نه سیاره‌ای و نه هیچ انسانی که این سطرها را بخواند.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ads.js) -->
+                <aside data-ad-slot="slot1" class="ad-slot-placeholder"></aside>
+                <p>اما به دلیلی که هنوز در پرده ابهام است، به ازای هر یک میلیارد ذره پادماده، یک میلیارد و «یک» ذره ماده به وجود آمد. همان یک ذره اضافیِ بازمانده از بزرگ‌ترین نابودی تاریخ کیهان، تمام کهکشان‌ها، اقیانوس‌ها و موجودات زنده امروز را ساخته است.</p>
+                <p>پژوهشگران در آزمایشگاه سرن (CERN) و در پروژه‌های عظیم نوترینو مانند آزمایش «دون» (DUNE) در زیر زمین داکوتای جنوبی، به دنبال کشف این هستند که آیا ذرات شبح‌وار «نوترینو» در آغاز زمان قوانین تقارن را شکسته‌اند و کفه ترازو را به سود وجود ما سنگین کرده‌اند یا خیر.</p>
+                <h2>۵. چرا دو روش اندازه‌گیری سرعت انبساط جهان با هم نمی‌خوانند؟ (تنش هابل)</h2>
+                <p>کیهان‌شناسان طی دهه گذشته با بحرانی عددی اما عمیق روبه‌رو شده‌اند که به آن «تنش هابل» می‌گویند. وقتی سرعت انبساط امروز کیهان را با نگاه به نور باستانی باقی‌مانده از بیگ‌بنگ (تابش زمینه کیهانی) و با استفاده از مدل استاندارد فیزیک محاسبه می‌کنیم، به عددی حدود ۶۷ کیلومتر بر ثانیه بر مگاپارسک می‌رسیم.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ads.js) -->
+                <aside data-ad-slot="slot2" class="ad-slot-placeholder"></aside>
+                <p>اما وقتی اخترشناسان همین سرعت را به‌طور مستقیم با اندازه‌گیری فاصله ستارگان تپنده و ابرنواخترها در کهکشان‌های نسبتاً نزدیک می‌سنجند، عدد به دست آمده حدود ۷۳ است. این اختلاف حدود ۹ درصدی شاید در نگاه اول کوچک به نظر برسد، اما با دقت بی‌نظیر تلسکوپ‌های هابل و جیمز وب، دیگر نمی‌توان آن را به سادگی خطای اندازه‌گیری دانست.</p>
+                <p>اگر هیچ خطای پنهانی در تلسکوپ‌ها وجود نداشته باشد، تنش هابل به معنای آن است که در مدل استاندارد کیهان‌شناسی قطعه‌ای گم‌شده وجود دارد — شاید نوعی «انرژی تاریک اولیه» که در چند صد هزار سال نخست پس از بیگ‌بنگ برای مدتی کوتاه جهان را به جلو هل داده و سپس ناپدید شده است.</p>
+                <p>حل کردن تنش هابل امروز به یکی از داغ‌ترین رقابت‌های علمی جهان تبدیل شده و بسیاری از فیزیکدانان معتقدند این نخستین ترکِ جدی در مدل استاندارد کیهان‌شناسی طی سی سال اخیر است.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ads.js) -->
+                <aside data-ad-slot="slot3" class="ad-slot-placeholder"></aside>
+                <h2>۶. اطلاعاتی که درون سیاه‌چاله می‌افتد به کجا می‌رود؟</h2>
+                <p>سیاه‌چاله‌ها افراطی‌ترین آزمایشگاه‌های طبیعت هستند؛ مناطقی که گرانش در آن‌ها چنان سهمگین است که حتی نور نیز نمی‌تواند از افق رویداد آن‌ها بگریزد. در دهه ۱۹۷۰، استیون هاوکینگ با ترکیب نسبیت عام و مکانیک کوانتومی نشان داد که سیاه‌چاله‌ها کاملاً سیاه نیستند و در طول میلیاردها سال از طریق «تابش هاوکینگ» به آرامی تبخیر می‌شوند و سرانجام کاملاً ناپدید می‌گردند.</p>
+                <p>این کشف درخشان پارادوکس هولناکی را آفرید که نیم قرن است ذهن بزرگ‌ترین فیزیکدانان را درگیر کرده است: بر اساس یکی از قوانین بنیادین مکانیک کوانتومی، «اطلاعات» هرگز در جهان نابود نمی‌شود؛ اگر کتابی را بسوزانید، در تئوری با تحلیل دقیق تمام مولکول‌های دود و خاکستر و پرتوهای گرما هنوز می‌توان متن کتاب را بازسازی کرد.</p>
+                <p>اما تابش هاوکینگ ظاهراً کاملاً تصادفی و تهی از اطلاعات است؛ یعنی اگر دایرةالمعارفی را درون سیاه‌چاله بیندازید و سیاه‌چاله میلیاردها سال بعد تبخیر شود، تمام اطلاعات آن برای همیشه از جهان محو خواهد شد. این تناقض مستقیم میان گرانش و مکانیک کوانتومی به «پارادوکس اطلاعات سیاه‌چاله» معروف است.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ads.js) -->
+                <aside data-ad-slot="slot1" class="ad-slot-placeholder"></aside>
+                <p>طی سال‌های اخیر، محاسبات ریاضی تازه‌ای درباره «جزایر کوانتومی» و اصل هولوگرافیک نشان داده‌اند که اطلاعات شاید به شکلی رمزگذاری‌شده روی سطح افق رویداد ذخیره شده و در مراحل پایانی تبخیر سیاه‌چاله به بیرون نشت کنند؛ اما درک فیزیکی دقیق این مکانیسم همچنان یکی از ژرف‌ترین معماهای فیزیک نظری است.</p>
+                <h2>۷. چگونه نسبیت عام و مکانیک کوانتومی با هم آشتی می‌کنند؟ (گرانش کوانتومی)</h2>
+                <p>بسیاری از معماهای بالا در نهایت به یک بن‌بست بزرگ و مشترک می‌رسند: فیزیک امروز بر دو ستون فوق‌العاده موفق اما ناسازگار استوار است. نسبیت عام اینشتین جهانِ بسیار بزرگ — سیارات، ستارگان، کهکشان‌ها و خمیدگی فضا-زمان — را با دقتی شگفت‌انگیز توصیف می‌کند.</p>
+                <p>در سوی دیگر، مکانیک کوانتومی بر جهانِ بسیار کوچک — اتم‌ها، کوارک‌ها و فوتون‌ها — فرمان می‌راند؛ دنیایی که در آن ذرات می‌توانند هم‌زمان در دو حالت باشند و احتمالات جای قطعیت را می‌گیرند. تا وقتی این دو دنیا جدا از هم کار می‌کنند، همه چیز بی‌نقص است.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ads.js) -->
+                <aside data-ad-slot="slot2" class="ad-slot-placeholder"></aside>
+                <p>مشکل زمانی فوران می‌کند که بخواهیم نقطه‌ای را توصیف کنیم که هم بسیار سنگین و پرجرم است و هم بی‌نهایت کوچک: مرکز یک سیاه‌چاله یا لحظه تولد جهان در بیگ‌بنگ. در آنجا، هر دو نظریه باید هم‌زمان کار کنند، اما معادلات آن‌ها در برابر هم فرو می‌پاشند.</p>
+                <p>نظریه ریسمان (String Theory) پیشنهاد می‌کند که تمام ذرات در واقع ریسمان‌های مرتعش تک‌بعدی در جهانی با ده یا یازده بُعد هستند؛ در حالی که گرانش کوانتومی حلقه‌ای (Loop Quantum Gravity) معتقد است خودِ فضا و زمان از دانه‌های گسسته و ریز کوانتومی بافته شده‌اند. اما هر دو نظریه با چالشی بزرگ روبه‌رو هستند: ساختن آزمایشی روی زمین که بتواند پیش‌بینی‌های آن‌ها را در مقیاس فوق‌العاده ریز «طول پلانک» مستقیماً آزمایش کند.</p>
+                <!-- عکس میانی داخل خبر: 65.jpg در پوشه products -->
+                <figure class="article-inline-figure">
+                    <img src="../products/65.jpg" data-base="65" data-dir="../products/" data-hide-figure="1" alt="تصویرسازی علمی از افق رویداد سیاه‌چاله و خمیدگی نور در فضا-زمان" onerror="tryNextImg(this)">
+                    <figcaption class="article-caption">
+                        سیاه‌چاله‌ها مرزهایی هستند که در آن دو ستون اصلی فیزیک مدرن — نسبیت عام اینشتین و مکانیک کوانتومی — با یکدیگر در تضاد قرار می‌گیرند.
+                        <span class="article-credit">عکس: آرشیو علمی گلهای رنگارنگ</span>
+                    </figcaption>
+                </figure>
+                <h2>۸. آیا نخستین کهکشان‌ها خیلی زودتر از حد انتظار ساخته شدند؟</h2>
+                <p>از زمانی که تلسکوپ فضایی جیمز وب در سال ۲۰۲۲ چشمان فروسرخ خود را به عمق کیهان گشود، اخترشناسان پی‌درپی با کهکشان‌هایی روبه‌رو شده‌اند که تنها چند صد میلیون سال پس از بیگ‌بنگ وجود داشته‌اند — و به‌طرزی غیرمنتظره بزرگ، درخشان و سرشار از ستارگان و سیاه‌چاله‌های ابرپرجرم بوده‌اند.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ads.js) -->
+                <aside data-ad-slot="slot3" class="ad-slot-placeholder"></aside>
+                <p>طبق مدل‌های پیشین، رشد یک سیاه‌چاله با جرم میلیون‌ها یا میلیاردها برابر خورشید از بقایای ستارگان اولیه نیازمند زمان بسیار بیشتری بوده است. دیدن این غول‌های کیهانی در «کودکی» جهان مانند آن است که در یک مهدکودک با چند کودک دو متری روبه‌رو شوید!</p>
+                <p>برخی اخترشناسان پیشنهاد می‌کنند شاید سیاه‌چاله‌های اولیه نه از مرگ ستارگان، بلکه از فروپاشی مستقیم ابرهای عظیم گازی شکل گرفته باشند، یا شاید ستارگان نخستین کیهان به‌مراتب کارآمدتر و سریع‌تر از آنچه تصور می‌شد متولد می‌شده‌اند. رصدهای جدید جیمز وب در سال ۲۰۲۶ همچنان در حال بازنویسی جدول زمانی سپیده‌دم کیهان هستند.</p>
+                <h2>۹. آیا جهان ما تنها یکی از بی‌شمار جهان در «چندجهانی» است؟</h2>
+                <p>وقتی فیزیکدانان به ثابت‌های بنیادی طبیعت نگاه می‌کنند — مانند قدرت نیروی الکترومغناطیس، جرم الکترون یا شدت گرانش — با ظرافتی نفس‌گیر روبه‌رو می‌شوند: اگر هر یک از این اعداد تنها درصد بسیار ناچیزی متفاوت بود، ستارگان هرگز شکل نمی‌گرفتند، کربن در دل آن‌ها پخته نمی‌شد و هیچ حیات پیچیده‌ای امکان پیدایش نمی‌یافت.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ads.js) -->
+                <aside data-ad-slot="slot1" class="ad-slot-placeholder"></aside>
+                <p>چرا قوانین فیزیک این‌چنین برای پیدایش حیات «کوک دقیق» (Fine-Tuned) به نظر می‌رسند؟ یک پاسخ علمی، وجود قانون عمیق‌تری است که هنوز کشف نکرده‌ایم و ثابت می‌کند این اعداد فقط همین مقادیر را می‌توانند داشته باشند.</p>
+                <p>اما پاسخ جنجالی‌تر، فرضیه «چندجهانی» (Multiverse) است که به طور طبیعی از نظریه تورم کیهانی و نظریه ریسمان بیرون می‌آید. در این تصویر، بی‌شمار جهان دیگر با قوانین فیزیکی و ثابت‌های متفاوت وجود دارند که بیشترشان بی‌روح و تهی از ستاره‌اند؛ و ما صرفاً در یکی از معدود جهان‌هایی حضور داریم که شرایطش اجازه شکل‌گیری ناظران هوشمند را داده است.</p>
+                <p>منتقدان این ایده را به مرز فلسفه نزدیک می‌دانند و می‌پرسند اگر هرگز نتوانیم با جهان‌های دیگر تماس بگیریم یا اثری از آن‌ها در آسمان ببینیم، آیا چندجهانی را می‌توان نظریه علمی قابل آزمایش دانست؟ برخی کیهان‌شناسان اما امید دارند برخورد احتمالی یک جهان حبابی همسایه با جهان ما در نخستین لحظات، کبودیِ دایره‌ای و ظریفی روی نقشه تابش زمینه کیهانی بر جای گذاشته باشد.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ads.js) -->
+                <aside data-ad-slot="slot2" class="ad-slot-placeholder"></aside>
+                <h2>۱۰. آیا ما در کیهان تنها هستیم؟</h2>
+                <p>تنها در کهکشان راه شیریِ خودمان صدها میلیارد ستاره وجود دارد و به لطف تلسکوپ‌های کپلر، تس و جیمز وب، امروز می‌دانیم تقریباً گرداگرد هر ستاره‌ای دست‌کم یک سیاره می‌چرخد؛ یعنی تنها در کهکشان ما میلیاردها سیاره هم‌اندازه زمین در کمربند قابل سکونت ستاره‌شان قرار دارند — و در کل کیهان قابل مشاهده، تریلیون‌ها کهکشان دیگر وجود دارد.</p>
+                <p>با وجود این اعداد نجومی، هنوز هیچ سیگنال رادیویی، هیچ سازه فضایی و هیچ نشانه قطعی از یک تمدن هوشمند فرازمینی نیافته‌ایم؛ معمایی که انریکو فرمی دهه ۱۹۵۰ آن را در یک جمله کوتاه خلاصه کرد: «پس همه کجا هستند؟»</p>
+                <p>پاسخ‌ها طیف گسترده‌ای از امید تا هراس را در بر می‌گیرند. شاید حیات میکروبی در کیهان فراوان باشد — حتی شاید در اقیانوس‌های زیرسطحی قمرهای اروپا و انسلادوس در همین منظومه شمسی خودمان — اما گذر از تک‌سلولی به موجودات هوشمند و تمدن فناوری، اتفاقی بی‌نهایت نادر باشد.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ads.js) -->
+                <aside data-ad-slot="slot3" class="ad-slot-placeholder"></aside>
+                <p>احتمال تلخ‌ترِ معروف به «فیلتر بزرگ» می‌گوید شاید تمدن‌های پیشرفته پیش از آنکه بتوانند در میان ستارگان پراکنده شوند، در اثر جنگ، تغییرات اقلیمی یا فناوری‌های مهارنشدنی خودشان را نابود می‌کنند. در عین حال، جست‌وجو برای «نشانه‌های زیستی» در جو سیارات فراخورشیدی توسط جیمز وب، بشر را نزدیک‌تر از هر زمان دیگری به پاسخ این پرسش دیرینه کرده است.</p>
+                <h2>۱۱. سرنوشت نهایی کیهان چه خواهد بود؟</h2>
+                <p>آخرین معما به پایان داستان بازمی‌گردد: جهان میلیاردها و تریلیون‌ها سال دیگر چگونه به پایان خواهد رسید؟ پاسخ به این پرسش به‌طور مستقیم به معمای شماره سه — یعنی رفتار آینده انرژی تاریک — گره خورده است.</p>
+                <p>اگر انرژی تاریک در طول زمان ثابت بماند، سناریوی «انجماد بزرگ» (Big Freeze) محتمل‌ترین آینده است: کهکشان‌ها آن‌قدر از هم دور می‌شوند که آسمان شب به کلی تاریک و خالی می‌شود، ستارگان سوخت خود را تمام می‌کنند و خاموش می‌شوند، سیاه‌چاله‌ها طی زمان‌هایی باورنکردنی تبخیر می‌شوند و جهان در سکوتی سرد و یکنواخت به تعادل حرارتی می‌رسد.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ads.js) -->
+                <aside data-ad-slot="slot1" class="ad-slot-placeholder"></aside>
+                <p>اگر قدرت انرژی تاریک با گذشت زمان افزایش یابد، سرنوشتی خشن‌تر به نام «گسست بزرگ» (Big Rip) در انتظار است؛ جایی که انبساط شتابان سرانجام خوشه‌های کهکشانی، ستارگان، سیارات و در آخرین کسری از ثانیه، حتی خودِ اتم‌ها را از هم می‌درد.</p>
+                <p>اما اگر یافته‌های تازه درباره تضعیف تدریجی انرژی تاریک درست باشد، امکان سوم دوباره زنده می‌شود: انبساط کیهان سرانجام متوقف شده، گرانش دوباره پیروز می‌شود و همه چیز در یک «انقباض بزرگ» (Big Crunch) به سوی هم فرو می‌ریزد — و شاید جرقه‌ای برای یک بیگ‌بنگ تازه در چرخه‌ای بی‌پایان بزند.</p>
+                <h2>چرا این پرسش‌ها برای زندگی روزمره ما اهمیت دارند؟</h2>
+                <p>شاید در میانه دغدغه‌های روزمره زمین، پرسش درباره لحظه پیش از بیگ‌بنگ یا تابش هاوکینگ سیاه‌چاله‌ها انتزاعی و دور از دسترس به نظر برسد؛ اما تاریخ علم نشان داده است که هرگاه انسان مرزهای ناشناخته کیهان را جابه‌جا کرده، زندگی روی زمین نیز دگرگون شده است.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ads.js) -->
+                <aside data-ad-slot="slot2" class="ad-slot-placeholder"></aside>
+                <p>نسبیت عام اینشتین که روزگاری صرفاً نظریه‌ای درباره خمیدگی فضا-زمان بود، امروز بدون آن سامانه‌های موقعیت‌یاب GPS در گوشی‌های همراه ما ظرف چند دقیقه از کار می‌افتند؛ و مکانیک کوانتومی شالوده تمام تراشه‌ها، لیزرها و شبکه‌های ارتباطی جهان مدرن است.</p>
+                <p>اما مهم‌تر از هر فناوری، نفسِ پرسیدن این یازده سؤال است. ما ذره‌ای کوچک روی سیاره‌ای آبی در حاشیه یک کهکشان معمولی هستیم، و با این حال شجاعت و کنجکاوی آن را داریم که درباره آغاز زمان، سرنوشت کیهان و بافت نامرئی واقعیت پرسش کنیم. شاید بزرگ‌ترین معمای کیهان نه ماده تاریک و نه سیاه‌چاله‌ها، بلکه همین باشد که چگونه بخشی از غبار ستارگان بیدار شده و اکنون به خودِ کیهان خیره شده است.</p>
+            </div>
+
+            <div class="article-contributors">
+                <p style="margin-bottom:6px;"><strong>کنت چنگ (Kenneth Chang)</strong> خبرنگار ارشد حوزه علم، فضا و فیزیک است که مأموریت‌های فضایی و کشفیات کیهان‌شناسی را پوشش می‌دهد.</p>
+                <p style="margin-bottom:6px;"><strong>کاترینا میلر (Katrina Miller)</strong> خبرنگار علمی با دکترای فیزیک ذرات است که درباره سیاه‌چاله‌ها، ماده تاریک و مرزهای فیزیک نظری می‌نویسد.</p>
+                <p><strong>کی. آر. کالاوِی (K. R. Callaway)</strong> نویسنده و پژوهشگر گزارش‌های ویژه علمی در حوزه نجوم و کیهان‌شناسی است.</p>
+            </div>
+        </article>
+    </main>
+
+    <!-- بخش گسترده اخبار پیشنهادی + منتخب سردبیران + اخبار جهان هفته (فول‌عرض دسکتاپ + واکنش‌گرا موبایل) -->
+    <section class="editorial-discovery-wrap" aria-label="اخبار پیشنهادی و اخبار جهان این هفته">
+        <div class="editorial-discovery-grid">
+            <div class="disc-main-col">
+                <div class="disc-section-head">
+                    <h2 class="disc-section-title">اخبار پیشنهادی • بیشتر در علم، فضا و فرهنگ</h2>
+                    <a href="../sections/culture.html" class="disc-section-link">آرشیو گزارش‌ها ←</a>
+                </div>
+
+                <div class="disc-cards-grid">
+                    <a href="news26.html" class="disc-photo-card">
+                        <div class="disc-card-img-box">
+                            <img src="../products/4.jpg" data-base="4" data-dir="../products/" alt="این منظومه سه‌ستاره‌ای آن‌قدر عجیب است که اخترشناسان از وجود آن شگفت‌زده شده‌اند" onerror="tryNextImg(this)">
+                        </div>
+                        <div class="disc-card-title">این منظومه سه‌ستاره‌ای آن‌قدر عجیب است که اخترشناسان از وجود آن شگفت‌زده شده‌اند</div>
+                        <span class="disc-card-meta">۳ دقیقه مطالعه</span>
+                    </a>
+
+                    <a href="news41.html" class="disc-photo-card">
+                        <div class="disc-card-img-box">
+                            <img src="../products/48.jpg" data-base="48" data-dir="../products/" alt="۵۰۰۰ سال تاریخ لندن در ۱۲ شیء" onerror="tryNextImg(this)">
+                        </div>
+                        <div class="disc-card-title">۵۰۰۰ سال تاریخ لندن در ۱۲ شیء</div>
+                        <span class="disc-card-meta">۸ دقیقه مطالعه</span>
+                    </a>
+
+                    <a href="news45.html" class="disc-photo-card">
+                        <div class="disc-card-img-box">
+                            <img src="../products/52.jpg" data-base="52" data-dir="../products/" alt="چگونه هکرها عمیق‌ترین اسرار شما را می‌دزدند" onerror="tryNextImg(this)">
+                        </div>
+                        <div class="disc-card-title">چگونه هکرها عمیق‌ترین اسرار شما را می‌دزدند</div>
+                        <span class="disc-card-meta">۶ دقیقه مطالعه</span>
+                    </a>
+
+                    <a href="news43.html" class="disc-photo-card">
+                        <div class="disc-card-img-box">
+                            <img src="../products/50.jpg" data-base="50" data-dir="../products/" alt="۵ نکته‌ای که پیش از تماشای «تلماسه: بخش سوم» باید به یاد داشته باشید" onerror="tryNextImg(this)">
+                        </div>
+                        <div class="disc-card-title">۵ نکته‌ای که پیش از تماشای «تلماسه: بخش سوم» باید به یاد داشته باشید</div>
+                        <span class="disc-card-meta">۸ دقیقه مطالعه</span>
+                    </a>
+                </div>
+
+                <div class="disc-editors-block">
+                    <div class="disc-section-head">
+                        <h2 class="disc-section-title">منتخب سردبیران</h2>
+                        <a href="../index.html" class="disc-section-link">صفحه نخست ←</a>
+                    </div>
+                    <div class="disc-cards-grid">
+                    <a href="news50.html" class="disc-photo-card">
+                        <div class="disc-card-img-box">
+                            <img src="../products/60.jpg" data-base="60" data-dir="../products/" alt="جنگ هگست علیه فرهنگ «بی‌خدا» و «سمی»، ارتش آمریکا را زیر و رو کرده است" onerror="tryNextImg(this)">
+                        </div>
+                        <div class="disc-card-title">جنگ هگست علیه فرهنگ «بی‌خدا» و «سمی»، ارتش آمریکا را زیر و رو کرده است</div>
+                        <span class="disc-card-meta">۱۴ دقیقه مطالعه</span>
+                    </a>
+
+                    <a href="news47.html" class="disc-photo-card">
+                        <div class="disc-card-img-box">
+                            <img src="../products/54.jpg" data-base="54" data-dir="../products/" alt="ازدواج با وارن بافت، از فاصله ۱۴۰۰ مایلی" onerror="tryNextImg(this)">
+                        </div>
+                        <div class="disc-card-title">ازدواج با وارن بافت، از فاصله ۱۴۰۰ مایلی</div>
+                        <span class="disc-card-meta">۷ دقیقه مطالعه</span>
+                    </a>
+                    </div>
+                </div>
+            </div>
+
+            <aside class="disc-side-col" aria-label="اخبار جهان در این هفته">
+                <div class="disc-section-head">
+                    <h2 class="disc-section-title">اخبار جهان در این هفته</h2>
+                    <a href="../sections/world-news.html" class="disc-section-link">گزارش کامل ←</a>
+                </div>
+                <ul class="disc-trending-list">
+<li class="disc-trending-item">
+                        <a href="news50.html" class="disc-trending-link">
+                            <span class="disc-trending-kicker">آمریکا • پنتاگون و سیاست دفاعی</span>
+                            <span class="disc-trending-headline">جنگ هگست علیه فرهنگ «بی‌خدا» و «سمی»، ارتش آمریکا را زیر و رو کرده است</span>
+                        </a>
+                    </li>
+                    <li class="disc-trending-item">
+                        <a href="news51.html" class="disc-trending-link">
+                            <span class="disc-trending-kicker">علم و فضا • کیهان‌شناسی</span>
+                            <span class="disc-trending-headline">پیش از بیگ‌بنگ چه بود؟ و ۱۰ معمای بزرگ دیگر کیهان</span>
+                        </a>
+                    </li>
+                    <li class="disc-trending-item">
+                        <a href="news38.html" class="disc-trending-link">
+                            <span class="disc-trending-kicker">اروپا • برلین</span>
+                            <span class="disc-trending-headline">آلمان اختیارات گسترده جدیدی به سازمان‌های اطلاعاتی اعطا کرد</span>
+                        </a>
+                    </li>
+                    <li class="disc-trending-item">
+                        <a href="news39.html" class="disc-trending-link">
+                            <span class="disc-trending-kicker">اروپا • امنیت سایبری</span>
+                            <span class="disc-trending-headline">واحد اطلاعاتی مرموز روسیه که اروپا را هدف قرار داده است</span>
+                        </a>
+                    </li>
+                    <li class="disc-trending-item">
+                        <a href="news40.html" class="disc-trending-link">
+                            <span class="disc-trending-kicker">ناتو و امنیت</span>
+                            <span class="disc-trending-headline">چرا اروپا برای متوقف کردن جنگ سایه روسیه در تقلا است</span>
+                        </a>
+                    </li>
+                    <li class="disc-trending-item">
+                        <a href="../sections/world-news.html" class="disc-trending-link">
+                            <span class="disc-trending-kicker">اوکراین و روسیه • فوری</span>
+                            <span class="disc-trending-headline">توقف تردد ریلی روی پل کرچ کریمه و توافق بر سر سه آتش‌بس ۴۸ ساعته تعطیلات</span>
+                        </a>
+                    </li>
+                    <li class="disc-trending-item">
+                        <a href="news34.html" class="disc-trending-link">
+                            <span class="disc-trending-kicker">فناوری • واشنگتن</span>
+                            <span class="disc-trending-headline">چگونه کارزار پنهانی و پرفشار نفوذ انویدیا، قواعد هوش مصنوعی را بازنویسی کرد</span>
+                        </a>
+                    </li>
+                    <li class="disc-trending-item">
+                        <a href="news45.html" class="disc-trending-link">
+                            <span class="disc-trending-kicker">بیشترین اشتراک‌گذاری</span>
+                            <span class="disc-trending-headline">چگونه هکرها عمیق‌ترین اسرار شما را می‌دزدند</span>
+                        </a>
+                    </li>
+                    <li class="disc-trending-item">
+                        <a href="news48.html" class="disc-trending-link">
+                            <span class="disc-trending-kicker">جمعیت و اقتصاد</span>
+                            <span class="disc-trending-headline">کاهش آشکار مهاجرت، برای نخستین بار از دهه ۱۹۵۰</span>
+                        </a>
+                    </li>
+                    <li class="disc-trending-item">
+                        <a href="news41.html" class="disc-trending-link">
+                            <span class="disc-trending-kicker">فرهنگ و تاریخ</span>
+                            <span class="disc-trending-headline">۵۰۰۰ سال تاریخ لندن در ۱۲ شیء</span>
+                        </a>
+                    </li>
+                </ul>
+            </aside>
+        </div>
+    </section>
+
+    <!-- جایگاه تبلیغ پایانی صفحه (متصل به ads.js) -->
+    <aside data-ad-slot="slot3" class="ad-slot-placeholder"></aside>
+
+    <!-- فوتر مینیمال سفید -->
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-brand">گُـلـهاےِ رَنگـارَنـگـــ</div>
+            <div class="footer-row">
+                <a href="../pages/terms.html">Terms of Use</a>
+                <a href="../pages/privacy.html">Privacy Policy</a>
+                <a href="../pages/cookies.html">+Manage Cookies</a>
+                <a href="../pages/adchoices.html">Ad Choices</a>
+                <a href="../pages/accessibility.html">Accessibility & CC</a>
+                <a href="../pages/newsletters.html">Newsletters</a>
+                <a href="../pages/transcripts.html">Transcripts</a>
+                <a href="../pages/sitemap.html">Sitemap</a>
+                <a href="../pages/about.html" class="about-link">درباره ما</a>
+            </div>
+            <div class="footer-copyright">
+                <p dir="ltr">© 2026 Golhaye Rangarang Company</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        (function updateEnglishDate() {
+            const el = document.getElementById('nytLiveDate');
+            if (!el) return;
+            function renderDate() {
+                const now = new Date();
+                el.textContent = new Intl.DateTimeFormat('en-US', {
+                    weekday: 'long', month: 'long', day: 'numeric', year: 'numeric'
+                }).format(now);
+            }
+            renderDate();
+            setInterval(renderDate, 60000);
+        })();
+
+        function openDrawer() {
+            const drawer = document.getElementById('navDrawer');
+            const backdrop = document.getElementById('drawerBackdrop');
+            const btn = document.getElementById('menuBtn');
+            if (drawer.classList.contains('open')) {
+                closeDrawer();
+            } else {
+                drawer.classList.add('open');
+                backdrop.classList.add('open');
+                btn.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        function closeDrawer() {
+            document.getElementById('navDrawer').classList.remove('open');
+            document.getElementById('drawerBackdrop').classList.remove('open');
+            document.getElementById('menuBtn').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        function toggleAcc(button) {
+            const item = button.closest('.nav-acc-item');
+            const wasExpanded = item.classList.contains('expanded');
+            document.querySelectorAll('.nav-acc-item.expanded').forEach((openItem) => {
+                openItem.classList.remove('expanded');
+            });
+            if (!wasExpanded) item.classList.add('expanded');
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeDrawer();
+        });
+    </script>
+    <!-- اتصال آماده به فایل مرکزی تبلیغات (پس از تایید و آپلود ads.js خودکار فعال می‌شود) -->
+    <script src="../ads.js" defer></script>
+</body>
+</html>
