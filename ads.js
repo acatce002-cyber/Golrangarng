@@ -3,10 +3,11 @@
    ۳ جایگاه متحرک، مستقل و مجله‌ای (T-Mobile، CAVA، Verizon)
    --------------------------------------------------------------------------
    راهنمای سریع ویرایش:
-   - برای خاموش کردن هر تبلیغ، active را به false تغییر دهید.
-   - برای جایگزین کردن عکس دلخواه خودتان به جای گرافیک متحرک داخلی، مسیر عکس را
-     در فیلد image بنویسید (مثلاً 'products/ad1.jpg'). اگر خالی ('') باشد،
-     صحنه گرافیکی متحرک اختصاصی نمایش داده می‌شود.
+   - برای خاموش کردن هر تبلیغ: active را برابر false قرار دهید.
+   - برای تغییر فاصله تبلیغات داخل خبرها: عدد articleParagraphInterval را عوض کنید
+     (۱ یعنی بعد از هر ۱ پاراگراف؛ برای خاموش کردن تزریق خودکار: autoArticleAds: false).
+   - برای گذاشتن عکس خودتان به جای گرافیک متحرک داخلی: مسیر عکس را در فیلد image
+     بنویسید (مثلاً 'products/ad1.jpg').
    ========================================================================== */
 
 window.GR_ADS_LOADED = true;
@@ -24,8 +25,12 @@ window.GR_ADS_LOADED = true;
         }
     }
 
+    var GR_ADS_SETTINGS = {
+        autoArticleAds: true,       // تزریق خودکار تبلیغات در تمام صفحه‌های خبر
+        articleParagraphInterval: 1 // نمایش یک تبلیغ بعد از هر ۱ پاراگراف در خبرها
+    };
+
     var GR_ADS_CONFIG = {
-        /* جایگاه ۱: T-Mobile — سبک مربعی مجله‌ای متحرک (الگوی نیویورک تایمز) */
         slot1: {
             active: true,
             style: 'nyt-tmobile',
@@ -38,7 +43,6 @@ window.GR_ADS_LOADED = true;
             image: ''
         },
 
-        /* جایگاه ۲: CAVA — سبک تصویرسازی مجله‌ای گرم و مدیترانه‌ای متحرک */
         slot2: {
             active: true,
             style: 'nyt-cava',
@@ -51,7 +55,6 @@ window.GR_ADS_LOADED = true;
             image: ''
         },
 
-        /* جایگاه ۳: Verizon — سبک سینمایی تیره با نوار قرمز و پرتوهای نوری متحرک */
         slot3: {
             active: true,
             style: 'nyt-verizon',
@@ -72,17 +75,35 @@ window.GR_ADS_LOADED = true;
 
     var PAUSE_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1.2"/><rect x="14" y="5" width="4" height="14" rx="1.2"/></svg>';
     var PLAY_SVG  = '<svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="8,5 19,12 8,19"/></svg>';
+    var instanceCounter = 0;
 
     function injectStyles() {
         if (document.getElementById('gr-nyt-ads-css')) return;
         var st = document.createElement('style');
         st.id = 'gr-nyt-ads-css';
         st.textContent = [
+            /* بهینه‌سازی ابعاد فول دسکتاپ برای صفحه‌های خبر نیز */
+            '@media (min-width: 1024px) {',
+            '  .nyt-header-inner, .nyt-double-rule, .footer-inner, .editorial-discovery-wrap {',
+            '    max-width: 100% !important;',
+            '    padding-left: 34px !important;',
+            '    padding-right: 34px !important;',
+            '  }',
+            '  .article-container {',
+            '    max-width: 1120px !important;',
+            '    padding-left: 34px !important;',
+            '    padding-right: 34px !important;',
+            '  }',
+            '  .article-figure img, .article-inline-figure img {',
+            '    max-height: 620px;',
+            '  }',
+            '}',
+
             /* ظرف عمومی هر جایگاه تبلیغ */
             '.gr-ad-band {',
             '  width: 100%;',
             '  margin: 26px auto;',
-            '  padding: 12px 12px 18px 12px;',
+            '  padding: 12px 14px 18px 14px;',
             '  background-color: #f8f8f8;',
             '  border-top: 1px solid #e4e4e4;',
             '  border-bottom: 1px solid #e4e4e4;',
@@ -103,18 +124,18 @@ window.GR_ADS_LOADED = true;
             '  text-align: center;',
             '}',
 
-            /* بوم مربعی سبک نیویورک تایمز (T-Mobile و CAVA) */
+            /* بوم مربعی موبایل و عریض دسکتاپ (T-Mobile و CAVA) */
             '.gr-nyt-square {',
             '  position: relative;',
             '  display: flex;',
             '  flex-direction: column;',
             '  align-items: center;',
             '  justify-content: space-between;',
-            '  max-width: 410px;',
+            '  max-width: 420px;',
             '  width: 100%;',
-            '  min-height: 396px;',
+            '  min-height: 392px;',
             '  margin: 0 auto;',
-            '  padding: 26px 22px 18px 22px;',
+            '  padding: 24px 22px 18px 22px;',
             '  text-decoration: none;',
             '  overflow: hidden;',
             '  border: 1px solid rgba(0, 0, 0, 0.08);',
@@ -124,6 +145,16 @@ window.GR_ADS_LOADED = true;
             '.gr-nyt-square:hover {',
             '  transform: translateY(-2px);',
             '  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.1);',
+            '}',
+            '.gr-sq-copy-col {',
+            '  width: 100%;',
+            '  display: flex;',
+            '  flex-direction: column;',
+            '  align-items: center;',
+            '  text-align: center;',
+            '}',
+            '.gr-sq-desktop-actions {',
+            '  display: none;',
             '}',
 
             /* برند بالای کارت */
@@ -182,7 +213,7 @@ window.GR_ADS_LOADED = true;
             '  line-height: 1.48;',
             '  color: #121212;',
             '  margin: 0 auto 10px auto;',
-            '  max-width: 340px;',
+            '  max-width: 380px;',
             '}',
             '.gr-sq-subline {',
             '  display: block;',
@@ -197,7 +228,7 @@ window.GR_ADS_LOADED = true;
             '  position: relative;',
             '  width: 100%;',
             '  flex: 1;',
-            '  min-height: 174px;',
+            '  min-height: 170px;',
             '  display: flex;',
             '  align-items: center;',
             '  justify-content: center;',
@@ -212,7 +243,7 @@ window.GR_ADS_LOADED = true;
             '}',
             '.gr-custom-img {',
             '  max-width: 100%;',
-            '  max-height: 170px;',
+            '  max-height: 180px;',
             '  object-fit: contain;',
             '  border-radius: 6px;',
             '  display: block;',
@@ -289,20 +320,16 @@ window.GR_ADS_LOADED = true;
             '  background: linear-gradient(162deg, #fdf3f8 0%, #f1e3ec 100%);',
             '  color: #121212;',
             '}',
-            '.gr-theme-tmobile:hover .gr-cta-solid {',
-            '  background-color: #e20074;',
-            '}',
+            '.gr-theme-tmobile:hover .gr-cta-solid { background-color: #e20074; }',
 
             /* تم اختصاصی CAVA */
             '.gr-theme-cava {',
             '  background: linear-gradient(162deg, #fbf6ec 0%, #efe4d1 100%);',
             '  color: #1c1917;',
             '}',
-            '.gr-theme-cava:hover .gr-cta-solid {',
-            '  background-color: #c85a32;',
-            '}',
+            '.gr-theme-cava:hover .gr-cta-solid { background-color: #c85a32; }',
 
-            /* انیمیشن‌های ظریف SVG برای T-Mobile و CAVA */
+            /* انیمیشن‌های SVG */
             '.gr-bob-a { animation: grBobA 4.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }',
             '.gr-bob-b { animation: grBobB 4.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }',
             '.gr-bob-c { animation: grBobC 5.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }',
@@ -319,27 +346,12 @@ window.GR_ADS_LOADED = true;
             '@keyframes grBobA { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }',
             '@keyframes grBobB { 0%,100% { transform: translateY(0); } 50% { transform: translateY(5px); } }',
             '@keyframes grBobC { 0%,100% { transform: translate(0, 0); } 50% { transform: translate(3px, -5px); } }',
-            '@keyframes grWavePulse {',
-            '  0% { transform: scale(0.75); opacity: 0.72; }',
-            '  100% { transform: scale(1.42); opacity: 0; }',
-            '}',
-            '@keyframes grDotSeq {',
-            '  0%, 100% { opacity: 0.25; }',
-            '  50% { opacity: 1; }',
-            '}',
-            '@keyframes grBowlSway {',
-            '  0%, 100% { transform: rotate(-2deg) scale(1); }',
-            '  50% { transform: rotate(2.4deg) scale(1.018); }',
-            '}',
-            '@keyframes grSteamUp {',
-            '  0% { transform: translateY(5px); opacity: 0; }',
-            '  45% { opacity: 0.75; }',
-            '  100% { transform: translateY(-10px); opacity: 0; }',
-            '}',
+            '@keyframes grWavePulse { 0% { transform: scale(0.75); opacity: 0.72; } 100% { transform: scale(1.42); opacity: 0; } }',
+            '@keyframes grDotSeq { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }',
+            '@keyframes grBowlSway { 0%, 100% { transform: rotate(-2deg) scale(1); } 50% { transform: rotate(2.4deg) scale(1.018); } }',
+            '@keyframes grSteamUp { 0% { transform: translateY(5px); opacity: 0; } 45% { opacity: 0.75; } 100% { transform: translateY(-10px); opacity: 0; } }',
 
-            /* ========================================================== */
-            /* جایگاه ۳: Verizon — الگوی سینمایی تیره (الهام از 23674.jpg) */
-            /* ========================================================== */
+            /* جایگاه ۳: Verizon — الگوی سینمایی تیره */
             '.gr-vz-frame {',
             '  display: block;',
             '  max-width: 440px;',
@@ -367,61 +379,32 @@ window.GR_ADS_LOADED = true;
             '  align-items: center;',
             '  justify-content: center;',
             '}',
-            '.gr-vz-stage svg {',
-            '  width: 100%;',
-            '  height: 100%;',
-            '  display: block;',
-            '}',
-            '.gr-vz-stage img {',
-            '  width: 100%;',
-            '  height: 100%;',
-            '  object-fit: cover;',
-            '  display: block;',
-            '}',
+            '.gr-vz-stage svg { width: 100%; height: 100%; display: block; }',
+            '.gr-vz-stage img { width: 100%; height: 100%; object-fit: cover; display: block; }',
             '.gr-vz-glint {',
             '  position: absolute;',
-            '  top: -15%;',
-            '  bottom: -15%;',
-            '  left: -45%;',
-            '  width: 34%;',
+            '  top: -15%; bottom: -15%; left: -45%; width: 34%;',
             '  background: linear-gradient(108deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.14) 50%, rgba(255,255,255,0) 100%);',
             '  transform: skewX(-22deg);',
             '  animation: grVzGlint 5.4s ease-in-out infinite;',
             '  pointer-events: none;',
             '}',
-            '@keyframes grVzGlint {',
-            '  0%, 45% { left: -45%; }',
-            '  100% { left: 135%; }',
-            '}',
+            '@keyframes grVzGlint { 0%, 45% { left: -45%; } 100% { left: 135%; } }',
             '.gr-vz-beam { stroke-dasharray: 220; stroke-dashoffset: 220; animation: grBeamRun 3.8s linear infinite; }',
             '.gr-vz-beam.b2 { animation-delay: 1.2s; }',
             '.gr-vz-beam.b3 { animation-delay: 2.4s; }',
-            '@keyframes grBeamRun {',
-            '  0% { stroke-dashoffset: 440; opacity: 0.2; }',
-            '  50% { opacity: 1; }',
-            '  100% { stroke-dashoffset: 0; opacity: 0.2; }',
-            '}',
+            '@keyframes grBeamRun { 0% { stroke-dashoffset: 440; opacity: 0.2; } 50% { opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0.2; } }',
             '.gr-vz-badge-pill {',
-            '  position: absolute;',
-            '  top: 12px;',
-            '  right: 12px;',
+            '  position: absolute; top: 12px; right: 12px;',
             '  background: rgba(255, 255, 255, 0.1);',
             '  backdrop-filter: blur(4px);',
             '  border: 1px solid rgba(255, 255, 255, 0.22);',
-            '  color: #f4f4f6;',
-            '  font-size: 10.5px;',
-            '  font-weight: 800;',
-            '  padding: 4px 10px;',
-            '  border-radius: 20px;',
-            '  display: inline-flex;',
-            '  align-items: center;',
-            '  gap: 6px;',
+            '  color: #f4f4f6; font-size: 10.5px; font-weight: 800;',
+            '  padding: 4px 10px; border-radius: 20px;',
+            '  display: inline-flex; align-items: center; gap: 6px;',
             '}',
             '.gr-vz-live-dot {',
-            '  width: 6px;',
-            '  height: 6px;',
-            '  border-radius: 50%;',
-            '  background-color: #ff4500;',
+            '  width: 6px; height: 6px; border-radius: 50%; background-color: #ff4500;',
             '  animation: grTmBlink 1.8s ease-in-out infinite;',
             '}',
             '.gr-vz-bar {',
@@ -434,70 +417,91 @@ window.GR_ADS_LOADED = true;
             '  gap: 12px;',
             '  text-align: right;',
             '}',
-            '.gr-vz-id-wrap {',
-            '  display: flex;',
-            '  align-items: center;',
-            '  gap: 11px;',
-            '  min-width: 0;',
-            '  flex: 1;',
-            '}',
+            '.gr-vz-id-wrap { display: flex; align-items: center; gap: 11px; min-width: 0; flex: 1; }',
             '.gr-vz-emblem {',
-            '  width: 44px;',
-            '  height: 44px;',
-            '  border-radius: 50%;',
+            '  width: 44px; height: 44px; border-radius: 50%;',
             '  border: 1.5px solid rgba(255, 255, 255, 0.72);',
             '  background: #0f1116;',
-            '  display: flex;',
-            '  align-items: center;',
-            '  justify-content: center;',
-            '  flex-shrink: 0;',
+            '  display: flex; align-items: center; justify-content: center; flex-shrink: 0;',
             '}',
-            '.gr-vz-title {',
-            '  font-size: 16.5px;',
-            '  font-weight: 900;',
-            '  color: #ffffff;',
-            '  line-height: 1.4;',
-            '  margin-bottom: 2px;',
-            '}',
-            '.gr-vz-sub {',
-            '  font-size: 11.5px;',
-            '  color: #c2c8d4;',
-            '  line-height: 1.55;',
-            '}',
-            '.gr-vz-actions {',
-            '  display: flex;',
-            '  align-items: center;',
-            '  gap: 8px;',
-            '  flex-shrink: 0;',
-            '}',
+            '.gr-vz-title { font-size: 16.5px; font-weight: 900; color: #ffffff; line-height: 1.4; margin-bottom: 2px; }',
+            '.gr-vz-sub { font-size: 11.5px; color: #c2c8d4; line-height: 1.55; }',
+            '.gr-vz-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }',
             '.gr-vz-cta {',
-            '  position: relative;',
-            '  overflow: hidden;',
-            '  padding: 8px 14px;',
-            '  border-radius: 4px;',
-            '  background-color: #ffffff;',
-            '  color: #121212;',
-            '  font-size: 12px;',
-            '  font-weight: 900;',
-            '  white-space: nowrap;',
+            '  padding: 8px 15px; border-radius: 4px; background-color: #ffffff; color: #121212;',
+            '  font-size: 12px; font-weight: 900; white-space: nowrap;',
             '  transition: background-color 0.2s ease, color 0.2s ease;',
             '}',
-            '.gr-vz-frame:hover .gr-vz-cta {',
-            '  background-color: #ee0000;',
-            '  color: #ffffff;',
+            '.gr-vz-frame:hover .gr-vz-cta { background-color: #ee0000; color: #ffffff; }',
+
+            /* ========================================================== */
+            /* حالت فول‌عرض دسکتاپ (>= 860px): بنر عریض تمام‌عرض مجله‌ای */
+            /* ========================================================== */
+            '@media (min-width: 860px) {',
+            '  .gr-ad-band {',
+            '    padding: 14px 20px 20px 20px;',
+            '    margin: 28px 0;',
+            '  }',
+            '  .gr-nyt-square {',
+            '    max-width: 100%;',
+            '    min-height: 224px;',
+            '    display: grid;',
+            '    grid-template-columns: 1.15fr 1fr;',
+            '    align-items: center;',
+            '    gap: 28px;',
+            '    padding: 24px 40px;',
+            '    text-align: right;',
+            '  }',
+            '  .gr-sq-copy-col {',
+            '    align-items: flex-start;',
+            '    text-align: right;',
+            '  }',
+            '  .gr-cava-bar { margin: 6px 0 10px 0; }',
+            '  .gr-sq-headline {',
+            '    margin: 0 0 16px 0;',
+            '    max-width: 100%;',
+            '    font-size: 27px;',
+            '  }',
+            '  .gr-sq-subline { font-size: 18px; }',
+            '  .gr-sq-stage { margin: 0; min-height: 184px; }',
+            '  .gr-sq-stage svg { max-width: 340px; }',
+            '  .gr-sq-footer { display: none; }',
+            '  .gr-sq-desktop-actions {',
+            '    display: flex;',
+            '    align-items: center;',
+            '    gap: 12px;',
+            '  }',
+            '  .gr-vz-frame {',
+            '    max-width: 100%;',
+            '    display: grid;',
+            '    grid-template-columns: 1.2fr 1fr;',
+            '    min-height: 228px;',
+            '  }',
+            '  .gr-vz-stage {',
+            '    aspect-ratio: auto;',
+            '    min-height: 228px;',
+            '  }',
+            '  .gr-vz-bar {',
+            '    border-top: none;',
+            '    border-right: 4px solid #ee0000;',
+            '    flex-direction: column;',
+            '    align-items: flex-start;',
+            '    justify-content: center;',
+            '    padding: 26px 32px;',
+            '    gap: 18px;',
+            '  }',
+            '  .gr-vz-title { font-size: 23px; }',
+            '  .gr-vz-sub { font-size: 14px; }',
+            '  .gr-vz-cta { padding: 10px 20px; font-size: 13px; }',
             '}',
 
-            /* حالت توقف تمام انیمیشن‌ها با دکمه Pause */
-            '.gr-ad-paused * {',
-            '  animation-play-state: paused !important;',
-            '}',
-            '.gr-ad-paused *::after {',
-            '  animation-play-state: paused !important;',
-            '}',
+            /* حالت توقف تمام انیمیشن‌ها */
+            '.gr-ad-paused * { animation-play-state: paused !important; }',
+            '.gr-ad-paused *::after { animation-play-state: paused !important; }',
 
             /* واکنش‌گرا برای موبایل */
             '@media (max-width: 520px) {',
-            '  .gr-ad-band { padding: 11px 10px 16px 10px; }',
+            '  .gr-ad-band { padding: 11px 10px 16px 10px; margin: 22px auto; }',
             '  .gr-nyt-square { min-height: 368px; padding: 22px 16px 16px 16px; }',
             '  .gr-sq-headline { font-size: 19.5px; }',
             '  .gr-sq-subline { font-size: 15px; }',
@@ -511,23 +515,17 @@ window.GR_ADS_LOADED = true;
         document.head.appendChild(st);
     }
 
-    /* گرافیک متحرک اختصاصی T-Mobile (الهام از NYT 23526.jpg) */
     function tmobileSvg() {
         return '<svg viewBox="0 0 310 185" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="T-Mobile 5G">' +
-            '<!-- امواج متحرک 5G -->' +
             '<circle class="gr-wave-r1" cx="155" cy="92" r="46" fill="none" stroke="#e20074" stroke-width="2" opacity="0.5"/>' +
             '<circle class="gr-wave-r2" cx="155" cy="92" r="46" fill="none" stroke="#e20074" stroke-width="1.6" opacity="0.4"/>' +
             '<circle class="gr-wave-r3" cx="155" cy="92" r="46" fill="none" stroke="#ff5ca8" stroke-width="1.4" opacity="0.35"/>' +
-
-            '<!-- حباب گفتگو سمت راست (مانند نمونه نیویورک تایمز) -->' +
             '<g class="gr-bob-c">' +
                 '<rect x="218" y="42" width="76" height="34" rx="17" fill="#ffffff" stroke="#ecd9e4" stroke-width="1.2"/>' +
                 '<circle class="gr-dot-1" cx="243" cy="59" r="3.6" fill="#e20074"/>' +
                 '<circle class="gr-dot-2" cx="256" cy="59" r="3.6" fill="#121212"/>' +
                 '<circle class="gr-dot-3" cx="269" cy="59" r="3.6" fill="#e20074"/>' +
             '</g>' +
-
-            '<!-- حباب وضعیت سمت چپ -->' +
             '<g class="gr-bob-b">' +
                 '<rect x="14" y="96" width="84" height="32" rx="16" fill="#ffffff" stroke="#ecd9e4" stroke-width="1.2"/>' +
                 '<rect x="27" y="113" width="4.5" height="6" rx="1.5" fill="#e20074" class="gr-dot-1"/>' +
@@ -535,22 +533,16 @@ window.GR_ADS_LOADED = true;
                 '<rect x="41" y="104" width="4.5" height="15" rx="1.5" fill="#e20074" class="gr-dot-3"/>' +
                 '<text x="72" y="116" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="11.5" fill="#121212">5G UC</text>' +
             '</g>' +
-
-            '<!-- دایره بالا: نشان ۵G -->' +
             '<g class="gr-bob-a">' +
                 '<circle cx="152" cy="60" r="38" fill="#16161b" stroke="#ffffff" stroke-width="4"/>' +
                 '<text x="152" y="69" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="900" font-size="28" fill="#ffffff">5G</text>' +
                 '<rect x="128" y="34" width="7" height="7" rx="1" fill="#e20074"/>' +
                 '<rect x="169" y="34" width="7" height="7" rx="1" fill="#e20074"/>' +
             '</g>' +
-
-            '<!-- دایره پایین چپ: سرعت و آذرخش مگنتا -->' +
             '<g class="gr-bob-b">' +
                 '<circle cx="122" cy="126" r="34" fill="#e20074" stroke="#ffffff" stroke-width="4"/>' +
                 '<polygon points="126,105 111,128 121,128 117,147 134,122 124,122" fill="#ffffff"/>' +
             '</g>' +
-
-            '<!-- دایره پایین راست: پوشش سراسری -->' +
             '<g class="gr-bob-c">' +
                 '<circle cx="192" cy="120" r="35" fill="#d9f0ea" stroke="#ffffff" stroke-width="4"/>' +
                 '<circle cx="192" cy="120" r="19" fill="none" stroke="#141418" stroke-width="2.4"/>' +
@@ -561,36 +553,26 @@ window.GR_ADS_LOADED = true;
         '</svg>';
     }
 
-    /* گرافیک متحرک اختصاصی CAVA (کاسه مدیترانه‌ای و تصویرسازی مجله‌ای) */
     function cavaSvg() {
         return '<svg viewBox="0 0 310 185" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="CAVA Mediterranean">' +
-            '<!-- بخار ملایم غذای تازه -->' +
             '<path class="gr-steam-up" d="M138 28 Q133 18 140 10" fill="none" stroke="#c85a32" stroke-width="2.2" stroke-linecap="round"/>' +
             '<path class="gr-steam-up s2" d="M168 26 Q174 16 167 8" fill="none" stroke="#3f6a4e" stroke-width="2.2" stroke-linecap="round"/>' +
-
-            '<!-- برچسب شناور فارسی راست -->' +
             '<g class="gr-bob-c">' +
                 '<rect x="218" y="34" width="84" height="30" rx="15" fill="#ffffff" stroke="#e5d8c3" stroke-width="1.2"/>' +
                 '<circle cx="288" cy="49" r="3.5" fill="#3f6a4e"/>' +
                 '<text x="256" y="53" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-weight="800" font-size="10.5" fill="#1c1917">تازه و طبیعی</text>' +
             '</g>' +
-
-            '<!-- برچسب شناور چپ -->' +
             '<g class="gr-bob-b">' +
                 '<rect x="10" y="108" width="82" height="30" rx="15" fill="#ffffff" stroke="#e5d8c3" stroke-width="1.2"/>' +
                 '<circle cx="78" cy="123" r="3.5" fill="#c85a32"/>' +
                 '<text x="46" y="127" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-weight="800" font-size="10.5" fill="#1c1917">مدیترانه‌ای</text>' +
             '</g>' +
-
-            '<!-- مدالیون شناور لیمو -->' +
             '<g class="gr-bob-a">' +
                 '<circle cx="62" cy="56" r="24" fill="#fbe6a2" stroke="#ffffff" stroke-width="3.5"/>' +
                 '<circle cx="62" cy="56" r="14" fill="#f3c13a" stroke="#1c1917" stroke-width="1.8"/>' +
                 '<line x1="62" y1="42" x2="62" y2="70" stroke="#fff7dc" stroke-width="1.6"/>' +
                 '<line x1="48" y1="56" x2="76" y2="56" stroke="#fff7dc" stroke-width="1.6"/>' +
             '</g>' +
-
-            '<!-- مدالیون شناور شاخه زیتون -->' +
             '<g class="gr-bob-b">' +
                 '<circle cx="252" cy="128" r="25" fill="#d7e8dc" stroke="#ffffff" stroke-width="3.5"/>' +
                 '<path d="M240 139 Q252 128 263 115" fill="none" stroke="#2d543c" stroke-width="2.2" stroke-linecap="round"/>' +
@@ -598,79 +580,76 @@ window.GR_ADS_LOADED = true;
                 '<ellipse cx="257" cy="131" rx="5.5" ry="3" transform="rotate(20 257 131)" fill="#3f6a4e"/>' +
                 '<circle cx="255" cy="121" r="4" fill="#1c1917"/>' +
             '</g>' +
-
-            '<!-- کاسه مدیترانه‌ای اصلی با حرکت نرم -->' +
             '<g class="gr-bowl-sway">' +
                 '<circle cx="155" cy="100" r="64" fill="#ffffff" stroke="#1c1917" stroke-width="2.4"/>' +
                 '<circle cx="155" cy="100" r="55" fill="#f5ead4"/>' +
-                '<!-- بخش سبزیجات و سالاد سبز -->' +
                 '<path d="M155 100 L155 46 A54 54 0 0 1 207 85 Z" fill="#4f825d"/>' +
                 '<circle cx="176" cy="68" r="6" fill="#2d543c"/>' +
                 '<circle cx="190" cy="80" r="5" fill="#77ab82"/>' +
-                '<!-- بخش هوموس و سس هریسا -->' +
                 '<path d="M155 100 L102 88 A54 54 0 0 1 155 46 Z" fill="#f2d59b"/>' +
                 '<path d="M123 73 Q136 62 145 77" fill="none" stroke="#c85a32" stroke-width="3.5" stroke-linecap="round"/>' +
-                '<!-- بخش برنج زعفرانی و گوجه گیلاسی -->' +
                 '<path d="M155 100 L207 85 A54 54 0 0 1 162 153 Z" fill="#e8b24c"/>' +
                 '<circle cx="185" cy="112" r="7.5" fill="#d94e34" stroke="#ffffff" stroke-width="1.5"/>' +
                 '<circle cx="170" cy="132" r="6.5" fill="#d94e34" stroke="#ffffff" stroke-width="1.5"/>' +
-                '<!-- بخش فلافل‌های ترد و نان پیتا -->' +
                 '<path d="M155 100 L162 153 A54 54 0 0 1 102 88 Z" fill="#e3cfb2"/>' +
                 '<circle cx="131" cy="118" r="10.5" fill="#9a5328" stroke="#1c1917" stroke-width="1.5"/>' +
                 '<circle cx="148" cy="133" r="10" fill="#b46331" stroke="#1c1917" stroke-width="1.5"/>' +
                 '<circle cx="122" cy="99" r="9.5" fill="#a85a2c" stroke="#1c1917" stroke-width="1.5"/>' +
-                '<!-- تزئین دانه کنجد و نعناع مرکز -->' +
                 '<circle cx="155" cy="100" r="9" fill="#ffffff" stroke="#c85a32" stroke-width="2"/>' +
                 '<circle cx="155" cy="100" r="3.5" fill="#c85a32"/>' +
             '</g>' +
         '</svg>';
     }
 
-    /* گرافیک سینمایی تیره و متحرک Verizon (الهام از 23674.jpg) */
-    function verizonStageSvg() {
+    function verizonStageSvg(uid) {
+        var fw = 'vzFlameWord_' + uid;
+        var bg = 'vzBeamG_' + uid;
+        var hl = 'vzHalo_' + uid;
         return '<svg viewBox="0 0 440 275" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Verizon 5G Network">' +
             '<defs>' +
-                '<linearGradient id="vzFlameWord" x1="0%" y1="100%" x2="55%" y2="0%">' +
+                '<linearGradient id="' + fw + '" x1="0%" y1="100%" x2="55%" y2="0%">' +
                     '<stop offset="0%" stop-color="#ffd000"/>' +
                     '<stop offset="38%" stop-color="#ff6b00"/>' +
                     '<stop offset="76%" stop-color="#ee0000"/>' +
                     '<stop offset="100%" stop-color="#d40000"/>' +
                 '</linearGradient>' +
-                '<linearGradient id="vzBeamG" x1="0%" y1="0%" x2="100%" y2="0%">' +
+                '<linearGradient id="' + bg + '" x1="0%" y1="0%" x2="100%" y2="0%">' +
                     '<stop offset="0%" stop-color="#ee0000" stop-opacity="0"/>' +
                     '<stop offset="50%" stop-color="#ff5500" stop-opacity="0.95"/>' +
                     '<stop offset="100%" stop-color="#ffd000" stop-opacity="0"/>' +
                 '</linearGradient>' +
-                '<radialGradient id="vzHalo" cx="50%" cy="52%" r="48%">' +
+                '<radialGradient id="' + hl + '" cx="50%" cy="52%" r="48%">' +
                     '<stop offset="0%" stop-color="#ee0000" stop-opacity="0.28"/>' +
                     '<stop offset="65%" stop-color="#ff5e00" stop-opacity="0.06"/>' +
                     '<stop offset="100%" stop-color="#000000" stop-opacity="0"/>' +
                 '</radialGradient>' +
             '</defs>' +
-            '<rect width="440" height="275" fill="url(#vzHalo)"/>' +
-            '<!-- خطوط افق فیبر نوری -->' +
+            '<rect width="440" height="275" fill="url(#' + hl + ')"/>' +
             '<path d="M-10 212 Q120 175 230 198 T450 170" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1.2"/>' +
             '<path d="M-10 232 Q140 192 250 214 T450 186" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1.2"/>' +
-            '<path class="gr-vz-beam" d="M-10 212 Q120 175 230 198 T450 170" fill="none" stroke="url(#vzBeamG)" stroke-width="2.8" stroke-linecap="round"/>' +
-            '<path class="gr-vz-beam b2" d="M-10 232 Q140 192 250 214 T450 186" fill="none" stroke="url(#vzBeamG)" stroke-width="2.2" stroke-linecap="round"/>' +
-            '<path class="gr-vz-beam b3" d="M-10 92 Q150 64 260 88 T450 62" fill="none" stroke="url(#vzBeamG)" stroke-width="1.8" stroke-linecap="round"/>' +
-            '<!-- لوگوی درخشان ورایزون -->' +
+            '<path class="gr-vz-beam" d="M-10 212 Q120 175 230 198 T450 170" fill="none" stroke="url(#' + bg + ')" stroke-width="2.8" stroke-linecap="round"/>' +
+            '<path class="gr-vz-beam b2" d="M-10 232 Q140 192 250 214 T450 186" fill="none" stroke="url(#' + bg + ')" stroke-width="2.2" stroke-linecap="round"/>' +
+            '<path class="gr-vz-beam b3" d="M-10 92 Q150 64 260 88 T450 62" fill="none" stroke="url(#' + bg + ')" stroke-width="1.8" stroke-linecap="round"/>' +
             '<text x="220" y="148" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="900" font-size="74" letter-spacing="-3" fill="#ffffff">' +
-                '<tspan fill="url(#vzFlameWord)">v</tspan>erizon' +
+                '<tspan fill="url(#' + fw + ')">v</tspan>erizon' +
             '</text>' +
             '<text x="220" y="177" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-weight="700" font-size="13.5" fill="#d0d5df">شبکه پیشرو ارتباطات و اینترنت فوق‌سریع</text>' +
         '</svg>';
     }
 
     function wirePause(wrapper) {
-        var btn = wrapper.querySelector('.gr-pause-circle');
-        if (!btn) return;
-        btn.addEventListener('click', function (e) {
-            e.preventDefault();
-            e.stopPropagation();
-            var isPaused = wrapper.classList.toggle('gr-ad-paused');
-            btn.innerHTML = isPaused ? PLAY_SVG : PAUSE_SVG;
-            btn.setAttribute('aria-label', isPaused ? 'ادامه حرکت آگهی' : 'توقف حرکت آگهی');
+        var btns = wrapper.querySelectorAll('.gr-pause-circle');
+        if (!btns.length) return;
+        btns.forEach(function (btn) {
+            btn.addEventListener('click', function (e) {
+                e.preventDefault();
+                e.stopPropagation();
+                var isPaused = wrapper.classList.toggle('gr-ad-paused');
+                btns.forEach(function (b) {
+                    b.innerHTML = isPaused ? PLAY_SVG : PAUSE_SVG;
+                    b.setAttribute('aria-label', isPaused ? 'ادامه حرکت آگهی' : 'توقف حرکت آگهی');
+                });
+            });
         });
     }
 
@@ -681,6 +660,7 @@ window.GR_ADS_LOADED = true;
             el.style.display = 'none';
             return;
         }
+        var uid = ++instanceCounter;
         el.style.display = '';
         el.className = 'gr-ad-band';
         el.setAttribute('aria-label', ad.label + ' - ' + ad.brand);
@@ -694,15 +674,21 @@ window.GR_ADS_LOADED = true;
             el.innerHTML =
                 '<span class="gr-ad-top-caption">' + ad.label + '</span>' +
                 '<a class="gr-nyt-square gr-theme-tmobile" href="' + ad.url + '" target="_blank" rel="noopener noreferrer sponsored">' +
-                    '<div class="gr-brand-lockup">' +
-                        '<span class="gr-tm-sq"></span>' +
-                        '<span class="gr-tm-word">T-Mobile</span>' +
-                        '<span class="gr-tm-sq d2"></span>' +
+                    '<div class="gr-sq-copy-col">' +
+                        '<div class="gr-brand-lockup">' +
+                            '<span class="gr-tm-sq"></span>' +
+                            '<span class="gr-tm-word">T-Mobile</span>' +
+                            '<span class="gr-tm-sq d2"></span>' +
+                        '</div>' +
+                        '<h3 class="gr-sq-headline">' +
+                            '<span>' + ad.headline1 + '</span>' +
+                            '<span class="gr-sq-subline">' + ad.headline2 + '</span>' +
+                        '</h3>' +
+                        '<div class="gr-sq-desktop-actions">' +
+                            '<span class="gr-cta-solid">' + ad.ctaText + ' ←</span>' +
+                            '<button type="button" class="gr-pause-circle" aria-label="توقف حرکت آگهی" title="توقف / ادامه">' + PAUSE_SVG + '</button>' +
+                        '</div>' +
                     '</div>' +
-                    '<h3 class="gr-sq-headline">' +
-                        '<span>' + ad.headline1 + '</span>' +
-                        '<span class="gr-sq-subline">' + ad.headline2 + '</span>' +
-                    '</h3>' +
                     '<div class="gr-sq-stage">' + tmVisual + '</div>' +
                     '<div class="gr-sq-footer">' +
                         '<span class="gr-cta-solid">' + ad.ctaText + ' ←</span>' +
@@ -716,14 +702,20 @@ window.GR_ADS_LOADED = true;
             el.innerHTML =
                 '<span class="gr-ad-top-caption">' + ad.label + '</span>' +
                 '<a class="gr-nyt-square gr-theme-cava" href="' + ad.url + '" target="_blank" rel="noopener noreferrer sponsored">' +
-                    '<div>' +
-                        '<div class="gr-brand-lockup"><span class="gr-cava-word">CAVA</span></div>' +
-                        '<span class="gr-cava-bar" aria-hidden="true"></span>' +
+                    '<div class="gr-sq-copy-col">' +
+                        '<div>' +
+                            '<div class="gr-brand-lockup"><span class="gr-cava-word">CAVA</span></div>' +
+                            '<span class="gr-cava-bar" aria-hidden="true"></span>' +
+                        '</div>' +
+                        '<h3 class="gr-sq-headline">' +
+                            '<span>' + ad.headline1 + '</span>' +
+                            '<span class="gr-sq-subline">' + ad.headline2 + '</span>' +
+                        '</h3>' +
+                        '<div class="gr-sq-desktop-actions">' +
+                            '<span class="gr-cta-solid">' + ad.ctaText + ' ←</span>' +
+                            '<button type="button" class="gr-pause-circle" aria-label="توقف حرکت آگهی" title="توقف / ادامه">' + PAUSE_SVG + '</button>' +
+                        '</div>' +
                     '</div>' +
-                    '<h3 class="gr-sq-headline">' +
-                        '<span>' + ad.headline1 + '</span>' +
-                        '<span class="gr-sq-subline">' + ad.headline2 + '</span>' +
-                    '</h3>' +
                     '<div class="gr-sq-stage">' + cavaVisual + '</div>' +
                     '<div class="gr-sq-footer">' +
                         '<span class="gr-cta-solid">' + ad.ctaText + ' ←</span>' +
@@ -731,9 +723,10 @@ window.GR_ADS_LOADED = true;
                     '</div>' +
                 '</a>';
         } else if (ad.style === 'nyt-verizon') {
+            var emId = 'vzEm_' + uid;
             var vzStage = customImgUrl
                 ? '<img src="' + customImgUrl + '" alt="Verizon">'
-                : verizonStageSvg();
+                : verizonStageSvg(uid);
             el.innerHTML =
                 '<span class="gr-ad-top-caption">' + ad.label + '</span>' +
                 '<a class="gr-vz-frame" href="' + ad.url + '" target="_blank" rel="noopener noreferrer sponsored">' +
@@ -745,7 +738,7 @@ window.GR_ADS_LOADED = true;
                     '<div class="gr-vz-bar">' +
                         '<div class="gr-vz-id-wrap">' +
                             '<div class="gr-vz-emblem" aria-hidden="true">' +
-                                '<svg viewBox="0 0 40 40" width="26" height="26"><defs><linearGradient id="vzEm" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#ffd000"/><stop offset="45%" stop-color="#ff6b00"/><stop offset="100%" stop-color="#ee0000"/></linearGradient></defs><text x="20" y="29" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="28" fill="url(#vzEm)">v</text></svg>' +
+                                '<svg viewBox="0 0 40 40" width="26" height="26"><defs><linearGradient id="' + emId + '" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#ffd000"/><stop offset="45%" stop-color="#ff6b00"/><stop offset="100%" stop-color="#ee0000"/></linearGradient></defs><text x="20" y="29" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="28" fill="url(#' + emId + ')">v</text></svg>' +
                             '</div>' +
                             '<div>' +
                                 '<div class="gr-vz-title">' + ad.headline1 + '</div>' +
@@ -763,8 +756,50 @@ window.GR_ADS_LOADED = true;
         wirePause(el);
     }
 
+    /* تزریق خودکار تبلیغات بعد از هر N پاراگراف در صفحه‌های خبر */
+    function autoInjectArticleAds() {
+        if (!GR_ADS_SETTINGS.autoArticleAds) return;
+        var interval = Math.max(1, parseInt(GR_ADS_SETTINGS.articleParagraphInterval || 1, 10));
+        var bodies = document.querySelectorAll('.article-body');
+        if (!bodies.length) return;
+
+        var activeSlots = ['slot1', 'slot2', 'slot3'].filter(function (k) {
+            return GR_ADS_CONFIG[k] && GR_ADS_CONFIG[k].active;
+        });
+        if (!activeSlots.length) return;
+
+        bodies.forEach(function (body) {
+            // حذف جایگاه‌های پراکنده قدیمی داخل بدنه متن برای جلوگیری از تکرار
+            body.querySelectorAll('[data-ad-slot]').forEach(function (oldSlot) {
+                oldSlot.parentNode.removeChild(oldSlot);
+            });
+
+            var paragraphs = Array.prototype.slice.call(body.children).filter(function (node) {
+                return node.tagName === 'P' && node.textContent.trim().length > 0;
+            });
+
+            var cycle = 0;
+            paragraphs.forEach(function (p, idx) {
+                // بعد از آخرین پاراگراف اگر جایگاه انتهای خبر پایین‌تر وجود دارد، تکراری نگذاریم
+                var isLast = (idx === paragraphs.length - 1);
+                if (isLast && document.querySelector('main [data-ad-slot="slot3"], section ~ [data-ad-slot="slot3"]')) {
+                    return;
+                }
+                if ((idx + 1) % interval === 0) {
+                    var slotName = activeSlots[cycle % activeSlots.length];
+                    cycle++;
+                    var aside = document.createElement('aside');
+                    aside.setAttribute('data-ad-slot', slotName);
+                    aside.className = 'ad-slot-placeholder';
+                    p.insertAdjacentElement('afterend', aside);
+                }
+            });
+        });
+    }
+
     function boot() {
         injectStyles();
+        autoInjectArticleAds();
         document.querySelectorAll('[data-ad-slot]').forEach(renderSlot);
     }
 
