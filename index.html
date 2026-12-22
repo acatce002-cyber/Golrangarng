@@ -1675,10 +1675,6 @@
             flex: 1;
             min-width: 0;
         }
-        .game-hub-title-row { display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:6px; }
-        .game-hub-badge { font-size:10.5px; font-weight:800; padding:2px 8px; border-radius:12px; white-space:nowrap; }
-        .game-hub-badge.free { background:#ecfdf5; color:#15803d; border:1px solid #bbf7d0; }
-        .game-hub-badge.vip  { background:#fffbeb; color:#b45309; border:1px solid #fde68a; }
         .game-hub-name {
             font-family: 'Vazirmatn', 'IRANSans', Georgia, serif;
             font-size: 19px;
@@ -1737,6 +1733,20 @@
                 width: 58px;
                 height: 58px;
             }
+        }
+
+        .nyt-tall-art-box {
+            width: 100%;
+            overflow: hidden;
+            background-color: #f4f4f4;
+        }
+        .nyt-tall-art-box img {
+            width: 100%;
+            height: auto;
+            max-height: 620px;
+            object-fit: contain;
+            display: block;
+            margin: 0 auto;
         }
 
         /* فوتر مینیمال سفید */
@@ -2096,7 +2106,7 @@
                 </button>
                 <div class="nav-acc-panel">
                     <div class="nav-sub-links">
-                        <a href="games/index.html">بازی‌ها</a>
+                        <a href="sections/games.html">بازی‌ها</a>
                         <a href="sections/entertainment.html">سرگرمی</a>
                     </div>
                 </div>
@@ -2153,6 +2163,8 @@
 
 
 
+
+
         <!-- ========================================== -->
         <!-- شیار نئونی متحرک برنامه شب ماندگار         -->
         <!-- ========================================== -->
@@ -2181,40 +2193,40 @@
 
                 <div class="urgent-list" id="urgentList">
                     <div class="urgent-item active">
-                        <div class="urgent-item-title">روسیه پس از حملات تازه پهپادی و موشکی اوکراین به پل کرچ کریمه، تردد ریلی روی این پل راهبردی را متوقف کرد.</div>
+                        <div class="urgent-item-title">مجلس نمایندگان آمریکا با رأی قاطع ۳۳۱ بر صفر، لایحه تشدید کنترل صادرات تراشه‌های پیشرفته هوش مصنوعی به چین را تصویب کرد.</div>
                     </div>
                     <div class="urgent-item">
-                        <div class="urgent-item-title">مسکو و کی‌یف بر سر سه آتش‌بس ۴۸ ساعته با میانجی‌گری آمریکا برای کریسمس، سال نو و کریسمس ارتدکس به توافق رسیدند.</div>
+                        <div class="urgent-item-title">اتحادیه اروپا و هلند به محدودیت‌های فرامرزی قانون جدید صادرات تراشه آمریکا اعتراض کردند و خواستار مذاکره با واشنگتن شدند.</div>
                     </div>
                     <div class="urgent-item">
-                        <div class="urgent-item-title">اوکراین اعلام کرد در مرحله جدید عملیات «ویوالدی» بیش از ۱۰۰ کیلومتر مربع از اراضی اشغالی را بازپس گرفته است.</div>
+                        <div class="urgent-item-title">چین در واکنش به لایحه جدید کنگره آمریکا درباره تراشه‌ها هشدار داد برای دفاع از زنجیره تأمین خود اقدامات قاطع انجام می‌دهد.</div>
                     </div>
                     <div class="urgent-item">
-                        <div class="urgent-item-title">دونالد ترامپ اعلام کرد گزارش دولتی درباره تخلفات انتخاباتی و مداخله خارجی در موعد مقرر تحویل داده شده است.</div>
+                        <div class="urgent-item-title">دونالد ترامپ و گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، در اقامتگاه مارآلاگو درباره تحولات خاورمیانه و آتش‌بس غزه گفت‌وگو کردند.</div>
                     </div>
                     <div class="urgent-item">
-                        <div class="urgent-item-title">گزارش بلومبرگ فاش کرد کارخانه مواد منفجره صربستان که در انفجارهای اخیر ویران شد، در فهرست اهداف احتمالی اطلاعات روسیه بود.</div>
+                        <div class="urgent-item-title">سپاه پاسداران اعلام کرد سامانه پدافند موشکی پاتریوت آمریکا در پایگاه هوایی علی‌السالم کویت را هدف قرار داده است.</div>
                     </div>
                     <div class="urgent-item">
-                        <div class="urgent-item-title">هزاران تن از حامیان حزب‌الله در اعتراض به ارجاع پرونده محموله تسلیحاتی به شورای قضایی، مقابل مقر دولت لبنان در بیروت تجمع کردند.</div>
+                        <div class="urgent-item-title">ایران اعلام کرد دو نفتکش دیگر در نزدیکی تنگه هرمز با مین‌های دریایی برخورد کرده‌اند.</div>
                     </div>
                     <div class="urgent-item">
-                        <div class="urgent-item-title">چین سه مورد ابتلا به ویروس «مرس» (MERS) را به‌طور رسمی به سازمان جهانی بهداشت گزارش و تأیید کرد.</div>
+                        <div class="urgent-item-title">وزیر دفاع جدید اسرائیل به هیئت صلح آمریکا مهلتی ۹۰ روزه برای خلع سلاح حماس در نوار غزه اعلام کرد.</div>
                     </div>
                     <div class="urgent-item">
-                        <div class="urgent-item-title">در پی حمله پهپادی در عراق چهار نفر از جمله دو شهروند ایرانی کشته شدند.</div>
+                        <div class="urgent-item-title">سفارت‌های آمریکا در اورشلیم و مسقط با صدور هشدار امنیتی تازه، از شهروندان آمریکایی در خاورمیانه خواستند هوشیاری خود را افزایش دهند.</div>
                     </div>
                     <div class="urgent-item">
-                        <div class="urgent-item-title">ایالات متحده دو توافق همکاری هسته‌ای غیرنظامی با قزاقستان و ازبکستان در حاشیه اجلاس سران گروه ۲۰ امضا کرد.</div>
+                        <div class="urgent-item-title">مقامات ایالت نیویورک علیه تلاش دونالد ترامپ برای تغییر نام دریاچه انتاریو به «دریاچه آمریکا» شکایت قضایی ثبت کردند.</div>
                     </div>
                     <div class="urgent-item">
-                        <div class="urgent-item-title">تظاهرات گسترده و پرتنش در تل‌آویو، دولت جدید گادی آیزنکوت را با نخستین آزمون جدی سیاسی روبه‌رو کرده است.</div>
+                        <div class="urgent-item-title">لهستان با حمایت دیپلماتیک آمریکا، طرح ایجاد منطقه پرواز ممنوع در مرز شرقی خود برای رهگیری موشک‌های روسیه را بررسی می‌کند.</div>
                     </div>
                     <div class="urgent-item">
-                        <div class="urgent-item-title">آرژانتین برای بازپرداخت بدهی‌های خارجی خود در آغاز سال ۲۰۲۷ به سراغ تمدید خط اعتباری و مبادله ارزی با چین رفت.</div>
+                        <div class="urgent-item-title">صندوق بین‌المللی پول بسته کمکی ۱٫۶ میلیارد دلاری تازه برای حمایت از اقتصاد اوکراین در برابر حملات روسیه تصویب کرد.</div>
                     </div>
                     <div class="urgent-item">
-                        <div class="urgent-item-title">ژاپن و نیوزیلند در پی فعالیت‌های لرزه‌ای تازه در حلقه آتش اقیانوس آرام، هشدارهای آماده‌باش زمین‌لرزه صادر کردند.</div>
+                        <div class="urgent-item-title">در پی تصویب قانون محدودیت صادرات تراشه در کنگره آمریکا، سهام شرکت‌های فناوری اروپا از جمله ASML افت کرد اما سهام بانکی و دفاعی رشد یافت.</div>
                     </div>
                 </div>
 
@@ -2358,6 +2370,31 @@
             </article>
         </section>
 
+            <section class="nyt-lead-package" aria-label="اقلیم و فناوری: آیا هوش مصنوعی می‌تواند به نجات اقلیم کمک کند یا جریان نفت را تداوم می‌بخشد؟">
+            <article>
+                <a href="N1/news52.html" class="nyt-story-item">
+                    <span class="nyt-section-kicker">اقلیم، انرژی و فناوری</span>
+                    <h2 class="nyt-story-title lead">آیا هوش مصنوعی می‌تواند به نجات اقلیم کمک کند یا جریان نفت را تداوم می‌بخشد؟</h2>
+                    <p class="nyt-story-excerpt">رهبران فناوری زمانی هوش مصنوعی را ابزاری در برابر گرمایش زمین معرفی می‌کردند؛ اما شرکت‌های نفتی اکنون از آن برای تولید سریع‌تر و ارزان‌تر سوخت‌های فسیلی استفاده می‌کنند.</p>
+                    <span class="nyt-read-meta">۶ دقیقه مطالعه</span>
+
+                    <!-- عکس را با نام 66.jpg در پوشه products قرار دهید (همان عکس اول داخل خبر) -->
+                    <figure class="nyt-lead-figure">
+                        <div class="nyt-tall-art-box">
+                            <img src="products/66.jpg" data-base="66" data-dir="products/" alt="آیا هوش مصنوعی می‌تواند به نجات اقلیم کمک کند یا جریان نفت را تداوم می‌بخشد؟" onerror="tryNextImg(this)">
+                        </div>
+                        <figcaption class="nyt-photo-credit">پترا پترفی (Petra Péterffy)</figcaption>
+                    </figure>
+                </a>
+            </article>
+        </section>
+        </div>
+
+        <!-- جایگاه تبلیغ 2: CAVA (متصل به فایل مرکزی ads.js) -->
+        <aside data-ad-slot="slot2" class="ad-slot-placeholder"></aside>
+
+        <!-- ردیف خبری 3 (۲ستونه فول‌عرض در دسکتاپ | تک‌ستونه در موبایل) -->
+        <div class="nyt-desktop-pair">
             <section class="nyt-lead-package" aria-label="خبر ویژه امنیت سایبری و پنتاگون">
             <article>
                 <a href="N1/news33.html" class="nyt-story-item">
@@ -2375,13 +2412,7 @@
                 </a>
             </article>
         </section>
-        </div>
 
-        <!-- جایگاه تبلیغ 2: CAVA (متصل به فایل مرکزی ads.js) -->
-        <aside data-ad-slot="slot2" class="ad-slot-placeholder"></aside>
-
-        <!-- ردیف خبری 3 (۲ستونه فول‌عرض در دسکتاپ | تک‌ستونه در موبایل) -->
-        <div class="nyt-desktop-pair">
             <section class="nyt-feed-card" aria-label="اختصاصی گلهای رنگارنگ - دیدار ترامپ و شی جین‌پینگ">
             <div class="nyt-free-banner">
                 <strong>اختصاصی گلهای رنگارنگ</strong>
@@ -2415,7 +2446,13 @@
                 </a>
             </article>
         </section>
+        </div>
 
+        <!-- جایگاه تبلیغ 3: Verizon (متصل به فایل مرکزی ads.js) -->
+        <aside data-ad-slot="slot3" class="ad-slot-placeholder"></aside>
+
+        <!-- ردیف خبری 4 (۲ستونه فول‌عرض در دسکتاپ | تک‌ستونه در موبایل) -->
+        <div class="nyt-desktop-pair">
             <section class="nyt-lead-package" aria-label="جنگ روسیه و اوکراین - هشدار فرمانده ارتش بریتانیا">
             <article>
                 <a href="N1/news32.html" class="nyt-story-item">
@@ -2434,13 +2471,7 @@
                 </a>
             </article>
         </section>
-        </div>
 
-        <!-- جایگاه تبلیغ 3: Verizon (متصل به فایل مرکزی ads.js) -->
-        <aside data-ad-slot="slot3" class="ad-slot-placeholder"></aside>
-
-        <!-- ردیف خبری 4 (۲ستونه فول‌عرض در دسکتاپ | تک‌ستونه در موبایل) -->
-        <div class="nyt-desktop-pair">
             <section class="nyt-lead-package" aria-label="خبر ویژه انفجار کارخانه‌های صربستان">
             <article>
                 <a href="N1/news29.html" class="nyt-story-item">
@@ -2462,7 +2493,13 @@
                 </a>
             </article>
         </section>
+        </div>
 
+        <!-- جایگاه تبلیغ 4: T-Mobile (متصل به فایل مرکزی ads.js) -->
+        <aside data-ad-slot="slot1" class="ad-slot-placeholder"></aside>
+
+        <!-- ردیف خبری 5 (۲ستونه فول‌عرض در دسکتاپ | تک‌ستونه در موبایل) -->
+        <div class="nyt-desktop-pair">
             <section class="nyt-lead-package" aria-label="خبر ویژه جنگ ایران و نظم نوین جهانی انرژی">
             <article>
                 <a href="N1/news28.html" class="nyt-story-item">
@@ -2480,13 +2517,7 @@
                 </a>
             </article>
         </section>
-        </div>
 
-        <!-- جایگاه تبلیغ 4: T-Mobile (متصل به فایل مرکزی ads.js) -->
-        <aside data-ad-slot="slot1" class="ad-slot-placeholder"></aside>
-
-        <!-- ردیف خبری 5 (۲ستونه فول‌عرض در دسکتاپ | تک‌ستونه در موبایل) -->
-        <div class="nyt-desktop-pair">
             <section class="nyt-feature-package" aria-label="علم و فضا: پیش از بیگ‌بنگ چه بود؟ و ۱۰ معمای بزرگ دیگر کیهان">
             <article>
                 <a href="N1/news51.html" class="nyt-story-item">
@@ -2509,7 +2540,13 @@
                 </a>
             </article>
         </section>
+        </div>
 
+        <!-- جایگاه تبلیغ 5: CAVA (متصل به فایل مرکزی ads.js) -->
+        <aside data-ad-slot="slot2" class="ad-slot-placeholder"></aside>
+
+        <!-- ردیف خبری 6 (۲ستونه فول‌عرض در دسکتاپ | تک‌ستونه در موبایل) -->
+        <div class="nyt-desktop-pair">
             <section class="nyt-lead-package" aria-label="خبر ویژه سنا و لایحه بودجه">
             <article>
                 <a href="N1/news23.html" class="nyt-story-item">
@@ -2542,13 +2579,7 @@
                 </article>
             </div>
         </section>
-        </div>
 
-        <!-- جایگاه تبلیغ 5: CAVA (متصل به فایل مرکزی ads.js) -->
-        <aside data-ad-slot="slot2" class="ad-slot-placeholder"></aside>
-
-        <!-- ردیف خبری 6 (۲ستونه فول‌عرض در دسکتاپ | تک‌ستونه در موبایل) -->
-        <div class="nyt-desktop-pair">
             <section class="nyt-lead-package" aria-label="خبر ویژه دیده‌بان هسته‌ای و جنگ ایران">
             <article>
                 <a href="N1/news19.html" class="nyt-story-item">
@@ -2582,7 +2613,13 @@
                 </article>
             </div>
         </section>
+        </div>
 
+        <!-- جایگاه تبلیغ 6: Verizon (متصل به فایل مرکزی ads.js) -->
+        <aside data-ad-slot="slot3" class="ad-slot-placeholder"></aside>
+
+        <!-- ردیف خبری 7 (۲ستونه فول‌عرض در دسکتاپ | تک‌ستونه در موبایل) -->
+        <div class="nyt-desktop-pair">
             <section class="nyt-lead-package" aria-label="ترامپ و منصوبان سیاسی در دولت فدرال">
             <article>
                 <a href="N1/news27.html" class="nyt-story-item">
@@ -2600,13 +2637,7 @@
                 </a>
             </article>
         </section>
-        </div>
 
-        <!-- جایگاه تبلیغ 6: Verizon (متصل به فایل مرکزی ads.js) -->
-        <aside data-ad-slot="slot3" class="ad-slot-placeholder"></aside>
-
-        <!-- ردیف خبری 7 (۲ستونه فول‌عرض در دسکتاپ | تک‌ستونه در موبایل) -->
-        <div class="nyt-desktop-pair">
             <section class="nyt-lead-package" aria-label="گزارش اختصاصی گلهای رنگارنگ">
             <article>
                 <a href="N1/news16.html" class="nyt-story-item">
@@ -2640,7 +2671,13 @@
                 </article>
             </div>
         </section>
+        </div>
 
+        <!-- جایگاه تبلیغ 7: T-Mobile (متصل به فایل مرکزی ads.js) -->
+        <aside data-ad-slot="slot1" class="ad-slot-placeholder"></aside>
+
+        <!-- ردیف خبری 8 (۲ستونه فول‌عرض در دسکتاپ | تک‌ستونه در موبایل) -->
+        <div class="nyt-desktop-pair">
             <section class="nyt-lead-package" aria-label="اخبار ترامپ، روسیه و اروپا">
             <article>
                 <a href="N1/news8.html" class="nyt-story-item">
@@ -2668,13 +2705,7 @@
                 </article>
             </div>
         </section>
-        </div>
 
-        <!-- جایگاه تبلیغ 7: T-Mobile (متصل به فایل مرکزی ads.js) -->
-        <aside data-ad-slot="slot1" class="ad-slot-placeholder"></aside>
-
-        <!-- ردیف خبری 8 (۲ستونه فول‌عرض در دسکتاپ | تک‌ستونه در موبایل) -->
-        <div class="nyt-desktop-pair">
             <section class="nyt-lead-package" aria-label="اخبار ترامپ و نرخ بهره فدرال رزرو">
             <article>
                 <a href="N1/news10.html" class="nyt-story-item">
@@ -2701,7 +2732,13 @@
                 </article>
             </div>
         </section>
+        </div>
 
+        <!-- جایگاه تبلیغ 8: CAVA (متصل به فایل مرکزی ads.js) -->
+        <aside data-ad-slot="slot2" class="ad-slot-placeholder"></aside>
+
+        <!-- ردیف خبری 9 (۲ستونه فول‌عرض در دسکتاپ | تک‌ستونه در موبایل) -->
+        <div class="nyt-desktop-pair">
             <section class="nyt-feature-package" aria-label="اخبار هوش مصنوعی">
             <article>
                 <a href="N1/news7.html" class="nyt-story-item">
@@ -2710,13 +2747,7 @@
                 </a>
             </article>
         </section>
-        </div>
 
-        <!-- جایگاه تبلیغ 8: CAVA (متصل به فایل مرکزی ads.js) -->
-        <aside data-ad-slot="slot2" class="ad-slot-placeholder"></aside>
-
-        <!-- ردیف خبری 9 (۲ستونه فول‌عرض در دسکتاپ | تک‌ستونه در موبایل) -->
-        <div class="nyt-desktop-pair">
             <section class="nyt-feature-package" aria-label="ایده‌ها - ابرشرور جدید سینما">
             <article>
                 <a href="N1/news22.html" class="nyt-story-item">
@@ -2735,8 +2766,13 @@
                 </a>
             </article>
         </section>
+        </div>
 
-            <section class="nyt-feature-package" aria-label="علم و فضا - منظومه سه‌ستاره‌ای عجیب">
+        <!-- جایگاه تبلیغ 9: Verizon (متصل به فایل مرکزی ads.js) -->
+        <aside data-ad-slot="slot3" class="ad-slot-placeholder"></aside>
+
+        <!-- خبر ویژه علم و فضا -->
+        <section class="nyt-feature-package" aria-label="علم و فضا - منظومه سه‌ستاره‌ای عجیب">
             <article>
                 <a href="N1/news26.html" class="nyt-story-item">
                     <h2 class="nyt-story-title lead">این منظومه سه‌ستاره‌ای آن‌قدر عجیب است که اخترشناسان از وجود آن شگفت‌زده شده‌اند</h2>
@@ -2753,10 +2789,6 @@
                 </a>
             </article>
         </section>
-        </div>
-
-        <!-- جایگاه تبلیغ 9: Verizon (متصل به فایل مرکزی ads.js) -->
-        <aside data-ad-slot="slot3" class="ad-slot-placeholder"></aside>
 
 <section class="culture-band most-shared-band" aria-label="بیشترین اشتراک‌گذاری">
             <div class="editorial-band-head" style="margin-bottom:8px;">
@@ -3021,11 +3053,11 @@
         <aside data-ad-slot="slot1" class="ad-slot-placeholder"></aside>
 
         <!-- ========================================== -->
-        <!-- بخش هواشناسی امروز (۲۲ سپتامبر ۲۰۲۶ - ۶ شهر) -->
+        <!-- بخش هواشناسی امروز (۲۳ سپتامبر ۲۰۲۶ - ۶ شهر) -->
         <!-- ========================================== -->
         <section class="weather-section-wrap" id="weather-section" aria-label="هواشناسی امروز">
             <div class="weather-top-bar">
-                <h2 class="weather-heading">هواشناسی امروز، ۲۲ سپتامبر ۲۰۲۶ 🇺🇸</h2>
+                <h2 class="weather-heading">هواشناسی امروز، ۲۳ سپتامبر ۲۰۲۶ 🇺🇸</h2>
                 <div class="weather-nav-controls">
                     <button type="button" class="weather-arrow-btn" onclick="weatherStep(-1)" aria-label="شهر قبلی">›</button>
                     <button type="button" class="weather-arrow-btn" onclick="weatherStep(1)" aria-label="شهر بعدی">‹</button>
@@ -3042,7 +3074,7 @@
                                     <span class="weather-city-name">لوس سانتوس</span>
                                     <span class="weather-chevron">‹</span>
                                 </div>
-                                <div class="weather-temp">۲۶°</div>
+                                <div class="weather-temp">۲۵°</div>
                             </div>
                             <div class="weather-icon-box" aria-hidden="true">
                                 <svg viewBox="0 0 64 64" fill="none">
@@ -3052,7 +3084,7 @@
                                 </svg>
                             </div>
                         </div>
-                        <p class="weather-analysis">آسمان آفتابی و گرم در نخستین روز پاییز با نسیم ملایم ساحلی در ساعات عصر. <strong>بیشینه ۲۸°</strong> در ساعت ۱۴.</p>
+                        <p class="weather-analysis">آفتابی و آرام در دومین روز پاییز با نسیم خنک اقیانوسی در عصر. <strong>بیشینه ۲۷°</strong> در ساعت ۱۴.</p>
                     </div>
                     <div class="weather-footer-meta">منبع: NWS</div>
                 </article>
@@ -3066,7 +3098,7 @@
                                     <span class="weather-city-name">سن فیرو</span>
                                     <span class="weather-chevron">‹</span>
                                 </div>
-                                <div class="weather-temp">۲۰°</div>
+                                <div class="weather-temp">۱۹°</div>
                             </div>
                             <div class="weather-icon-box" aria-hidden="true">
                                 <svg viewBox="0 0 64 64" fill="none">
@@ -3076,7 +3108,7 @@
                                 </svg>
                             </div>
                         </div>
-                        <p class="weather-analysis">مه‌آلود در صبح زود و سپس صاف و مطبوع در سراسر خلیج با وزش باد خنک غربی. <strong>بیشینه ۲۲°</strong> در ظهر.</p>
+                        <p class="weather-analysis">مه سبک ساحلی در بامداد و هوای صاف و معتدل در طول روز همراه با نسیم خلیج. <strong>بیشینه ۲۱°</strong> در ظهر.</p>
                     </div>
                     <div class="weather-footer-meta">منبع: NWS</div>
                 </article>
@@ -3090,7 +3122,7 @@
                                     <span class="weather-city-name">لیبرتی سیتی</span>
                                     <span class="weather-chevron">‹</span>
                                 </div>
-                                <div class="weather-temp">۱۹°</div>
+                                <div class="weather-temp">۱۸°</div>
                             </div>
                             <div class="weather-icon-box" aria-hidden="true">
                                 <svg viewBox="0 0 64 64" fill="none">
@@ -3099,7 +3131,7 @@
                                 </svg>
                             </div>
                         </div>
-                        <p class="weather-analysis">هوای دلپذیر اوایل پاییز با آسمان نیمه‌آفتابی و رطوبت پایین در طول روز. <strong>بیشینه ۲۱°</strong> و شب خنک ۱۴°.</p>
+                        <p class="weather-analysis">خنک و مطبوع با ابرهای پراکنده و هوای تازه پاییزی در تمام مناطق شهری. <strong>بیشینه ۲۰°</strong> و شب ۱۳°.</p>
                     </div>
                     <div class="weather-footer-meta">منبع: NWS</div>
                 </article>
@@ -3113,16 +3145,18 @@
                                     <span class="weather-city-name">وای سیتی</span>
                                     <span class="weather-chevron">‹</span>
                                 </div>
-                                <div class="weather-temp">۳۰°</div>
+                                <div class="weather-temp">۲۹°</div>
                             </div>
                             <div class="weather-icon-box" aria-hidden="true">
                                 <svg viewBox="0 0 64 64" fill="none">
-                                    <circle cx="42" cy="21" r="9.5" fill="#F59E0B" opacity="0.92"/>
-                                    <path d="M18 46H44C49.8 46 54.5 41.5 54.5 36C54.5 31 50.6 26.8 45.6 26.2C43.9 20.5 38.7 16.5 32.5 16.5C25.2 16.5 19.3 22.1 19 29.3C14.1 30.2 10.5 34.4 10.5 39.4C10.5 43.1 13.8 46 18 46Z" fill="#E3EAF0" stroke="#8C9BA9" stroke-width="1.5"/>
+                                    <path d="M18 39H45C50.2 39 54.5 34.9 54.5 29.8C54.5 25.1 50.9 21.2 46.2 20.6C44.6 15.4 39.7 11.5 33.8 11.5C26.9 11.5 21.3 16.8 21 23.5C16.5 24.3 13 28.1 13 32.8C13 36.2 15.2 39 18 39Z" fill="#C7D3DF" stroke="#7A8B9B" stroke-width="1.5"/>
+                                    <line x1="24" y1="44" x2="21" y2="53" stroke="#2D8CFF" stroke-width="2.4" stroke-linecap="round"/>
+                                    <line x1="34" y1="44" x2="31" y2="53" stroke="#2D8CFF" stroke-width="2.4" stroke-linecap="round"/>
+                                    <line x1="44" y1="44" x2="41" y2="53" stroke="#2D8CFF" stroke-width="2.4" stroke-linecap="round"/>
                                 </svg>
                             </div>
                         </div>
-                        <p class="weather-analysis">گرم و شرجی همراه با رگبارهای کوتاه عصرگاهی در نوار ساحلی و نسیم اقیانوسی. <strong>بیشینه ۳۲°</strong> در ساعات ظهر.</p>
+                        <p class="weather-analysis">گرم و مرطوب با رگبارهای پراکنده عصرگاهی در خط ساحلی و باد ملایم شرقی. <strong>بیشینه ۳۱°</strong> در ساعات ظهر.</p>
                     </div>
                     <div class="weather-footer-meta">منبع: NWS</div>
                 </article>
@@ -3136,7 +3170,7 @@
                                     <span class="weather-city-name">کارل سیتی</span>
                                     <span class="weather-chevron">‹</span>
                                 </div>
-                                <div class="weather-temp">۱۸°</div>
+                                <div class="weather-temp">۱۷°</div>
                             </div>
                             <div class="weather-icon-box" aria-hidden="true">
                                 <svg viewBox="0 0 64 64" fill="none">
@@ -3146,7 +3180,7 @@
                                 </svg>
                             </div>
                         </div>
-                        <p class="weather-analysis">آفتابی و خنک با نسیم آرام پاییزی و دید افقی کامل در سراسر شهر. <strong>بیشینه ۲۰°</strong> در بعدازظهر.</p>
+                        <p class="weather-analysis">آسمان صاف و آفتابی با نسیم خنک شمالی و هوایی دلپذیر در تمام ساعات روز. <strong>بیشینه ۱۹°</strong> در بعدازظهر.</p>
                     </div>
                     <div class="weather-footer-meta">منبع: NWS</div>
                 </article>
@@ -3160,7 +3194,7 @@
                                     <span class="weather-city-name">لاسونتراس</span>
                                     <span class="weather-chevron">‹</span>
                                 </div>
-                                <div class="weather-temp">۳۱°</div>
+                                <div class="weather-temp">۳۰°</div>
                             </div>
                             <div class="weather-icon-box" aria-hidden="true">
                                 <svg viewBox="0 0 64 64" fill="none">
@@ -3170,7 +3204,7 @@
                                 </svg>
                             </div>
                         </div>
-                        <p class="weather-analysis">آسمان صاف، گرم و خشک بیابانی در روز با افت محسوس دما پس از غروب آفتاب. <strong>بیشینه ۳۳°</strong> و شب مطبوع ۱۹°.</p>
+                        <p class="weather-analysis">آفتابی، گرم و خشک در دشت‌های ایالتی با آسمان پرستاره و خنک در شب. <strong>بیشینه ۳۲°</strong> و شب ۱۸°.</p>
                     </div>
                     <div class="weather-footer-meta">منبع: NWS</div>
                 </article>
@@ -3189,152 +3223,132 @@
     
     
         <!-- ========================================== -->
-        <!-- بخش بازی‌ها و معماهای روزانه اختصاصی (پایین صفحه اصلی) -->
+        <!-- بخش بازی‌ها و معماهای روزانه (پایین صفحه اصلی) -->
         <!-- ========================================== -->
         <section class="games-hub-band" id="games-section" aria-label="بازی‌ها و معماهای روزانه">
             <div class="games-hub-header">
                 <div class="games-hub-title-group">
                     <h2 class="games-hub-title">بازی‌ها</h2>
-                    <span class="games-hub-subtitle">معماهای روزانه اختصاصی گلهای رنگارنگ</span>
+                    <span class="games-hub-subtitle">معماهای روزانه</span>
                 </div>
-                <a href="games/index.html" class="games-hub-all-link">ورود به تالار بازی‌ها ←</a>
+                <a href="sections/games.html" class="games-hub-all-link">ورود به تالار بازی‌ها ←</a>
             </div>
 
             <div class="games-hub-list">
-                <!-- ۱. ضرب‌المثل‌چین (بازی اصیل ایرانی — رایگان) -->
-                <a href="games/zarbolmasal.html" class="game-hub-card">
+                <a href="sections/games.html?game=wordle" class="game-hub-card">
                     <div class="game-hub-info">
-                        <div class="game-hub-title-row">
-                            <h3 class="game-hub-name" style="margin:0;">ضرب‌المثل‌چین</h3>
-                            <span class="game-hub-badge free">رایگان</span>
-                        </div>
-                        <p class="game-hub-desc">واژه‌های گمشده ضرب‌المثل‌های اصیل ایرانی را پیدا کنید.</p>
+                        <h3 class="game-hub-name">وردل</h3>
+                        <p class="game-hub-desc">کلمه ۵ حرفی را با ۶ شانس حدس بزنید.</p>
                     </div>
-                    <div class="game-hub-icon"><svg viewBox="0 0 68 68" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <rect x="4" y="4" width="60" height="60" rx="16" fill="#0e7490" stroke="#0a4f63" stroke-width="2.5"/>
-    <path d="M34 11L40.5 19.5L51 17L48.5 27.5L57 34L48.5 40.5L51 51L40.5 48.5L34 57L27.5 48.5L17 51L19.5 40.5L11 34L19.5 27.5L17 17L27.5 19.5L34 11Z" fill="#ecfeff" stroke="#164e63" stroke-width="2.2" stroke-linejoin="round"/>
-    <circle cx="34" cy="34" r="10.5" fill="#f59e0b" stroke="#164e63" stroke-width="2.2"/>
-    <path d="M30 34H38M34 30V38" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"/>
+                    <div class="game-hub-icon"><svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect x="4" y="4" width="56" height="56" rx="9" fill="#ffffff" stroke="#121212" stroke-width="3.6"/>
+    <rect x="23" y="23" width="18" height="18" fill="#dfb326"/>
+    <rect x="41" y="23" width="18" height="18" fill="#5aa852"/>
+    <path d="M5.5 41H58.5V51C58.5 55.1 55.1 58.5 51 58.5H13C8.9 58.5 5.5 55.1 5.5 51V41Z" fill="#5aa852"/>
+    <line x1="23" y1="5" x2="23" y2="59" stroke="#121212" stroke-width="3.2"/>
+    <line x1="41" y1="5" x2="41" y2="59" stroke="#121212" stroke-width="3.2"/>
+    <line x1="5" y1="23" x2="59" y2="23" stroke="#121212" stroke-width="3.2"/>
+    <line x1="5" y1="41" x2="59" y2="41" stroke="#121212" stroke-width="3.2"/>
+    <rect x="4" y="4" width="56" height="56" rx="9" stroke="#121212" stroke-width="3.6"/>
 </svg></div>
                 </a>
 
-                <!-- ۲. واژه‌یاب (کلمه ۵ حرفی — رایگان) -->
-                <a href="games/vazheyab.html" class="game-hub-card">
+                <a href="sections/games.html?game=connections" class="game-hub-card">
                     <div class="game-hub-info">
-                        <div class="game-hub-title-row">
-                            <h3 class="game-hub-name" style="margin:0;">واژه‌یاب</h3>
-                            <span class="game-hub-badge free">رایگان</span>
-                        </div>
-                        <p class="game-hub-desc">کلمه ۵ حرفی فارسی را با ۶ شانس حدس بزنید.</p>
+                        <h3 class="game-hub-name">پیوندها</h3>
+                        <p class="game-hub-desc">واژه‌هایی را که وجه مشترک دارند در یک گروه بچینید.</p>
                     </div>
-                    <div class="game-hub-icon"><svg viewBox="0 0 68 68" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <rect x="4" y="4" width="60" height="60" rx="16" fill="#0f5132" stroke="#0b3a24" stroke-width="2.5"/>
-    <rect x="11" y="13" width="13" height="13" rx="3.5" fill="#ffffff"/>
-    <rect x="27.5" y="13" width="13" height="13" rx="3.5" fill="#f5b82e"/>
-    <rect x="44" y="13" width="13" height="13" rx="3.5" fill="#2ea463"/>
-    <rect x="11" y="29" width="13" height="13" rx="3.5" fill="#2ea463"/>
-    <rect x="27.5" y="29" width="13" height="13" rx="3.5" fill="#2ea463"/>
-    <rect x="44" y="29" width="13" height="13" rx="3.5" fill="#ffffff"/>
-    <rect x="11" y="45" width="46" height="10" rx="5" fill="#f5b82e"/>
-    <circle cx="22" cy="50" r="2.2" fill="#0f5132"/>
-    <circle cx="34" cy="50" r="2.2" fill="#0f5132"/>
-    <circle cx="46" cy="50" r="2.2" fill="#0f5132"/>
+                    <div class="game-hub-icon"><svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect x="4" y="4" width="56" height="56" rx="9" fill="#b974d8" stroke="#121212" stroke-width="3.6"/>
+    <rect x="33" y="5" width="13" height="13.5" fill="#ffffff"/>
+    <rect x="46" y="18.5" width="12.5" height="13.5" fill="#ffffff"/>
+    <rect x="18" y="32" width="15" height="13.5" fill="#ffffff"/>
+    <path d="M5.5 45.5H18V58.5H13C8.9 58.5 5.5 55.1 5.5 51V45.5Z" fill="#ffffff"/>
+    <line x1="5" y1="18.5" x2="59" y2="18.5" stroke="#121212" stroke-width="3.2"/>
+    <line x1="5" y1="32" x2="59" y2="32" stroke="#121212" stroke-width="3.2"/>
+    <line x1="5" y1="45.5" x2="59" y2="45.5" stroke="#121212" stroke-width="3.2"/>
+    <line x1="33" y1="5" x2="33" y2="18.5" stroke="#121212" stroke-width="3.2"/>
+    <line x1="46" y1="5" x2="46" y2="32" stroke="#121212" stroke-width="3.2"/>
+    <line x1="18" y1="32" x2="18" y2="59" stroke="#121212" stroke-width="3.2"/>
+    <line x1="33" y1="32" x2="33" y2="45.5" stroke="#121212" stroke-width="3.2"/>
+    <rect x="4" y="4" width="56" height="56" rx="9" stroke="#121212" stroke-width="3.6"/>
 </svg></div>
                 </a>
 
-                <!-- ۳. کندوی واژه (۷ حرفی — اشتراکی) -->
-                <a href="games/kandoo.html" class="game-hub-card">
+                <a href="sections/games.html?game=bee" class="game-hub-card">
                     <div class="game-hub-info">
-                        <div class="game-hub-title-row">
-                            <h3 class="game-hub-name" style="margin:0;">کندوی واژه</h3>
-                            <span class="game-hub-badge vip">🔒 اشتراکی</span>
-                        </div>
-                        <p class="game-hub-desc">با ۷ حرف کندو و حرف طلایی وسط چند واژه می‌سازید؟</p>
+                        <h3 class="game-hub-name">زنبور واژه‌ساز</h3>
+                        <p class="game-hub-desc">با ۷ حرف چند واژه می‌توانید بسازید؟</p>
                     </div>
-                    <div class="game-hub-icon"><svg viewBox="0 0 68 68" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <rect x="4" y="4" width="60" height="60" rx="16" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
-    <polygon points="34,21 43,26 43,36 34,41 25,36 25,26" fill="#f59e0b" stroke="#1f2937" stroke-width="2.3"/>
-    <polygon points="34,7 41.5,11.2 41.5,19.8 34,24 26.5,19.8 26.5,11.2" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
-    <polygon points="48.5,15.5 56,19.8 56,28.2 48.5,32.5 41,28.2 41,19.8" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
-    <polygon points="19.5,15.5 27,19.8 27,28.2 19.5,32.5 12,28.2 12,19.8" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
-    <polygon points="48.5,35.5 56,39.8 56,48.2 48.5,52.5 41,48.2 41,39.8" fill="#fde68a" stroke="#1f2937" stroke-width="2"/>
-    <polygon points="19.5,35.5 27,39.8 27,48.2 19.5,52.5 12,48.2 12,39.8" fill="#fde68a" stroke="#1f2937" stroke-width="2"/>
-    <polygon points="34,44 41.5,48.2 41.5,56.8 34,61 26.5,56.8 26.5,48.2" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
-    <circle cx="34" cy="31" r="3.4" fill="#1f2937"/>
+                    <div class="game-hub-icon"><svg viewBox="0 0 68 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <circle cx="24" cy="20" r="11.5" fill="#ffffff" stroke="#121212" stroke-width="3.4"/>
+    <circle cx="44" cy="20" r="11.5" fill="#ffffff" stroke="#121212" stroke-width="3.4"/>
+    <line x1="3" y1="42" x2="10" y2="42" stroke="#121212" stroke-width="3.6" stroke-linecap="round"/>
+    <rect x="9" y="25" width="52" height="33" rx="16.5" fill="#f7ca18" stroke="#121212" stroke-width="3.6"/>
+    <line x1="23" y1="26" x2="23" y2="57" stroke="#121212" stroke-width="3.6"/>
+    <line x1="35" y1="26" x2="35" y2="57" stroke="#121212" stroke-width="3.6"/>
+    <circle cx="47.5" cy="37.5" r="2.8" fill="#121212"/>
+    <path d="M46.5 47C50.5 48.2 54.5 46.8 57.5 44.2" stroke="#121212" stroke-width="3.2" stroke-linecap="round"/>
 </svg></div>
                 </a>
 
-                <!-- ۴. اسم‌فامیل روزانه (بازی محبوب ایرانی — رایگان) -->
-                <a href="games/esm-famil.html" class="game-hub-card">
+                <a href="sections/games.html?game=mini" class="game-hub-card">
                     <div class="game-hub-info">
-                        <div class="game-hub-title-row">
-                            <h3 class="game-hub-name" style="margin:0;">اسم‌فامیل روزانه</h3>
-                            <span class="game-hub-badge free">رایگان</span>
-                        </div>
-                        <p class="game-hub-desc">با حرف امروز ۶ خانه اسم، فامیل، شهر، میوه، حیوان و اشیا را پر کنید.</p>
+                        <h3 class="game-hub-name">جدول کوچک</h3>
+                        <p class="game-hub-desc">این جدول جمع‌وجور را در چند دقیقه حل کنید.</p>
                     </div>
-                    <div class="game-hub-icon"><svg viewBox="0 0 68 68" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <rect x="4" y="4" width="60" height="60" rx="16" fill="#fff1f2" stroke="#be123c" stroke-width="2.5"/>
-    <rect x="14" y="13" width="40" height="42" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="2.4"/>
-    <rect x="14" y="13" width="40" height="11" rx="5" fill="#be123c"/>
-    <circle cx="22" cy="18.5" r="2" fill="#ffffff"/>
-    <circle cx="34" cy="18.5" r="2" fill="#ffffff"/>
-    <circle cx="46" cy="18.5" r="2" fill="#ffffff"/>
-    <line x1="21" y1="32" x2="47" y2="32" stroke="#1f2937" stroke-width="2.4" stroke-linecap="round"/>
-    <line x1="21" y1="40" x2="42" y2="40" stroke="#e11d48" stroke-width="2.4" stroke-linecap="round"/>
-    <line x1="21" y1="48" x2="36" y2="48" stroke="#1f2937" stroke-width="2.4" stroke-linecap="round"/>
-    <circle cx="47" cy="46" r="5" fill="#f59e0b" stroke="#1f2937" stroke-width="2"/>
+                    <div class="game-hub-icon"><svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect x="4" y="4" width="56" height="56" rx="9" fill="#ffffff" stroke="#121212" stroke-width="3.6"/>
+    <path d="M5.5 32H32V58.5H13C8.9 58.5 5.5 55.1 5.5 51V32Z" fill="#121212"/>
+    <line x1="32" y1="5" x2="32" y2="59" stroke="#121212" stroke-width="3.4"/>
+    <line x1="5" y1="32" x2="59" y2="32" stroke="#121212" stroke-width="3.4"/>
+    <rect x="4" y="4" width="56" height="56" rx="9" stroke="#121212" stroke-width="3.6"/>
 </svg></div>
                 </a>
 
-                <!-- ۵. جدول مینی (۴×۴ سریع — اشتراکی) -->
-                <a href="games/mini-jadval.html" class="game-hub-card">
+                <a href="sections/games.html?game=midi" class="game-hub-card">
                     <div class="game-hub-info">
-                        <div class="game-hub-title-row">
-                            <h3 class="game-hub-name" style="margin:0;">جدول مینی</h3>
-                            <span class="game-hub-badge vip">🔒 اشتراکی</span>
-                        </div>
-                        <p class="game-hub-desc">این جدول جمع‌وجور ۴×۴ را در چند دقیقه حل کنید.</p>
+                        <h3 class="game-hub-name">جدول میانی</h3>
+                        <p class="game-hub-desc">آیا می‌توانید این جدول خوش‌اندازه را حل کنید؟</p>
                     </div>
-                    <div class="game-hub-icon"><svg viewBox="0 0 68 68" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <rect x="4" y="4" width="60" height="60" rx="16" fill="#eef2ff" stroke="#3730a3" stroke-width="2.5"/>
-    <rect x="13" y="13" width="20" height="20" rx="4" fill="#3730a3"/>
-    <rect x="35" y="13" width="20" height="20" rx="4" fill="#ffffff" stroke="#1f2937" stroke-width="2.2"/>
-    <rect x="13" y="35" width="20" height="20" rx="4" fill="#ffffff" stroke="#1f2937" stroke-width="2.2"/>
-    <rect x="35" y="35" width="20" height="20" rx="4" fill="#6366f1"/>
-    <circle cx="23" cy="23" r="4" fill="#fbbf24"/>
-    <circle cx="45" cy="45" r="4" fill="#ffffff"/>
+                    <div class="game-hub-icon"><svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect x="4" y="4" width="56" height="56" rx="9" fill="#ffffff" stroke="#121212" stroke-width="3.6"/>
+    <path d="M41 5.5H51C55.1 5.5 58.5 8.9 58.5 13V23H41V5.5Z" fill="#121212"/>
+    <rect x="23" y="23" width="18" height="18" fill="#121212"/>
+    <path d="M5.5 41H23V58.5H13C8.9 58.5 5.5 55.1 5.5 51V41Z" fill="#121212"/>
+    <line x1="23" y1="5" x2="23" y2="59" stroke="#121212" stroke-width="3.2"/>
+    <line x1="41" y1="5" x2="41" y2="59" stroke="#121212" stroke-width="3.2"/>
+    <line x1="5" y1="23" x2="59" y2="23" stroke="#121212" stroke-width="3.2"/>
+    <line x1="5" y1="41" x2="59" y2="41" stroke="#121212" stroke-width="3.2"/>
+    <rect x="4" y="4" width="56" height="56" rx="9" stroke="#121212" stroke-width="3.6"/>
 </svg></div>
                 </a>
 
-                <!-- ۶. جدول بزرگ روزانه (۷×۷ کلاسیک — اشتراکی) -->
-                <a href="games/jadval-bozorg.html" class="game-hub-card">
+                <a href="sections/games.html?game=crossword" class="game-hub-card">
                     <div class="game-hub-info">
-                        <div class="game-hub-title-row">
-                            <h3 class="game-hub-name" style="margin:0;">جدول بزرگ روزانه</h3>
-                            <span class="game-hub-badge vip">🔒 اشتراکی</span>
-                        </div>
-                        <p class="game-hub-desc">هر روز با سرنخ‌ها و جدول کلاسیک ۷×۷ تحریریه ذهنتان را بسنجید.</p>
+                        <h3 class="game-hub-name">جدول روزانه</h3>
+                        <p class="game-hub-desc">هر روز با سرنخ‌ها و بازی با کلمات ذهنتان را بسنجید.</p>
                     </div>
-                    <div class="game-hub-icon"><svg viewBox="0 0 68 68" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <rect x="4" y="4" width="60" height="60" rx="16" fill="#18181b" stroke="#09090b" stroke-width="2.5"/>
-    <rect x="11" y="11" width="13.5" height="13.5" rx="3" fill="#ffffff"/>
-    <rect x="27.2" y="11" width="13.5" height="13.5" rx="3" fill="#dc2626"/>
-    <rect x="43.5" y="11" width="13.5" height="13.5" rx="3" fill="#ffffff"/>
-    <rect x="11" y="27.2" width="13.5" height="13.5" rx="3" fill="#fbbf24"/>
-    <rect x="27.2" y="27.2" width="13.5" height="13.5" rx="3" fill="#ffffff"/>
-    <rect x="43.5" y="27.2" width="13.5" height="13.5" rx="3" fill="#fbbf24"/>
-    <rect x="11" y="43.5" width="13.5" height="13.5" rx="3" fill="#ffffff"/>
-    <rect x="27.2" y="43.5" width="13.5" height="13.5" rx="3" fill="#dc2626"/>
-    <rect x="43.5" y="43.5" width="13.5" height="13.5" rx="3" fill="#ffffff"/>
+                    <div class="game-hub-icon"><svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect x="4" y="4" width="56" height="56" rx="9" fill="#ffffff" stroke="#121212" stroke-width="3.6"/>
+    <path d="M45.5 5.5H51C55.1 5.5 58.5 8.9 58.5 13V18.5H45.5V5.5Z" fill="#121212"/>
+    <rect x="18.5" y="18.5" width="13.5" height="13.5" fill="#121212"/>
+    <rect x="32" y="32" width="13.5" height="13.5" fill="#121212"/>
+    <path d="M5.5 45.5H18.5V58.5H13C8.9 58.5 5.5 55.1 5.5 51V45.5Z" fill="#121212"/>
+    <rect x="45.5" y="45.5" width="13" height="13" fill="#121212"/>
+    <line x1="18.5" y1="5" x2="18.5" y2="59" stroke="#121212" stroke-width="2.8"/>
+    <line x1="32" y1="5" x2="32" y2="59" stroke="#121212" stroke-width="2.8"/>
+    <line x1="45.5" y1="5" x2="45.5" y2="59" stroke="#121212" stroke-width="2.8"/>
+    <line x1="5" y1="18.5" x2="59" y2="18.5" stroke="#121212" stroke-width="2.8"/>
+    <line x1="5" y1="32" x2="59" y2="32" stroke="#121212" stroke-width="2.8"/>
+    <line x1="5" y1="45.5" x2="59" y2="45.5" stroke="#121212" stroke-width="2.8"/>
+    <rect x="4" y="4" width="56" height="56" rx="9" stroke="#121212" stroke-width="3.6"/>
 </svg></div>
                 </a>
             </div>
         </section>
 
-        <!-- جایگاه تبلیغ پایانی بعد از بخش بازی‌ها (متصل به فایل مرکزی ads.js) -->
-        <aside data-ad-slot="slot2" class="ad-slot-placeholder"></aside>
-
+    
     </main>
 
     <!-- فوتر مینیمال سفید -->
