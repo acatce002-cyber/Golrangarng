@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
@@ -1781,6 +1780,62 @@
             }
         }
 
+
+        .nyt-breaking-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 11px;
+            font-weight: 900;
+            color: #c02828;
+            margin-bottom: 4px;
+            letter-spacing: 0.2px;
+        }
+        .nyt-breaking-tag::before {
+            content: '';
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background-color: #c02828;
+            display: inline-block;
+            animation: livePulse 1.6s infinite;
+        }
+        .culture-collage-grid {
+            margin-top: 14px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .culture-collage-main {
+            width: 100%;
+            aspect-ratio: 16 / 10;
+            overflow: hidden;
+            background-color: #f2f2f2;
+        }
+        .culture-collage-main img,
+        .culture-collage-pair-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: opacity 0.25s ease;
+        }
+        .nyt-story-item:hover .culture-collage-main img,
+        .nyt-story-item:hover .culture-collage-pair-item img {
+            opacity: 0.93;
+        }
+        .culture-collage-pair {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px;
+        }
+        .culture-collage-pair-item {
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            overflow: hidden;
+            background-color: #f2f2f2;
+        }
+
         /* فوتر مینیمال سفید */
         footer {
             background-color: #ffffff;
@@ -2011,7 +2066,7 @@
                     <span>دانلود اپلیکیشن</span>
                 </button>
 
-                <div class="nyt-live-date" id="nytLiveDate" dir="ltr">Monday, December 21, 2026</div>
+                <div class="nyt-live-date" id="nytLiveDate" dir="ltr">Thursday, December 24, 2026</div>
             </div>
         </div>
     </header>
@@ -2191,6 +2246,8 @@
     <!-- ========================================== -->
     <main class="main-content">
 
+
+
         <!-- ========================================== -->
         <!-- شیار نئونی متحرک برنامه شب ماندگار         -->
         <!-- ========================================== -->
@@ -2219,40 +2276,40 @@
 
                 <div class="urgent-list" id="urgentList">
                     <div class="urgent-item active">
-                        <div class="urgent-item-title">مجلس نمایندگان آمریکا با رأی قاطع ۳۳۱ بر صفر، لایحه تشدید کنترل صادرات تراشه‌های پیشرفته هوش مصنوعی به چین را تصویب کرد.</div>
+                        <div class="urgent-item-title">دادستانی سنگاپور اعلام کرد علیه شرکت مراکز داده «مگاسپید» در پرونده قاچاق تراشه‌های انویدیا به چین اتهامات کیفری مطرح می‌کند.</div>
                     </div>
                     <div class="urgent-item">
-                        <div class="urgent-item-title">اتحادیه اروپا و هلند به محدودیت‌های فرامرزی قانون جدید صادرات تراشه آمریکا اعتراض کردند و خواستار مذاکره با واشنگتن شدند.</div>
+                        <div class="urgent-item-title">نخستین آتش‌بس ۴۸ ساعته شب کریسمس میان روسیه و اوکراین با میانجی‌گری آمریکا در امتداد خط مقدم اجرایی شد.</div>
                     </div>
                     <div class="urgent-item">
-                        <div class="urgent-item-title">چین در واکنش به لایحه جدید کنگره آمریکا درباره تراشه‌ها هشدار داد برای دفاع از زنجیره تأمین خود اقدامات قاطع انجام می‌دهد.</div>
+                        <div class="urgent-item-title">کمیته‌های نظارتی کنگره آمریکا خواستار تحویل مکاتبات داخلی انویدیا و سوپرمیکرو درباره فروش سرور به جنوب شرق آسیا شدند.</div>
                     </div>
                     <div class="urgent-item">
-                        <div class="urgent-item-title">دونالد ترامپ و گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، در اقامتگاه مارآلاگو درباره تحولات خاورمیانه و آتش‌بس غزه گفت‌وگو کردند.</div>
+                        <div class="urgent-item-title">پس از اقدام قضایی سنگاپور، سهام شرکت‌های سرورسازی و زنجیره تأمین مراکز داده در بازارهای آسیا با نوسان روبه‌رو شد.</div>
                     </div>
                     <div class="urgent-item">
-                        <div class="urgent-item-title">سپاه پاسداران اعلام کرد سامانه پدافند موشکی پاتریوت آمریکا در پایگاه هوایی علی‌السالم کویت را هدف قرار داده است.</div>
+                        <div class="urgent-item-title">اتحادیه اروپا اعلام کرد در ژانویه هیئتی فنی برای مذاکره درباره قانون جدید کنترل صادرات تراشه به واشنگتن اعزام می‌کند.</div>
                     </div>
                     <div class="urgent-item">
-                        <div class="urgent-item-title">ایران اعلام کرد دو نفتکش دیگر در نزدیکی تنگه هرمز با مین‌های دریایی برخورد کرده‌اند.</div>
+                        <div class="urgent-item-title">ارتش اوکراین از کاهش محسوس حملات موشکی در آستانه کریسمس خبر داد اما وضعیت آماده‌باش پدافند هوایی را حفظ کرد.</div>
                     </div>
                     <div class="urgent-item">
-                        <div class="urgent-item-title">وزیر دفاع جدید اسرائیل به هیئت صلح آمریکا مهلتی ۹۰ روزه برای خلع سلاح حماس در نوار غزه اعلام کرد.</div>
+                        <div class="urgent-item-title">واشنگتن و تل‌آویو در ادامه گفت‌وگوهای مارآلاگو سازوکار نظارتی تازه برای مرحله دوم توافق غزه را بررسی کردند.</div>
                     </div>
                     <div class="urgent-item">
-                        <div class="urgent-item-title">سفارت‌های آمریکا در اورشلیم و مسقط با صدور هشدار امنیتی تازه، از شهروندان آمریکایی در خاورمیانه خواستند هوشیاری خود را افزایش دهند.</div>
+                        <div class="urgent-item-title">اداره هوانوردی آمریکا هم‌زمان با اوج سفرهای شب کریسمس، درباره تأخیر پروازها در شرق کشور به دلیل سامانه بارانی هشدار داد.</div>
                     </div>
                     <div class="urgent-item">
-                        <div class="urgent-item-title">مقامات ایالت نیویورک علیه تلاش دونالد ترامپ برای تغییر نام دریاچه انتاریو به «دریاچه آمریکا» شکایت قضایی ثبت کردند.</div>
+                        <div class="urgent-item-title">سازمان ملل خواستار تضمین امنیت کامل مسیرهای کشتیرانی تجاری در تنگه هرمز و خلیج فارس شد.</div>
                     </div>
                     <div class="urgent-item">
-                        <div class="urgent-item-title">لهستان با حمایت دیپلماتیک آمریکا، طرح ایجاد منطقه پرواز ممنوع در مرز شرقی خود برای رهگیری موشک‌های روسیه را بررسی می‌کند.</div>
+                        <div class="urgent-item-title">وزارت بازرگانی چین در بیانیه‌ای تازه اقدام کنگره آمریکا در محدودیت صادرات تراشه را «اخلال در تجارت جهانی» خواند.</div>
                     </div>
                     <div class="urgent-item">
-                        <div class="urgent-item-title">صندوق بین‌المللی پول بسته کمکی ۱٫۶ میلیارد دلاری تازه برای حمایت از اقتصاد اوکراین در برابر حملات روسیه تصویب کرد.</div>
+                        <div class="urgent-item-title">بورس‌های بزرگ وال‌استریت در معاملات کوتاه شب کریسمس با ثبات نسبی و حجم معاملات محدود کار خود را پایان دادند.</div>
                     </div>
                     <div class="urgent-item">
-                        <div class="urgent-item-title">در پی تصویب قانون محدودیت صادرات تراشه در کنگره آمریکا، سهام شرکت‌های فناوری اروپا از جمله ASML افت کرد اما سهام بانکی و دفاعی رشد یافت.</div>
+                        <div class="urgent-item-title">صندوق بین‌المللی پول پرداخت نخستین قسط از بسته حمایتی ۱٫۶ میلیارد دلاری اوکراین را در آستانه سال جدید تأیید کرد.</div>
                     </div>
                 </div>
 
@@ -2275,17 +2332,57 @@
 
         <!-- ردیف خبری 1 (۲ستونه فول‌عرض در دسکتاپ | تک‌ستونه در موبایل) -->
         <div class="nyt-desktop-pair">
+            <section class="nyt-lead-package" aria-label="پرونده ویژه: میلیاردر، جاسوس مظنون و نبرد بر سر هوش مصنوعی">
+            <!-- خبر اول (۳۵ پاراگراف): میلیاردر، جاسوس مظنون و نبرد بر سر هوش مصنوعی -->
+            <article>
+                <a href="N1/news53.html" class="nyt-story-item">
+                    <h1 class="nyt-story-title lead">میلیاردر، جاسوس مظنون و نبرد بر سر هوش مصنوعی</h1>
+                    <p class="nyt-story-excerpt">ماجرای اطراف جنسن هوانگ، مدیرعامل انویدیا، بیش از رابطه‌های عاطفی را فاش کرده است. پشت بلندپروازی‌های هوش مصنوعی چین، شبکه‌ای جهانی از تسهیل‌گران قرار دارد، از جمله در آمریکا.</p>
+                    <span class="nyt-read-meta">۱۰ دقیقه مطالعه</span>
+
+                    <!-- عکس را با نام 69.jpg در پوشه products قرار دهید (همان عکس اول داخل خبر ۵۳) -->
+                    <figure class="nyt-lead-figure">
+                        <div class="nyt-tall-art-box">
+                            <img src="products/69.jpg" data-base="69" data-dir="products/" alt="شبکه جهانی ارتباطات پیرامون جنسن هوانگ، انویدیا و هوش مصنوعی" onerror="tryNextImg(this)">
+                        </div>
+                        <figcaption class="nyt-photo-credit">گلهای رنگارنگ</figcaption>
+                    </figure>
+                </a>
+            </article>
+
+            <!-- سه خبر مرتبط زیر خبر اصلی (۵۰، ۲۰ و ۱۵ پاراگراف) -->
+            <div class="nyt-substory-list">
+                <article>
+                    <a href="N1/news54.html" class="nyt-substory-item">
+                        <h2 class="nyt-substory-title">کهنه‌ترین متحد انویدیا به درِ پشتی قاچاق تراشه به چین تبدیل شد</h2>
+                        <span class="nyt-read-meta">۱۰ دقیقه مطالعه</span>
+                    </a>
+                </article>
+
+                <article>
+                    <a href="N1/news55.html" class="nyt-substory-item">
+                        <h2 class="nyt-substory-title">درون رابطه ایلان ماسک با جنسن هوانگ</h2>
+                        <span class="nyt-read-meta">۵ دقیقه مطالعه</span>
+                    </a>
+                </article>
+
+                <article>
+                    <a href="N1/news56.html" class="nyt-substory-item">
+                        <span class="nyt-breaking-tag">فوری</span>
+                        <h2 class="nyt-substory-title">سنگاپور علیه مگاسپید اتهامات کیفری مطرح می‌کند</h2>
+                        <span class="nyt-read-meta">۳ دقیقه مطالعه</span>
+                    </a>
+                </article>
+            </div>
+        </section>
+
             <section class="nyt-lead-package" aria-label="خبر اول: پیت هگست و دگرگونی فرهنگی در ارتش آمریکا">
             <article>
                 <a href="N1/news50.html" class="nyt-story-item">
                     <span class="nyt-section-kicker">آمریکا • پنتاگون و دفاع</span>
-                    <h1 class="nyt-story-title lead">جنگ هگست علیه فرهنگ «بی‌خدا» و «سمی»، ارتش آمریکا را زیر و رو کرده است</h1>
+                    <h2 class="nyt-story-title lead">جنگ هگست علیه فرهنگ «بی‌خدا» و «سمی»، ارتش آمریکا را زیر و رو کرده است</h2>
                     <p class="nyt-story-excerpt">باور مسیحیِ به‌شدت مردسالارانه پیت هگست، وزیر دفاع، محور اصلی کارزار او برای احیای «روحیه جنگجویی» در ارتش بوده است.</p>
-                    <div class="nyt-comment-meta">
-                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                        <span>۹۳۰ دیدگاه</span>
-                        <span style="margin-right:8px;">• ۱۴ دقیقه مطالعه</span>
-                    </div>
+                    <span class="nyt-read-meta">۱۴ دقیقه مطالعه</span>
 
                     <!-- عکس را با نام 60.jpg در پوشه products قرار دهید (همان عکس اول داخل خبر) -->
                     <figure class="nyt-lead-figure">
@@ -2297,7 +2394,13 @@
                 </a>
             </article>
         </section>
+        </div>
 
+        <!-- جایگاه تبلیغ 1: T-Mobile (متصل به فایل مرکزی ads.js) -->
+        <aside data-ad-slot="slot1" class="ad-slot-placeholder"></aside>
+
+        <!-- ردیف خبری 2 (۲ستونه فول‌عرض در دسکتاپ | تک‌ستونه در موبایل) -->
+        <div class="nyt-desktop-pair">
             <section class="nyt-lead-package" aria-label="خبر ویژه سازمان‌های اطلاعاتی آلمان و جنگ سایه روسیه">
             <article>
                 <a href="N1/news38.html" class="nyt-story-item">
@@ -2334,13 +2437,7 @@
                 </article>
             </div>
         </section>
-        </div>
 
-        <!-- جایگاه تبلیغ 1: T-Mobile (متصل به فایل مرکزی ads.js) -->
-        <aside data-ad-slot="slot1" class="ad-slot-placeholder"></aside>
-
-        <!-- ردیف خبری 2 (۲ستونه فول‌عرض در دسکتاپ | تک‌ستونه در موبایل) -->
-        <div class="nyt-desktop-pair">
             <section class="nyt-feed-card" aria-label="اختصاصی گلهای رنگارنگ - پرونده انویدیا و قواعد هوش مصنوعی">
             <div class="nyt-free-banner">
                 <strong>اختصاصی گلهای رنگارنگ</strong>
@@ -2378,10 +2475,6 @@
             <!-- خبر سوم: پوشش زنده شهادت لوتنیک در سنا -->
             <article>
                 <a href="N1/news36.html" class="nyt-story-item">
-                    <div class="nyt-live-row">
-                        <span class="nyt-live-pill">زنده</span>
-                        <span class="nyt-live-time">۲ دقیقه پیش</span>
-                    </div>
                     <h2 class="nyt-story-title secondary">لوتنیک امروز درباره انویدیا و چین در برابر سنا شهادت می‌دهد</h2>
                     <span class="nyt-more-updates">مشاهده به‌روزرسانی‌های بیشتر ‹</span>
                 </a>
@@ -2397,7 +2490,13 @@
                 </a>
             </article>
         </section>
+        </div>
 
+        <!-- جایگاه تبلیغ 2: CAVA (متصل به فایل مرکزی ads.js) -->
+        <aside data-ad-slot="slot2" class="ad-slot-placeholder"></aside>
+
+        <!-- ردیف خبری 3 (۲ستونه فول‌عرض در دسکتاپ | تک‌ستونه در موبایل) -->
+        <div class="nyt-desktop-pair">
             <section class="nyt-lead-package" aria-label="اقلیم و فناوری: آیا هوش مصنوعی می‌تواند به نجات اقلیم کمک کند یا جریان نفت را تداوم می‌بخشد؟">
             <article>
                 <a href="N1/news52.html" class="nyt-story-item">
@@ -2416,13 +2515,7 @@
                 </a>
             </article>
         </section>
-        </div>
 
-        <!-- جایگاه تبلیغ 2: CAVA (متصل به فایل مرکزی ads.js) -->
-        <aside data-ad-slot="slot2" class="ad-slot-placeholder"></aside>
-
-        <!-- ردیف خبری 3 (۲ستونه فول‌عرض در دسکتاپ | تک‌ستونه در موبایل) -->
-        <div class="nyt-desktop-pair">
             <section class="nyt-lead-package" aria-label="خبر ویژه امنیت سایبری و پنتاگون">
             <article>
                 <a href="N1/news33.html" class="nyt-story-item">
@@ -2440,7 +2533,13 @@
                 </a>
             </article>
         </section>
+        </div>
 
+        <!-- جایگاه تبلیغ 3: Verizon (متصل به فایل مرکزی ads.js) -->
+        <aside data-ad-slot="slot3" class="ad-slot-placeholder"></aside>
+
+        <!-- ردیف خبری 4 (۲ستونه فول‌عرض در دسکتاپ | تک‌ستونه در موبایل) -->
+        <div class="nyt-desktop-pair">
             <section class="nyt-feed-card" aria-label="اختصاصی گلهای رنگارنگ - دیدار ترامپ و شی جین‌پینگ">
             <div class="nyt-free-banner">
                 <strong>اختصاصی گلهای رنگارنگ</strong>
@@ -2474,13 +2573,7 @@
                 </a>
             </article>
         </section>
-        </div>
 
-        <!-- جایگاه تبلیغ 3: Verizon (متصل به فایل مرکزی ads.js) -->
-        <aside data-ad-slot="slot3" class="ad-slot-placeholder"></aside>
-
-        <!-- ردیف خبری 4 (۲ستونه فول‌عرض در دسکتاپ | تک‌ستونه در موبایل) -->
-        <div class="nyt-desktop-pair">
             <section class="nyt-lead-package" aria-label="جنگ روسیه و اوکراین - هشدار فرمانده ارتش بریتانیا">
             <article>
                 <a href="N1/news32.html" class="nyt-story-item">
@@ -2499,7 +2592,13 @@
                 </a>
             </article>
         </section>
+        </div>
 
+        <!-- جایگاه تبلیغ 4: Sky (متصل به فایل مرکزی ads.js) -->
+        <aside data-ad-slot="slot4" class="ad-slot-placeholder"></aside>
+
+        <!-- ردیف خبری 5 (۲ستونه فول‌عرض در دسکتاپ | تک‌ستونه در موبایل) -->
+        <div class="nyt-desktop-pair">
             <section class="nyt-lead-package" aria-label="خبر ویژه انفجار کارخانه‌های صربستان">
             <article>
                 <a href="N1/news29.html" class="nyt-story-item">
@@ -2521,13 +2620,7 @@
                 </a>
             </article>
         </section>
-        </div>
 
-        <!-- جایگاه تبلیغ 4: T-Mobile (متصل به فایل مرکزی ads.js) -->
-        <aside data-ad-slot="slot1" class="ad-slot-placeholder"></aside>
-
-        <!-- ردیف خبری 5 (۲ستونه فول‌عرض در دسکتاپ | تک‌ستونه در موبایل) -->
-        <div class="nyt-desktop-pair">
             <section class="nyt-lead-package" aria-label="خبر ویژه جنگ ایران و نظم نوین جهانی انرژی">
             <article>
                 <a href="N1/news28.html" class="nyt-story-item">
@@ -2545,18 +2638,20 @@
                 </a>
             </article>
         </section>
+        </div>
 
+        <!-- جایگاه تبلیغ 5: T-Mobile (متصل به فایل مرکزی ads.js) -->
+        <aside data-ad-slot="slot1" class="ad-slot-placeholder"></aside>
+
+        <!-- ردیف خبری 6 (۲ستونه فول‌عرض در دسکتاپ | تک‌ستونه در موبایل) -->
+        <div class="nyt-desktop-pair">
             <section class="nyt-feature-package" aria-label="علم و فضا: پیش از بیگ‌بنگ چه بود؟ و ۱۰ معمای بزرگ دیگر کیهان">
             <article>
                 <a href="N1/news51.html" class="nyt-story-item">
                     <span class="ideas-kicker">علم و فضا • پرونده ویژه کیهان‌شناسی</span>
                     <h2 class="nyt-story-title lead">پیش از بیگ‌بنگ چه بود؟ و ۱۰ معمای بزرگ دیگر کیهان</h2>
                     <p class="nyt-story-excerpt">کیهان آکنده از پرسش‌های بی‌پاسخ است؛ تلاش برای گشودن این رازها می‌تواند حقایق ژرفی درباره ماهیت واقعیت و جایگاه ما در آن آشکار سازد.</p>
-                    <div class="nyt-comment-meta">
-                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                        <span>۹۹ دیدگاه</span>
-                        <span style="margin-right:8px;">• ۱۵ دقیقه مطالعه</span>
-                    </div>
+                    <span class="nyt-read-meta">۱۵ دقیقه مطالعه</span>
 
                     <!-- عکس را با نام 63.jpg در پوشه products قرار دهید (همان عکس اول داخل خبر) -->
                     <figure class="nyt-feature-figure">
@@ -2568,13 +2663,7 @@
                 </a>
             </article>
         </section>
-        </div>
 
-        <!-- جایگاه تبلیغ 5: CAVA (متصل به فایل مرکزی ads.js) -->
-        <aside data-ad-slot="slot2" class="ad-slot-placeholder"></aside>
-
-        <!-- ردیف خبری 6 (۲ستونه فول‌عرض در دسکتاپ | تک‌ستونه در موبایل) -->
-        <div class="nyt-desktop-pair">
             <section class="nyt-lead-package" aria-label="خبر ویژه سنا و لایحه بودجه">
             <article>
                 <a href="N1/news23.html" class="nyt-story-item">
@@ -2607,7 +2696,13 @@
                 </article>
             </div>
         </section>
+        </div>
 
+        <!-- جایگاه تبلیغ 6: CAVA (متصل به فایل مرکزی ads.js) -->
+        <aside data-ad-slot="slot2" class="ad-slot-placeholder"></aside>
+
+        <!-- ردیف خبری 7 (۲ستونه فول‌عرض در دسکتاپ | تک‌ستونه در موبایل) -->
+        <div class="nyt-desktop-pair">
             <section class="nyt-lead-package" aria-label="خبر ویژه دیده‌بان هسته‌ای و جنگ ایران">
             <article>
                 <a href="N1/news19.html" class="nyt-story-item">
@@ -2641,13 +2736,7 @@
                 </article>
             </div>
         </section>
-        </div>
 
-        <!-- جایگاه تبلیغ 6: Verizon (متصل به فایل مرکزی ads.js) -->
-        <aside data-ad-slot="slot3" class="ad-slot-placeholder"></aside>
-
-        <!-- ردیف خبری 7 (۲ستونه فول‌عرض در دسکتاپ | تک‌ستونه در موبایل) -->
-        <div class="nyt-desktop-pair">
             <section class="nyt-lead-package" aria-label="ترامپ و منصوبان سیاسی در دولت فدرال">
             <article>
                 <a href="N1/news27.html" class="nyt-story-item">
@@ -2665,7 +2754,13 @@
                 </a>
             </article>
         </section>
+        </div>
 
+        <!-- جایگاه تبلیغ 7: Verizon (متصل به فایل مرکزی ads.js) -->
+        <aside data-ad-slot="slot3" class="ad-slot-placeholder"></aside>
+
+        <!-- ردیف خبری 8 (۲ستونه فول‌عرض در دسکتاپ | تک‌ستونه در موبایل) -->
+        <div class="nyt-desktop-pair">
             <section class="nyt-lead-package" aria-label="گزارش اختصاصی گلهای رنگارنگ">
             <article>
                 <a href="N1/news16.html" class="nyt-story-item">
@@ -2699,13 +2794,7 @@
                 </article>
             </div>
         </section>
-        </div>
 
-        <!-- جایگاه تبلیغ 7: T-Mobile (متصل به فایل مرکزی ads.js) -->
-        <aside data-ad-slot="slot1" class="ad-slot-placeholder"></aside>
-
-        <!-- ردیف خبری 8 (۲ستونه فول‌عرض در دسکتاپ | تک‌ستونه در موبایل) -->
-        <div class="nyt-desktop-pair">
             <section class="nyt-lead-package" aria-label="اخبار ترامپ، روسیه و اروپا">
             <article>
                 <a href="N1/news8.html" class="nyt-story-item">
@@ -2733,7 +2822,13 @@
                 </article>
             </div>
         </section>
+        </div>
 
+        <!-- جایگاه تبلیغ 8: Sky (متصل به فایل مرکزی ads.js) -->
+        <aside data-ad-slot="slot4" class="ad-slot-placeholder"></aside>
+
+        <!-- ردیف خبری 9 (۲ستونه فول‌عرض در دسکتاپ | تک‌ستونه در موبایل) -->
+        <div class="nyt-desktop-pair">
             <section class="nyt-lead-package" aria-label="اخبار ترامپ و نرخ بهره فدرال رزرو">
             <article>
                 <a href="N1/news10.html" class="nyt-story-item">
@@ -2760,13 +2855,7 @@
                 </article>
             </div>
         </section>
-        </div>
 
-        <!-- جایگاه تبلیغ 8: CAVA (متصل به فایل مرکزی ads.js) -->
-        <aside data-ad-slot="slot2" class="ad-slot-placeholder"></aside>
-
-        <!-- ردیف خبری 9 (۲ستونه فول‌عرض در دسکتاپ | تک‌ستونه در موبایل) -->
-        <div class="nyt-desktop-pair">
             <section class="nyt-feature-package" aria-label="اخبار هوش مصنوعی">
             <article>
                 <a href="N1/news7.html" class="nyt-story-item">
@@ -2775,7 +2864,13 @@
                 </a>
             </article>
         </section>
+        </div>
 
+        <!-- جایگاه تبلیغ 9: T-Mobile (متصل به فایل مرکزی ads.js) -->
+        <aside data-ad-slot="slot1" class="ad-slot-placeholder"></aside>
+
+        <!-- ردیف خبری 10 (۲ستونه فول‌عرض در دسکتاپ | تک‌ستونه در موبایل) -->
+        <div class="nyt-desktop-pair">
             <section class="nyt-feature-package" aria-label="ایده‌ها - ابرشرور جدید سینما">
             <article>
                 <a href="N1/news22.html" class="nyt-story-item">
@@ -2794,13 +2889,8 @@
                 </a>
             </article>
         </section>
-        </div>
 
-        <!-- جایگاه تبلیغ 9: Verizon (متصل به فایل مرکزی ads.js) -->
-        <aside data-ad-slot="slot3" class="ad-slot-placeholder"></aside>
-
-        <!-- خبر ویژه علم و فضا -->
-        <section class="nyt-feature-package" aria-label="علم و فضا - منظومه سه‌ستاره‌ای عجیب">
+            <section class="nyt-feature-package" aria-label="علم و فضا - منظومه سه‌ستاره‌ای عجیب">
             <article>
                 <a href="N1/news26.html" class="nyt-story-item">
                     <h2 class="nyt-story-title lead">این منظومه سه‌ستاره‌ای آن‌قدر عجیب است که اخترشناسان از وجود آن شگفت‌زده شده‌اند</h2>
@@ -2817,8 +2907,12 @@
                 </a>
             </article>
         </section>
+        </div>
 
-        <section class="culture-band most-shared-band" aria-label="بیشترین اشتراک‌گذاری">
+        <!-- جایگاه تبلیغ 10: CAVA (متصل به فایل مرکزی ads.js) -->
+        <aside data-ad-slot="slot2" class="ad-slot-placeholder"></aside>
+
+<section class="culture-band most-shared-band" aria-label="بیشترین اشتراک‌گذاری">
             <div class="editorial-band-head" style="margin-bottom:8px;">
                 <h2 class="editorial-band-title">بیشترین اشتراک‌گذاری</h2>
                 <span class="editorial-band-sub">پربازنشرترین گزارش‌ها</span>
@@ -2929,23 +3023,36 @@
             </div>
         </section>
 
-        <!-- جایگاه تبلیغ 10: T-Mobile (متصل به فایل مرکزی ads.js) -->
-        <aside data-ad-slot="slot1" class="ad-slot-placeholder"></aside>
+                <!-- جایگاه تبلیغ 11: Verizon (متصل به فایل مرکزی ads.js) -->
+        <aside data-ad-slot="slot3" class="ad-slot-placeholder"></aside>
 
+                <!-- بخش فرهنگ و سبک زندگی جدید (۲۴ دسامبر ۲۰۲۶ - ۲ستونه فول‌عرض در دسکتاپ | تک‌ستونه در موبایل) -->
         <section class="culture-band" aria-label="فرهنگ و سبک زندگی">
             <span class="culture-section-label">فرهنگ و سبک زندگی</span>
             <div class="culture-desktop-split">
                 <div class="culture-lead-col">
                     <article>
-                        <a href="N1/news41.html" class="nyt-story-item">
-                            <h2 class="nyt-story-title lead">۵۰۰۰ سال تاریخ لندن در ۱۲ شیء</h2>
-                            <p class="nyt-story-excerpt">دوازده اثر شاخص در موزه تازه‌بازگشایی‌شده لندن، سیر تحول این شهر را از یک گذرگاه رومی در کنار رودخانه تا کلان‌شهری جهانی روایت می‌کنند.</p>
-                            <span class="nyt-read-meta">۶ دقیقه مطالعه</span>
+                        <a href="N1/news57.html" class="nyt-story-item">
+                            <h2 class="nyt-story-title lead">خانه‌ای که برای بازسازی کوبیده شد، بزرگ و کوچک و دوباره بزرگ شد</h2>
+                            <p class="nyt-story-excerpt">یک خانواده نقشه اولیه خود برای ساخت یک خانه دوطبقه را کنار گذاشت.</p>
+                            <span class="nyt-read-meta">۵ دقیقه مطالعه</span>
+
+                            <!-- کلاژ ۳ عکسی (مشابه نمونه): 73.jpg بالا، 74.jpg و 75.jpg پایین کنار هم در پوشه products -->
                             <figure class="nyt-lead-figure">
-                                <div class="culture-lead-photo">
-                                    <img src="products/48.jpg" data-base="48" data-dir="products/" alt="آثار شاخص موزه تازه‌بازگشایی‌شده لندن" onerror="tryNextImg(this)">
+                                <div class="culture-collage-grid">
+                                    <div class="culture-collage-main">
+                                        <img src="products/73.jpg" data-base="73" data-dir="products/" alt="نمای بیرونی خانه آجری بازسازی‌شده" onerror="tryNextImg(this)">
+                                    </div>
+                                    <div class="culture-collage-pair">
+                                        <div class="culture-collage-pair-item">
+                                            <img src="products/74.jpg" data-base="74" data-dir="products/" alt="میز غذاخوری و پنجره رو به حیاط" onerror="tryNextImg(this)">
+                                        </div>
+                                        <div class="culture-collage-pair-item">
+                                            <img src="products/75.jpg" data-base="75" data-dir="products/" alt="مالک خانه در اتاق نشیمن بازسازی‌شده" onerror="tryNextImg(this)">
+                                        </div>
+                                    </div>
                                 </div>
-                                <figcaption class="nyt-photo-credit">جوانا یی برای گلهای رنگارنگ</figcaption>
+                                <figcaption class="nyt-photo-credit">جیکوب اسنیولی</figcaption>
                             </figure>
                         </a>
                     </article>
@@ -2953,47 +3060,51 @@
                 <div>
                     <div class="culture-list">
                         <article>
-                            <a href="N1/news42.html" class="culture-row-card">
+                            <a href="N1/news58.html" class="culture-row-card">
                                 <div>
-                                    <h3 class="culture-row-title">۷ فیلم جدیدی که منتقدان ما این هفته درباره آن‌ها صحبت می‌کنند</h3>
-                                    <p class="culture-row-excerpt">منتقدان ما معتقدند این فیلم‌ها ارزش آشنا شدن و تماشا را دارند.</p>
+                                    <h3 class="culture-row-title">هرآنچه باید درباره سریال «هری‌پاتر» بدانید</h3>
+                                    <p class="culture-row-excerpt">اقتباس جدید شبکه HBO چگونه خود را در دنیای شلوغ جادوگری متمایز می‌کند.</p>
                                     <span class="nyt-read-meta">۳ دقیقه مطالعه</span>
                                 </div>
+                                <!-- عکس را با نام 76.jpg در پوشه products قرار دهید -->
                                 <div class="culture-row-thumb">
-                                    <img src="products/49.jpg" data-base="49" data-dir="products/" alt="۷ فیلم جدید هفته به انتخاب منتقدان" onerror="tryNextImg(this)">
+                                    <img src="products/76.jpg" data-base="76" data-dir="products/" alt="سریال جدید هری‌پاتر" onerror="tryNextImg(this)">
                                 </div>
                             </a>
                         </article>
 
                         <article>
-                            <a href="N1/news43.html" class="culture-row-card">
+                            <a href="N1/news59.html" class="culture-row-card">
                                 <div>
-                                    <h3 class="culture-row-title">۵ نکته‌ای که پیش از تماشای «تلماسه: بخش سوم» باید به یاد داشته باشید</h3>
-                                    <p class="culture-row-excerpt">پل اتریدیز اکنون امپراتور است، جنگی مقدس در جریان است و — صبر کنید، راستی چرا چانی رفت؟</p>
-                                    <span class="nyt-read-meta">۳ دقیقه مطالعه</span>
-                                </div>
-                                <div class="culture-row-thumb">
-                                    <img src="products/50.jpg" data-base="50" data-dir="products/" alt="۵ نکته پیش از تماشای تلماسه بخش سوم" onerror="tryNextImg(this)">
-                                </div>
-                            </a>
-                        </article>
-
-                        <article>
-                            <a href="N1/news44.html" class="culture-row-card">
-                                <div>
-                                    <h3 class="culture-row-title">در فنلاند، توری‌بافی شکل‌های نامتعارفی به خود گرفته است</h3>
-                                    <p class="culture-row-excerpt">یک استادکار در فن توری‌بافی با قرقره، آثاری از گرافیتی گرفته تا مضامین جسورانه و عاشقانه خلق کرده است.</p>
+                                    <h3 class="culture-row-title">فروش گیشه چگونه شانس اسکار را تقویت یا تضعیف می‌کند؟</h3>
+                                    <p class="culture-row-excerpt">فیلم‌های پرفروشی مانند «پروژه هیل مری» می‌توانند به مدعیان جدی تبدیل شوند.</p>
                                     <span class="nyt-read-meta">۵ دقیقه مطالعه</span>
                                 </div>
+                                <!-- عکس را با نام 77.jpg در پوشه products قرار دهید -->
                                 <div class="culture-row-thumb">
-                                    <img src="products/51.jpg" data-base="51" data-dir="products/" alt="هنر توری‌بافی نوین در فنلاند" onerror="tryNextImg(this)">
+                                    <img src="products/77.jpg" data-base="77" data-dir="products/" alt="فروش گیشه و شانس اسکار" onerror="tryNextImg(this)">
+                                </div>
+                            </a>
+                        </article>
+
+                        <article>
+                            <a href="N1/news60.html" class="culture-row-card">
+                                <div>
+                                    <span class="culture-row-kicker">نقد فیلم</span>
+                                    <h3 class="culture-row-title">آخرین انتخاب‌شدۀ زمین بازی</h3>
+                                    <p class="culture-row-excerpt">فیلم «آقای بی‌اهمیت» بر پایه زندگی واقعی جان تاگل، بازیکن فوتبال آمریکایی که در ۲۵ سالگی درگذشت، ساخته شده است.</p>
+                                    <span class="nyt-read-meta">۲ دقیقه مطالعه</span>
+                                </div>
+                                <!-- عکس را با نام 78.jpg در پوشه products قرار دهید -->
+                                <div class="culture-row-thumb">
+                                    <img src="products/78.jpg" data-base="78" data-dir="products/" alt="نقد فیلم آقای بی‌اهمیت" onerror="tryNextImg(this)">
                                 </div>
                             </a>
                         </article>
                     </div>
                 </div>
             </div>
-            <a href="sections/culture.html?cat=archive" class="cooking-archive-link">مشاهده آرشیو فرهنگ و سبک زندگی هفته قبل (سوفی نلیس، آزمون کارآگاهان، نقد کتاب و ارکسترها) ←</a>
+            <a href="sections/culture.html?cat=archive" class="cooking-archive-link">مشاهده آرشیو فرهنگ و سبک زندگی هفته‌های قبل (۵۰۰۰ سال تاریخ لندن، ۷ فیلم منتقدان، تلماسه بخش سوم، توری‌بافی فنلاند و بیشتر) ←</a>
         </section>
 
 <section class="cooking-band" aria-label="این هفته چی بپزیم؟">
@@ -3063,15 +3174,15 @@
             <a href="sections/recipes.html?cat=archive" class="cooking-archive-link">مشاهده آرشیو غذاهای هفته قبل (چیزبرگر، بال بوفالو، چیزکیک و کوکی) ←</a>
         </section>
 
-        <!-- جایگاه تبلیغ 11: CAVA (متصل به فایل مرکزی ads.js) -->
-        <aside data-ad-slot="slot2" class="ad-slot-placeholder"></aside>
+                <!-- جایگاه تبلیغ 12: Sky (متصل به فایل مرکزی ads.js) -->
+        <aside data-ad-slot="slot4" class="ad-slot-placeholder"></aside>
 
         <!-- ========================================== -->
-        <!-- بخش هواشناسی امروز (۲۳ سپتامبر ۲۰۲۶ - ۶ شهر) -->
+        <!-- بخش هواشناسی امروز (۲۴ دسامبر ۲۰۲۶ - ۶ شهر) -->
         <!-- ========================================== -->
         <section class="weather-section-wrap" id="weather-section" aria-label="هواشناسی امروز">
             <div class="weather-top-bar">
-                <h2 class="weather-heading">هواشناسی امروز، ۲۳ سپتامبر ۲۰۲۶ 🇺🇸</h2>
+                <h2 class="weather-heading">هواشناسی امروز، ۲۴ دسامبر ۲۰۲۶ 🇺🇸</h2>
                 <div class="weather-nav-controls">
                     <button type="button" class="weather-arrow-btn" onclick="weatherStep(-1)" aria-label="شهر قبلی">›</button>
                     <button type="button" class="weather-arrow-btn" onclick="weatherStep(1)" aria-label="شهر بعدی">‹</button>
@@ -3088,7 +3199,7 @@
                                     <span class="weather-city-name">لوس سانتوس</span>
                                     <span class="weather-chevron">‹</span>
                                 </div>
-                                <div class="weather-temp">۲۵°</div>
+                                <div class="weather-temp">۱۸°</div>
                             </div>
                             <div class="weather-icon-box" aria-hidden="true">
                                 <svg viewBox="0 0 64 64" fill="none">
@@ -3098,7 +3209,7 @@
                                 </svg>
                             </div>
                         </div>
-                        <p class="weather-analysis">آفتابی و آرام در دومین روز پاییز با نسیم خنک اقیانوسی در عصر. <strong>بیشینه ۲۷°</strong> در ساعت ۱۴.</p>
+                        <p class="weather-analysis">آفتابی و آرام در شب کریسمس با آسمان صاف در سراسر ساحل و شب خنک. <strong>بیشینه ۲۰°</strong> در ساعت ۱۴.</p>
                     </div>
                     <div class="weather-footer-meta">منبع: NWS</div>
                 </article>
@@ -3112,7 +3223,7 @@
                                     <span class="weather-city-name">سن فیرو</span>
                                     <span class="weather-chevron">‹</span>
                                 </div>
-                                <div class="weather-temp">۱۹°</div>
+                                <div class="weather-temp">۱۱°</div>
                             </div>
                             <div class="weather-icon-box" aria-hidden="true">
                                 <svg viewBox="0 0 64 64" fill="none">
@@ -3122,7 +3233,7 @@
                                 </svg>
                             </div>
                         </div>
-                        <p class="weather-analysis">مه سبک ساحلی در بامداد و هوای صاف و معتدل در طول روز همراه با نسیم خلیج. <strong>بیشینه ۲۱°</strong> در ظهر.</p>
+                        <p class="weather-analysis">نیمه‌ابری و خنک با مه صبحگاهی بر فراز پل‌های خلیج و احتمال بارش پراکنده شبانه. <strong>بیشینه ۱۳°</strong> در ظهر.</p>
                     </div>
                     <div class="weather-footer-meta">منبع: NWS</div>
                 </article>
@@ -3136,16 +3247,18 @@
                                     <span class="weather-city-name">لیبرتی سیتی</span>
                                     <span class="weather-chevron">‹</span>
                                 </div>
-                                <div class="weather-temp">۱۸°</div>
+                                <div class="weather-temp">۴°</div>
                             </div>
                             <div class="weather-icon-box" aria-hidden="true">
                                 <svg viewBox="0 0 64 64" fill="none">
-                                    <circle cx="42" cy="21" r="9" fill="#F4C400" opacity="0.9"/>
-                                    <path d="M18 46H44C49.8 46 54.5 41.5 54.5 36C54.5 31 50.6 26.8 45.6 26.2C43.9 20.5 38.7 16.5 32.5 16.5C25.2 16.5 19.3 22.1 19 29.3C14.1 30.2 10.5 34.4 10.5 39.4C10.5 43.1 13.8 46 18 46Z" fill="#DFE6ED" stroke="#8C9BA9" stroke-width="1.5"/>
+                                    <path d="M18 39H45C50.2 39 54.5 34.9 54.5 29.8C54.5 25.1 50.9 21.2 46.2 20.6C44.6 15.4 39.7 11.5 33.8 11.5C26.9 11.5 21.3 16.8 21 23.5C16.5 24.3 13 28.1 13 32.8C13 36.2 15.2 39 18 39Z" fill="#C7D3DF" stroke="#7A8B9B" stroke-width="1.5"/>
+                                    <line x1="24" y1="44" x2="21" y2="53" stroke="#2D8CFF" stroke-width="2.4" stroke-linecap="round"/>
+                                    <line x1="34" y1="44" x2="31" y2="53" stroke="#2D8CFF" stroke-width="2.4" stroke-linecap="round"/>
+                                    <line x1="44" y1="44" x2="41" y2="53" stroke="#2D8CFF" stroke-width="2.4" stroke-linecap="round"/>
                                 </svg>
                             </div>
                         </div>
-                        <p class="weather-analysis">خنک و مطبوع با ابرهای پراکنده و هوای تازه پاییزی در تمام مناطق شهری. <strong>بیشینه ۲۰°</strong> و شب ۱۳°.</p>
+                        <p class="weather-analysis">سامانه بارانی شب کریسمس با باد سرد و احتمال بارش برف و باران در حومه شمالی. <strong>بیشینه ۶°</strong> و شب ۱°.</p>
                     </div>
                     <div class="weather-footer-meta">منبع: NWS</div>
                 </article>
@@ -3159,18 +3272,16 @@
                                     <span class="weather-city-name">وای سیتی</span>
                                     <span class="weather-chevron">‹</span>
                                 </div>
-                                <div class="weather-temp">۲۹°</div>
+                                <div class="weather-temp">۲۴°</div>
                             </div>
                             <div class="weather-icon-box" aria-hidden="true">
                                 <svg viewBox="0 0 64 64" fill="none">
-                                    <path d="M18 39H45C50.2 39 54.5 34.9 54.5 29.8C54.5 25.1 50.9 21.2 46.2 20.6C44.6 15.4 39.7 11.5 33.8 11.5C26.9 11.5 21.3 16.8 21 23.5C16.5 24.3 13 28.1 13 32.8C13 36.2 15.2 39 18 39Z" fill="#C7D3DF" stroke="#7A8B9B" stroke-width="1.5"/>
-                                    <line x1="24" y1="44" x2="21" y2="53" stroke="#2D8CFF" stroke-width="2.4" stroke-linecap="round"/>
-                                    <line x1="34" y1="44" x2="31" y2="53" stroke="#2D8CFF" stroke-width="2.4" stroke-linecap="round"/>
-                                    <line x1="44" y1="44" x2="41" y2="53" stroke="#2D8CFF" stroke-width="2.4" stroke-linecap="round"/>
+                                    <circle cx="42" cy="21" r="9.5" fill="#F59E0B" opacity="0.92"/>
+                                    <path d="M18 46H44C49.8 46 54.5 41.5 54.5 36C54.5 31 50.6 26.8 45.6 26.2C43.9 20.5 38.7 16.5 32.5 16.5C25.2 16.5 19.3 22.1 19 29.3C14.1 30.2 10.5 34.4 10.5 39.4C10.5 43.1 13.8 46 18 46Z" fill="#E3EAF0" stroke="#8C9BA9" stroke-width="1.5"/>
                                 </svg>
                             </div>
                         </div>
-                        <p class="weather-analysis">گرم و مرطوب با رگبارهای پراکنده عصرگاهی در خط ساحلی و باد ملایم شرقی. <strong>بیشینه ۳۱°</strong> در ساعات ظهر.</p>
+                        <p class="weather-analysis">مطبوع و نیمه‌آفتابی با نسیم گرم اقیانوسی و شب آرام ساحلی در تعطیلات. <strong>بیشینه ۲۶°</strong> در ساعات ظهر.</p>
                     </div>
                     <div class="weather-footer-meta">منبع: NWS</div>
                 </article>
@@ -3184,17 +3295,18 @@
                                     <span class="weather-city-name">کارل سیتی</span>
                                     <span class="weather-chevron">‹</span>
                                 </div>
-                                <div class="weather-temp">۱۷°</div>
+                                <div class="weather-temp">۲°-</div>
                             </div>
                             <div class="weather-icon-box" aria-hidden="true">
                                 <svg viewBox="0 0 64 64" fill="none">
-                                    <circle cx="32" cy="32" r="24" stroke="#F4C400" stroke-width="1.5" opacity="0.55"/>
-                                    <circle cx="32" cy="32" r="20" stroke="#F4C400" stroke-width="1.5" opacity="0.8"/>
-                                    <circle cx="32" cy="32" r="15" fill="#F4C400"/>
+                                    <path d="M18 39H45C50.2 39 54.5 34.9 54.5 29.8C54.5 25.1 50.9 21.2 46.2 20.6C44.6 15.4 39.7 11.5 33.8 11.5C26.9 11.5 21.3 16.8 21 23.5C16.5 24.3 13 28.1 13 32.8C13 36.2 15.2 39 18 39Z" fill="#CBD5DF" stroke="#7A8B9B" stroke-width="1.5"/>
+                                    <circle cx="24" cy="48" r="2.6" fill="#60A5FA"/>
+                                    <circle cx="34" cy="51" r="2.6" fill="#60A5FA"/>
+                                    <circle cx="44" cy="47" r="2.6" fill="#60A5FA"/>
                                 </svg>
                             </div>
                         </div>
-                        <p class="weather-analysis">آسمان صاف و آفتابی با نسیم خنک شمالی و هوایی دلپذیر در تمام ساعات روز. <strong>بیشینه ۱۹°</strong> در بعدازظهر.</p>
+                        <p class="weather-analysis">سرد و برفی با یخبندان زمستانی و سوز شمالی در آستانه کریسمس. <strong>بیشینه ۱°</strong> و کمینه شب ۶°-.</p>
                     </div>
                     <div class="weather-footer-meta">منبع: NWS</div>
                 </article>
@@ -3208,17 +3320,17 @@
                                     <span class="weather-city-name">لاسونتراس</span>
                                     <span class="weather-chevron">‹</span>
                                 </div>
-                                <div class="weather-temp">۳۰°</div>
+                                <div class="weather-temp">۱۲°</div>
                             </div>
                             <div class="weather-icon-box" aria-hidden="true">
                                 <svg viewBox="0 0 64 64" fill="none">
-                                    <circle cx="32" cy="32" r="24" stroke="#F59E0B" stroke-width="1.5" opacity="0.5"/>
-                                    <circle cx="32" cy="32" r="20" stroke="#F59E0B" stroke-width="1.5" opacity="0.8"/>
-                                    <circle cx="32" cy="32" r="15" fill="#F59E0B"/>
+                                    <circle cx="32" cy="32" r="24" stroke="#F4C400" stroke-width="1.5" opacity="0.55"/>
+                                    <circle cx="32" cy="32" r="20" stroke="#F4C400" stroke-width="1.5" opacity="0.8"/>
+                                    <circle cx="32" cy="32" r="15" fill="#F4C400"/>
                                 </svg>
                             </div>
                         </div>
-                        <p class="weather-analysis">آفتابی، گرم و خشک در دشت‌های ایالتی با آسمان پرستاره و خنک در شب. <strong>بیشینه ۳۲°</strong> و شب ۱۸°.</p>
+                        <p class="weather-analysis">آفتابی و خنک با آسمان صاف کویری و افت محسوس دما پس از غروب آفتاب. <strong>بیشینه ۱۴°</strong> و شب ۳°.</p>
                     </div>
                     <div class="weather-footer-meta">منبع: NWS</div>
                 </article>
@@ -3377,6 +3489,9 @@
                 </a>
             </div>
         </section>
+
+        <!-- جایگاه تبلیغ 13: T-Mobile (متصل به فایل مرکزی ads.js) -->
+        <aside data-ad-slot="slot1" class="ad-slot-placeholder"></aside>
 
     </main>
 
