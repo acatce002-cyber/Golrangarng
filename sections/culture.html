@@ -835,6 +835,51 @@
             }
         }
 
+
+        .ad-slot-placeholder:empty { display: none; }
+        .culture-collage-wrap {
+            margin-top: 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .culture-collage-top {
+            width: 100%;
+            aspect-ratio: 16 / 10;
+            overflow: hidden;
+            background-color: #f2f2f2;
+        }
+        .culture-collage-top img,
+        .culture-collage-sub img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .culture-collage-row {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px;
+        }
+        .culture-collage-sub {
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            overflow: hidden;
+            background-color: #f2f2f2;
+        }
+        @media (min-width: 1024px) {
+            .nyt-header-inner, .nyt-double-rule, .article-container, .footer-inner {
+                max-width: 100% !important;
+                padding-left: 34px !important;
+                padding-right: 34px !important;
+            }
+            .archive-cards-list {
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 24px 32px;
+            }
+        }
+
         /* فوتر مینیمال سفید */
         footer {
             background-color: #ffffff;
@@ -917,7 +962,7 @@
 
             <div class="subbar-row">
                 <a href="../index.html" class="back-pill">← صفحه اصلی</a>
-                <div class="nyt-live-date" id="nytLiveDate" dir="ltr">Friday, December 18, 2026</div>
+                <div class="nyt-live-date" id="nytLiveDate" dir="ltr">Thursday, December 24, 2026</div>
             </div>
         </div>
     </header>
@@ -1041,7 +1086,7 @@
                 </button>
                 <div class="nav-acc-panel">
                     <div class="nav-sub-links">
-                        <a href="games.html">بازی‌ها</a>
+                        <a href="../games/index.html">بازی‌ها</a>
                         <a href="entertainment.html">سرگرمی</a>
                     </div>
                 </div>
@@ -1100,22 +1145,78 @@
 
         <article>
             <h1 class="page-headline">فرهنگ و سبک زندگی</h1>
-            <p class="page-subtitle">تازه‌ترین گزارش‌های تاریخ، سینما، هنر و سبک زندگی این هفته به همراه آرشیو کامل مطالب هفته قبل.</p>
+            <p class="page-subtitle">تازه‌ترین گزارش‌های معماری، تلویزیون، سینما و سبک زندگی این هفته به همراه آرشیو کامل مطالب هفته‌های گذشته.</p>
 
             <div class="article-meta">
                 <div class="article-author">تحریریه فرهنگ و سبک زندگی گُـلـهاےِ رَنگـارَنـگـــ</div>
-                <div class="article-update">به‌روزرسانی: جمعه ۱۸ دسامبر ۲۰۲۶</div>
+                <div class="article-update">به‌روزرسانی: پنجشنبه ۲۴ دسامبر ۲۰۲۶</div>
             </div>
 
             <div class="cat-tabs-bar" role="tablist" aria-label="انتخاب بخش فرهنگ و سبک زندگی">
-                <button type="button" class="cat-tab-btn active" data-tab="latest" onclick="switchCatTab('latest')">مطالب این هفته (۱۸ دسامبر ۲۰۲۶)</button>
-                <button type="button" class="cat-tab-btn" data-tab="archive" onclick="switchCatTab('archive')">آرشیو هفته قبل (۴ گزارش)</button>
+                <button type="button" class="cat-tab-btn active" data-tab="latest" onclick="switchCatTab('latest')">مطالب این هفته (۲۴ دسامبر ۲۰۲۶)</button>
+                <button type="button" class="cat-tab-btn" data-tab="archive" onclick="switchCatTab('archive')">آرشیو هفته‌های قبل (۸ گزارش)</button>
             </div>
 
             <div class="cat-tab-panel active" id="panel-latest">
-                <span class="cat-panel-badge">فرهنگ و سبک زندگی • ۱۸ دسامبر ۲۰۲۶</span>
+                <span class="cat-panel-badge">فرهنگ و سبک زندگی • ۲۴ دسامبر ۲۰۲۶</span>
                 <div class="archive-cards-list">
-                    <a href="../N1/news41.html" class="archive-story-card">
+                    <a href="../N1/news57.html" class="archive-story-card">
+                        <span class="archive-card-kicker">معماری و سبک زندگی</span>
+                        <h3 class="archive-card-title">خانه‌ای که برای بازسازی کوبیده شد، بزرگ و کوچک و دوباره بزرگ شد</h3>
+                        <p class="archive-card-excerpt">یک خانواده نقشه اولیه خود برای ساخت یک خانه دوطبقه را کنار گذاشت و همان خانه آجری قدیمی را به فضایی مدرن و صمیمی تبدیل کرد.</p>
+                        <span class="archive-card-meta">۵ دقیقه مطالعه</span>
+                        <div class="culture-collage-wrap">
+                            <div class="culture-collage-top">
+                                <img src="../products/73.jpg" data-base="73" data-dir="../products/" alt="نمای بیرونی خانه آجری بازسازی‌شده" onerror="tryNextImg(this)">
+                            </div>
+                            <div class="culture-collage-row">
+                                <div class="culture-collage-sub">
+                                    <img src="../products/74.jpg" data-base="74" data-dir="../products/" alt="فضای غذاخوری خانه بازسازی‌شده" onerror="tryNextImg(this)">
+                                </div>
+                                <div class="culture-collage-sub">
+                                    <img src="../products/75.jpg" data-base="75" data-dir="../products/" alt="نشیمن خانه بازسازی‌شده" onerror="tryNextImg(this)">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="archive-card-credit">جیکوب اسنیولی</div>
+                    </a>
+
+                    <a href="../N1/news58.html" class="archive-story-card">
+                        <span class="archive-card-kicker">تلویزیون و استریمینگ</span>
+                        <h3 class="archive-card-title">هرآنچه باید درباره سریال «هری‌پاتر» بدانید</h3>
+                        <p class="archive-card-excerpt">اقتباس جدید شبکه HBO چگونه خود را در دنیای شلوغ جادوگری و فانتزی امروز متمایز می‌کند.</p>
+                        <span class="archive-card-meta">۳ دقیقه مطالعه</span>
+                        <div class="archive-card-photo">
+                            <img src="../products/76.jpg" data-base="76" data-dir="../products/" alt="سریال جدید هری‌پاتر" onerror="tryNextImg(this)">
+                        </div>
+                    </a>
+
+                    <a href="../N1/news59.html" class="archive-story-card">
+                        <span class="archive-card-kicker">سینما و فصل جوایز</span>
+                        <h3 class="archive-card-title">فروش گیشه چگونه شانس اسکار را تقویت یا تضعیف می‌کند؟</h3>
+                        <p class="archive-card-excerpt">فیلم‌های پرفروشی مانند «پروژه هیل مری» می‌توانند به مدعیان جدی اسکار تبدیل شوند.</p>
+                        <span class="archive-card-meta">۵ دقیقه مطالعه</span>
+                        <div class="archive-card-photo">
+                            <img src="../products/77.jpg" data-base="77" data-dir="../products/" alt="رایان گاسلینگ در پروژه هیل مری" onerror="tryNextImg(this)">
+                        </div>
+                    </a>
+
+                    <a href="../N1/news60.html" class="archive-story-card">
+                        <span class="archive-card-kicker">نقد فیلم</span>
+                        <h3 class="archive-card-title">آخرین انتخاب‌شدۀ زمین بازی</h3>
+                        <p class="archive-card-excerpt">فیلم «آقای بی‌اهمیت» بر اساس زندگی واقعی جان تاگل، بازیکن فوتبال آمریکایی که در ۲۵ سالگی درگذشت، ساخته شده است.</p>
+                        <span class="archive-card-meta">۲ دقیقه مطالعه</span>
+                        <div class="archive-card-photo">
+                            <img src="../products/78.jpg" data-base="78" data-dir="../products/" alt="نقد فیلم آقای بی‌اهمیت" onerror="tryNextImg(this)">
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="cat-tab-panel" id="panel-archive">
+                <span class="cat-panel-badge">آرشیو فرهنگ و سبک زندگی هفته‌های قبل (منتقل‌شده از صفحه اصلی)</span>
+                <div class="archive-cards-list">
+<a href="../N1/news41.html" class="archive-story-card">
                         <span class="archive-card-kicker">فرهنگ و تاریخ</span>
                         <h3 class="archive-card-title">۵۰۰۰ سال تاریخ لندن در ۱۲ شیء</h3>
                         <p class="archive-card-excerpt">دوازده اثر شاخص در موزه تازه‌بازگشایی‌شده لندن، سیر تحول این شهر را از یک گذرگاه رومی در کنار رودخانه تا کلان‌شهری جهانی روایت می‌کنند.</p>
@@ -1155,13 +1256,8 @@
                             <img src="../products/51.jpg" data-base="51" data-dir="../products/" alt="توری‌بافی در فنلاند" onerror="tryNextImg(this)">
                         </div>
                     </a>
-                </div>
-            </div>
 
-            <div class="cat-tab-panel" id="panel-archive">
-                <span class="cat-panel-badge">آرشیو فرهنگ و سبک زندگی هفته قبل (منتقل‌شده از صفحه اصلی)</span>
-                <div class="archive-cards-list">
-                    <a href="../N1/news12.html" class="archive-story-card">
+<a href="../N1/news12.html" class="archive-story-card">
                         <span class="archive-card-kicker">سفر و سبک زندگی</span>
                         <h3 class="archive-card-title">۵ مکان مورد علاقه بازیگر سوفی نلیس در مونترال</h3>
                         <p class="archive-card-excerpt">ستاره سریال‌های «یلو جکتس» و «رقابت داغ» فاش می‌کند که در زادگاهش کجا می‌توان دونات، اجناس قدیمی ارزان یا آرامش زمستانی پیدا کرد.</p>
@@ -1203,6 +1299,8 @@
                 </div>
             </div>
         </article>
+
+        <aside data-ad-slot="slot4" class="ad-slot-placeholder"></aside>
     </main>
 
     <footer>
@@ -1290,5 +1388,6 @@
             if (e.key === 'Escape') closeDrawer();
         });
     </script>
+    <script src="../ads.js" defer></script>
 </body>
 </html>
