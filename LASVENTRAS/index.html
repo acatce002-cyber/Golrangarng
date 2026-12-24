@@ -1961,7 +1961,7 @@
                     <span>دانلود اپلیکیشن</span>
                 </button>
 
-                <div class="nyt-live-date" id="nytLiveDate" dir="ltr">Monday, December 21, 2026</div>
+                <div class="nyt-live-date" id="nytLiveDate" dir="ltr">Thursday, December 24, 2026</div>
             </div>
         </div>
     </header>
@@ -2088,7 +2088,7 @@
                 </button>
                 <div class="nav-acc-panel">
                     <div class="nav-sub-links">
-                        <a href="../sections/games.html">بازی‌ها</a>
+                        <a href="../games/index.html">بازی‌ها</a>
                         <a href="../sections/entertainment.html">سرگرمی</a>
                     </div>
                 </div>
@@ -2179,13 +2179,16 @@
 
                 <div class="urgent-list" id="urgentList">
                     <div class="urgent-item active">
-                        <div class="urgent-item-title">نسخه جدید صفحه اختصاصی اخبار لوسانتوس و ایالت لاسونتراس با طراحی تازه راه‌اندازی شد.</div>
+                        <div class="urgent-item-title">پرونده ویژه «لاس ونتوراس در آستانه ۲۰۲۷» با پوشش زنده تحولات گمرک، تجارت و تصمیمات فرمانداری آغاز شد.</div>
                     </div>
                     <div class="urgent-item">
-                        <div class="urgent-item-title">تحریریه لوسانتوس آماده انتشار تازه‌ترین گزارش‌ها، اخبار فوری و پرونده‌های ویژه ایالتی است.</div>
+                        <div class="urgent-item-title">گزارش اختصاصی گلهای رنگارنگ از گمرک ایالت لاسونتراس در شهر سن فیرو؛ رشد چشمگیر حجم مبادلات تجاری در آستانه سال جدید.</div>
                     </div>
                     <div class="urgent-item">
-                        <div class="urgent-item-title">برای دریافت اعلان فوری خبرهای لوسانتوس و گلهای رنگارنگ به کانال رسمی واتس‌اپ بپیوندید.</div>
+                        <div class="urgent-item-title">رایزنی‌های فشرده در فرمانداری لاسونتراس برای تدوین بسته تازه مقررات مرزی، اقتصادی و امنیتی سال ۲۰۲۷ ادامه دارد.</div>
+                    </div>
+                    <div class="urgent-item">
+                        <div class="urgent-item-title">پوشش لحظه‌ای تصمیمات بنادر، گمرک‌ها و اتاق‌های تصمیم‌گیری ایالت به‌طور مستمر در این صفحه به‌روزرسانی می‌شود.</div>
                     </div>
                 </div>
 
@@ -2193,39 +2196,93 @@
                     <span class="urgent-dot active" onclick="urgentGo(0)"></span>
                     <span class="urgent-dot" onclick="urgentGo(1)"></span>
                     <span class="urgent-dot" onclick="urgentGo(2)"></span>
+                    <span class="urgent-dot" onclick="urgentGo(3)"></span>
                 </div>
             </div>
         </div>
 
         <!-- ================================================================ -->
-        <!-- محل درج خبرهای جدید لوسانتوس (پاکسازی‌شده از خبرها و عکس‌های قدیمی) -->
+        <!-- بسته ۴خبره ویژه لاس ونتوراس در آستانه ۲۰۲۷                        -->
         <!-- ================================================================ -->
-        <section class="ls-ready-card" aria-label="آماده انتشار خبرهای جدید لوسانتوس">
-            <span class="ls-ready-label">تحریریه لوسانتوس • به‌روزرسانی جدید</span>
-            <h2 class="ls-ready-title">گزارش‌های جدید لوسانتوس به‌زودی منتشر می‌شوند</h2>
-            <p class="ls-ready-text">آرشیو قبلی پاکسازی شده و این صفحه با قالب کاملاً هماهنگ با صفحه اصلی گلهای رنگارنگ برای انتشار بسته خبری تازه لوسانتوس و ایالت لاسونتراس آماده شده است.</p>
-            <a href="../index.html" class="ls-home-btn">← مشاهده صفحه اصلی گلهای رنگارنگ</a>
+        <section class="nyt-feed-card" aria-label="پرونده ویژه: لاس ونتوراس در آستانه ۲۰۲۷">
+            <div class="nyt-free-banner">
+                <strong>اختصاصی گلهای رنگارنگ • پرونده ویژه لاس ونتوراس</strong>
+            </div>
+
+            <!-- خبر اول (اصلی با عکس اختصاصی گمرک سن فیرو) -->
+            <article>
+                <a href="lv-news1.html" class="nyt-story-item">
+                    <h2 class="nyt-story-title lead">لاس ونتوراس در آستانه ۲۰۲۷؛ قدرت، تجارت و مرزهایی که دوباره تعریف می‌شوند</h2>
+                    <p class="nyt-story-excerpt">از تحولات راهبردی گمرک‌ها و جهش واردات و صادرات تا رایزنی‌های پشت‌پرده در سطح فرمانداری و شهرهای کلیدی؛ پرونده ویژه و در حال تکمیل از نقشه راه ایالت لاس ونتوراس در سال سرنوشت‌ساز پیشِ رو.</p>
+                    <span class="nyt-read-meta">۵ دقیقه مطالعه</span>
+
+                    <!-- عکس را با نام lv1.jpg در پوشه products قرار دهید -->
+                    <figure class="nyt-lead-figure">
+                        <div class="nyt-lead-photo-box">
+                            <img src="../products/lv1.jpg" data-base="lv1" data-dir="../products/" alt="گمرک ایالت لاسونتراس در شهر سن فیرو" onerror="tryNextImg(this)">
+                        </div>
+                        <figcaption class="nyt-lead-caption">
+                            <strong>اختصاصی گلهای رنگارنگ</strong> از گمرک ایالت لاسونتراس، شهر سن فیرو
+                            <span class="nyt-lead-credit">عکس: فریبا مسعودی / گلهای رنگارنگ</span>
+                        </figcaption>
+                    </figure>
+                </a>
+            </article>
+
+            <hr class="nyt-story-divider">
+
+            <!-- خبر دوم (زنده • ۲ ساعت پیش) -->
+            <article>
+                <a href="lv-news2.html" class="nyt-story-item">
+                    <div class="nyt-live-row">
+                        <span class="nyt-live-pill">زنده</span>
+                        <span class="nyt-live-time">۲ ساعت پیش</span>
+                    </div>
+                    <h2 class="nyt-story-title secondary">از فرمانداری تا اتاق‌های تصمیم‌گیری؛ مسئولان لاسونتراس از آینده ایالت چه می‌گویند؟</h2>
+                    <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-top:4px;">
+                        <span class="nyt-read-meta">۲۰ دقیقه مطالعه</span>
+                        <span class="nyt-more-updates">مشاهده به‌روزرسانی‌های بیشتر ‹</span>
+                    </div>
+                </a>
+            </article>
+
+            <hr class="nyt-story-divider">
+
+            <!-- خبر سوم -->
+            <article>
+                <a href="lv-news3.html" class="nyt-story-item">
+                    <h2 class="nyt-story-title secondary">نبض تجارت در شهرهای لاس ونتوراس؛ گزارش‌های ویژه از گمرک‌ها، بنادر و شریان‌های اقتصادی</h2>
+                    <span class="nyt-read-meta">۷ دقیقه مطالعه</span>
+                </a>
+            </article>
+
+            <hr class="nyt-story-divider">
+
+            <!-- خبر چهارم (زنده • ۴ ساعت پیش) -->
+            <article>
+                <a href="lv-news4.html" class="nyt-story-item">
+                    <div class="nyt-live-row">
+                        <span class="nyt-live-pill">زنده</span>
+                        <span class="nyt-live-time">۴ ساعت پیش</span>
+                    </div>
+                    <h2 class="nyt-story-title secondary">تحولات لحظه‌ای لاس ونتوراس؛ آخرین تصمیمات مرزی، اقتصادی و امنیتی برای سال ۲۰۲۷</h2>
+                    <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-top:4px;">
+                        <span class="nyt-read-meta">۸ دقیقه مطالعه</span>
+                        <span class="nyt-more-updates">مشاهده به‌روزرسانی‌های بیشتر ‹</span>
+                    </div>
+                </a>
+            </article>
         </section>
 
         <!-- جایگاه تبلیغ ۱: T-Mobile (متصل به فایل مرکزی ../ads.js) -->
         <aside data-ad-slot="slot1" class="ad-slot-placeholder"></aside>
 
-        <!-- محل درج بسته خبری دوم لوسانتوس (خبرهای ۳ و ۴) -->
-
-        <!-- جایگاه تبلیغ ۲: CAVA (متصل به فایل مرکزی ../ads.js) -->
-        <aside data-ad-slot="slot2" class="ad-slot-placeholder"></aside>
-
-        <!-- محل درج بسته خبری سوم لوسانتوس (خبرهای ۵ و ۶) -->
-
-        <!-- جایگاه تبلیغ ۳: Verizon (متصل به فایل مرکزی ../ads.js) -->
-        <aside data-ad-slot="slot3" class="ad-slot-placeholder"></aside>
-
         <!-- ========================================== -->
-        <!-- بخش هواشناسی امروز (۲۱ دسامبر ۲۰۲۶ - ۶ شهر) -->
+        <!-- بخش هواشناسی امروز (۲۴ دسامبر ۲۰۲۶ - ۶ شهر) -->
         <!-- ========================================== -->
         <section class="weather-section-wrap" id="weather-section" aria-label="هواشناسی امروز">
             <div class="weather-top-bar">
-                <h2 class="weather-heading">هواشناسی امروز، ۲۱ دسامبر ۲۰۲۶ 🇺🇸</h2>
+                <h2 class="weather-heading">هواشناسی امروز، ۲۴ دسامبر ۲۰۲۶ 🇺🇸</h2>
                 <div class="weather-nav-controls">
                     <button type="button" class="weather-arrow-btn" onclick="weatherStep(-1)" aria-label="شهر قبلی">›</button>
                     <button type="button" class="weather-arrow-btn" onclick="weatherStep(1)" aria-label="شهر بعدی">‹</button>
@@ -2242,17 +2299,17 @@
                                     <span class="weather-city-name">لوس سانتوس</span>
                                     <span class="weather-chevron">‹</span>
                                 </div>
-                                <div class="weather-temp">۱۶°</div>
+                                <div class="weather-temp">۱۸°</div>
                             </div>
                             <div class="weather-icon-box" aria-hidden="true">
                                 <svg viewBox="0 0 64 64" fill="none">
-                                    <circle cx="24" cy="24" r="11" fill="#F4C400"/>
-                                    <circle cx="24" cy="24" r="15" stroke="#F4C400" stroke-width="1.5" opacity="0.5"/>
-                                    <path d="M21 46H45C50.5 46 55 41.8 55 36.5C55 31.6 51.2 27.6 46.3 27.1C44.8 21.8 40 18 34.2 18C27.4 18 21.8 23.4 21.6 30.2C17.2 31.1 14 35 14 39.6C14 43.2 17.1 46 21 46Z" fill="#DFE6ED" stroke="#9AA8B6" stroke-width="1.5"/>
+                                    <circle cx="32" cy="32" r="24" stroke="#F4C400" stroke-width="1.5" opacity="0.55"/>
+                                    <circle cx="32" cy="32" r="20" stroke="#F4C400" stroke-width="1.5" opacity="0.8"/>
+                                    <circle cx="32" cy="32" r="15" fill="#F4C400"/>
                                 </svg>
                             </div>
                         </div>
-                        <p class="weather-analysis">بارش پراکنده صبحگاهی جای خود را به آسمان نیمه‌آفتابی و بادهای تند ساحلی می‌دهد. <strong>بیشینه ۱۷°</strong> و شب خنک ۷°.</p>
+                        <p class="weather-analysis">آفتابی و آرام در شب کریسمس با آسمان صاف در سراسر ساحل و شب خنک. <strong>بیشینه ۲۰°</strong> در ساعت ۱۴.</p>
                     </div>
                     <div class="weather-footer-meta">منبع: NWS</div>
                 </article>
@@ -2266,16 +2323,17 @@
                                     <span class="weather-city-name">سن فیرو</span>
                                     <span class="weather-chevron">‹</span>
                                 </div>
-                                <div class="weather-temp">۱۰°</div>
+                                <div class="weather-temp">۱۱°</div>
                             </div>
                             <div class="weather-icon-box" aria-hidden="true">
                                 <svg viewBox="0 0 64 64" fill="none">
-                                    <path d="M18 39H45C50.2 39 54.5 34.9 54.5 29.8C54.5 25.1 50.9 21.2 46.2 20.6C44.6 15.4 39.7 11.5 33.8 11.5C26.9 11.5 21.3 16.8 21 23.5C16.5 24.3 13 28.1 13 32.8C13 36.2 15.2 39 18 39Z" fill="#C7D3DF" stroke="#7A8B9B" stroke-width="1.5"/>
-                                    <path d="M16 47H44M22 53H48" stroke="#567b95" stroke-width="2.2" stroke-linecap="round"/>
+                                    <circle cx="24" cy="24" r="11" fill="#F4C400"/>
+                                    <circle cx="24" cy="24" r="15" stroke="#F4C400" stroke-width="1.5" opacity="0.5"/>
+                                    <path d="M21 46H45C50.5 46 55 41.8 55 36.5C55 31.6 51.2 27.6 46.3 27.1C44.8 21.8 40 18 34.2 18C27.4 18 21.8 23.4 21.6 30.2C17.2 31.1 14 35 14 39.6C14 43.2 17.1 46 21 46Z" fill="#DFE6ED" stroke="#9AA8B6" stroke-width="1.5"/>
                                 </svg>
                             </div>
                         </div>
-                        <p class="weather-analysis">خنک و بادخیز در امتداد خلیج همراه با هشدار امواج سنگین ساحلی و مد بالا. <strong>بیشینه ۱۲°</strong> در ظهر.</p>
+                        <p class="weather-analysis">نیمه‌ابری و خنک با مه صبحگاهی بر فراز پل‌های خلیج و احتمال بارش پراکنده شبانه. <strong>بیشینه ۱۳°</strong> در ظهر.</p>
                     </div>
                     <div class="weather-footer-meta">منبع: NWS</div>
                 </article>
@@ -2289,17 +2347,18 @@
                                     <span class="weather-city-name">لیبرتی سیتی</span>
                                     <span class="weather-chevron">‹</span>
                                 </div>
-                                <div class="weather-temp">۹°</div>
+                                <div class="weather-temp">۴°</div>
                             </div>
                             <div class="weather-icon-box" aria-hidden="true">
                                 <svg viewBox="0 0 64 64" fill="none">
-                                    <circle cx="32" cy="32" r="24" stroke="#F4C400" stroke-width="1.5" opacity="0.55"/>
-                                    <circle cx="32" cy="32" r="20" stroke="#F4C400" stroke-width="1.5" opacity="0.8"/>
-                                    <circle cx="32" cy="32" r="15" fill="#F4C400"/>
+                                    <path d="M18 39H45C50.2 39 54.5 34.9 54.5 29.8C54.5 25.1 50.9 21.2 46.2 20.6C44.6 15.4 39.7 11.5 33.8 11.5C26.9 11.5 21.3 16.8 21 23.5C16.5 24.3 13 28.1 13 32.8C13 36.2 15.2 39 18 39Z" fill="#C7D3DF" stroke="#7A8B9B" stroke-width="1.5"/>
+                                    <line x1="24" y1="44" x2="21" y2="53" stroke="#2D8CFF" stroke-width="2.4" stroke-linecap="round"/>
+                                    <line x1="34" y1="44" x2="31" y2="53" stroke="#2D8CFF" stroke-width="2.4" stroke-linecap="round"/>
+                                    <line x1="44" y1="44" x2="41" y2="53" stroke="#2D8CFF" stroke-width="2.4" stroke-linecap="round"/>
                                 </svg>
                             </div>
                         </div>
-                        <p class="weather-analysis">آفتابی اما همراه با تندبادهای غربی پیش از ورود سامانه بارانی شب کریسمس. <strong>بیشینه ۱۱°</strong> در بعدازظهر.</p>
+                        <p class="weather-analysis">سامانه بارانی شب کریسمس با باد سرد و احتمال بارش برف و باران در حومه شمالی. <strong>بیشینه ۶°</strong> و شب ۱°.</p>
                     </div>
                     <div class="weather-footer-meta">منبع: NWS</div>
                 </article>
@@ -2313,7 +2372,7 @@
                                     <span class="weather-city-name">وای سیتی</span>
                                     <span class="weather-chevron">‹</span>
                                 </div>
-                                <div class="weather-temp">۲۲°</div>
+                                <div class="weather-temp">۲۴°</div>
                             </div>
                             <div class="weather-icon-box" aria-hidden="true">
                                 <svg viewBox="0 0 64 64" fill="none">
@@ -2322,7 +2381,7 @@
                                 </svg>
                             </div>
                         </div>
-                        <p class="weather-analysis">نیمه‌ابری و گرم در طول روز با نسیم شرقی و احتمال رگبار خفیف شبانه. <strong>بیشینه ۲۴°</strong> و هشدار جریان شکافنده ساحل.</p>
+                        <p class="weather-analysis">مطبوع و نیمه‌آفتابی با نسیم گرم اقیانوسی و شب آرام ساحلی در تعطیلات. <strong>بیشینه ۲۶°</strong> در ساعات ظهر.</p>
                     </div>
                     <div class="weather-footer-meta">منبع: NWS</div>
                 </article>
@@ -2336,16 +2395,18 @@
                                     <span class="weather-city-name">کارل سیتی</span>
                                     <span class="weather-chevron">‹</span>
                                 </div>
-                                <div class="weather-temp">۵°</div>
+                                <div class="weather-temp">۲°-</div>
                             </div>
                             <div class="weather-icon-box" aria-hidden="true">
                                 <svg viewBox="0 0 64 64" fill="none">
-                                    <circle cx="42" cy="21" r="8.5" fill="#F4C400" opacity="0.85"/>
-                                    <path d="M18 46H44C49.8 46 54.5 41.5 54.5 36C54.5 31 50.6 26.8 45.6 26.2C43.9 20.5 38.7 16.5 32.5 16.5C25.2 16.5 19.3 22.1 19 29.3C14.1 30.2 10.5 34.4 10.5 39.4C10.5 43.1 13.8 46 18 46Z" fill="#CBD5DF" stroke="#8595A5" stroke-width="1.5"/>
+                                    <path d="M18 39H45C50.2 39 54.5 34.9 54.5 29.8C54.5 25.1 50.9 21.2 46.2 20.6C44.6 15.4 39.7 11.5 33.8 11.5C26.9 11.5 21.3 16.8 21 23.5C16.5 24.3 13 28.1 13 32.8C13 36.2 15.2 39 18 39Z" fill="#CBD5DF" stroke="#7A8B9B" stroke-width="1.5"/>
+                                    <circle cx="24" cy="48" r="2.6" fill="#60A5FA"/>
+                                    <circle cx="34" cy="51" r="2.6" fill="#60A5FA"/>
+                                    <circle cx="44" cy="47" r="2.6" fill="#60A5FA"/>
                                 </svg>
                             </div>
                         </div>
-                        <p class="weather-analysis">خنک و نسبتاً ملایم برای اواخر دسامبر پیش از موج سرمای شدید اواسط هفته. <strong>بیشینه ۷°</strong> در طول روز.</p>
+                        <p class="weather-analysis">سرد و برفی با یخبندان زمستانی و سوز شمالی در آستانه کریسمس. <strong>بیشینه ۱°</strong> و کمینه شب ۶°-.</p>
                     </div>
                     <div class="weather-footer-meta">منبع: NWS</div>
                 </article>
@@ -2359,7 +2420,7 @@
                                     <span class="weather-city-name">لاسونتراس</span>
                                     <span class="weather-chevron">‹</span>
                                 </div>
-                                <div class="weather-temp">۱۴°</div>
+                                <div class="weather-temp">۱۲°</div>
                             </div>
                             <div class="weather-icon-box" aria-hidden="true">
                                 <svg viewBox="0 0 64 64" fill="none">
@@ -2369,7 +2430,7 @@
                                 </svg>
                             </div>
                         </div>
-                        <p class="weather-analysis">آسمان صاف تا نیمه‌ابری همراه با وزش بادهای بیابانی پیش از کاهش دما در هفته کریسمس. <strong>بیشینه ۱۶°</strong> در ظهر.</p>
+                        <p class="weather-analysis">آفتابی و خنک با آسمان صاف کویری و افت محسوس دما پس از غروب آفتاب. <strong>بیشینه ۱۴°</strong> و شب ۳°.</p>
                     </div>
                     <div class="weather-footer-meta">منبع: NWS</div>
                 </article>
@@ -2384,6 +2445,9 @@
                 <button type="button" class="weather-dot" onclick="weatherGo(5)" aria-label="لاسونتراس"></button>
             </div>
         </section>
+
+        <!-- جایگاه تبلیغ پایانی: Sky (متصل به فایل مرکزی ../ads.js) -->
+        <aside data-ad-slot="slot4" class="ad-slot-placeholder"></aside>
 
     </main>
 
