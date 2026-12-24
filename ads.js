@@ -1,6 +1,6 @@
 /* ==========================================================================
    سیستم مدیریت مرکزی تبلیغات گُـلـهاےِ رَنگـارَنـگـــ
-   ۳ جایگاه متحرک، مستقل و مجله‌ای (T-Mobile، CAVA، Verizon)
+   ۴ جایگاه متحرک، مستقل و مجله‌ای (T-Mobile، CAVA، Verizon، Sky)
    --------------------------------------------------------------------------
    راهنمای سریع ویرایش:
    - برای خاموش کردن هر تبلیغ: active را برابر false قرار دهید.
@@ -69,7 +69,18 @@ window.GR_ADS_LOADED = true;
         },
 
         slot4: {
-            active: false
+            active: true,
+            style: 'nyt-sky',
+            label: 'آگهی تبلیغاتی',
+            brand: 'Sky',
+            headline1: 'به‌سادگی شگفت‌انگیز.',
+            headline2: 'فیلم، سریال و تمام ورزش‌های زنده.',
+            priceNum: '۳۵',
+            priceUnit: 'یورو ماهانه',
+            priceNote: 'تعهد ۱۲ ماهه • ویژه زمستان و سال نو',
+            ctaText: 'همین حالا فعال کنید',
+            url: 'https://www.sky.at/',
+            image: ''
         }
     };
 
@@ -82,20 +93,15 @@ window.GR_ADS_LOADED = true;
         var st = document.createElement('style');
         st.id = 'gr-nyt-ads-css';
         st.textContent = [
-            /* بهینه‌سازی ابعاد فول دسکتاپ برای صفحه‌های خبر نیز */
+            /* بهینه‌سازی ابعاد فول دسکتاپ برای تمام صفحه‌های خبر */
             '@media (min-width: 1024px) {',
-            '  .nyt-header-inner, .nyt-double-rule, .footer-inner, .editorial-discovery-wrap {',
+            '  .nyt-header-inner, .nyt-double-rule, .footer-inner, .editorial-discovery-wrap, .article-container {',
             '    max-width: 100% !important;',
             '    padding-left: 34px !important;',
             '    padding-right: 34px !important;',
             '  }',
-            '  .article-container {',
-            '    max-width: 1120px !important;',
-            '    padding-left: 34px !important;',
-            '    padding-right: 34px !important;',
-            '  }',
             '  .article-figure img, .article-inline-figure img {',
-            '    max-height: 620px;',
+            '    max-height: 640px;',
             '  }',
             '}',
 
@@ -249,7 +255,7 @@ window.GR_ADS_LOADED = true;
             '  display: block;',
             '}',
 
-            /* ردیف پایین بوم: دکمه بازدید + دکمه دایره‌ای Pause/Play */
+            /* ردیف پایین بوم */
             '.gr-sq-footer {',
             '  width: 100%;',
             '  display: flex;',
@@ -294,7 +300,7 @@ window.GR_ADS_LOADED = true;
             '  height: 34px;',
             '  border-radius: 50%;',
             '  border: 2px solid #ffffff;',
-            '  background-color: rgba(82, 82, 88, 0.72);',
+            '  background-color: rgba(40, 40, 46, 0.65);',
             '  color: #ffffff;',
             '  display: inline-flex;',
             '  align-items: center;',
@@ -342,6 +348,10 @@ window.GR_ADS_LOADED = true;
             '.gr-bowl-sway { animation: grBowlSway 6.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }',
             '.gr-steam-up { animation: grSteamUp 3.6s ease-in-out infinite; }',
             '.gr-steam-up.s2 { animation-delay: 1.1s; }',
+            '.gr-sky-spin { animation: grSkySpin 18s linear infinite; transform-box: fill-box; transform-origin: center; }',
+            '.gr-sky-twinkle { animation: grSkyTwinkle 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }',
+            '.gr-sky-twinkle.d2 { animation-delay: 0.8s; }',
+            '.gr-sky-twinkle.d3 { animation-delay: 1.6s; }',
 
             '@keyframes grBobA { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }',
             '@keyframes grBobB { 0%,100% { transform: translateY(0); } 50% { transform: translateY(5px); } }',
@@ -350,6 +360,8 @@ window.GR_ADS_LOADED = true;
             '@keyframes grDotSeq { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }',
             '@keyframes grBowlSway { 0%, 100% { transform: rotate(-2deg) scale(1); } 50% { transform: rotate(2.4deg) scale(1.018); } }',
             '@keyframes grSteamUp { 0% { transform: translateY(5px); opacity: 0; } 45% { opacity: 0.75; } 100% { transform: translateY(-10px); opacity: 0; } }',
+            '@keyframes grSkySpin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }',
+            '@keyframes grSkyTwinkle { 0%, 100% { opacity: 0.35; transform: scale(0.85); } 50% { opacity: 1; transform: scale(1.22); } }',
 
             /* جایگاه ۳: Verizon — الگوی سینمایی تیره */
             '.gr-vz-frame {',
@@ -435,71 +447,158 @@ window.GR_ADS_LOADED = true;
             '.gr-vz-frame:hover .gr-vz-cta { background-color: #ee0000; color: #ffffff; }',
 
             /* ========================================================== */
-            /* حالت فول‌عرض دسکتاپ (>= 860px): بنر عریض تمام‌عرض مجله‌ای */
+            /* جایگاه ۴: Sky — گرادیانت رنگارنگ پرانرژی (الهام از ۲۳۹۰۱) */
+            /* ========================================================== */
+            '.gr-sky-frame {',
+            '  position: relative;',
+            '  display: flex;',
+            '  flex-direction: column;',
+            '  align-items: center;',
+            '  justify-content: space-between;',
+            '  max-width: 440px;',
+            '  width: 100%;',
+            '  min-height: 360px;',
+            '  margin: 0 auto;',
+            '  padding: 26px 24px 20px 24px;',
+            '  text-decoration: none;',
+            '  color: #ffffff;',
+            '  overflow: hidden;',
+            '  background: linear-gradient(118deg, #ff6a00 0%, #ff0a3c 28%, #e60094 56%, #6a1bff 82%, #0057ff 100%);',
+            '  background-size: 200% 200%;',
+            '  animation: grSkyGrad 9s ease-in-out infinite alternate;',
+            '  box-shadow: 0 10px 28px rgba(106, 27, 255, 0.22);',
+            '  transition: transform 0.28s ease, box-shadow 0.28s ease;',
+            '}',
+            '@keyframes grSkyGrad {',
+            '  0% { background-position: 0% 45%; }',
+            '  100% { background-position: 100% 55%; }',
+            '}',
+            '.gr-sky-frame:hover {',
+            '  transform: translateY(-2px);',
+            '  box-shadow: 0 16px 36px rgba(230, 0, 148, 0.28);',
+            '}',
+            '.gr-sky-sheen {',
+            '  position: absolute;',
+            '  top: -20%; bottom: -20%; left: -45%; width: 32%;',
+            '  background: linear-gradient(108deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.22) 50%, rgba(255,255,255,0) 100%);',
+            '  transform: skewX(-20deg);',
+            '  animation: grVzGlint 5.6s ease-in-out infinite;',
+            '  pointer-events: none;',
+            '}',
+            '.gr-sky-copy {',
+            '  position: relative; z-index: 2;',
+            '  width: 100%; text-align: center;',
+            '}',
+            '.gr-sky-headline {',
+            '  font-size: 27px; font-weight: 900; line-height: 1.32;',
+            '  color: #ffffff; margin-bottom: 6px;',
+            '  text-shadow: 0 2px 12px rgba(0,0,0,0.16);',
+            '}',
+            '.gr-sky-sub {',
+            '  font-size: 16px; font-weight: 700; color: rgba(255,255,255,0.96);',
+            '  margin-bottom: 12px; line-height: 1.6;',
+            '}',
+            '.gr-sky-price-wrap {',
+            '  display: inline-flex; align-items: baseline; justify-content: center; gap: 8px;',
+            '  margin-bottom: 6px;',
+            '}',
+            '.gr-sky-price-big {',
+            '  font-size: 56px; font-weight: 900; line-height: 1; color: #ffffff;',
+            '  text-shadow: 0 4px 16px rgba(0,0,0,0.18);',
+            '}',
+            '.gr-sky-price-unit {',
+            '  font-size: 17px; font-weight: 800; color: #fff;',
+            '}',
+            '.gr-sky-note {',
+            '  font-size: 12.5px; font-weight: 700; color: rgba(255,255,255,0.92);',
+            '  margin-bottom: 14px;',
+            '}',
+            '.gr-sky-visual {',
+            '  position: relative; z-index: 2;',
+            '  width: 100%; display: flex; align-items: center; justify-content: center;',
+            '  margin: 2px 0 12px 0;',
+            '}',
+            '.gr-sky-visual svg { width: 100%; max-width: 175px; height: auto; display: block; overflow: visible; }',
+            '.gr-sky-visual img { max-width: 100%; max-height: 160px; object-fit: contain; border-radius: 8px; }',
+            '.gr-sky-footer {',
+            '  position: relative; z-index: 2;',
+            '  width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 12px;',
+            '}',
+            '.gr-sky-cta {',
+            '  display: inline-flex; align-items: center; justify-content: center; gap: 7px;',
+            '  padding: 10px 20px; border-radius: 6px;',
+            '  border: 2px solid #ffffff;',
+            '  background: rgba(255,255,255,0.14);',
+            '  color: #ffffff; font-size: 13px; font-weight: 900;',
+            '  white-space: nowrap;',
+            '  transition: background-color 0.2s, color 0.2s;',
+            '}',
+            '.gr-sky-frame:hover .gr-sky-cta { background-color: #ffffff; color: #6a1bff; }',
+            '.gr-sky-wordmark {',
+            '  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;',
+            '  font-size: 36px; font-weight: 900; letter-spacing: -1.5px;',
+            '  color: #ffffff; line-height: 1; direction: ltr;',
+            '  text-shadow: 0 2px 10px rgba(0,0,0,0.15);',
+            '}',
+            '.gr-sky-desk-actions { display: none; }',
+
+            /* ========================================================== */
+            /* حالت فول‌عرض دسکتاپ (>= 860px) */
             /* ========================================================== */
             '@media (min-width: 860px) {',
-            '  .gr-ad-band {',
-            '    padding: 14px 20px 20px 20px;',
-            '    margin: 28px 0;',
-            '  }',
+            '  .gr-ad-band { padding: 14px 20px 20px 20px; margin: 28px 0; }',
             '  .gr-nyt-square {',
-            '    max-width: 100%;',
-            '    min-height: 224px;',
-            '    display: grid;',
-            '    grid-template-columns: 1.15fr 1fr;',
-            '    align-items: center;',
-            '    gap: 28px;',
-            '    padding: 24px 40px;',
-            '    text-align: right;',
+            '    max-width: 100%; min-height: 224px; display: grid;',
+            '    grid-template-columns: 1.15fr 1fr; align-items: center;',
+            '    gap: 28px; padding: 24px 40px; text-align: right;',
             '  }',
-            '  .gr-sq-copy-col {',
-            '    align-items: flex-start;',
-            '    text-align: right;',
-            '  }',
+            '  .gr-sq-copy-col { align-items: flex-start; text-align: right; }',
             '  .gr-cava-bar { margin: 6px 0 10px 0; }',
-            '  .gr-sq-headline {',
-            '    margin: 0 0 16px 0;',
-            '    max-width: 100%;',
-            '    font-size: 27px;',
-            '  }',
+            '  .gr-sq-headline { margin: 0 0 16px 0; max-width: 100%; font-size: 27px; }',
             '  .gr-sq-subline { font-size: 18px; }',
             '  .gr-sq-stage { margin: 0; min-height: 184px; }',
             '  .gr-sq-stage svg { max-width: 340px; }',
             '  .gr-sq-footer { display: none; }',
-            '  .gr-sq-desktop-actions {',
-            '    display: flex;',
-            '    align-items: center;',
-            '    gap: 12px;',
-            '  }',
+            '  .gr-sq-desktop-actions { display: flex; align-items: center; gap: 12px; }',
             '  .gr-vz-frame {',
-            '    max-width: 100%;',
-            '    display: grid;',
-            '    grid-template-columns: 1.2fr 1fr;',
-            '    min-height: 228px;',
+            '    max-width: 100%; display: grid;',
+            '    grid-template-columns: 1.2fr 1fr; min-height: 228px;',
             '  }',
-            '  .gr-vz-stage {',
-            '    aspect-ratio: auto;',
-            '    min-height: 228px;',
-            '  }',
+            '  .gr-vz-stage { aspect-ratio: auto; min-height: 228px; }',
             '  .gr-vz-bar {',
-            '    border-top: none;',
-            '    border-right: 4px solid #ee0000;',
-            '    flex-direction: column;',
-            '    align-items: flex-start;',
-            '    justify-content: center;',
-            '    padding: 26px 32px;',
-            '    gap: 18px;',
+            '    border-top: none; border-right: 4px solid #ee0000;',
+            '    flex-direction: column; align-items: flex-start; justify-content: center;',
+            '    padding: 26px 32px; gap: 18px;',
             '  }',
             '  .gr-vz-title { font-size: 23px; }',
             '  .gr-vz-sub { font-size: 14px; }',
             '  .gr-vz-cta { padding: 10px 20px; font-size: 13px; }',
+
+            /* دسکتاپ Sky تمام‌عرض */
+            '  .gr-sky-frame {',
+            '    max-width: 100%; min-height: 228px; display: grid;',
+            '    grid-template-columns: 1.25fr 0.75fr 0.85fr; align-items: center;',
+            '    gap: 24px; padding: 24px 42px; text-align: right;',
+            '  }',
+            '  .gr-sky-copy { text-align: right; }',
+            '  .gr-sky-headline { font-size: 32px; margin-bottom: 6px; }',
+            '  .gr-sky-sub { font-size: 18px; margin-bottom: 14px; }',
+            '  .gr-sky-price-wrap { justify-content: flex-start; }',
+            '  .gr-sky-price-big { font-size: 64px; }',
+            '  .gr-sky-note { margin-bottom: 14px; }',
+            '  .gr-sky-footer { display: none; }',
+            '  .gr-sky-desk-actions { display: flex; align-items: center; gap: 14px; }',
+            '  .gr-sky-wordmark-col { display: flex; flex-direction: column; align-items: flex-end; justify-content: center; gap: 10px; position: relative; z-index: 2; }',
+            '  .gr-sky-wordmark { font-size: 66px; }',
+            '  .gr-sky-visual { margin: 0; }',
+            '  .gr-sky-visual svg { max-width: 210px; }',
             '}',
 
-            /* حالت توقف تمام انیمیشن‌ها */
-            '.gr-ad-paused * { animation-play-state: paused !important; }',
+            /* حالت توقف انیمیشن */
+            '.gr-ad-paused, .gr-ad-paused * { animation-play-state: paused !important; }',
             '.gr-ad-paused *::after { animation-play-state: paused !important; }',
 
-            /* واکنش‌گرا برای موبایل */
+            /* موبایل */
             '@media (max-width: 520px) {',
             '  .gr-ad-band { padding: 11px 10px 16px 10px; margin: 22px auto; }',
             '  .gr-nyt-square { min-height: 368px; padding: 22px 16px 16px 16px; }',
@@ -507,9 +606,12 @@ window.GR_ADS_LOADED = true;
             '  .gr-sq-subline { font-size: 15px; }',
             '  .gr-vz-bar { flex-direction: column; align-items: stretch; gap: 12px; }',
             '  .gr-vz-actions { justify-content: space-between; }',
+            '  .gr-sky-headline { font-size: 24px; }',
+            '  .gr-sky-price-big { font-size: 48px; }',
+            '  .gr-sky-wordmark-col { display: none; }',
             '}',
             '@media (prefers-reduced-motion: reduce) {',
-            '  .gr-ad-band *, .gr-ad-band *::after { animation: none !important; }',
+            '  .gr-ad-band, .gr-ad-band *, .gr-ad-band *::after { animation: none !important; }',
             '}'
         ].join('\n');
         document.head.appendChild(st);
@@ -637,6 +739,36 @@ window.GR_ADS_LOADED = true;
         '</svg>';
     }
 
+    function skyStageSvg() {
+        return '<svg viewBox="0 0 210 175" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sky Movies Series Live Sports">' +
+            '<!-- حلقه‌های درخشان چرخان پخش زنده -->' +
+            '<circle class="gr-sky-spin" cx="105" cy="88" r="66" fill="none" stroke="rgba(255,255,255,0.42)" stroke-width="1.8" stroke-dasharray="12 10"/>' +
+            '<circle cx="105" cy="88" r="52" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.35)" stroke-width="1.2"/>' +
+            '<!-- ستاره‌های درخشان زمستانی -->' +
+            '<path class="gr-sky-twinkle" d="M36 32 L39 40 L47 43 L39 46 L36 54 L33 46 L25 43 L33 40 Z" fill="#fff7b2"/>' +
+            '<path class="gr-sky-twinkle d2" d="M174 28 L176 34 L182 36 L176 38 L174 44 L172 38 L166 36 L172 34 Z" fill="#ffffff"/>' +
+            '<path class="gr-sky-twinkle d3" d="M168 128 L171 135 L178 138 L171 141 L168 148 L165 141 L158 138 L165 135 Z" fill="#ffe680"/>' +
+            '<!-- نمایشگر پخش فیلم و ورزش -->' +
+            '<g class="gr-bob-a">' +
+                '<rect x="52" y="54" width="106" height="68" rx="12" fill="rgba(18,16,38,0.68)" stroke="#ffffff" stroke-width="2.6"/>' +
+                '<polygon points="96,74 123,88 96,102" fill="#ffffff"/>' +
+                '<rect x="64" y="63" width="32" height="14" rx="7" fill="#ff2d55"/>' +
+                '<circle class="gr-dot-1" cx="72" cy="70" r="2.8" fill="#ffffff"/>' +
+                '<text x="84" y="73.5" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-weight="900" font-size="8.2" fill="#ffffff">زنده</text>' +
+            '</g>' +
+            '<!-- نشان‌های شناور فیلم و ورزش -->' +
+            '<g class="gr-bob-b">' +
+                '<circle cx="48" cy="126" r="19" fill="#ffffff" stroke="rgba(255,255,255,0.6)" stroke-width="2"/>' +
+                '<circle cx="48" cy="126" r="9.5" fill="none" stroke="#6a1bff" stroke-width="2"/>' +
+                '<path d="M40 126 H56 M48 116.5 V135.5" stroke="#e60094" stroke-width="1.6"/>' +
+            '</g>' +
+            '<g class="gr-bob-c">' +
+                '<rect x="132" y="102" width="60" height="24" rx="12" fill="#ffffff"/>' +
+                '<text x="162" y="117.5" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-weight="900" font-size="9.5" fill="#d9006c">4K UHD</text>' +
+            '</g>' +
+        '</svg>';
+    }
+
     function wirePause(wrapper) {
         var btns = wrapper.querySelectorAll('.gr-pause-circle');
         if (!btns.length) return;
@@ -751,19 +883,50 @@ window.GR_ADS_LOADED = true;
                         '</div>' +
                     '</div>' +
                 '</a>';
+        } else if (ad.style === 'nyt-sky') {
+            var skyVisual = customImgUrl
+                ? '<img src="' + customImgUrl + '" alt="Sky">'
+                : skyStageSvg();
+            el.innerHTML =
+                '<span class="gr-ad-top-caption">' + ad.label + '</span>' +
+                '<a class="gr-sky-frame" href="' + ad.url + '" target="_blank" rel="noopener noreferrer sponsored">' +
+                    '<span class="gr-sky-sheen" aria-hidden="true"></span>' +
+                    '<div class="gr-sky-copy">' +
+                        '<div class="gr-sky-headline">' + ad.headline1 + '</div>' +
+                        '<div class="gr-sky-sub">' + ad.headline2 + '</div>' +
+                        '<div class="gr-sky-price-wrap">' +
+                            '<span class="gr-sky-price-big">' + ad.priceNum + '</span>' +
+                            '<span class="gr-sky-price-unit">' + ad.priceUnit + '</span>' +
+                        '</div>' +
+                        '<div class="gr-sky-note">' + ad.priceNote + '</div>' +
+                        '<div class="gr-sky-desk-actions">' +
+                            '<span class="gr-sky-cta">' + ad.ctaText + ' ←</span>' +
+                            '<button type="button" class="gr-pause-circle" aria-label="توقف حرکت آگهی" title="توقف / ادامه">' + PAUSE_SVG + '</button>' +
+                        '</div>' +
+                    '</div>' +
+                    '<div class="gr-sky-visual">' + skyVisual + '</div>' +
+                    '<div class="gr-sky-wordmark-col">' +
+                        '<span class="gr-sky-wordmark">sky</span>' +
+                    '</div>' +
+                    '<div class="gr-sky-footer">' +
+                        '<span class="gr-sky-cta">' + ad.ctaText + ' ←</span>' +
+                        '<span class="gr-sky-wordmark" style="font-size:32px;">sky</span>' +
+                        '<button type="button" class="gr-pause-circle" aria-label="توقف حرکت آگهی" title="توقف / ادامه">' + PAUSE_SVG + '</button>' +
+                    '</div>' +
+                '</a>';
         }
 
         wirePause(el);
     }
 
-    /* تزریق خودکار تبلیغات بعد از هر N پاراگراف تا انتهای خبر */
+    /* تزریق خودکار هر ۴ تبلیغ بعد از هر N پاراگراف تا انتهای خبر */
     function autoInjectArticleAds() {
         if (!GR_ADS_SETTINGS.autoArticleAds) return;
         var defaultInterval = Math.max(1, parseInt(GR_ADS_SETTINGS.articleParagraphInterval || 3, 10));
         var bodies = document.querySelectorAll('.article-body');
         if (!bodies.length) return;
 
-        var activeSlots = ['slot1', 'slot2', 'slot3'].filter(function (k) {
+        var activeSlots = ['slot1', 'slot2', 'slot3', 'slot4'].filter(function (k) {
             return GR_ADS_CONFIG[k] && GR_ADS_CONFIG[k].active;
         });
         if (!activeSlots.length) return;
