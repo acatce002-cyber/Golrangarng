@@ -1,0 +1,2213 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="آخرین انتخاب‌شدۀ زمین بازی - آرش کامرانی - گُـلـهاےِ رَنگـارَنـگـــ">
+
+    <link rel="icon" type="image/png" href="../products/icon-512.png?v=2">
+    <link rel="apple-touch-icon" href="../products/icon-512.png?v=2">
+    <link rel="manifest" href="../manifest.json?v=2">
+
+    <title>آخرین انتخاب‌شدۀ زمین بازی | گُـلـهاےِ رَنگـارَنـگـــ</title>
+
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+
+    <style>
+        @font-face {
+            font-family: 'IRANSans';
+            src: url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Regular.woff2') format('woff2');
+            font-weight: normal; font-style: normal; font-display: swap;
+        }
+        @font-face {
+            font-family: 'IRANSans';
+            src: url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Bold.woff2') format('woff2');
+            font-weight: bold; font-style: normal; font-display: swap;
+        }
+
+        :root {
+            --ink: #121212;
+            --text: #2b2b2b;
+            --muted: #5a5a5a;
+            --light-muted: #767676;
+            --bg: #ffffff;
+            --border: #e2e2e2;
+            --border-dark: #121212;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            max-width: 100%;
+            overflow-x: hidden;
+            background-color: var(--bg);
+            color: var(--ink);
+            font-family: 'Vazirmatn', 'IRANSans', Tahoma, Arial, sans-serif;
+            line-height: 1.85;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* ========================================== */
+        /* سربرگ مینیمال مینیمال و روزنامه‌ای     */
+        /* ========================================== */
+        .nyt-header {
+            background-color: #ffffff;
+            width: 100%;
+            position: sticky;
+            top: 0;
+            z-index: 120;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .nyt-header-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+
+        .masthead-row {
+            display: grid;
+            grid-template-columns: 44px 1fr 44px;
+            align-items: center;
+            padding: 13px 0 11px 0;
+            gap: 8px;
+        }
+
+        .menu-trigger {
+            width: 40px;
+            height: 40px;
+            border: none;
+            background: transparent;
+            border-radius: 6px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+            justify-self: start;
+        }
+        .menu-trigger:hover {
+            background-color: #f3f3f3;
+        }
+        .menu-trigger span {
+            display: block;
+            width: 22px;
+            height: 2.2px;
+            background-color: #000000;
+            border-radius: 2px;
+            transition: transform 0.25s ease, opacity 0.2s ease;
+        }
+        .menu-trigger.active span:nth-child(1) { transform: translateY(7.2px) rotate(45deg); }
+        .menu-trigger.active span:nth-child(2) { opacity: 0; }
+        .menu-trigger.active span:nth-child(3) { transform: translateY(-7.2px) rotate(-45deg); }
+
+        .masthead-center {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            justify-self: center;
+            text-align: center;
+            min-width: 0;
+        }
+        .masthead-logo {
+            width: 38px;
+            height: 38px;
+            object-fit: contain;
+            border-radius: 6px;
+            flex-shrink: 0;
+            display: block;
+        }
+        .masthead-title {
+            font-size: 27px;
+            font-weight: 900;
+            color: #000000;
+            line-height: 1.25;
+            white-space: nowrap;
+        }
+
+        .subbar-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 8px 0 10px 0;
+            border-top: 1px solid #ececec;
+            gap: 12px;
+        }
+        .back-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 12px;
+            font-weight: 700;
+            color: #121212;
+            padding: 4px 10px;
+            border: 1px solid #d8d8d8;
+            border-radius: 4px;
+            transition: background-color 0.2s, border-color 0.2s;
+            white-space: nowrap;
+        }
+        .back-pill:hover {
+            background-color: #f4f4f4;
+            border-color: #121212;
+        }
+        .nyt-live-date {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+            font-size: 12px;
+            font-weight: 600;
+            color: #222222;
+            direction: ltr;
+            text-align: left;
+            white-space: nowrap;
+        }
+
+        .nyt-double-rule {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+        .nyt-double-rule::after {
+            content: '';
+            display: block;
+            height: 3px;
+            border-top: 1px solid #121212;
+            border-bottom: 1px solid #121212;
+        }
+
+        /* منوی کشویی سمت راست */
+        .drawer-backdrop {
+            position: fixed;
+            inset: 0;
+            background-color: rgba(0, 0, 0, 0.42);
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.28s ease, visibility 0.28s ease;
+            z-index: 200;
+        }
+        .drawer-backdrop.open { opacity: 1; visibility: visible; }
+
+        .nav-drawer {
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 330px;
+            max-width: 88vw;
+            height: 100vh;
+            background-color: #ffffff;
+            z-index: 210;
+            transform: translateX(100%);
+            transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+            display: flex;
+            flex-direction: column;
+            box-shadow: -8px 0 30px rgba(0, 0, 0, 0.14);
+        }
+        .nav-drawer.open { transform: translateX(0); }
+
+        .drawer-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 18px;
+            border-bottom: 1px solid var(--border);
+            flex-shrink: 0;
+            gap: 10px;
+        }
+        .drawer-brand-wrap {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            min-width: 0;
+        }
+        .drawer-logo {
+            width: 32px;
+            height: 32px;
+            object-fit: contain;
+            border-radius: 5px;
+            flex-shrink: 0;
+            display: block;
+        }
+        .drawer-brand {
+            font-size: 16px;
+            font-weight: 800;
+            color: #000000;
+            white-space: nowrap;
+        }
+        .drawer-close {
+            width: 34px;
+            height: 34px;
+            border: 1px solid var(--border);
+            background: #ffffff;
+            border-radius: 6px;
+            font-size: 20px;
+            line-height: 1;
+            color: var(--ink);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .drawer-scroll { flex: 1; overflow-y: auto; padding: 6px 0 28px 0; }
+        .nav-acc-item { border-bottom: 1px solid #efefef; }
+        .nav-acc-btn {
+            width: 100%;
+            background: transparent;
+            border: none;
+            padding: 14px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            cursor: pointer;
+            text-align: right;
+            font-family: 'Vazirmatn', 'IRANSans', sans-serif;
+        }
+        .nav-acc-btn:hover { background-color: #f8f8f8; }
+        .nav-acc-title { font-size: 14.5px; font-weight: 700; color: var(--ink); }
+        .nav-acc-chevron {
+            width: 18px;
+            height: 18px;
+            flex-shrink: 0;
+            color: #444444;
+            transition: transform 0.25s ease;
+        }
+        .nav-acc-item.expanded .nav-acc-chevron { transform: rotate(180deg); color: #000000; }
+        .nav-acc-panel { max-height: 0; overflow: hidden; transition: max-height 0.28s ease; background-color: #fafafa; }
+        .nav-acc-item.expanded .nav-acc-panel { max-height: 380px; }
+        .nav-sub-links { padding: 6px 26px 12px 20px; display: flex; flex-direction: column; gap: 2px; }
+        .nav-sub-links a {
+            display: block;
+            padding: 8px 10px;
+            font-size: 13px;
+            font-weight: 500;
+            color: #2f2f2f;
+            border-radius: 6px;
+        }
+        .nav-sub-links a:hover { background-color: #ededed; color: #000000; }
+        .nav-sub-links a.active-link { font-weight: 700; color: #000000; }
+
+        /* ========================================== */
+        /* بدنه اختصاصی مقاله (سبک مینیمال روزنامه‌ای)       */
+        /* ========================================== */
+        .article-container {
+            max-width: 720px;
+            width: 100%;
+            margin: 30px auto 52px auto;
+            padding: 0 18px;
+            flex: 1;
+        }
+
+        .article-kicker {
+            font-size: 12px;
+            font-weight: 800;
+            color: var(--muted);
+            margin-bottom: 10px;
+            letter-spacing: 0;
+        }
+
+        .article-headline {
+            font-size: 31px;
+            font-weight: 900;
+            color: #121212;
+            line-height: 1.42;
+            margin-bottom: 14px;
+        }
+
+        .article-summary {
+            font-size: 17px;
+            font-weight: 400;
+            color: #4a4a4a;
+            line-height: 1.8;
+            margin-bottom: 22px;
+        }
+
+        .article-figure {
+            margin: 0 0 22px 0;
+        }
+        .article-figure img {
+            width: 100%;
+            height: auto;
+            display: block;
+            background-color: #f3f3f3;
+        }
+        .article-caption {
+            margin-top: 9px;
+            font-size: 12.5px;
+            color: #666666;
+            line-height: 1.75;
+        }
+        .article-credit {
+            display: inline-block;
+            color: #888888;
+            font-size: 11.5px;
+            margin-right: 4px;
+        }
+
+        .article-meta {
+            padding: 14px 0;
+            margin-bottom: 24px;
+            border-top: 1px solid #e6e6e6;
+            border-bottom: 1px solid #e6e6e6;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        .article-author {
+            font-size: 14px;
+            font-weight: 800;
+            color: #121212;
+        }
+        .article-date {
+            font-size: 12px;
+            color: var(--light-muted);
+        }
+
+        .article-body {
+            font-size: 16.5px;
+            color: var(--text);
+            line-height: 2.05;
+        }
+        .article-body p {
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+        .article-body p:last-child {
+            margin-bottom: 0;
+        }
+
+
+
+        .article-body h2 {
+            font-size: 21px;
+            font-weight: 900;
+            color: #121212;
+            line-height: 1.5;
+            margin: 30px 0 14px 0;
+            padding-top: 8px;
+            border-top: 1px solid #ececec;
+        }
+        .article-read-time {
+            display: inline-block;
+            font-size: 11.5px;
+            font-weight: 700;
+            color: #767676;
+            margin-bottom: 16px;
+        }
+
+        .article-inline-figure {
+            margin: 26px 0;
+        }
+        .article-inline-figure img {
+            width: 100%;
+            height: auto;
+            display: block;
+            background-color: #f3f3f3;
+        }
+        .article-contributors {
+            margin-top: 28px;
+            padding-top: 16px;
+            border-top: 1px solid #e6e6e6;
+            font-size: 13px;
+            color: #666666;
+            line-height: 1.85;
+        }
+
+
+        /* ========================================== */
+        /* کارت تیتر داخل عکس (ویژه فرهنگ و سبک زندگی) */
+        /* ========================================== */
+        .feature-hero-figure {
+            margin: 0 0 22px 0;
+        }
+        .feature-hero-box {
+            position: relative;
+            width: 100%;
+            min-height: 360px;
+            background-color: #1c2228;
+            overflow: hidden;
+            display: flex;
+            align-items: flex-end;
+        }
+        .feature-hero-box img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .feature-hero-scrim {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            padding: 72px 24px 24px 24px;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.86) 0%, rgba(0, 0, 0, 0.52) 55%, rgba(0, 0, 0, 0) 100%);
+            text-align: right;
+        }
+        .feature-hero-kicker {
+            display: inline-block;
+            font-size: 11.5px;
+            font-weight: 800;
+            color: #f0f0f0;
+            background-color: rgba(255, 255, 255, 0.16);
+            border: 1px solid rgba(255, 255, 255, 0.28);
+            padding: 2px 10px;
+            border-radius: 3px;
+            margin-bottom: 10px;
+        }
+        .feature-hero-title {
+            font-size: 28px;
+            font-weight: 900;
+            color: #ffffff;
+            line-height: 1.48;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+        }
+        .article-exclusive-tag {
+            font-size: 12px;
+            font-weight: 800;
+            color: #567b95;
+            margin-top: 2px;
+        }
+        @media (max-width: 600px) {
+            .feature-hero-box {
+                min-height: 290px;
+            }
+            .feature-hero-scrim {
+                padding: 54px 16px 18px 16px;
+            }
+            .feature-hero-title {
+                font-size: 21px;
+            }
+        }
+
+
+        .book-fact-box {
+            margin: 6px 0 26px 0;
+            padding: 16px 18px;
+            background-color: #fafafa;
+            border: 1px solid #e2e2e2;
+            border-right: 3px solid #121212;
+            font-size: 13.5px;
+            color: #333333;
+            line-height: 1.9;
+        }
+        .book-fact-box strong {
+            color: #121212;
+        }
+        .pull-quote {
+            margin: 26px 0;
+            padding: 16px 20px;
+            border-right: 3px solid #567b95;
+            background-color: #f9fafb;
+            font-size: 17px;
+            font-weight: 700;
+            color: #121212;
+            line-height: 1.9;
+        }
+
+
+        .article-kicker.exclusive {
+            color: #c02828;
+            font-size: 12.5px;
+            font-weight: 900;
+        }
+        .outcomes-list {
+            margin: 10px 0 24px 0;
+            padding: 18px 24px 18px 18px;
+            background-color: #fafafa;
+            border: 1px solid #e4e4e4;
+            border-right: 3px solid #121212;
+            list-style-type: none;
+        }
+        .outcomes-list li {
+            font-size: 15.5px;
+            color: #1f1f1f;
+            line-height: 1.95;
+            margin-bottom: 12px;
+            text-align: right;
+        }
+        .outcomes-list li:last-child {
+            margin-bottom: 0;
+        }
+        .contributors-list {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 12px 0;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        .contributors-list li {
+            font-size: 13.5px;
+            color: #333333;
+        }
+        .contributors-list strong {
+            color: #121212;
+        }
+        .contributors-note {
+            font-size: 13px;
+            color: #5a5a5a;
+            line-height: 1.85;
+            padding-top: 8px;
+            border-top: 1px dashed #e0e0e0;
+        }
+
+
+        /* ========================================== */
+        /* بخش اخبار پیشنهادی زیر خط جداکننده         */
+        /* ========================================== */
+        .recommended-strip {
+            margin-top: 34px;
+            padding-top: 16px;
+            border-top: 2px solid #121212;
+        }
+        .recommended-heading {
+            font-size: 13px;
+            font-weight: 800;
+            color: #121212;
+            margin-bottom: 14px;
+            display: block;
+        }
+        .recommended-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 14px;
+        }
+        .rec-card {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            background-color: #ffffff;
+            transition: opacity 0.2s ease;
+            text-align: right;
+        }
+        .rec-card:hover {
+            opacity: 0.78;
+        }
+        .rec-thumb {
+            width: 100%;
+            aspect-ratio: 16 / 10;
+            overflow: hidden;
+            background-color: #f2f2f2;
+            border: 1px solid #eaeaea;
+            border-radius: 3px;
+        }
+        .rec-thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .rec-title {
+            font-size: 12.5px;
+            font-weight: 800;
+            color: #121212;
+            line-height: 1.55;
+        }
+        @media (max-width: 600px) {
+            .recommended-grid {
+                grid-template-columns: 1fr;
+                gap: 10px;
+            }
+            .rec-card {
+                flex-direction: row-reverse;
+                align-items: center;
+                justify-content: space-between;
+                gap: 12px;
+                padding-bottom: 10px;
+                border-bottom: 1px solid #ececec;
+            }
+            .rec-card:last-child {
+                border-bottom: none;
+                padding-bottom: 0;
+            }
+            .rec-thumb {
+                width: 78px;
+                height: 58px;
+                aspect-ratio: auto;
+                flex-shrink: 0;
+            }
+            .rec-title {
+                font-size: 13px;
+                flex: 1;
+            }
+        }
+
+
+        /* کادر نمودار آماری داخل مقاله */
+        .article-chart-block {
+            margin: 26px 0 28px 0;
+            padding: 18px 16px 14px 16px;
+            background-color: #ffffff;
+            border-top: 2px solid #121212;
+            border-bottom: 1px solid #d8d8d8;
+        }
+        .article-chart-title {
+            font-size: 16.5px;
+            font-weight: 800;
+            color: #121212;
+            line-height: 1.65;
+            margin-bottom: 14px;
+            text-align: right;
+        }
+        .article-chart-block img {
+            width: 100%;
+            height: auto;
+            display: block;
+            background-color: #f7f7f7;
+            border: 1px solid #ececec;
+        }
+        .article-chart-notes {
+            margin-top: 12px;
+            font-size: 12px;
+            color: #666666;
+            line-height: 1.85;
+            text-align: right;
+        }
+        .article-chart-sources {
+            display: block;
+            margin-top: 6px;
+            font-size: 11.5px;
+            color: #767676;
+            font-weight: 600;
+        }
+        .rec-thumb-svg {
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+
+
+        /* بلوک نویسنده با عکس دایره‌ای زوم‌شده روی چهره (سبک مینیمال روزنامه‌ای) */
+        .author-byline-block {
+            padding: 8px 0 10px 0;
+            margin: 6px 0 22px 0;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 10px;
+        }
+        .author-single-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .author-avatars-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .author-avatar-circle {
+            width: 52px;
+            height: 52px;
+            border-radius: 50%;
+            overflow: hidden;
+            background-color: #f0f0f0;
+            border: 1px solid #e6e6e6;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            position: relative;
+        }
+        .author-avatar-circle img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 20%;
+            transform: scale(1.28);
+            transform-origin: center 22%;
+            display: block;
+            position: relative;
+            z-index: 2;
+        }
+        .author-avatar-fallback {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            font-weight: 800;
+            color: #555555;
+            background-color: #efefef;
+            z-index: 1;
+        }
+        .author-byline-names {
+            font-size: 15px;
+            font-weight: 800;
+            color: #121212;
+            line-height: 1.5;
+        }
+        .author-byline-names span {
+            text-decoration: underline;
+            text-decoration-thickness: 1px;
+            text-decoration-color: #666666;
+            text-underline-offset: 4px;
+        }
+        .author-byline-date {
+            font-size: 13px;
+            color: #555555;
+            font-weight: 500;
+            line-height: 1.5;
+        }
+        @media (max-width: 600px) {
+            .author-avatar-circle {
+                width: 48px;
+                height: 48px;
+            }
+            .author-byline-names {
+                font-size: 14.5px;
+            }
+            .author-byline-date {
+                font-size: 12.5px;
+            }
+        }
+
+
+        .author-byline-bio {
+            font-size: 13.5px;
+            color: #444444;
+            line-height: 1.7;
+            margin-top: -2px;
+        }
+        /* بزرگ‌تر کردن متعادل بخش اخبار پیشنهادی */
+        .recommended-strip {
+            margin-top: 38px;
+            padding-top: 18px;
+        }
+        .recommended-heading {
+            font-size: 14.5px;
+            margin-bottom: 16px;
+        }
+        .recommended-grid {
+            gap: 16px;
+        }
+        .rec-card {
+            gap: 10px;
+        }
+        .rec-thumb {
+            border-radius: 4px;
+        }
+        .rec-title {
+            font-size: 14px;
+            line-height: 1.62;
+        }
+        @media (max-width: 600px) {
+            .recommended-grid {
+                gap: 13px;
+            }
+            .rec-card {
+                gap: 14px;
+                padding-bottom: 13px;
+            }
+            .rec-thumb {
+                width: 98px;
+                height: 72px;
+            }
+            .rec-title {
+                font-size: 14.5px;
+                line-height: 1.62;
+            }
+        }
+
+        .recommended-grid.four-items {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px 16px;
+        }
+        @media (max-width: 600px) {
+            .recommended-grid.four-items {
+                grid-template-columns: 1fr;
+                gap: 13px;
+            }
+        }
+
+
+        /* ========================================== */
+        /* کاور اختصاصی گزارش ویژه (تیتر سفید روی آسمان عکس) */
+        /* ========================================== */
+        .special-cover-figure {
+            margin: 0 0 22px 0;
+        }
+        .special-cover-stage {
+            position: relative;
+            width: 100%;
+            min-height: 540px;
+            background-color: #1e2430;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+        .special-cover-stage img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 45%;
+            display: block;
+        }
+        .special-cover-scrim {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            padding: 34px 24px 86px 24px;
+            background: linear-gradient(to bottom, rgba(16, 22, 34, 0.72) 0%, rgba(16, 22, 34, 0.44) 52%, rgba(16, 22, 34, 0) 100%);
+            text-align: center;
+        }
+        .special-cover-title {
+            font-family: 'Vazirmatn', 'IRANSans', Georgia, serif;
+            font-size: 32px;
+            font-weight: 900;
+            color: #ffffff;
+            line-height: 1.48;
+            text-shadow: 0 2px 14px rgba(0, 0, 0, 0.52);
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        @media (max-width: 600px) {
+            .special-cover-stage {
+                min-height: 460px;
+            }
+            .special-cover-scrim {
+                padding: 26px 16px 70px 16px;
+            }
+            .special-cover-title {
+                font-size: 24px;
+                line-height: 1.45;
+            }
+        }
+
+        /* باکس برچسب اختصاصی و ویژه */
+        .exclusive-feature-notice {
+            margin: 0 0 24px 0;
+            padding: 12px 16px;
+            background-color: #fbf7f7;
+            border: 1px solid #ecd9d9;
+            border-right: 3.5px solid #c02828;
+            font-size: 13.5px;
+            font-weight: 800;
+            color: #9e1e1e;
+            line-height: 1.75;
+        }
+        .author-avatars-row {
+            flex-wrap: wrap;
+        }
+
+        /* کارت‌های مقایسه پست‌های هماهنگ شبکه‌های اجتماعی */
+        .social-exhibit-group {
+            margin: 26px 0;
+            padding: 18px 16px;
+            background-color: #fafafa;
+            border: 1px solid #e4e4e4;
+            border-top: 2px solid #121212;
+        }
+        .social-exhibit-heading {
+            font-size: 16px;
+            font-weight: 900;
+            color: #121212;
+            margin-bottom: 6px;
+        }
+        .social-exhibit-desc {
+            font-size: 13.5px;
+            color: #555555;
+            line-height: 1.75;
+            margin-bottom: 14px;
+        }
+        .social-cards-pair {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+        }
+        .social-post-card {
+            background-color: #ffffff;
+            border: 1px solid #e2e2e2;
+            border-radius: 6px;
+            padding: 13px 14px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 10px;
+        }
+        .social-post-user {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            color: #121212;
+        }
+        .social-post-badge {
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            background-color: #e9eef3;
+            color: #2f4858;
+            font-size: 11px;
+            font-weight: 800;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+        }
+        .social-post-text {
+            font-size: 13.5px;
+            color: #2b2b2b;
+            line-height: 1.85;
+            text-align: right;
+        }
+        .social-post-time {
+            font-size: 11.5px;
+            color: #767676;
+            border-top: 1px solid #f0f0f0;
+            padding-top: 7px;
+        }
+        @media (max-width: 600px) {
+            .social-cards-pair {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* باکس برگزیده از بخش دیدگاه‌ها (اریک لیپتون) */
+        .featured-comment-box {
+            margin: 30px 0 24px 0;
+            padding: 18px 20px;
+            background-color: #f9fafb;
+            border: 1px solid #e2e6ea;
+            border-top: 2px solid #567b95;
+            border-radius: 4px;
+        }
+        .featured-comment-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            padding-bottom: 10px;
+            margin-bottom: 12px;
+            border-bottom: 1px solid #e6e6e6;
+        }
+        .featured-comment-label {
+            font-size: 13px;
+            font-weight: 900;
+            color: #121212;
+        }
+        .featured-comment-count {
+            font-size: 11.5px;
+            font-weight: 800;
+            color: #567b95;
+            background-color: #edf3f8;
+            padding: 2px 9px;
+            border-radius: 12px;
+        }
+        .featured-comment-author {
+            font-size: 14.5px;
+            font-weight: 900;
+            color: #121212;
+            margin-bottom: 2px;
+        }
+        .featured-comment-role {
+            font-size: 12px;
+            font-weight: 700;
+            color: #567b95;
+            margin-bottom: 12px;
+        }
+        .featured-comment-body p {
+            font-size: 14.5px;
+            color: #2b2b2b;
+            line-height: 1.95;
+            margin-bottom: 12px;
+            text-align: justify;
+        }
+        .featured-comment-body p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* باکس یادداشت اصالت گزارش گلهای رنگارنگ */
+        .editorial-integrity-note {
+            margin-top: 18px;
+            padding: 14px 16px;
+            background-color: #fafafa;
+            border: 1px solid #e2e2e2;
+            border-right: 3px solid #121212;
+            font-size: 13px;
+            color: #333333;
+            line-height: 1.9;
+        }
+
+        /* چیدمان ۵ خبر پیشنهادی */
+        .recommended-grid.five-items {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px 16px;
+        }
+        .recommended-grid.five-items .rec-card:last-child {
+            grid-column: span 2;
+            flex-direction: row-reverse;
+            align-items: center;
+            gap: 16px;
+            padding-top: 12px;
+            border-top: 1px solid #ececec;
+        }
+        .recommended-grid.five-items .rec-card:last-child .rec-thumb {
+            width: 170px;
+            aspect-ratio: 16 / 10;
+            flex-shrink: 0;
+        }
+        .recommended-grid.five-items .rec-card:last-child .rec-title {
+            flex: 1;
+            font-size: 15px;
+        }
+        @media (max-width: 600px) {
+            .recommended-grid.five-items {
+                grid-template-columns: 1fr;
+                gap: 13px;
+            }
+            .recommended-grid.five-items .rec-card:last-child {
+                grid-column: auto;
+                padding-top: 0;
+                border-top: none;
+                gap: 14px;
+            }
+            .recommended-grid.five-items .rec-card:last-child .rec-thumb {
+                width: 98px;
+                height: 72px;
+                aspect-ratio: auto;
+            }
+            .recommended-grid.five-items .rec-card:last-child .rec-title {
+                font-size: 14.5px;
+            }
+        }
+
+
+        /* جایگاه‌های آماده تبلیغات مرکزی (تا پیش از فعال‌سازی ads.js نامرئی می‌مانند) */
+        .ad-slot-placeholder:empty {
+            display: none;
+        }
+
+        /* بزرگ‌تر و خواناتر کردن ۵ خبر پیشنهادی */
+        .recommended-strip.rec-large {
+            margin-top: 42px;
+            padding-top: 20px;
+            border-top: 2.5px solid #121212;
+        }
+        .recommended-strip.rec-large .recommended-heading {
+            font-size: 16.5px;
+            font-weight: 900;
+            margin-bottom: 18px;
+        }
+        .recommended-strip.rec-large .recommended-grid.five-items {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px 18px;
+        }
+        .recommended-strip.rec-large .rec-card {
+            gap: 11px;
+        }
+        .recommended-strip.rec-large .rec-thumb {
+            aspect-ratio: 16 / 10;
+            border-radius: 5px;
+        }
+        .recommended-strip.rec-large .rec-title {
+            font-size: 15.5px;
+            font-weight: 800;
+            line-height: 1.65;
+        }
+        .recommended-strip.rec-large .recommended-grid.five-items .rec-card:last-child {
+            grid-column: span 2;
+            flex-direction: row-reverse;
+            align-items: center;
+            gap: 18px;
+            padding-top: 16px;
+            border-top: 1px solid #e6e6e6;
+        }
+        .recommended-strip.rec-large .recommended-grid.five-items .rec-card:last-child .rec-thumb {
+            width: 210px;
+            aspect-ratio: 16 / 10;
+        }
+        .recommended-strip.rec-large .recommended-grid.five-items .rec-card:last-child .rec-title {
+            font-size: 16.5px;
+        }
+        @media (max-width: 600px) {
+            .recommended-strip.rec-large .recommended-grid.five-items {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+            .recommended-strip.rec-large .rec-card {
+                flex-direction: row-reverse;
+                align-items: center;
+                gap: 14px;
+                padding-bottom: 15px;
+                border-bottom: 1px solid #ececec;
+            }
+            .recommended-strip.rec-large .rec-card:last-child {
+                grid-column: auto;
+                padding-top: 0;
+                border-top: none;
+                border-bottom: none;
+                padding-bottom: 0;
+            }
+            .recommended-strip.rec-large .rec-thumb,
+            .recommended-strip.rec-large .recommended-grid.five-items .rec-card:last-child .rec-thumb {
+                width: 112px;
+                height: 82px;
+                aspect-ratio: auto;
+                flex-shrink: 0;
+            }
+            .recommended-strip.rec-large .rec-title,
+            .recommended-strip.rec-large .recommended-grid.five-items .rec-card:last-child .rec-title {
+                font-size: 15px;
+                line-height: 1.62;
+            }
+        }
+
+        /* بخش چند خبر از جهان این هفته */
+        .world-week-box {
+            margin-top: 38px;
+            padding-top: 20px;
+            border-top: 2px solid #121212;
+            text-align: right;
+        }
+        .world-week-head {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 16px;
+        }
+        .world-week-title {
+            font-size: 16.5px;
+            font-weight: 900;
+            color: #121212;
+        }
+        .world-week-more {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #567b95;
+        }
+        .world-week-more:hover {
+            text-decoration: underline;
+        }
+        .world-week-list {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+        .world-week-item {
+            padding: 13px 15px;
+            background-color: #fafafa;
+            border: 1px solid #e6e6e6;
+            border-right: 3px solid #121212;
+            border-radius: 4px;
+        }
+        .world-week-kicker {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 800;
+            color: #567b95;
+            margin-bottom: 4px;
+        }
+        .world-week-item-title {
+            font-size: 15px;
+            font-weight: 800;
+            color: #121212;
+            line-height: 1.55;
+            margin-bottom: 4px;
+        }
+        .world-week-item-desc {
+            font-size: 13.5px;
+            color: #4f4f4f;
+            line-height: 1.8;
+        }
+
+
+        /* بهینه‌سازی نمایش تصویر اصلی و متن در موبایل و دسکتاپ */
+        .article-figure img {
+            width: 100%;
+            height: auto;
+            max-height: 520px;
+            object-fit: cover;
+            border-radius: 4px;
+            border: 1px solid #ececec;
+        }
+        @media (max-width: 600px) {
+            .article-figure {
+                margin: 0 -4px 20px -4px;
+            }
+            .article-figure img {
+                max-height: 360px;
+                border-radius: 3px;
+            }
+            .article-body h2 {
+                font-size: 18.5px;
+                margin: 24px 0 12px 0;
+            }
+        }
+
+
+        /* ========================================== */
+        /* بخش گسترده پایین خبر (الگوی ۲ستونه دسکتاپ + موبایل 23676.jpg) */
+        /* ========================================== */
+        .editorial-discovery-wrap {
+            max-width: 1120px;
+            width: 100%;
+            margin: 12px auto 44px auto;
+            padding: 0 18px;
+        }
+        .editorial-discovery-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 315px;
+            gap: 34px;
+            align-items: start;
+            padding-top: 22px;
+            border-top: 2px solid #121212;
+        }
+        .disc-main-col {
+            min-width: 0;
+        }
+        .disc-side-col {
+            min-width: 0;
+            padding-right: 26px;
+            border-right: 1px solid #e2e2e2;
+        }
+        .disc-section-head {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 10px;
+            margin-bottom: 18px;
+        }
+        .disc-section-title {
+            font-size: 16px;
+            font-weight: 900;
+            color: #121212;
+        }
+        .disc-section-link {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #567b95;
+            white-space: nowrap;
+        }
+        .disc-section-link:hover {
+            text-decoration: underline;
+        }
+        .disc-cards-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px 22px;
+        }
+        .disc-photo-card {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            text-align: right;
+            transition: opacity 0.2s ease;
+        }
+        .disc-photo-card:hover {
+            opacity: 0.8;
+        }
+        .disc-card-img-box {
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            overflow: hidden;
+            background-color: #f2f2f2;
+            border: 1px solid #ececec;
+        }
+        .disc-card-img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.35s ease;
+        }
+        .disc-photo-card:hover .disc-card-img-box img {
+            transform: scale(1.025);
+        }
+        .disc-card-title {
+            font-family: 'Vazirmatn', 'IRANSans', Georgia, serif;
+            font-size: 16px;
+            font-weight: 800;
+            color: #121212;
+            line-height: 1.58;
+        }
+        .disc-card-meta {
+            font-size: 11.5px;
+            color: #767676;
+            font-weight: 600;
+            margin-top: -4px;
+        }
+        .disc-editors-block {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #d8d8d8;
+        }
+        .disc-trending-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+        }
+        .disc-trending-item {
+            padding: 13px 0;
+            border-top: 1px solid #e6e6e6;
+            text-align: right;
+        }
+        .disc-trending-item:first-child {
+            border-top: 1px solid #d4d4d4;
+        }
+        .disc-trending-link {
+            display: block;
+            transition: opacity 0.2s ease;
+        }
+        .disc-trending-link:hover {
+            opacity: 0.72;
+        }
+        .disc-trending-kicker {
+            display: block;
+            font-size: 11px;
+            font-weight: 800;
+            color: #567b95;
+            margin-bottom: 3px;
+        }
+        .disc-trending-headline {
+            font-size: 14.5px;
+            font-weight: 700;
+            color: #121212;
+            line-height: 1.65;
+        }
+        @media (max-width: 900px) {
+            .editorial-discovery-grid {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+            .disc-side-col {
+                padding-right: 0;
+                border-right: none;
+                padding-top: 22px;
+                border-top: 2px solid #121212;
+            }
+        }
+        @media (max-width: 560px) {
+            .editorial-discovery-wrap {
+                padding: 0 15px;
+            }
+            .disc-cards-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .disc-card-img-box {
+                aspect-ratio: 16 / 10;
+            }
+            .disc-card-title {
+                font-size: 15.5px;
+            }
+            .disc-trending-headline {
+                font-size: 14.5px;
+            }
+        }
+
+
+        /* ========================================== */
+        /* ابعاد تمام‌عرض (فول) در دسکتاپ + بهینه در موبایل */
+        /* ========================================== */
+        .nyt-header-inner,
+        .nyt-double-rule,
+        .article-container,
+        .editorial-discovery-wrap,
+        .footer-inner {
+            max-width: 100%;
+            width: 100%;
+            padding-left: 34px;
+            padding-right: 34px;
+        }
+        .article-figure img,
+        .article-inline-figure img {
+            width: 100%;
+            height: auto;
+            max-height: 620px;
+            object-fit: cover;
+            border-radius: 4px;
+            border: 1px solid #ececec;
+        }
+        .article-headline {
+            font-size: 36px;
+            line-height: 1.38;
+        }
+        .article-summary {
+            font-size: 18.5px;
+            line-height: 1.85;
+        }
+        .article-body {
+            font-size: 17px;
+            line-height: 2.1;
+        }
+        .article-byline-names-only {
+            padding: 12px 0 14px 0;
+            margin: 8px 0 24px 0;
+            border-top: 1px solid #e6e6e6;
+            border-bottom: 1px solid #e6e6e6;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+        .article-byline-names-only .byline-fa {
+            font-size: 15.5px;
+            font-weight: 800;
+            color: #121212;
+        }
+        .article-byline-names-only .byline-en {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+            font-size: 12.5px;
+            font-weight: 600;
+            color: #5a5a5a;
+            direction: ltr;
+            text-align: right;
+        }
+        @media (max-width: 959px) {
+            .nyt-header-inner,
+            .nyt-double-rule,
+            .article-container,
+            .editorial-discovery-wrap,
+            .footer-inner {
+                padding-left: 16px;
+                padding-right: 16px;
+            }
+            .article-headline {
+                font-size: 25px;
+            }
+            .article-summary {
+                font-size: 15.5px;
+            }
+            .article-body {
+                font-size: 15.5px;
+                line-height: 2;
+            }
+            .article-figure img,
+            .article-inline-figure img {
+                max-height: 380px;
+            }
+        }
+
+
+        .editorial-art-hero {
+            margin: 0 auto 24px auto;
+            max-width: 820px;
+            text-align: center;
+        }
+        .editorial-art-hero img {
+            width: 100%;
+            height: auto;
+            max-height: 680px;
+            object-fit: contain;
+            background-color: #f6f6f6;
+            border-radius: 4px;
+            border: 1px solid #eaeaea;
+            display: block;
+            margin: 0 auto;
+        }
+        .editorial-art-hero .article-caption {
+            text-align: right;
+            margin-top: 8px;
+        }
+        .article-kicker.breaking {
+            color: #c02828;
+            font-weight: 900;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .article-kicker.breaking::before {
+            content: '';
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background-color: #c02828;
+            display: inline-block;
+        }
+
+        /* فوتر مینیمال سفید */
+        footer {
+            background-color: #ffffff;
+            border-top: 3px double #d5d5d5;
+            padding: 28px 16px 24px 16px;
+            margin-top: auto;
+        }
+        .footer-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .footer-brand {
+            text-align: center;
+            font-size: 19px;
+            font-weight: 900;
+            color: #000000;
+            margin-bottom: 16px;
+        }
+        .footer-row {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 14px 24px;
+            margin-bottom: 18px;
+        }
+        .footer-row a {
+            color: #555555;
+            font-size: 12px;
+            white-space: nowrap;
+        }
+        .footer-row a:hover {
+            color: #000000;
+            text-decoration: underline;
+        }
+        .footer-row a.about-link {
+            font-weight: 700;
+            color: var(--ink);
+        }
+        .footer-copyright {
+            text-align: center;
+            color: var(--light-muted);
+            font-size: 11px;
+            line-height: 2;
+            padding-top: 14px;
+            border-top: 1px solid #ececec;
+        }
+
+        @media (max-width: 600px) {
+            .masthead-row {
+                grid-template-columns: 38px 1fr 38px;
+                padding: 10px 0 9px 0;
+            }
+            .masthead-logo {
+                width: 32px;
+                height: 32px;
+            }
+            .masthead-title {
+                font-size: 20px;
+            }
+            .article-container {
+                margin: 22px auto 40px auto;
+                padding: 0 16px;
+            }
+            .article-headline {
+                font-size: 24px;
+            }
+            .article-summary {
+                font-size: 15px;
+            }
+            .article-body {
+                font-size: 15.5px;
+                line-height: 1.98;
+            }
+            .article-body p {
+                text-align: right;
+            }
+        }
+    </style>
+    <script>
+        function tryNextImg(img) {
+            const base = img.getAttribute('data-base');
+            const dir = img.getAttribute('data-dir') || '../products/';
+            const altBases = (img.getAttribute('data-alt-bases') || '').split(',').map(s => s.trim()).filter(Boolean);
+            const hideFig = img.getAttribute('data-hide-figure') === '1';
+            if (!base) {
+                if (hideFig && img.closest('figure')) img.closest('figure').style.display = 'none';
+                else img.style.display = 'none';
+                return;
+            }
+            const exts = ['.jpg', '.jpeg', '.png', '.webp', '.JPG', '.JPEG', '.PNG'];
+            const capBase = base.charAt(0).toUpperCase() + base.slice(1);
+            const candidates = [];
+            exts.slice(1).forEach(ext => candidates.push(dir + base + ext));
+            candidates.push(dir + capBase + '.jpg', dir + capBase + '.jpeg', dir + capBase + '.png');
+            altBases.forEach((ab) => {
+                const capAb = ab.charAt(0).toUpperCase() + ab.slice(1);
+                exts.forEach(ext => candidates.push(dir + ab + ext));
+                candidates.push(dir + capAb + '.jpg', dir + capAb + '.jpeg', dir + capAb + '.png');
+            });
+            candidates.push('../' + base + '.jpg', '../' + base + '.jpeg', '../' + base + '.png');
+            let step = parseInt(img.getAttribute('data-try') || '0', 10);
+            if (step < candidates.length) {
+                img.setAttribute('data-try', String(step + 1));
+                img.src = candidates[step];
+            } else {
+                img.onerror = null;
+                if (hideFig && img.closest('figure')) img.closest('figure').style.display = 'none';
+                else img.style.display = 'none';
+            }
+        }
+        window.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('img[data-base]').forEach(function(img) {
+                if (img.complete && img.naturalWidth === 0) tryNextImg(img);
+            });
+        });
+        function tryAuthorImg(img) {
+            const code = img.getAttribute('data-author');
+            if (!code) { img.style.display = 'none'; return; }
+            const up = code.toUpperCase();
+            const cap = code.charAt(0).toUpperCase() + code.slice(1);
+            const dirs = ['../products%201/', '../products1/', '../products-1/', '../products/'];
+            const exts = ['.jpg', '.jpeg', '.png', '.webp', '.JPG', '.JPEG', '.PNG'];
+            const candidates = [];
+            dirs.forEach((d, di) => {
+                exts.forEach((e, ei) => {
+                    if (di === 0 && ei === 0) return;
+                    candidates.push(d + code + e);
+                });
+                candidates.push(d + up + '.jpg', d + up + '.png', d + cap + '.jpg', d + cap + '.png');
+            });
+            let step = parseInt(img.getAttribute('data-try') || '0', 10);
+            if (step < candidates.length) {
+                img.setAttribute('data-try', String(step + 1));
+                img.src = candidates[step];
+            } else {
+                img.onerror = null;
+                img.style.display = 'none';
+            }
+        }
+        window.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('img[data-author]').forEach(function(img) {
+                if (img.complete && img.naturalWidth === 0) tryAuthorImg(img);
+            });
+        });
+    </script>
+</head>
+<body>
+
+    <!-- هدر سایت -->
+    <header class="nyt-header">
+        <div class="nyt-header-inner">
+            <div class="masthead-row">
+                <button type="button" class="menu-trigger" id="menuBtn" onclick="openDrawer()" aria-label="باز کردن منو">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <a href="../index.html" class="masthead-center">
+                    <img src="../products/logo.png" alt="لوگو گلهای رنگارنگ" class="masthead-logo" onerror="this.style.display='none';">
+                    <span class="masthead-title">گُـلـهاےِ رَنگـارَنـگـــ</span>
+                </a>
+
+                <div aria-hidden="true"></div>
+            </div>
+
+            <div class="subbar-row">
+                <a href="../index.html" class="back-pill">← صفحه اصلی</a>
+                <div class="nyt-live-date" id="nytLiveDate" dir="ltr">Thursday, December 24, 2026</div>
+            </div>
+        </div>
+    </header>
+    <div class="nyt-double-rule" aria-hidden="true"></div>
+
+    <!-- منوی کشویی سمت راست -->
+    <div class="drawer-backdrop" id="drawerBackdrop" onclick="closeDrawer()"></div>
+    <aside class="nav-drawer" id="navDrawer" aria-label="منوی بخش‌ها">
+        <div class="drawer-head">
+            <div class="drawer-brand-wrap">
+                <img src="../products/logo.png" alt="لوگو گلهای رنگارنگ" class="drawer-logo" onerror="this.style.display='none';">
+                <span class="drawer-brand">گُـلـهاےِ رَنگـارَنـگـــ</span>
+            </div>
+            <button type="button" class="drawer-close" onclick="closeDrawer()" aria-label="بستن منو">×</button>
+        </div>
+
+        <div class="drawer-scroll">
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">آمریکا</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/us-news.html">اخبار آمریکا</a>
+                        <a href="../sections/government.html">دولت</a>
+                        <a href="../sections/elections.html">انتخابات</a>
+                        <a href="../sections/society.html">جامعه</a>
+                        <a href="../LASVENTRAS/index.html" class="active-link">اخبار ایالت لاسونتراس</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">جهان</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/world-news.html">اخبار کشورهای جهان</a>
+                        <a href="../sections/international.html">روابط بین‌الملل</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">اقتصاد و تجارت</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/economy.html">اقتصاد</a>
+                        <a href="../sections/markets.html">بازارهای مالی</a>
+                        <a href="../sections/companies.html">شرکت‌ها</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">هنر</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/arts.html">هنر</a>
+                        <a href="../sections/cinema.html">سینما</a>
+                        <a href="../sections/music.html">موسیقی</a>
+                        <a href="../sections/culture.html">فرهنگ</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">سبک زندگی</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/lifestyle.html">سبک زندگی</a>
+                        <a href="../sections/travel.html">سفر</a>
+                        <a href="../sections/fashion.html">مد</a>
+                        <a href="../sections/health.html">سلامت</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">دیدگاه‌ها</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/opinion.html">دیدگاه‌ها</a>
+                        <a href="../sections/notes.html">یادداشت‌ها</a>
+                        <a href="../sections/editorials.html">سرمقاله‌ها</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">برنامه‌ها</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/video-shows.html">برنامه‌های ویدیویی</a>
+                        <a href="../sections/interviews.html">مصاحبه‌ها</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">بازی و سرگرمی</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../games/index.html">بازی‌ها</a>
+                        <a href="../sections/entertainment.html">سرگرمی</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">آشپزی</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/food.html">غذا</a>
+                        <a href="../sections/cooking.html">آشپزی</a>
+                        <a href="../sections/recipes.html">دستور پخت</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">بررسی محصولات</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/reviews.html">بررسی محصولات</a>
+                        <a href="../sections/products-guide.html">معرفی محصولات</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">ورزش</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/sports.html">ورزش</a>
+                        <a href="../sections/matches.html">پوشش مسابقات</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- بدنه اصلی خبر -->
+    <main class="article-container">
+        <article>
+            <div class="article-kicker">فرهنگ و سبک زندگی • نقد فیلم</div>
+
+            <h1 class="article-headline">آخرین انتخاب‌شدۀ زمین بازی</h1>
+
+            <p class="article-summary">فیلم «آقای بی‌اهمیت» بر پایه زندگی واقعی جان تاگل ساخته شده است؛ بازیکن فوتبال آمریکایی که آخرین انتخاب درفت لیگ بود و در ۲۵ سالگی درگذشت.</p>
+            <div class="article-read-time">۲ دقیقه مطالعه</div>
+
+            <!-- عکس اصلی: 78.jpg در پوشه products -->
+            <figure class="article-figure">
+                <img src="../products/78.jpg" data-base="78" data-dir="../products/" alt="آخرین انتخاب‌شدۀ زمین بازی" onerror="tryNextImg(this)">
+                <figcaption class="article-caption">
+                    صحنه‌ای از فیلم «آقای بی‌اهمیت»؛ روایتی صمیمی و انسانی از زندگی کوتاه اما الهام‌بخش جان تاگل در لیگ فوتبال آمریکایی.
+                    <span class="article-credit">گلهای رنگارنگ</span>
+                </figcaption>
+            </figure>
+
+            <!-- بخش نویسنده -->
+            <div class="author-byline-block">
+                <div class="author-single-row">
+                    <div class="author-avatar-circle">
+                        <span class="author-avatar-fallback" aria-hidden="true">آ‌ک</span>
+                        <img src="../products%201/ak.jpg" data-author="ak" alt="آرش کامرانی" onerror="tryAuthorImg(this)">
+                    </div>
+                    <div>
+                        <div class="author-byline-names"><span>آرش کامرانی</span></div>
+                        <div class="author-byline-date">۲۴ دسامبر ۲۰۲۶</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="article-body" data-ad-interval="3">
+                <p>در مراسم سالانه درفت لیگ فوتبال آمریکایی (NFL)، وقتی پس از چند روز پرهیجان و صدها انتخاب سرانجام نام آخرین بازیکن خوانده می‌شود، سنتی نیم‌قرنه و آمیخته با شوخی به او لقبی طعنه‌آمیز می‌دهد: «آقای بی‌اهمیت» (Mr. Irrelevant). لقبی که قرار است یادآوری کند شانس چنین بازیکنی برای ماندن در ترکیب تیم‌های حرفه‌ای تقریباً نزدیک به صفر است.</p>
+                <p>فیلم سینمایی «آقای بی‌اهمیت» که بر اساس زندگی واقعی جان تاگل — آخرین بازیکن انتخاب‌شده در درفت سال ۱۹۸۳ توسط تیم نیویورک جاینتز که در ۲۵ سالگی بر اثر سرطان درگذشت — ساخته شده، از همین تضاد تلخ و انسانی آغاز می‌شود: چگونه بازیکنی که نامش را با شوخی «بی‌اهمیت» گذاشتند، به یکی از الهام‌بخش‌ترین و ماندگارترین چهره‌ها در تاریخ یک باشگاه بزرگ تبدیل شد؟</p>
+                <p>درام‌های ورزشی هالیوودی معمولاً مسیر آشنا و قابل پیش‌بینی دارند: تمرین‌های طاقت‌فرسا در سپیده‌دم، مربی بدخلق اما خوش‌قلب، سقوط در میانه راه و پیروزی دراماتیک در ثانیه آخر مسابقه فینال. جذابیت «آقای بی‌اهمیت» در آن است که به دلیل واقعیت تلخ زندگی جان تاگل، نمی‌تواند به آن پایان کلیشه‌ای پناه ببرد — و همین محدودیت، فیلم را به تجربه‌ای بسیار عمیق‌تر و تأثیرگذارتر تبدیل کرده است.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ads.js) -->
+                <aside data-ad-slot="slot1" class="ad-slot-placeholder"></aside>
+                <h2>پرتره‌ای گرم از جوانی که هیچ‌کس روی او حساب نمی‌کرد</h2>
+                <p>فیلم کار خود را در فضای پرنور و صمیمی کالیفرنیای اوایل دهه ۱۹۸۰ آغاز می‌کند؛ جایی که جان تاگل پس از درخشش در دانشگاه کالیفرنیا در انتظار تماسی است که شاید هرگز از راه نرسد. فیلم‌نامه با حوصله و بدون عجله، شخصیت جان را نه به عنوان یک قهرمان بی‌نقص و اسطوره‌ای، بلکه به عنوان جوانی خوش‌رو، فروتن، کمی خجالتی اما سرشار از پشتکار ترسیم می‌کند.</p>
+                <p>بازیگر نقش اول فیلم با لبخندی صمیمی و انرژی بدنی باورپذیر، قلب تپنده کل اثر است. در صحنه‌ای که نام او به عنوان آخرین انتخاب تمام لیگ اعلام می‌شود، دوربین به جای تمرکز بر هیاهوی تالار، روی چهره او مکث می‌کند؛ ترکیبی ظریف از آسودگی خاطر، غرور زخمی و عزمی آرام که همان لحظه تماشاگر را با او همراه می‌سازد.</p>
+                <p>مراسم طنزآمیز استقبال از «آقای بی‌اهمیت» در نیوپورت بیچ — با رژه، شوخی‌های مطبوعاتی و تی‌شرت‌های کنایه‌آمیز — یکی از درخشان‌ترین فصل‌های نیمه نخست فیلم است. کارگردان به خوبی نشان می‌دهد که جان چگونه به جای دلخوری از این لقب، آن را با شوخ‌طبعی می‌پذیرد و از آن سوختی برای تمرین‌های سخت‌تر در اردوی تابستانی جاینتز می‌سازد.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ads.js) -->
+                <aside data-ad-slot="slot2" class="ad-slot-placeholder"></aside>
+                <p>این تضاد میان شادیِ بی‌تکلفِ تابستان کالیفرنیا و فشار خردکننده لیگ حرفه‌ای در نیوجرسی، ریتم دراماتیک هوشمندانه‌ای به یک‌سوم اول فیلم می‌بخشد و بیننده را برای تغییر لحن بعدی آماده می‌کند.</p>
+                <h2>درون رختکن بی‌رحم فوتبال حرفه‌ای</h2>
+                <p>وقتی جان وارد اردوی تمرینی تیم نیویورک جاینتز به مربیگری بیل پارسلز می‌شود، لحن فیلم به‌درستی از گرمای آفتابی کالیفرنیا به فضای خاکستری، سخت و بی‌رحم ورزش حرفه‌ای تغییر می‌کند. در اینجا هیچ‌کس به شوخی‌های رسانه‌ای اهمیت نمی‌دهد؛ هر روز تمرین، نبردی واقعی برای بقا در فهرست نهایی تیم است.</p>
+                <p>بخش‌های مربوط به تمرینات میدانی و برخوردهای فیزیکی با فیلم‌برداری نزدیک و تدوینی پرشتاب اجرا شده‌اند که خشونت، خستگی و سرعت واقعی فوتبال آمریکایی را به تماشاگر منتقل می‌کنند. ما می‌بینیم که جان نه سریع‌ترین بازیکن زمین است و نه قوی‌ترین آن‌ها، اما در بازی‌های تیم‌های ویژه هر بار با تمام وجود خودش را در مسیر تکل‌های سنگین قرار می‌دهد.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ads.js) -->
+                <aside data-ad-slot="slot3" class="ad-slot-placeholder"></aside>
+                <p>رابطه تدریجی او با هم‌تیمی‌های ستاره و مربیان بدبین، بدون اغراق سانتی‌مانتال شکل می‌گیرد. یک نگاه کوتاهِ تأیید از سوی مربی یا شوخی رختکنی پس از یک بازی سخت، بیش از هر سخنرانی طولانی و شعاری به تماشاگر نشان می‌دهد که «آقای بی‌اهمیت» چگونه احترام یک رختکن کامل را به دست آورد.</p>
+                <p>تأکید فیلم بر جزئیات زندگی روزمره دهه ۱۹۸۰ — از لباس‌ها و خودروهای کلاسیک گرفته تا اخبار تلویزیونی و نبود شبکه‌های اجتماعی — به اثر اصالتی ملموس بخشیده و حس نوستالژی صادقانه‌ای ایجاد می‌کند که هرگز مصنوعی به نظر نمی‌رسد.</p>
+                <p>حضور شخصیت بیل پارسلز — یکی از سرسخت‌ترین مربیان تاریخ فوتبال آمریکایی — در فیلم با هوشمندی کنترل شده است؛ مربی‌ای که کمتر لبخند می‌زند اما وقتی در لحظه‌ای کلیدی پشت بازیکن شماره ۳۸ خود می‌ایستد، سنگینی تصمیمش در کل سالن حس می‌شود.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ads.js) -->
+                <aside data-ad-slot="slot4" class="ad-slot-placeholder"></aside>
+                <h2>چرخش ناگهانی داستان؛ از میدان مسابقه تا اتاق بیمارستان</h2>
+                <p>نیمه دوم فیلم زمانی که جان پس از یک فصل درخشان و انتخاب شدن به عنوان بهترین بازیکن تیم‌های ویژه باشگاه، ناگهان با تشخیص سرطان تهاجمی روبه‌رو می‌شود، آزمونی بزرگ برای کارگردان و فیلم‌نامه‌نویس است. در چنین بزنگاه‌هایی، بسیاری از فیلم‌های زندگینامه‌ای به دام ملودرام اشک‌آور و موسیقی‌های سنگین می‌افتند.</p>
+                <p>خوشبختانه «آقای بی‌اهمیت» در بیشتر لحظات از این تله می‌گریزد. فیلم به جای تقدیس مصنوعی رنج، بر جزئیات انسانی تمرکز می‌کند: خشم آرامِ جوانی ۲۴ ساله که بدنش — همان ابزاری که تمام عمر برای ساختنش جنگیده بود — ناگهان به او خیانت کرده است، و تلاش مداومش برای اینکه همچنان روحیه خانواده و هم‌تیمی‌هایش را بالا نگه دارد.</p>
+                <p>صحنه‌های دیدار اعضای تیم جاینتز و مربیان در کنار تخت بیمارستان از به‌یادماندنی‌ترین بخش‌های فیلم هستند. در اینجا فیلم یادآور می‌شود که چرا ورزش، در بهترین حالت خود، فراتر از جدول امتیازات و قراردادهای میلیون‌دلاری است؛ پیوندی برادرانه که در سخت‌ترین روزهای زندگی معنا پیدا می‌کند.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ads.js) -->
+                <aside data-ad-slot="slot1" class="ad-slot-placeholder"></aside>
+                <p>یکی از تصمیم‌های درست فیلم‌نامه، پرداختن واقعی به نقش خانواده جان — به‌ویژه والدین و شریک زندگی‌اش — است که در بسیاری از درام‌های ورزشی تنها به عنوان تماشاگران نگران روی سکوها نمایش داده می‌شوند، اما در اینجا بار عاطفی واقعی داستان را بر دوش می‌کشند.</p>
+                <p>در یکی از بهترین سکانس‌های آرام فیلم، جان در حالی که دیگر توان دویدن در زمین را ندارد، بازی هم‌تیمی‌هایش را از تلویزیون اتاق بیمارستان تماشا می‌کند و همچنان مانند یک مربی جزئیات تاکتیکی را تحلیل می‌کند — لحظه‌ای کوتاه که روحیه شکست‌ناپذیر او را بدون یک کلمه شعار خلاصه می‌کند.</p>
+                <!-- عکس میانی داخل خبر: 81.jpg در پوشه products -->
+                <figure class="article-inline-figure">
+                    <img src="../products/81.jpg" data-base="81" data-dir="../products/" data-hide-figure="1" alt="نمایی از زمین مسابقه فوتبال آمریکایی در نور عصرگاهی" onerror="tryNextImg(this)">
+                    <figcaption class="article-caption">
+                        فیلم «آقای بی‌اهمیت» داستان واقعی جان تاگل را از آخرین انتخاب درفت ۱۹۸۳ تا میراث ماندگارش در رختکن نیویورک جاینتز روایت می‌کند.
+                        <span class="article-credit">آرشیو سینما گلهای رنگارنگ</span>
+                    </figcaption>
+                </figure>
+                <h2>نقاط قوت و ضعف در اجرا و کارگردانی</h2>
+                <p>با وجود قلب تپنده و بازی‌های صادقانه، «آقای بی‌اهمیت» فیلم بی‌نقصی نیست. در یک‌سوم میانی، فیلم‌نامه گاهی برای پوشش دادن تمام رویدادهای فصل ۱۹۸۳ کمی شتاب‌زده عمل می‌کند و چند شخصیت فرعی در رختکن فرصت کافی برای رشد پیدا نمی‌کنند.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ads.js) -->
+                <aside data-ad-slot="slot2" class="ad-slot-placeholder"></aside>
+                <p>همچنین در دو یا سه صحنه پایانی، موسیقی متن کمی بیش از حد به تماشاگر یادآوری می‌کند که چه زمانی باید متأثر شود؛ در حالی که بازی خاموش و چشم‌های بازیگر اصلی به تنهایی برای انتقال اندوه و شکوه آن لحظات کاملاً کافی است.</p>
+                <p>با این حال، همین صداقت و بی‌ادعاییِ ساختار کلاسیک فیلم، در روزگاری که بسیاری از آثار سینمایی درگیر طعنه‌زدن‌های سرد و پیچیدگی‌های تصنعی هستند، نوعی تازگی دلنشین دارد.</p>
+                <p>فیلم‌برداری با نورهای گرم طلایی در صحنه‌های کالیفرنیا و رنگ‌های سرد و پاییزی در استادیوم‌های شرق آمریکا، بدون آنکه خودنمایی کند، سفر درونی شخصیت اصلی را به خوبی همراهی می‌کند.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ads.js) -->
+                <aside data-ad-slot="slot3" class="ad-slot-placeholder"></aside>
+                <p>تدوین صحنه‌های مسابقه نیز شایسته تحسین است؛ حتی تماشاگری که کوچک‌ترین آشنایی با قوانین فوتبال آمریکایی ندارد، به‌سادگی متوجه اهمیت هر حرکت، هر تکل و هر فرصت کوچکی می‌شود که جان تاگل برای اثبات خود به دست می‌آورد.</p>
+                <h2>معنای واقعی «بی‌اهمیت نبودن»</h2>
+                <p>در پایان فیلم، زمانی که تیتراژ با تصاویر و یادبودهای واقعی جان تاگل و میراث او در تیم جاینتز همراه می‌شود — تیمی که سال‌ها بعد نیز پیراهن و یاد او را در مسیر قهرمانی سوپربول زنده نگه داشت — تماشاگر معنای واقعی عنوان طنزآمیز فیلم را با تمام وجود حس می‌کند.</p>
+                <p>فیلم به ما یادآوری می‌کند که ارزش یک زندگی و اثرگذاری یک انسان را نه با طول عمرش می‌سنجند و نه با رتبه‌ای که دیگران در آغاز مسیر برایش تعیین می‌کنند. جان تاگل تنها یک فصل کوتاه در لیگ حرفه‌ای بازی کرد و در ۲۵ سالگی چشم از جهان فروبست، اما ردپایی که در قلب هم‌تیمی‌هایش گذاشت از بسیاری از ستاره‌های پرآوازه ماندگارتر بود.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ads.js) -->
+                <aside data-ad-slot="slot4" class="ad-slot-placeholder"></aside>
+                <p>این پیام ممکن است روی کاغذ ساده یا حتی آشنا به نظر برسد، اما به لطف اجرای متواضعانه، فیلم‌نامه‌ای که به قهرمان خود احترام می‌گذارد و پرهیز از شعارزدگی بیش از حد، در پایان سالن سینما را در سکوتی پرمعنا فرو می‌برد.</p>
+                <p>«آقای بی‌اهمیت» شاید در فصل جوایز اسکار نتواند با غول‌های پرهزینه رقابت کند، اما از آن دست فیلم‌های انسانی و شریفی است که تماشاگران پس از خروج از سالن آن را به دوستان و خانواده خود پیشنهاد می‌دهند.</p>
+                <p>در میان هیاهوی اکران‌های پایان سال ۲۰۲۶ — از دنباله‌های عظیم ابرقهرمانی گرفته تا اکشن‌های پرسرعت — این درام جمع‌وجور و صمیمی یادآوری خوشایندی است از قدرت یک داستان واقعی که با دلسوزی و دقت روایت شده باشد.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ads.js) -->
+                <aside data-ad-slot="slot1" class="ad-slot-placeholder"></aside>
+                <p>اگر به دنبال اثری هستید که هم هیجان واقعی ورزش را داشته باشد و هم نگاهی شریف و بی‌تکلف به دوستی، شجاعت و گذرا بودن عمر بیندازد، «آقای بی‌اهمیت» کاملاً ارزش تماشا روی پرده سینما را دارد.</p>
+                <p>جان تاگل شاید آخرین نفری بود که در آن شب بهاری سال ۱۹۸۳ نامش خوانده شد، اما این فیلم با احترام و گرمای فراوان تضمین می‌کند که داستان او آخرین داستانی نباشد که از یادها می‌رود.</p>
+                <p>در نهایت، بزرگ‌ترین پیروزی فیلم آن است که لقب طعنه‌آمیز «آقای بی‌اهمیت» را به مدالی از افتخار و انسانیت تبدیل می‌کند؛ مدالی که هیچ جدول آمار و رتبه‌بندی ورزشی قادر به اندازه‌گیری ارزش آن نیست.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ads.js) -->
+                <aside data-ad-slot="slot2" class="ad-slot-placeholder"></aside>
+                <p>وقتی چراغ‌های سالن روشن می‌شود، آنچه در ذهن باقی می‌ماند نه نتیجه یک مسابقه قدیمی، بلکه چهره جوانی است که به همه آموخت چگونه می‌توان حتی در کوتاه‌ترین فرصت ممکن، تا آخرین ثانیه با تمام قلب بازی کرد.</p>
+                <p>به همین دلیل، «آقای بی‌اهمیت» با وجود کاستی‌های کوچک فیلم‌نامه‌ای، یکی از صمیمی‌ترین و اثرگذارترین درام‌های ورزشی امسال است.</p>
+                <p>اثری که ثابت می‌کند گاهی کوچک‌ترین و بی‌ادعاترین داستان‌های واقعی، بلندترین پژواک را در دل تماشاگر بر جای می‌گذارند.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ads.js) -->
+                <aside data-ad-slot="slot3" class="ad-slot-placeholder"></aside>
+                <p>تماشای این فیلم به ویژه برای علاقه‌مندان سینمای زندگینامه‌ای و داستان‌های الهام‌بخش ورزشی، تجربه‌ای گرم، صادقانه و فراموش‌نشدنی خواهد بود.</p>
+                <p>و شاید بهترین ستایش از این فیلم همین باشد که پس از پایان آن، نام جان تاگل دیگر برای هیچ بیننده‌ای یادآور «بی‌اهمیتی» نخواهد بود.</p>
+            </div>
+
+            <div class="article-contributors">
+                <p><strong>آرش کامرانی</strong> منتقد سینما، تلویزیون و پژوهشگر هنر در تحریریه گلهای رنگارنگ است.</p>
+            </div>
+        </article>
+    </main>
+
+    <!-- بخش گسترده اخبار پیشنهادی + منتخب سردبیران + اخبار جهان هفته -->
+    <section class="editorial-discovery-wrap" aria-label="اخبار پیشنهادی و اخبار جهان این هفته">
+        <div class="editorial-discovery-grid">
+            <div class="disc-main-col">
+                <div class="disc-section-head">
+                    <h2 class="disc-section-title">بیشتر در فرهنگ و سبک زندگی</h2>
+                    <a href="../sections/culture.html" class="disc-section-link">آرشیو فرهنگ و سبک زندگی ←</a>
+                </div>
+
+                <div class="disc-cards-grid">
+                    <a href="news57.html" class="disc-photo-card">
+                        <div class="disc-card-img-box">
+                            <img src="../products/73.jpg" data-base="73" data-dir="../products/" alt="خانه‌ای که برای بازسازی کوبیده شد، بزرگ و کوچک و دوباره بزرگ شد" onerror="tryNextImg(this)">
+                        </div>
+                        <div class="disc-card-title">خانه‌ای که برای بازسازی کوبیده شد، بزرگ و کوچک و دوباره بزرگ شد</div>
+                        <span class="disc-card-meta">۵ دقیقه مطالعه</span>
+                    </a>
+
+                    <a href="news58.html" class="disc-photo-card">
+                        <div class="disc-card-img-box">
+                            <img src="../products/76.jpg" data-base="76" data-dir="../products/" alt="هرآنچه باید درباره سریال «هری‌پاتر» بدانید" onerror="tryNextImg(this)">
+                        </div>
+                        <div class="disc-card-title">هرآنچه باید درباره سریال «هری‌پاتر» بدانید</div>
+                        <span class="disc-card-meta">۳ دقیقه مطالعه</span>
+                    </a>
+
+                    <a href="news59.html" class="disc-photo-card">
+                        <div class="disc-card-img-box">
+                            <img src="../products/77.jpg" data-base="77" data-dir="../products/" alt="فروش گیشه چگونه شانس اسکار را تقویت یا تضعیف می‌کند؟" onerror="tryNextImg(this)">
+                        </div>
+                        <div class="disc-card-title">فروش گیشه چگونه شانس اسکار را تقویت یا تضعیف می‌کند؟</div>
+                        <span class="disc-card-meta">۵ دقیقه مطالعه</span>
+                    </a>
+
+                    <a href="news44.html" class="disc-photo-card">
+                        <div class="disc-card-img-box">
+                            <img src="../products/51.jpg" data-base="51" data-dir="../products/" alt="در فنلاند، توری‌بافی شکل‌های نامتعارفی به خود گرفته است" onerror="tryNextImg(this)">
+                        </div>
+                        <div class="disc-card-title">در فنلاند، توری‌بافی شکل‌های نامتعارفی به خود گرفته است</div>
+                        <span class="disc-card-meta">۵ دقیقه مطالعه</span>
+                    </a>
+                </div>
+
+                <div class="disc-editors-block">
+                    <div class="disc-section-head">
+                        <h2 class="disc-section-title">منتخب سردبیران</h2>
+                        <a href="../index.html" class="disc-section-link">صفحه نخست ←</a>
+                    </div>
+                    <div class="disc-cards-grid">
+                    <a href="news53.html" class="disc-photo-card">
+                        <div class="disc-card-img-box">
+                            <img src="../products/69.jpg" data-base="69" data-dir="../products/" alt="میلیاردر، جاسوس مظنون و نبرد بر سر هوش مصنوعی" onerror="tryNextImg(this)">
+                        </div>
+                        <div class="disc-card-title">میلیاردر، جاسوس مظنون و نبرد بر سر هوش مصنوعی</div>
+                        <span class="disc-card-meta">۱۰ دقیقه مطالعه</span>
+                    </a>
+
+                    <a href="news56.html" class="disc-photo-card">
+                        <div class="disc-card-img-box">
+                            <img src="../products/72.jpg" data-base="72" data-dir="../products/" alt="سنگاپور علیه مگاسپید اتهامات کیفری مطرح می‌کند" onerror="tryNextImg(this)">
+                        </div>
+                        <div class="disc-card-title">سنگاپور علیه مگاسپید اتهامات کیفری مطرح می‌کند</div>
+                        <span class="disc-card-meta">۳ دقیقه مطالعه</span>
+                    </a>
+                    </div>
+                </div>
+            </div>
+
+            <aside class="disc-side-col" aria-label="اخبار جهان در این هفته">
+                <div class="disc-section-head">
+                    <h2 class="disc-section-title">اخبار جهان در این هفته</h2>
+                    <a href="../sections/world-news.html" class="disc-section-link">گزارش کامل ←</a>
+                </div>
+                <ul class="disc-trending-list">
+                    <li class="disc-trending-item">
+                        <a href="news53.html" class="disc-trending-link">
+                            <span class="disc-trending-kicker">گزارش تحقیقی • پرونده انویدیا</span>
+                            <span class="disc-trending-headline">میلیاردر، جاسوس مظنون و نبرد بر سر هوش مصنوعی</span>
+                        </a>
+                    </li>
+                    <li class="disc-trending-item">
+                        <a href="news56.html" class="disc-trending-link">
+                            <span class="disc-trending-kicker">فوری • سنگاپور</span>
+                            <span class="disc-trending-headline">سنگاپور علیه مگاسپید اتهامات کیفری مطرح می‌کند</span>
+                        </a>
+                    </li>
+                    <li class="disc-trending-item">
+                        <a href="news54.html" class="disc-trending-link">
+                            <span class="disc-trending-kicker">قاچاق تراشه • فناوری</span>
+                            <span class="disc-trending-headline">کهنه‌ترین متحد انویدیا به درِ پشتی قاچاق تراشه به چین تبدیل شد</span>
+                        </a>
+                    </li>
+                    <li class="disc-trending-item">
+                        <a href="news55.html" class="disc-trending-link">
+                            <span class="disc-trending-kicker">فناوری • سیلیکون‌ولی</span>
+                            <span class="disc-trending-headline">درون رابطه ایلان ماسک با جنسن هوانگ</span>
+                        </a>
+                    </li>
+                    <li class="disc-trending-item">
+                        <a href="news50.html" class="disc-trending-link">
+                            <span class="disc-trending-kicker">آمریکا • پنتاگون و دفاع</span>
+                            <span class="disc-trending-headline">جنگ هگست علیه فرهنگ «بی‌خدا» و «سمی»، ارتش آمریکا را زیر و رو کرده است</span>
+                        </a>
+                    </li>
+                    <li class="disc-trending-item">
+                        <a href="news52.html" class="disc-trending-link">
+                            <span class="disc-trending-kicker">اقلیم و فناوری</span>
+                            <span class="disc-trending-headline">آیا هوش مصنوعی می‌تواند به نجات اقلیم کمک کند یا جریان نفت را تداوم می‌بخشد؟</span>
+                        </a>
+                    </li>
+                    <li class="disc-trending-item">
+                        <a href="news57.html" class="disc-trending-link">
+                            <span class="disc-trending-kicker">فرهنگ و سبک زندگی</span>
+                            <span class="disc-trending-headline">خانه‌ای که برای بازسازی کوبیده شد، بزرگ و کوچک و دوباره بزرگ شد</span>
+                        </a>
+                    </li>
+                    <li class="disc-trending-item">
+                        <a href="news58.html" class="disc-trending-link">
+                            <span class="disc-trending-kicker">تلویزیون و سینما</span>
+                            <span class="disc-trending-headline">هرآنچه باید درباره سریال «هری‌پاتر» بدانید</span>
+                        </a>
+                    </li>
+                    <li class="disc-trending-item">
+                        <a href="news59.html" class="disc-trending-link">
+                            <span class="disc-trending-kicker">سینما و جوایز</span>
+                            <span class="disc-trending-headline">فروش گیشه چگونه شانس اسکار را تقویت یا تضعیف می‌کند؟</span>
+                        </a>
+                    </li>
+                    <li class="disc-trending-item">
+                        <a href="news60.html" class="disc-trending-link">
+                            <span class="disc-trending-kicker">نقد فیلم</span>
+                            <span class="disc-trending-headline">آخرین انتخاب‌شدۀ زمین بازی</span>
+                        </a>
+                    </li>
+                </ul>
+            </aside>
+        </div>
+    </section>
+
+    <!-- جایگاه تبلیغ پایانی صفحه (متصل به ads.js) -->
+    <aside data-ad-slot="slot4" class="ad-slot-placeholder"></aside>
+
+    <!-- فوتر مینیمال سفید -->
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-brand">گُـلـهاےِ رَنگـارَنـگـــ</div>
+            <div class="footer-row">
+                <a href="../pages/terms.html">Terms of Use</a>
+                <a href="../pages/privacy.html">Privacy Policy</a>
+                <a href="../pages/cookies.html">+Manage Cookies</a>
+                <a href="../pages/adchoices.html">Ad Choices</a>
+                <a href="../pages/accessibility.html">Accessibility & CC</a>
+                <a href="../pages/newsletters.html">Newsletters</a>
+                <a href="../pages/transcripts.html">Transcripts</a>
+                <a href="../pages/sitemap.html">Sitemap</a>
+                <a href="../pages/about.html" class="about-link">درباره ما</a>
+            </div>
+            <div class="footer-copyright">
+                <p dir="ltr">© 2026 Golhaye Rangarang Company</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        (function updateEnglishDate() {
+            const el = document.getElementById('nytLiveDate');
+            if (!el) return;
+            function renderDate() {
+                const now = new Date();
+                el.textContent = new Intl.DateTimeFormat('en-US', {
+                    weekday: 'long', month: 'long', day: 'numeric', year: 'numeric'
+                }).format(now);
+            }
+            renderDate();
+            setInterval(renderDate, 60000);
+        })();
+
+        function openDrawer() {
+            const drawer = document.getElementById('navDrawer');
+            const backdrop = document.getElementById('drawerBackdrop');
+            const btn = document.getElementById('menuBtn');
+            if (drawer.classList.contains('open')) {
+                closeDrawer();
+            } else {
+                drawer.classList.add('open');
+                backdrop.classList.add('open');
+                btn.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        function closeDrawer() {
+            document.getElementById('navDrawer').classList.remove('open');
+            document.getElementById('drawerBackdrop').classList.remove('open');
+            document.getElementById('menuBtn').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        function toggleAcc(button) {
+            const item = button.closest('.nav-acc-item');
+            const wasExpanded = item.classList.contains('expanded');
+            document.querySelectorAll('.nav-acc-item.expanded').forEach((openItem) => {
+                openItem.classList.remove('expanded');
+            });
+            if (!wasExpanded) item.classList.add('expanded');
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeDrawer();
+        });
+    </script>
+    <!-- اتصال آماده به فایل مرکزی تبلیغات (پس از تایید و آپلود ads.js خودکار فعال می‌شود) -->
+    <script src="../ads.js" defer></script>
+</body>
+</html>
