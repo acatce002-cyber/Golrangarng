@@ -1,0 +1,2338 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="نبض تجارت در شهرهای لاسونتراس؛ گزارش‌های ویژه از گمرک‌ها، بنادر و شریان‌های اقتصادی - رضا ملکی، فرهاد رادمنش، سارا احمدی و مهسا کرمی - گُـلـهاےِ رَنگـارَنـگـــ">
+
+    <link rel="icon" type="image/png" href="../products/icon-512.png?v=2">
+    <link rel="apple-touch-icon" href="../products/icon-512.png?v=2">
+    <link rel="manifest" href="../manifest.json?v=2">
+
+    <title>نبض تجارت در شهرهای لاسونتراس؛ گزارش‌های ویژه از گمرک‌ها، بنادر و شریان‌های اقتصادی | گُـلـهاےِ رَنگـارَنـگـــ</title>
+
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+
+    <style>
+        @font-face {
+            font-family: 'IRANSans';
+            src: url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Regular.woff2') format('woff2');
+            font-weight: normal; font-style: normal; font-display: swap;
+        }
+        @font-face {
+            font-family: 'IRANSans';
+            src: url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Bold.woff2') format('woff2');
+            font-weight: bold; font-style: normal; font-display: swap;
+        }
+
+        :root {
+            --ink: #121212;
+            --text: #2b2b2b;
+            --muted: #5a5a5a;
+            --light-muted: #767676;
+            --bg: #ffffff;
+            --border: #e2e2e2;
+            --border-dark: #121212;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            max-width: 100%;
+            overflow-x: hidden;
+            background-color: var(--bg);
+            color: var(--ink);
+            font-family: 'Vazirmatn', 'IRANSans', Tahoma, Arial, sans-serif;
+            line-height: 1.85;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* ========================================== */
+        /* سربرگ مینیمال مینیمال و روزنامه‌ای     */
+        /* ========================================== */
+        .nyt-header {
+            background-color: #ffffff;
+            width: 100%;
+            position: sticky;
+            top: 0;
+            z-index: 120;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .nyt-header-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+
+        .masthead-row {
+            display: grid;
+            grid-template-columns: 44px 1fr 44px;
+            align-items: center;
+            padding: 13px 0 11px 0;
+            gap: 8px;
+        }
+
+        .menu-trigger {
+            width: 40px;
+            height: 40px;
+            border: none;
+            background: transparent;
+            border-radius: 6px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+            justify-self: start;
+        }
+        .menu-trigger:hover {
+            background-color: #f3f3f3;
+        }
+        .menu-trigger span {
+            display: block;
+            width: 22px;
+            height: 2.2px;
+            background-color: #000000;
+            border-radius: 2px;
+            transition: transform 0.25s ease, opacity 0.2s ease;
+        }
+        .menu-trigger.active span:nth-child(1) { transform: translateY(7.2px) rotate(45deg); }
+        .menu-trigger.active span:nth-child(2) { opacity: 0; }
+        .menu-trigger.active span:nth-child(3) { transform: translateY(-7.2px) rotate(-45deg); }
+
+        .masthead-center {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            justify-self: center;
+            text-align: center;
+            min-width: 0;
+        }
+        .masthead-logo {
+            width: 38px;
+            height: 38px;
+            object-fit: contain;
+            border-radius: 6px;
+            flex-shrink: 0;
+            display: block;
+        }
+        .masthead-title {
+            font-size: 27px;
+            font-weight: 900;
+            color: #000000;
+            line-height: 1.25;
+            white-space: nowrap;
+        }
+
+        .subbar-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 8px 0 10px 0;
+            border-top: 1px solid #ececec;
+            gap: 12px;
+        }
+        .back-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 12px;
+            font-weight: 700;
+            color: #121212;
+            padding: 4px 10px;
+            border: 1px solid #d8d8d8;
+            border-radius: 4px;
+            transition: background-color 0.2s, border-color 0.2s;
+            white-space: nowrap;
+        }
+        .back-pill:hover {
+            background-color: #f4f4f4;
+            border-color: #121212;
+        }
+        .nyt-live-date {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+            font-size: 12px;
+            font-weight: 600;
+            color: #222222;
+            direction: ltr;
+            text-align: left;
+            white-space: nowrap;
+        }
+
+        .nyt-double-rule {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+        .nyt-double-rule::after {
+            content: '';
+            display: block;
+            height: 3px;
+            border-top: 1px solid #121212;
+            border-bottom: 1px solid #121212;
+        }
+
+        /* منوی کشویی سمت راست */
+        .drawer-backdrop {
+            position: fixed;
+            inset: 0;
+            background-color: rgba(0, 0, 0, 0.42);
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.28s ease, visibility 0.28s ease;
+            z-index: 200;
+        }
+        .drawer-backdrop.open { opacity: 1; visibility: visible; }
+
+        .nav-drawer {
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 330px;
+            max-width: 88vw;
+            height: 100vh;
+            background-color: #ffffff;
+            z-index: 210;
+            transform: translateX(100%);
+            transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+            display: flex;
+            flex-direction: column;
+            box-shadow: -8px 0 30px rgba(0, 0, 0, 0.14);
+        }
+        .nav-drawer.open { transform: translateX(0); }
+
+        .drawer-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 18px;
+            border-bottom: 1px solid var(--border);
+            flex-shrink: 0;
+            gap: 10px;
+        }
+        .drawer-brand-wrap {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            min-width: 0;
+        }
+        .drawer-logo {
+            width: 32px;
+            height: 32px;
+            object-fit: contain;
+            border-radius: 5px;
+            flex-shrink: 0;
+            display: block;
+        }
+        .drawer-brand {
+            font-size: 16px;
+            font-weight: 800;
+            color: #000000;
+            white-space: nowrap;
+        }
+        .drawer-close {
+            width: 34px;
+            height: 34px;
+            border: 1px solid var(--border);
+            background: #ffffff;
+            border-radius: 6px;
+            font-size: 20px;
+            line-height: 1;
+            color: var(--ink);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .drawer-scroll { flex: 1; overflow-y: auto; padding: 6px 0 28px 0; }
+        .nav-acc-item { border-bottom: 1px solid #efefef; }
+        .nav-acc-btn {
+            width: 100%;
+            background: transparent;
+            border: none;
+            padding: 14px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            cursor: pointer;
+            text-align: right;
+            font-family: 'Vazirmatn', 'IRANSans', sans-serif;
+        }
+        .nav-acc-btn:hover { background-color: #f8f8f8; }
+        .nav-acc-title { font-size: 14.5px; font-weight: 700; color: var(--ink); }
+        .nav-acc-chevron {
+            width: 18px;
+            height: 18px;
+            flex-shrink: 0;
+            color: #444444;
+            transition: transform 0.25s ease;
+        }
+        .nav-acc-item.expanded .nav-acc-chevron { transform: rotate(180deg); color: #000000; }
+        .nav-acc-panel { max-height: 0; overflow: hidden; transition: max-height 0.28s ease; background-color: #fafafa; }
+        .nav-acc-item.expanded .nav-acc-panel { max-height: 380px; }
+        .nav-sub-links { padding: 6px 26px 12px 20px; display: flex; flex-direction: column; gap: 2px; }
+        .nav-sub-links a {
+            display: block;
+            padding: 8px 10px;
+            font-size: 13px;
+            font-weight: 500;
+            color: #2f2f2f;
+            border-radius: 6px;
+        }
+        .nav-sub-links a:hover { background-color: #ededed; color: #000000; }
+        .nav-sub-links a.active-link { font-weight: 700; color: #000000; }
+
+        /* ========================================== */
+        /* بدنه اختصاصی مقاله (سبک مینیمال روزنامه‌ای)       */
+        /* ========================================== */
+        .article-container {
+            max-width: 720px;
+            width: 100%;
+            margin: 30px auto 52px auto;
+            padding: 0 18px;
+            flex: 1;
+        }
+
+        .article-kicker {
+            font-size: 12px;
+            font-weight: 800;
+            color: var(--muted);
+            margin-bottom: 10px;
+            letter-spacing: 0;
+        }
+
+        .article-headline {
+            font-size: 31px;
+            font-weight: 900;
+            color: #121212;
+            line-height: 1.42;
+            margin-bottom: 14px;
+        }
+
+        .article-summary {
+            font-size: 17px;
+            font-weight: 400;
+            color: #4a4a4a;
+            line-height: 1.8;
+            margin-bottom: 22px;
+        }
+
+        .article-figure {
+            margin: 0 0 22px 0;
+        }
+        .article-figure img {
+            width: 100%;
+            height: auto;
+            display: block;
+            background-color: #f3f3f3;
+        }
+        .article-caption {
+            margin-top: 9px;
+            font-size: 12.5px;
+            color: #666666;
+            line-height: 1.75;
+        }
+        .article-credit {
+            display: inline-block;
+            color: #888888;
+            font-size: 11.5px;
+            margin-right: 4px;
+        }
+
+        .article-meta {
+            padding: 14px 0;
+            margin-bottom: 24px;
+            border-top: 1px solid #e6e6e6;
+            border-bottom: 1px solid #e6e6e6;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        .article-author {
+            font-size: 14px;
+            font-weight: 800;
+            color: #121212;
+        }
+        .article-date {
+            font-size: 12px;
+            color: var(--light-muted);
+        }
+
+        .article-body {
+            font-size: 16.5px;
+            color: var(--text);
+            line-height: 2.05;
+        }
+        .article-body p {
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+        .article-body p:last-child {
+            margin-bottom: 0;
+        }
+
+
+
+        .article-body h2 {
+            font-size: 21px;
+            font-weight: 900;
+            color: #121212;
+            line-height: 1.5;
+            margin: 30px 0 14px 0;
+            padding-top: 8px;
+            border-top: 1px solid #ececec;
+        }
+        .article-read-time {
+            display: inline-block;
+            font-size: 11.5px;
+            font-weight: 700;
+            color: #767676;
+            margin-bottom: 16px;
+        }
+
+        .article-inline-figure {
+            margin: 26px 0;
+        }
+        .article-inline-figure img {
+            width: 100%;
+            height: auto;
+            display: block;
+            background-color: #f3f3f3;
+        }
+        .article-contributors {
+            margin-top: 28px;
+            padding-top: 16px;
+            border-top: 1px solid #e6e6e6;
+            font-size: 13px;
+            color: #666666;
+            line-height: 1.85;
+        }
+
+
+        /* ========================================== */
+        /* کارت تیتر داخل عکس (ویژه فرهنگ و سبک زندگی) */
+        /* ========================================== */
+        .feature-hero-figure {
+            margin: 0 0 22px 0;
+        }
+        .feature-hero-box {
+            position: relative;
+            width: 100%;
+            min-height: 360px;
+            background-color: #1c2228;
+            overflow: hidden;
+            display: flex;
+            align-items: flex-end;
+        }
+        .feature-hero-box img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .feature-hero-scrim {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            padding: 72px 24px 24px 24px;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.86) 0%, rgba(0, 0, 0, 0.52) 55%, rgba(0, 0, 0, 0) 100%);
+            text-align: right;
+        }
+        .feature-hero-kicker {
+            display: inline-block;
+            font-size: 11.5px;
+            font-weight: 800;
+            color: #f0f0f0;
+            background-color: rgba(255, 255, 255, 0.16);
+            border: 1px solid rgba(255, 255, 255, 0.28);
+            padding: 2px 10px;
+            border-radius: 3px;
+            margin-bottom: 10px;
+        }
+        .feature-hero-title {
+            font-size: 28px;
+            font-weight: 900;
+            color: #ffffff;
+            line-height: 1.48;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+        }
+        .article-exclusive-tag {
+            font-size: 12px;
+            font-weight: 800;
+            color: #567b95;
+            margin-top: 2px;
+        }
+        @media (max-width: 600px) {
+            .feature-hero-box {
+                min-height: 290px;
+            }
+            .feature-hero-scrim {
+                padding: 54px 16px 18px 16px;
+            }
+            .feature-hero-title {
+                font-size: 21px;
+            }
+        }
+
+
+        .book-fact-box {
+            margin: 6px 0 26px 0;
+            padding: 16px 18px;
+            background-color: #fafafa;
+            border: 1px solid #e2e2e2;
+            border-right: 3px solid #121212;
+            font-size: 13.5px;
+            color: #333333;
+            line-height: 1.9;
+        }
+        .book-fact-box strong {
+            color: #121212;
+        }
+        .pull-quote {
+            margin: 26px 0;
+            padding: 16px 20px;
+            border-right: 3px solid #567b95;
+            background-color: #f9fafb;
+            font-size: 17px;
+            font-weight: 700;
+            color: #121212;
+            line-height: 1.9;
+        }
+
+
+        .article-kicker.exclusive {
+            color: #c02828;
+            font-size: 12.5px;
+            font-weight: 900;
+        }
+        .outcomes-list {
+            margin: 10px 0 24px 0;
+            padding: 18px 24px 18px 18px;
+            background-color: #fafafa;
+            border: 1px solid #e4e4e4;
+            border-right: 3px solid #121212;
+            list-style-type: none;
+        }
+        .outcomes-list li {
+            font-size: 15.5px;
+            color: #1f1f1f;
+            line-height: 1.95;
+            margin-bottom: 12px;
+            text-align: right;
+        }
+        .outcomes-list li:last-child {
+            margin-bottom: 0;
+        }
+        .contributors-list {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 12px 0;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        .contributors-list li {
+            font-size: 13.5px;
+            color: #333333;
+        }
+        .contributors-list strong {
+            color: #121212;
+        }
+        .contributors-note {
+            font-size: 13px;
+            color: #5a5a5a;
+            line-height: 1.85;
+            padding-top: 8px;
+            border-top: 1px dashed #e0e0e0;
+        }
+
+
+        /* ========================================== */
+        /* بخش اخبار پیشنهادی زیر خط جداکننده         */
+        /* ========================================== */
+        .recommended-strip {
+            margin-top: 34px;
+            padding-top: 16px;
+            border-top: 2px solid #121212;
+        }
+        .recommended-heading {
+            font-size: 13px;
+            font-weight: 800;
+            color: #121212;
+            margin-bottom: 14px;
+            display: block;
+        }
+        .recommended-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 14px;
+        }
+        .rec-card {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            background-color: #ffffff;
+            transition: opacity 0.2s ease;
+            text-align: right;
+        }
+        .rec-card:hover {
+            opacity: 0.78;
+        }
+        .rec-thumb {
+            width: 100%;
+            aspect-ratio: 16 / 10;
+            overflow: hidden;
+            background-color: #f2f2f2;
+            border: 1px solid #eaeaea;
+            border-radius: 3px;
+        }
+        .rec-thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .rec-title {
+            font-size: 12.5px;
+            font-weight: 800;
+            color: #121212;
+            line-height: 1.55;
+        }
+        @media (max-width: 600px) {
+            .recommended-grid {
+                grid-template-columns: 1fr;
+                gap: 10px;
+            }
+            .rec-card {
+                flex-direction: row-reverse;
+                align-items: center;
+                justify-content: space-between;
+                gap: 12px;
+                padding-bottom: 10px;
+                border-bottom: 1px solid #ececec;
+            }
+            .rec-card:last-child {
+                border-bottom: none;
+                padding-bottom: 0;
+            }
+            .rec-thumb {
+                width: 78px;
+                height: 58px;
+                aspect-ratio: auto;
+                flex-shrink: 0;
+            }
+            .rec-title {
+                font-size: 13px;
+                flex: 1;
+            }
+        }
+
+
+        /* کادر نمودار آماری داخل مقاله */
+        .article-chart-block {
+            margin: 26px 0 28px 0;
+            padding: 18px 16px 14px 16px;
+            background-color: #ffffff;
+            border-top: 2px solid #121212;
+            border-bottom: 1px solid #d8d8d8;
+        }
+        .article-chart-title {
+            font-size: 16.5px;
+            font-weight: 800;
+            color: #121212;
+            line-height: 1.65;
+            margin-bottom: 14px;
+            text-align: right;
+        }
+        .article-chart-block img {
+            width: 100%;
+            height: auto;
+            display: block;
+            background-color: #f7f7f7;
+            border: 1px solid #ececec;
+        }
+        .article-chart-notes {
+            margin-top: 12px;
+            font-size: 12px;
+            color: #666666;
+            line-height: 1.85;
+            text-align: right;
+        }
+        .article-chart-sources {
+            display: block;
+            margin-top: 6px;
+            font-size: 11.5px;
+            color: #767676;
+            font-weight: 600;
+        }
+        .rec-thumb-svg {
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+
+
+        /* بلوک نویسنده با عکس دایره‌ای زوم‌شده روی چهره (سبک مینیمال روزنامه‌ای) */
+        .author-byline-block {
+            padding: 8px 0 10px 0;
+            margin: 6px 0 22px 0;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 10px;
+        }
+        .author-single-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .author-avatars-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .author-avatar-circle {
+            width: 52px;
+            height: 52px;
+            border-radius: 50%;
+            overflow: hidden;
+            background-color: #f0f0f0;
+            border: 1px solid #e6e6e6;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            position: relative;
+        }
+        .author-avatar-circle img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 20%;
+            transform: scale(1.28);
+            transform-origin: center 22%;
+            display: block;
+            position: relative;
+            z-index: 2;
+        }
+        .author-avatar-fallback {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            font-weight: 800;
+            color: #555555;
+            background-color: #efefef;
+            z-index: 1;
+        }
+        .author-byline-names {
+            font-size: 15px;
+            font-weight: 800;
+            color: #121212;
+            line-height: 1.5;
+        }
+        .author-byline-names span {
+            text-decoration: underline;
+            text-decoration-thickness: 1px;
+            text-decoration-color: #666666;
+            text-underline-offset: 4px;
+        }
+        .author-byline-date {
+            font-size: 13px;
+            color: #555555;
+            font-weight: 500;
+            line-height: 1.5;
+        }
+        @media (max-width: 600px) {
+            .author-avatar-circle {
+                width: 48px;
+                height: 48px;
+            }
+            .author-byline-names {
+                font-size: 14.5px;
+            }
+            .author-byline-date {
+                font-size: 12.5px;
+            }
+        }
+
+
+        .author-byline-bio {
+            font-size: 13.5px;
+            color: #444444;
+            line-height: 1.7;
+            margin-top: -2px;
+        }
+        /* بزرگ‌تر کردن متعادل بخش اخبار پیشنهادی */
+        .recommended-strip {
+            margin-top: 38px;
+            padding-top: 18px;
+        }
+        .recommended-heading {
+            font-size: 14.5px;
+            margin-bottom: 16px;
+        }
+        .recommended-grid {
+            gap: 16px;
+        }
+        .rec-card {
+            gap: 10px;
+        }
+        .rec-thumb {
+            border-radius: 4px;
+        }
+        .rec-title {
+            font-size: 14px;
+            line-height: 1.62;
+        }
+        @media (max-width: 600px) {
+            .recommended-grid {
+                gap: 13px;
+            }
+            .rec-card {
+                gap: 14px;
+                padding-bottom: 13px;
+            }
+            .rec-thumb {
+                width: 98px;
+                height: 72px;
+            }
+            .rec-title {
+                font-size: 14.5px;
+                line-height: 1.62;
+            }
+        }
+
+        .recommended-grid.four-items {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px 16px;
+        }
+        @media (max-width: 600px) {
+            .recommended-grid.four-items {
+                grid-template-columns: 1fr;
+                gap: 13px;
+            }
+        }
+
+
+        /* ========================================== */
+        /* کاور اختصاصی گزارش ویژه (تیتر سفید روی آسمان عکس) */
+        /* ========================================== */
+        .special-cover-figure {
+            margin: 0 0 22px 0;
+        }
+        .special-cover-stage {
+            position: relative;
+            width: 100%;
+            min-height: 540px;
+            background-color: #1e2430;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+        .special-cover-stage img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 45%;
+            display: block;
+        }
+        .special-cover-scrim {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            padding: 34px 24px 86px 24px;
+            background: linear-gradient(to bottom, rgba(16, 22, 34, 0.72) 0%, rgba(16, 22, 34, 0.44) 52%, rgba(16, 22, 34, 0) 100%);
+            text-align: center;
+        }
+        .special-cover-title {
+            font-family: 'Vazirmatn', 'IRANSans', Georgia, serif;
+            font-size: 32px;
+            font-weight: 900;
+            color: #ffffff;
+            line-height: 1.48;
+            text-shadow: 0 2px 14px rgba(0, 0, 0, 0.52);
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        @media (max-width: 600px) {
+            .special-cover-stage {
+                min-height: 460px;
+            }
+            .special-cover-scrim {
+                padding: 26px 16px 70px 16px;
+            }
+            .special-cover-title {
+                font-size: 24px;
+                line-height: 1.45;
+            }
+        }
+
+        /* باکس برچسب اختصاصی و ویژه */
+        .exclusive-feature-notice {
+            margin: 0 0 24px 0;
+            padding: 12px 16px;
+            background-color: #fbf7f7;
+            border: 1px solid #ecd9d9;
+            border-right: 3.5px solid #c02828;
+            font-size: 13.5px;
+            font-weight: 800;
+            color: #9e1e1e;
+            line-height: 1.75;
+        }
+        .author-avatars-row {
+            flex-wrap: wrap;
+        }
+
+        /* کارت‌های مقایسه پست‌های هماهنگ شبکه‌های اجتماعی */
+        .social-exhibit-group {
+            margin: 26px 0;
+            padding: 18px 16px;
+            background-color: #fafafa;
+            border: 1px solid #e4e4e4;
+            border-top: 2px solid #121212;
+        }
+        .social-exhibit-heading {
+            font-size: 16px;
+            font-weight: 900;
+            color: #121212;
+            margin-bottom: 6px;
+        }
+        .social-exhibit-desc {
+            font-size: 13.5px;
+            color: #555555;
+            line-height: 1.75;
+            margin-bottom: 14px;
+        }
+        .social-cards-pair {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+        }
+        .social-post-card {
+            background-color: #ffffff;
+            border: 1px solid #e2e2e2;
+            border-radius: 6px;
+            padding: 13px 14px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 10px;
+        }
+        .social-post-user {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            color: #121212;
+        }
+        .social-post-badge {
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            background-color: #e9eef3;
+            color: #2f4858;
+            font-size: 11px;
+            font-weight: 800;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+        }
+        .social-post-text {
+            font-size: 13.5px;
+            color: #2b2b2b;
+            line-height: 1.85;
+            text-align: right;
+        }
+        .social-post-time {
+            font-size: 11.5px;
+            color: #767676;
+            border-top: 1px solid #f0f0f0;
+            padding-top: 7px;
+        }
+        @media (max-width: 600px) {
+            .social-cards-pair {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* باکس برگزیده از بخش دیدگاه‌ها (اریک لیپتون) */
+        .featured-comment-box {
+            margin: 30px 0 24px 0;
+            padding: 18px 20px;
+            background-color: #f9fafb;
+            border: 1px solid #e2e6ea;
+            border-top: 2px solid #567b95;
+            border-radius: 4px;
+        }
+        .featured-comment-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            padding-bottom: 10px;
+            margin-bottom: 12px;
+            border-bottom: 1px solid #e6e6e6;
+        }
+        .featured-comment-label {
+            font-size: 13px;
+            font-weight: 900;
+            color: #121212;
+        }
+        .featured-comment-count {
+            font-size: 11.5px;
+            font-weight: 800;
+            color: #567b95;
+            background-color: #edf3f8;
+            padding: 2px 9px;
+            border-radius: 12px;
+        }
+        .featured-comment-author {
+            font-size: 14.5px;
+            font-weight: 900;
+            color: #121212;
+            margin-bottom: 2px;
+        }
+        .featured-comment-role {
+            font-size: 12px;
+            font-weight: 700;
+            color: #567b95;
+            margin-bottom: 12px;
+        }
+        .featured-comment-body p {
+            font-size: 14.5px;
+            color: #2b2b2b;
+            line-height: 1.95;
+            margin-bottom: 12px;
+            text-align: justify;
+        }
+        .featured-comment-body p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* باکس یادداشت اصالت گزارش گلهای رنگارنگ */
+        .editorial-integrity-note {
+            margin-top: 18px;
+            padding: 14px 16px;
+            background-color: #fafafa;
+            border: 1px solid #e2e2e2;
+            border-right: 3px solid #121212;
+            font-size: 13px;
+            color: #333333;
+            line-height: 1.9;
+        }
+
+        /* چیدمان ۵ خبر پیشنهادی */
+        .recommended-grid.five-items {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px 16px;
+        }
+        .recommended-grid.five-items .rec-card:last-child {
+            grid-column: span 2;
+            flex-direction: row-reverse;
+            align-items: center;
+            gap: 16px;
+            padding-top: 12px;
+            border-top: 1px solid #ececec;
+        }
+        .recommended-grid.five-items .rec-card:last-child .rec-thumb {
+            width: 170px;
+            aspect-ratio: 16 / 10;
+            flex-shrink: 0;
+        }
+        .recommended-grid.five-items .rec-card:last-child .rec-title {
+            flex: 1;
+            font-size: 15px;
+        }
+        @media (max-width: 600px) {
+            .recommended-grid.five-items {
+                grid-template-columns: 1fr;
+                gap: 13px;
+            }
+            .recommended-grid.five-items .rec-card:last-child {
+                grid-column: auto;
+                padding-top: 0;
+                border-top: none;
+                gap: 14px;
+            }
+            .recommended-grid.five-items .rec-card:last-child .rec-thumb {
+                width: 98px;
+                height: 72px;
+                aspect-ratio: auto;
+            }
+            .recommended-grid.five-items .rec-card:last-child .rec-title {
+                font-size: 14.5px;
+            }
+        }
+
+
+        /* جایگاه‌های آماده تبلیغات مرکزی (تا پیش از فعال‌سازی ads.js نامرئی می‌مانند) */
+        .ad-slot-placeholder:empty {
+            display: none;
+        }
+
+        /* بزرگ‌تر و خواناتر کردن ۵ خبر پیشنهادی */
+        .recommended-strip.rec-large {
+            margin-top: 42px;
+            padding-top: 20px;
+            border-top: 2.5px solid #121212;
+        }
+        .recommended-strip.rec-large .recommended-heading {
+            font-size: 16.5px;
+            font-weight: 900;
+            margin-bottom: 18px;
+        }
+        .recommended-strip.rec-large .recommended-grid.five-items {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px 18px;
+        }
+        .recommended-strip.rec-large .rec-card {
+            gap: 11px;
+        }
+        .recommended-strip.rec-large .rec-thumb {
+            aspect-ratio: 16 / 10;
+            border-radius: 5px;
+        }
+        .recommended-strip.rec-large .rec-title {
+            font-size: 15.5px;
+            font-weight: 800;
+            line-height: 1.65;
+        }
+        .recommended-strip.rec-large .recommended-grid.five-items .rec-card:last-child {
+            grid-column: span 2;
+            flex-direction: row-reverse;
+            align-items: center;
+            gap: 18px;
+            padding-top: 16px;
+            border-top: 1px solid #e6e6e6;
+        }
+        .recommended-strip.rec-large .recommended-grid.five-items .rec-card:last-child .rec-thumb {
+            width: 210px;
+            aspect-ratio: 16 / 10;
+        }
+        .recommended-strip.rec-large .recommended-grid.five-items .rec-card:last-child .rec-title {
+            font-size: 16.5px;
+        }
+        @media (max-width: 600px) {
+            .recommended-strip.rec-large .recommended-grid.five-items {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+            .recommended-strip.rec-large .rec-card {
+                flex-direction: row-reverse;
+                align-items: center;
+                gap: 14px;
+                padding-bottom: 15px;
+                border-bottom: 1px solid #ececec;
+            }
+            .recommended-strip.rec-large .rec-card:last-child {
+                grid-column: auto;
+                padding-top: 0;
+                border-top: none;
+                border-bottom: none;
+                padding-bottom: 0;
+            }
+            .recommended-strip.rec-large .rec-thumb,
+            .recommended-strip.rec-large .recommended-grid.five-items .rec-card:last-child .rec-thumb {
+                width: 112px;
+                height: 82px;
+                aspect-ratio: auto;
+                flex-shrink: 0;
+            }
+            .recommended-strip.rec-large .rec-title,
+            .recommended-strip.rec-large .recommended-grid.five-items .rec-card:last-child .rec-title {
+                font-size: 15px;
+                line-height: 1.62;
+            }
+        }
+
+        /* بخش چند خبر از جهان این هفته */
+        .world-week-box {
+            margin-top: 38px;
+            padding-top: 20px;
+            border-top: 2px solid #121212;
+            text-align: right;
+        }
+        .world-week-head {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 16px;
+        }
+        .world-week-title {
+            font-size: 16.5px;
+            font-weight: 900;
+            color: #121212;
+        }
+        .world-week-more {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #567b95;
+        }
+        .world-week-more:hover {
+            text-decoration: underline;
+        }
+        .world-week-list {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+        .world-week-item {
+            padding: 13px 15px;
+            background-color: #fafafa;
+            border: 1px solid #e6e6e6;
+            border-right: 3px solid #121212;
+            border-radius: 4px;
+        }
+        .world-week-kicker {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 800;
+            color: #567b95;
+            margin-bottom: 4px;
+        }
+        .world-week-item-title {
+            font-size: 15px;
+            font-weight: 800;
+            color: #121212;
+            line-height: 1.55;
+            margin-bottom: 4px;
+        }
+        .world-week-item-desc {
+            font-size: 13.5px;
+            color: #4f4f4f;
+            line-height: 1.8;
+        }
+
+
+        /* بهینه‌سازی نمایش تصویر اصلی و متن در موبایل و دسکتاپ */
+        .article-figure img {
+            width: 100%;
+            height: auto;
+            max-height: 520px;
+            object-fit: cover;
+            border-radius: 4px;
+            border: 1px solid #ececec;
+        }
+        @media (max-width: 600px) {
+            .article-figure {
+                margin: 0 -4px 20px -4px;
+            }
+            .article-figure img {
+                max-height: 360px;
+                border-radius: 3px;
+            }
+            .article-body h2 {
+                font-size: 18.5px;
+                margin: 24px 0 12px 0;
+            }
+        }
+
+
+        /* ========================================== */
+        /* بخش گسترده پایین خبر (الگوی ۲ستونه دسکتاپ + موبایل 23676.jpg) */
+        /* ========================================== */
+        .editorial-discovery-wrap {
+            max-width: 1120px;
+            width: 100%;
+            margin: 12px auto 44px auto;
+            padding: 0 18px;
+        }
+        .editorial-discovery-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 315px;
+            gap: 34px;
+            align-items: start;
+            padding-top: 22px;
+            border-top: 2px solid #121212;
+        }
+        .disc-main-col {
+            min-width: 0;
+        }
+        .disc-side-col {
+            min-width: 0;
+            padding-right: 26px;
+            border-right: 1px solid #e2e2e2;
+        }
+        .disc-section-head {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 10px;
+            margin-bottom: 18px;
+        }
+        .disc-section-title {
+            font-size: 16px;
+            font-weight: 900;
+            color: #121212;
+        }
+        .disc-section-link {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #567b95;
+            white-space: nowrap;
+        }
+        .disc-section-link:hover {
+            text-decoration: underline;
+        }
+        .disc-cards-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px 22px;
+        }
+        .disc-photo-card {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            text-align: right;
+            transition: opacity 0.2s ease;
+        }
+        .disc-photo-card:hover {
+            opacity: 0.8;
+        }
+        .disc-card-img-box {
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            overflow: hidden;
+            background-color: #f2f2f2;
+            border: 1px solid #ececec;
+        }
+        .disc-card-img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.35s ease;
+        }
+        .disc-photo-card:hover .disc-card-img-box img {
+            transform: scale(1.025);
+        }
+        .disc-card-title {
+            font-family: 'Vazirmatn', 'IRANSans', Georgia, serif;
+            font-size: 16px;
+            font-weight: 800;
+            color: #121212;
+            line-height: 1.58;
+        }
+        .disc-card-meta {
+            font-size: 11.5px;
+            color: #767676;
+            font-weight: 600;
+            margin-top: -4px;
+        }
+        .disc-editors-block {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #d8d8d8;
+        }
+        .disc-trending-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+        }
+        .disc-trending-item {
+            padding: 13px 0;
+            border-top: 1px solid #e6e6e6;
+            text-align: right;
+        }
+        .disc-trending-item:first-child {
+            border-top: 1px solid #d4d4d4;
+        }
+        .disc-trending-link {
+            display: block;
+            transition: opacity 0.2s ease;
+        }
+        .disc-trending-link:hover {
+            opacity: 0.72;
+        }
+        .disc-trending-kicker {
+            display: block;
+            font-size: 11px;
+            font-weight: 800;
+            color: #567b95;
+            margin-bottom: 3px;
+        }
+        .disc-trending-headline {
+            font-size: 14.5px;
+            font-weight: 700;
+            color: #121212;
+            line-height: 1.65;
+        }
+        @media (max-width: 900px) {
+            .editorial-discovery-grid {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+            .disc-side-col {
+                padding-right: 0;
+                border-right: none;
+                padding-top: 22px;
+                border-top: 2px solid #121212;
+            }
+        }
+        @media (max-width: 560px) {
+            .editorial-discovery-wrap {
+                padding: 0 15px;
+            }
+            .disc-cards-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .disc-card-img-box {
+                aspect-ratio: 16 / 10;
+            }
+            .disc-card-title {
+                font-size: 15.5px;
+            }
+            .disc-trending-headline {
+                font-size: 14.5px;
+            }
+        }
+
+
+        /* ========================================== */
+        /* ابعاد تمام‌عرض (فول) در دسکتاپ + بهینه در موبایل */
+        /* ========================================== */
+        .nyt-header-inner,
+        .nyt-double-rule,
+        .article-container,
+        .editorial-discovery-wrap,
+        .footer-inner {
+            max-width: 100%;
+            width: 100%;
+            padding-left: 34px;
+            padding-right: 34px;
+        }
+        .article-figure img,
+        .article-inline-figure img {
+            width: 100%;
+            height: auto;
+            max-height: 620px;
+            object-fit: cover;
+            border-radius: 4px;
+            border: 1px solid #ececec;
+        }
+        .article-headline {
+            font-size: 36px;
+            line-height: 1.38;
+        }
+        .article-summary {
+            font-size: 18.5px;
+            line-height: 1.85;
+        }
+        .article-body {
+            font-size: 17px;
+            line-height: 2.1;
+        }
+        .article-byline-names-only {
+            padding: 12px 0 14px 0;
+            margin: 8px 0 24px 0;
+            border-top: 1px solid #e6e6e6;
+            border-bottom: 1px solid #e6e6e6;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+        .article-byline-names-only .byline-fa {
+            font-size: 15.5px;
+            font-weight: 800;
+            color: #121212;
+        }
+        .article-byline-names-only .byline-en {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+            font-size: 12.5px;
+            font-weight: 600;
+            color: #5a5a5a;
+            direction: ltr;
+            text-align: right;
+        }
+        @media (max-width: 959px) {
+            .nyt-header-inner,
+            .nyt-double-rule,
+            .article-container,
+            .editorial-discovery-wrap,
+            .footer-inner {
+                padding-left: 16px;
+                padding-right: 16px;
+            }
+            .article-headline {
+                font-size: 25px;
+            }
+            .article-summary {
+                font-size: 15.5px;
+            }
+            .article-body {
+                font-size: 15.5px;
+                line-height: 2;
+            }
+            .article-figure img,
+            .article-inline-figure img {
+                max-height: 380px;
+            }
+        }
+
+
+        .editorial-art-hero {
+            margin: 0 auto 24px auto;
+            max-width: 820px;
+            text-align: center;
+        }
+        .editorial-art-hero img {
+            width: 100%;
+            height: auto;
+            max-height: 680px;
+            object-fit: contain;
+            background-color: #f6f6f6;
+            border-radius: 4px;
+            border: 1px solid #eaeaea;
+            display: block;
+            margin: 0 auto;
+        }
+        .editorial-art-hero .article-caption {
+            text-align: right;
+            margin-top: 8px;
+        }
+        .article-kicker.breaking {
+            color: #c02828;
+            font-weight: 900;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .article-kicker.breaking::before {
+            content: '';
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background-color: #c02828;
+            display: inline-block;
+        }
+
+
+        /* ========================================== */
+        /* سبک پوشش زنده (به‌روزرسانی مرحله‌ای لاسونتراس) */
+        /* ========================================== */
+        .live-top-kicker {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            font-size: 12px;
+            font-weight: 900;
+            color: #c02828;
+            margin-bottom: 10px;
+        }
+        .live-top-kicker::before {
+            content: '';
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background-color: #c02828;
+            animation: liveDotPulse 1.6s infinite;
+        }
+        @keyframes liveDotPulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.25; }
+        }
+        .live-top-dates {
+            padding: 10px 0 16px 0;
+            margin-bottom: 24px;
+            border-bottom: 2px solid #121212;
+            font-size: 13px;
+            color: #555555;
+            line-height: 1.85;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+        .live-top-dates strong {
+            color: #121212;
+            font-weight: 800;
+        }
+        .live-feed-stream {
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+        }
+        .live-entry-card {
+            padding: 24px 0;
+            border-bottom: 1px solid #e2e2e2;
+        }
+        .live-entry-card:first-child {
+            padding-top: 6px;
+        }
+        .live-entry-head {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 18px;
+            flex-wrap: wrap;
+        }
+        .live-entry-avatars {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            flex-shrink: 0;
+            flex-wrap: wrap;
+        }
+        .live-entry-avatars .author-avatar-circle {
+            width: 46px;
+            height: 46px;
+        }
+        .live-entry-meta {
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+            min-width: 0;
+        }
+        .live-entry-time {
+            font-size: 13px;
+            font-weight: 800;
+            color: #c02828;
+            line-height: 1.45;
+        }
+        .live-entry-author {
+            font-size: 14px;
+            color: #4a4a4a;
+            line-height: 1.55;
+        }
+        .live-entry-author span {
+            text-decoration: underline;
+            text-decoration-color: #999999;
+            text-underline-offset: 4px;
+            font-weight: 700;
+            color: #121212;
+        }
+        .live-entry-title {
+            font-size: 24px;
+            font-weight: 900;
+            color: #121212;
+            line-height: 1.48;
+            margin: 4px 0 16px 0;
+        }
+        .live-key-points-box {
+            margin: 22px 0;
+            padding: 16px 20px;
+            background-color: #fafafa;
+            border: 1px solid #e4e4e4;
+            border-right: 3.5px solid #121212;
+            border-radius: 4px;
+        }
+        .live-key-points-title {
+            font-size: 14.5px;
+            font-weight: 900;
+            color: #121212;
+            margin-bottom: 10px;
+        }
+        .live-key-points-list {
+            list-style: disc;
+            padding-right: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
+        }
+        .live-key-points-list li {
+            font-size: 14.5px;
+            color: #2b2b2b;
+            line-height: 1.85;
+        }
+        .live-continuing-notice {
+            margin-top: 22px;
+            padding: 14px 18px;
+            background-color: #fbf7f7;
+            border: 1px solid #ecd9d9;
+            border-right: 3.5px solid #c02828;
+            font-size: 13.5px;
+            font-weight: 700;
+            color: #7d1919;
+            line-height: 1.85;
+        }
+        @media (max-width: 600px) {
+            .live-entry-title {
+                font-size: 20px;
+            }
+            .live-entry-avatars .author-avatar-circle {
+                width: 42px;
+                height: 42px;
+            }
+        }
+
+        /* فوتر مینیمال سفید */
+        footer {
+            background-color: #ffffff;
+            border-top: 3px double #d5d5d5;
+            padding: 28px 16px 24px 16px;
+            margin-top: auto;
+        }
+        .footer-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .footer-brand {
+            text-align: center;
+            font-size: 19px;
+            font-weight: 900;
+            color: #000000;
+            margin-bottom: 16px;
+        }
+        .footer-row {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 14px 24px;
+            margin-bottom: 18px;
+        }
+        .footer-row a {
+            color: #555555;
+            font-size: 12px;
+            white-space: nowrap;
+        }
+        .footer-row a:hover {
+            color: #000000;
+            text-decoration: underline;
+        }
+        .footer-row a.about-link {
+            font-weight: 700;
+            color: var(--ink);
+        }
+        .footer-copyright {
+            text-align: center;
+            color: var(--light-muted);
+            font-size: 11px;
+            line-height: 2;
+            padding-top: 14px;
+            border-top: 1px solid #ececec;
+        }
+
+        @media (max-width: 600px) {
+            .masthead-row {
+                grid-template-columns: 38px 1fr 38px;
+                padding: 10px 0 9px 0;
+            }
+            .masthead-logo {
+                width: 32px;
+                height: 32px;
+            }
+            .masthead-title {
+                font-size: 20px;
+            }
+            .article-container {
+                margin: 22px auto 40px auto;
+                padding: 0 16px;
+            }
+            .article-headline {
+                font-size: 24px;
+            }
+            .article-summary {
+                font-size: 15px;
+            }
+            .article-body {
+                font-size: 15.5px;
+                line-height: 1.98;
+            }
+            .article-body p {
+                text-align: right;
+            }
+        }
+    </style>
+    <script>
+        function tryNextImg(img) {
+            const base = img.getAttribute('data-base');
+            const dir = img.getAttribute('data-dir') || '../products/';
+            const altBases = (img.getAttribute('data-alt-bases') || '').split(',').map(s => s.trim()).filter(Boolean);
+            const hideFig = img.getAttribute('data-hide-figure') === '1';
+            if (!base) {
+                if (hideFig && img.closest('figure')) img.closest('figure').style.display = 'none';
+                else img.style.display = 'none';
+                return;
+            }
+            const exts = ['.jpg', '.jpeg', '.png', '.webp', '.JPG', '.JPEG', '.PNG'];
+            const capBase = base.charAt(0).toUpperCase() + base.slice(1);
+            const candidates = [];
+            exts.slice(1).forEach(ext => candidates.push(dir + base + ext));
+            candidates.push(dir + capBase + '.jpg', dir + capBase + '.jpeg', dir + capBase + '.png');
+            altBases.forEach((ab) => {
+                const capAb = ab.charAt(0).toUpperCase() + ab.slice(1);
+                exts.forEach(ext => candidates.push(dir + ab + ext));
+                candidates.push(dir + capAb + '.jpg', dir + capAb + '.jpeg', dir + capAb + '.png');
+            });
+            candidates.push('../' + base + '.jpg', '../' + base + '.jpeg', '../' + base + '.png');
+            let step = parseInt(img.getAttribute('data-try') || '0', 10);
+            if (step < candidates.length) {
+                img.setAttribute('data-try', String(step + 1));
+                img.src = candidates[step];
+            } else {
+                img.onerror = null;
+                if (hideFig && img.closest('figure')) img.closest('figure').style.display = 'none';
+                else img.style.display = 'none';
+            }
+        }
+        window.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('img[data-base]').forEach(function(img) {
+                if (img.complete && img.naturalWidth === 0) tryNextImg(img);
+            });
+        });
+        function tryAuthorImg(img) {
+            const code = img.getAttribute('data-author');
+            if (!code) { img.style.display = 'none'; return; }
+            const up = code.toUpperCase();
+            const cap = code.charAt(0).toUpperCase() + code.slice(1);
+            const dirs = ['../products%201/', '../products1/', '../products-1/', '../products/'];
+            const exts = ['.jpg', '.jpeg', '.png', '.webp', '.JPG', '.JPEG', '.PNG'];
+            const candidates = [];
+            dirs.forEach((d, di) => {
+                exts.forEach((e, ei) => {
+                    if (di === 0 && ei === 0) return;
+                    candidates.push(d + code + e);
+                });
+                candidates.push(d + up + '.jpg', d + up + '.png', d + cap + '.jpg', d + cap + '.png');
+            });
+            let step = parseInt(img.getAttribute('data-try') || '0', 10);
+            if (step < candidates.length) {
+                img.setAttribute('data-try', String(step + 1));
+                img.src = candidates[step];
+            } else {
+                img.onerror = null;
+                img.style.display = 'none';
+            }
+        }
+        window.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('img[data-author]').forEach(function(img) {
+                if (img.complete && img.naturalWidth === 0) tryAuthorImg(img);
+            });
+        });
+    </script>
+</head>
+<body>
+
+    <!-- هدر سایت -->
+    <header class="nyt-header">
+        <div class="nyt-header-inner">
+            <div class="masthead-row">
+                <button type="button" class="menu-trigger" id="menuBtn" onclick="openDrawer()" aria-label="باز کردن منو">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <a href="../index.html" class="masthead-center">
+                    <img src="../products/logo.png" alt="لوگو گلهای رنگارنگ" class="masthead-logo" onerror="this.style.display='none';">
+                    <span class="masthead-title">گُـلـهاےِ رَنگـارَنـگـــ</span>
+                </a>
+
+                <div aria-hidden="true"></div>
+            </div>
+
+            <div class="subbar-row">
+                <a href="index.html" class="back-pill">← بازگشت به اخبار لاسونتراس</a>
+                <div class="nyt-live-date" id="nytLiveDate" dir="ltr">Friday, December 25, 2026</div>
+            </div>
+        </div>
+    </header>
+    <div class="nyt-double-rule" aria-hidden="true"></div>
+
+    <!-- منوی کشویی سمت راست -->
+    <div class="drawer-backdrop" id="drawerBackdrop" onclick="closeDrawer()"></div>
+    <aside class="nav-drawer" id="navDrawer" aria-label="منوی بخش‌ها">
+        <div class="drawer-head">
+            <div class="drawer-brand-wrap">
+                <img src="../products/logo.png" alt="لوگو گلهای رنگارنگ" class="drawer-logo" onerror="this.style.display='none';">
+                <span class="drawer-brand">گُـلـهاےِ رَنگـارَنـگـــ</span>
+            </div>
+            <button type="button" class="drawer-close" onclick="closeDrawer()" aria-label="بستن منو">×</button>
+        </div>
+
+        <div class="drawer-scroll">
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">آمریکا</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/us-news.html">اخبار آمریکا</a>
+                        <a href="../sections/government.html">دولت</a>
+                        <a href="../sections/elections.html">انتخابات</a>
+                        <a href="../sections/society.html">جامعه</a>
+                        <a href="index.html" class="active-link">اخبار ایالت لاسونتراس</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">جهان</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/world-news.html">اخبار کشورهای جهان</a>
+                        <a href="../sections/international.html">روابط بین‌الملل</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">اقتصاد و تجارت</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/economy.html">اقتصاد</a>
+                        <a href="../sections/markets.html">بازارهای مالی</a>
+                        <a href="../sections/companies.html">شرکت‌ها</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">هنر</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/arts.html">هنر</a>
+                        <a href="../sections/cinema.html">سینما</a>
+                        <a href="../sections/music.html">موسیقی</a>
+                        <a href="../sections/culture.html">فرهنگ</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">سبک زندگی</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/lifestyle.html">سبک زندگی</a>
+                        <a href="../sections/travel.html">سفر</a>
+                        <a href="../sections/fashion.html">مد</a>
+                        <a href="../sections/health.html">سلامت</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">دیدگاه‌ها</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/opinion.html">دیدگاه‌ها</a>
+                        <a href="../sections/notes.html">یادداشت‌ها</a>
+                        <a href="../sections/editorials.html">سرمقاله‌ها</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">برنامه‌ها</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/video-shows.html">برنامه‌های ویدیویی</a>
+                        <a href="../sections/interviews.html">مصاحبه‌ها</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">بازی و سرگرمی</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../games/index.html">بازی‌ها</a>
+                        <a href="../sections/entertainment.html">سرگرمی</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">آشپزی</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/food.html">غذا</a>
+                        <a href="../sections/cooking.html">آشپزی</a>
+                        <a href="../sections/recipes.html">دستور پخت</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">بررسی محصولات</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/reviews.html">بررسی محصولات</a>
+                        <a href="../sections/products-guide.html">معرفی محصولات</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-acc-item">
+                <button type="button" class="nav-acc-btn" onclick="toggleAcc(this)">
+                    <span class="nav-acc-title">ورزش</span>
+                    <svg class="nav-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div class="nav-acc-panel">
+                    <div class="nav-sub-links">
+                        <a href="../sections/sports.html">ورزش</a>
+                        <a href="../sections/matches.html">پوشش مسابقات</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- بدنه اصلی خبر -->
+    <main class="article-container">
+        <article>
+            <div class="article-kicker">گزارش ویژه اقتصادی • ایالت لاسونتراس و گمرک سن فیرو</div>
+
+            <h1 class="article-headline">نبض تجارت در شهرهای لاسونتراس؛ گزارش‌های ویژه از گمرک‌ها، بنادر و شریان‌های اقتصادی</h1>
+
+            <p class="article-summary">از رکورد تخلیه روزانه بیش از یک‌هزار تُن بار هوایی و زمینی تا طرح بزرگ گسترش گمرک مرکزی و مرزی سن فیرو از ۳۰۰ هزار به بیش از ۷۰۰ هزار تریلی؛ گزارش میدانی و تحلیلی از تپش تازه اقتصاد ایالت لاسونتراس در آستانه سال ۲۰۲۷.</p>
+            <div class="article-read-time">۷ دقیقه مطالعه</div>
+
+            <!-- عکس اول (اصلی بالای خبر): lv3.jpg در پوشه products -->
+            <figure class="article-figure">
+                <img src="../products/lv3.jpg" data-base="lv3" data-dir="../products/" alt="نمایی از فعالیت گمرک مرکزی، بنادر و شریان‌های تجاری ایالت لاسونتراس" onerror="tryNextImg(this)">
+                <figcaption class="article-caption">
+                    تردد پرحجم ناوگان باربری و فعالیت شبانه‌روزی در گمرک مرکزی و مرزی سن فیرو؛ شریان اصلی جهش شش‌ماهه واردات و صادرات ایالت لاسونتراس.
+                    <span class="article-credit">عکس: فریبا مسعودی برای گلهای رنگارنگ</span>
+                </figcaption>
+            </figure>
+
+            <!-- بخش نویسندگان -->
+            <div class="author-byline-block">
+                <div class="author-avatars-row">
+                    <div class="author-avatar-circle">
+                        <span class="author-avatar-fallback" aria-hidden="true">ر‌م</span>
+                        <img src="../products%201/rm.jpg" data-author="rm" alt="رضا ملکی" onerror="tryAuthorImg(this)">
+                    </div>
+                    <div class="author-avatar-circle">
+                        <span class="author-avatar-fallback" aria-hidden="true">ف‌ر</span>
+                        <img src="../products%201/fr.jpg" data-author="fr" alt="فرهاد رادمنش" onerror="tryAuthorImg(this)">
+                    </div>
+                    <div class="author-avatar-circle">
+                        <span class="author-avatar-fallback" aria-hidden="true">س‌ا</span>
+                        <img src="../products%201/sa.jpg" data-author="sa" alt="سارا احمدی" onerror="tryAuthorImg(this)">
+                    </div>
+                    <div class="author-avatar-circle">
+                        <span class="author-avatar-fallback" aria-hidden="true">م‌ک</span>
+                        <img src="../products%201/mk.jpg" data-author="mk" alt="مهسا کرمی" onerror="tryAuthorImg(this)">
+                    </div>
+                </div>
+                <div class="author-byline-names"><span>رضا ملکی</span>، <span>فرهاد رادمنش</span>، <span>سارا احمدی</span> و <span>مهسا کرمی</span></div>
+                <div class="author-byline-date">۲۵ دسامبر ۲۰۲۶، ساعت ۳:۲۲ بعدازظهر به وقت شرق آمریکا</div>
+            </div>
+
+            <!-- کادر خلاصه ارقام کلیدی اقتصاد و گمرک لاسونتراس -->
+            <div class="live-key-points-box">
+                <div class="live-key-points-title">نگاهی سریع به شاخص‌های تجاری لاسونتراس در آستانه ۲۰۲۷</div>
+                <ul class="live-key-points-list">
+                    <li><strong>تخلیه روزانه بار:</strong> بیش از ۱٬۰۰۰ تُن در روز در بخش هوایی و زمینی (رتبه نخست در منطقه).</li>
+                    <li><strong>ظرفیت فعلی گمرک مرکزی و مرزی سن فیرو:</strong> بیش از ۳۰۰ هزار تریلی (بزرگ‌ترین گمرک منطقه).</li>
+                    <li><strong>هدف طرح توسعه با خرید زمین‌های اطراف:</strong> افزایش ظرفیت پذیرش و عملیات به بیش از ۷۰۰ هزار تریلی.</li>
+                    <li><strong>روند شش‌ماهه اخیر:</strong> جهش محسوس واردات و صادرات، ۲۸ درصد رشد پهلوگیری بندری و بیش از ۱۴ هزار شغل تازه در بخش لجستیک.</li>
+                </ul>
+            </div>
+
+            <div class="article-body" data-ad-interval="3">
+                <p>در سپیده‌دم سرد بیست‌وپنجم دسامبر، در حالی که بسیاری از شهرهای شرقی زیر پوشش ابرهای زمستانی و آرامش تعطیلات فرو رفته‌اند، در اسکله‌های باربری، محوطه‌های ترانزیتی و بزرگراه‌های منتهی به گمرک مرکزی و مرزی سن فیرو چراغ‌های زرد و سفید جرثقیل‌ها لحظه‌ای خاموش نمی‌شود. صف‌های منظم تریلی‌های کانتینربر، صدای ممتد اسکنرهای هوشمند و رفت‌وآمد کاروان‌های حمل‌ونقل جاده‌ای و ریلی تصویری روشن از واقعیتی تازه در غرب ترسیم می‌کند: موتور تجارت ایالت لاسونتراس با شدتی کم‌سابقه به حرکت درآمده است.</p>
+                <p>تنها ساعاتی پیش از انتشار این گزارش، محمد علی‌نیا، فرماندار ایالت لاسونتراس، در تشریح تازه‌ترین داده‌های نیم‌سال اخیر اعلام کرد که واردات و صادرات ایالت در شش ماه گذشته به جهشی کم‌نظیر دست یافته و لاسونتراس اکنون نخستین ایالت در سراسر منطقه است که روزانه بیش از ۱٬۰۰۰ تُن بار — بدون تفاوت میان مسیرهای هوایی و زمینی — در آن تخلیه می‌شود. بررسی‌های میدانی خبرنگاران اقتصادی گلهای رنگارنگ در گمرک‌ها، بنادر و پایانه‌های باربری نشان می‌دهد این آمار صرفاً یک عدد روی کاغذ نیست، بلکه حاصل بازآرایی گسترده در شریان‌های حیاتی ایالت پس از ماه‌ها چالش امنیتی است.</p>
+                <p>در طول ماه‌های گذشته، پس از درگیری‌های هوایی دشمن که مقطعی سایه نگرانی بر خطوط تدارکاتی و مسیرهای پروازی انداخته بود، بسیاری از ناظران اقتصادی تصور می‌کردند بازگشت جریان سرمایه و تجارت خارجی به لاسونتراس سال‌ها زمان خواهد برد. اما آنچه امروز در اسکله‌های سن فیرو، پایانه‌های باری لوس سانتوس و پارک‌های لجستیکی حومه شهر لاسونتراس دیده می‌شود، دقیقاً خلاف آن پیش‌بینی‌های بدبینانه است.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ../ads.js) -->
+                <aside data-ad-slot="slot1" class="ad-slot-placeholder"></aside>
+                <p>گزارش‌های جمع‌آوری‌شده از اتاق بازرگانی ایالت، اتحادیه شرکت‌های حمل‌ونقل، مدیران بنادر و کارشناسان گمرکی حاکی از آن است که مدیریت ایالتی از فرصت بازسازی پس از بحران برای مدرن‌سازی کامل زیرساخت‌های تجاری بهره گرفته است؛ رویکردی که اکنون گمرک مرکزی ایالت لاسونتراس را به کانون اصلی گفت‌وگوهای اقتصادی منطقه در آستانه سال ۲۰۲۷ تبدیل کرده است.</p>
+                <h2>گمرک مرکزی و مرزی سن فیرو؛ قلب تپنده طرح ۷۰۰ هزار تریلی</h2>
+                <p>بی‌تردید مهم‌ترین محور تحولات اخیر، گمرک مرکزی و مرزی سن فیرو است؛ مجموعه‌ای که هم‌اکنون به عنوان بزرگ‌ترین گمرک منطقه شناخته می‌شود و ظرفیتی بیش از ۳۰۰ هزار تریلی را در چرخه پذیرش، توقف، ارزیابی و ترخیص خود مدیریت می‌کند. قرار گرفتن این گمرک در نقطه تلاقی مسیرهای دریایی خلیج، بزرگراه‌های بین‌ایالتی و خطوط ریلی باربری، آن را به دروازه بی‌رقیب ورود مواد اولیه و خروج کالاهای صنعتی و کشاورزی لاسونتراس بدل کرده است.</p>
+                <p>با این حال، رشد پرشتاب مبادلات در شش ماه گذشته باعث شده حتی همین ظرفیت ۳۰۰ هزار تریلی نیز در ساعات اوج ترخیص به مرز اشباع نزدیک شود. به همین دلیل، چنان‌که فرماندار محمد علی‌نیا تأیید کرده است، پروژه توسعه روزانه این گمرک در دستور کار فوری قرار گرفته و بر اساس مصوبات جلسات پیشین فرمانداری، طرح خرید اراضی پیرامونی و الحاق آن‌ها به محدوده گمرک وارد فاز اجرایی شده است.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ../ads.js) -->
+                <aside data-ad-slot="slot2" class="ad-slot-placeholder"></aside>
+                <p>هدف‌گذاری رسمی ایالت، رساندن ظرفیت گمرک مرکزی و مرزی سن فیرو به بیش از ۷۰۰ هزار تریلی است؛ یعنی بیش از دو برابر شدن توان عملیاتی فعلی. کارشناسان حمل‌ونقل می‌گویند تحقق چنین ظرفیتی نه تنها صف‌های انتظار رانندگان را به شکل چشمگیری کوتاه می‌کند، بلکه هزینه انبارداری و زمان خواب کالا در مرز را تا بیش از سی‌وپنج درصد کاهش خواهد داد.</p>
+                <p>بر اساس اطلاعات به دست آمده از کمیته فنی توسعه گمرک سن فیرو، زمین‌های تازه‌خریداری‌شده در سه بخش مجزا ساماندهی می‌شوند: نخست، محوطه‌های هوشمند توقف و صف‌بندی ناوگان سنگین با سیستم نوبت‌دهی دیجیتال؛ دوم، سوله‌های سردخانه‌دار و انبارهای تخصصی برای کالاهای حساس دارویی، غذایی و قطعات دقیق الکترونیکی؛ و سوم، گذرگاه‌های ویژه ترانزیت سریع برای محموله‌هایی که پیش‌اظهارنامه آن‌ها پیش از رسیدن به مرز تأیید شده است.</p>
+                <p>یک مدیر ارشد عملیات در پایانه کانتینری سن فیرو به خبرنگار گلهای رنگارنگ می‌گوید: «شش ماه پیش اگر به ما می‌گفتند روزی باید خودمان را برای چرخه ۷۰۰ هزار تریلی آماده کنیم، شاید تردید می‌کردیم؛ اما وقتی هر هفته رکورد تخلیه بار شکسته می‌شود، دیگر توسعه گمرک یک انتخاب نیست، یک ضرورت حیاتی برای زنده نگه داشتن نبض بازار است.»</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ../ads.js) -->
+                <aside data-ad-slot="slot3" class="ad-slot-placeholder"></aside>
+                <p>در کنار توسعه فیزیکی، نصب نسل تازه دستگاه‌های پرتونگاری پرسرعت و یکپارچه‌سازی سامانه اسناد گمرکی با بانک‌ها و شرکت‌های بیمه باعث شده زمان متوسط ترخیص کالاهای استاندارد از چند روز کاری به کمتر از هشت ساعت کاهش یابد؛ عاملی که بازرگانان منطقه‌ای را دوباره به انتخاب مسیر سن فیرو به جای پایانه‌های رقیب ترغیب کرده است.</p>
+                <h2>رکورد روزانه ۱٬۰۰۰ تُن بار؛ هم‌افزایی آسمان و جاده</h2>
+                <p>یکی از نکات کلیدی در سخنان اخیر محمد علی‌نیا، تأکید بر برابری و هم‌افزایی ظرفیت تخلیه بار در هر دو بخش هوایی و زمینی است. رسیدن به میانگین روزانه بیش از ۱٬۰۰۰ تُن تخلیه بار و قرار گرفتن لاسونتراس در رتبه نخست منطقه، نتیجه شبکه‌ای است که دیگر تنها به یک مسیر واحد وابسته نیست.</p>
+                <p>در بخش حمل‌ونقل هوایی، پایانه‌های کارگو در فرودگاه‌های کلیدی ایالت — از فرودگاه بین‌المللی لاسونتراس تا بخش باری فرودگاه سن فیرو و خط ارتباطی لوس سانتوس — پس از بازسازی کامل باندها، برج‌های مراقبت و سامانه‌های ناوبری، اکنون به صورت شبانه‌روزی میزبان پروازهای باری پهن‌پیکر هستند. کالاهای با ارزش افزوده بالا، تجهیزات پزشکی، قطعات صنعتی فوری و محموله‌های فناوری بخش عمده‌ای از این ترافیک هوایی را تشکیل می‌دهند.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ../ads.js) -->
+                <aside data-ad-slot="slot4" class="ad-slot-placeholder"></aside>
+                <p>در بخش زمینی نیز، تقویت ناوگان تریلی‌های یخچال‌دار و کانتینربر و بازگشایی کامل کریدورهای ترانزیتی شرق به غرب، امکان انتقال سریع محموله‌های سنگین ساختمانی، ماشین‌آلات، محصولات کشاورزی و کالاهای مصرفی را فراهم کرده است. هماهنگی میان پایانه‌های هوایی و زمینی به گونه‌ای طراحی شده که اگر اختلالی آب‌وهوایی یا فنی در یک محور رخ دهد، بارها ظرف چند ساعت به مسیر جایگزین هدایت شوند.</p>
+                <p>اقتصاددانان محلی معتقدند عبور از مرز تخلیه روزانه ۱٬۰۰۰ تُن بار در یک بازه شش‌ماهه، پیام مستقیمی به سرمایه‌گذاران بیرونی مخابره می‌کند: زنجیره تأمین در لاسونتراس نه تنها از شوک درگیری‌های هوایی عبور کرده، بلکه اکنون از استحکام و تنوع بالاتری نسبت به سال ۲۰۲۵ برخوردار است.</p>
+                <!-- عکس دوم (میانی داخل خبر): lv4.jpg در پوشه products -->
+                <figure class="article-inline-figure">
+                    <img src="../products/lv4.jpg" data-base="lv4" data-dir="../products/" data-hide-figure="1" alt="نمایی از محوطه کانتینری، تریلی‌های باربری و عملیات تخلیه بار در شریان تجاری سن فیرو و لاسونتراس" onerror="tryNextImg(this)">
+                    <figcaption class="article-caption">
+                        عملیات بی‌وقفه تخلیه و بارگیری در پایانه‌های تجاری ایالت لاسونتراس؛ توسعه اراضی پیرامونی گمرک سن فیرو قرار است ظرفیت پذیرش ناوگان سنگین را به بیش از ۷۰۰ هزار تریلی برساند.
+                        <span class="article-credit">عکس: فریبا مسعودی برای گلهای رنگارنگ</span>
+                    </figcaption>
+                </figure>
+                <h2>بنادر و اسکله‌ها؛ شریان آبی سن فیرو و پیوند با لوس سانتوس</h2>
+                <p>اگر گمرک مرکزی سن فیرو دروازه اصلی نظارت و ترخیص است، بنادر و اسکله‌های تجاری حاشیه خلیج ریه تنفسی اقتصاد لاسونتراس به شمار می‌روند. آمارهای شش ماه اخیر نشان می‌دهد پهلوگیری کشتی‌های کانتینربر و فله‌بر در اسکله‌های اصلی سن فیرو نسبت به نیمه نخست سال نزدیک به بیست‌وهشت درصد افزایش یافته است.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ../ads.js) -->
+                <aside data-ad-slot="slot1" class="ad-slot-placeholder"></aside>
+                <p>بخش مهمی از این رشد به لایروبی کانال‌های ورودی، بهسازی جرثقیل‌های دروازه‌ای و ایجاد خط ریلی مستقیم میان اسکله و محوطه پشتیبانی گمرک بازمی‌گردد. اکنون بخش بزرگی از کانتینرها به جای آنکه در خیابان‌های حاشیه بندر ترافیک ایجاد کنند، مستقیماً از عرشه کشتی روی واگن‌های باری یا تریلی‌های مسیر ویژه قرار می‌گیرند و راهی مراکز توزیع داخلی می‌شوند.</p>
+                <p>از سوی دیگر، کریدور تجاری میان سن فیرو و لوس سانتوس بار دیگر به یکی از پرترددترین مسیرهای باری غرب تبدیل شده است. کالاهایی که وارد بنادر ساحلی می‌شوند، در زنجیره‌ای هماهنگ با انبارهای مرکزی لوس سانتوس و شبکه‌های پخش شهری، نیاز مصرفی میلیون‌ها شهروند و صدها واحد تولیدی را تأمین می‌کنند.</p>
+                <p>بازرگانانی که در دو سوی این مسیر فعالیت دارند می‌گویند کاهش تعرفه‌های انبارداری شبانه و افزایش ساعات کار گمرک‌های مرزی، حاشیه سود صادرات کالاهای ساخت لاسونتراس را بهبود بخشیده و توان رقابت آن‌ها را در بازارهای همسایه از جمله وای سیتی و لیبرتی سیتی بالا برده است.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ../ads.js) -->
+                <aside data-ad-slot="slot2" class="ad-slot-placeholder"></aside>
+                <h2>شهر لاسونتراس و دشت‌های لجستیکی؛ از گردشگری تا صنعت ترانزیت</h2>
+                <p>در قلب کویری ایالت، شهر لاسونتراس سال‌ها بیشتر به عنوان قطب هتل‌داری، گردشگری، همایش‌های بزرگ و خدمات مالی شناخته می‌شد؛ اما در آستانه سال ۲۰۲۷ چهره اقتصادی این کلان‌شهر نیز در حال تنوع‌بخشی عمیق است.</p>
+                <p>ایجاد سه پارک لجستیکی جدید در کمربندی شرقی و جنوبی شهر لاسونتراس، در کنار توسعه پایانه‌های بار خشک (Dry Ports)، این شهر را به مرکز اصلی توزیع کالا به سوی ایالت‌های مرکزی و شمالی تبدیل کرده است. شرکت‌های پخش بزرگ و فروشگاه‌های زنجیره‌ای اکنون ترجیح می‌دهند انبارهای منطقه‌ای خود را در حاشیه بزرگراه‌های لاسونتراس مستقر کنند تا در کمتر از یک روز بتوانند به چند بازار بزرگ دسترسی داشته باشند.</p>
+                <p>این تغییر ساختار اقتصادی، بازار کار شهر را نیز تکان داده است. بنا بر گزارش اداره کار ایالتی، در شش ماه گذشته بیش از چهارده هزار فرصت شغلی مستقیم و غیرمستقیم در بخش‌های حمل‌ونقل، انبارداری هوشمند، فناوری اطلاعات گمرکی، خدمات فنی ناوگان سنگین و مهندسی عمران در سراسر شهرهای لاسونتراس ایجاد شده است.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ../ads.js) -->
+                <aside data-ad-slot="slot3" class="ad-slot-placeholder"></aside>
+                <p>یکی از پیمانکاران حوزه زیرساخت در شهر لاسونتراس می‌گوید: «قبلاً هر زمان فصل گردشگری آرام می‌شد، کل اقتصاد شهر کند می‌شد؛ اما حالا با رونق ترانزیت، گمرک و انبارداری، چرخ کسب‌وکار در تمام دوازده ماه سال یکنواخت و پرشتاب می‌چرخد.»</p>
+                <h2>بازگشت اعتماد پس از درگیری‌های هوایی دشمن</h2>
+                <p>هیچ تحلیلی از اقتصاد امروز لاسونتراس بدون در نظر گرفتن پس‌لرزه‌های امنیتی ماه‌های گذشته کامل نیست. درگیری‌های هوایی دشمن که در مقاطعی زیرساخت‌های ارتباطی، خطوط انرژی و فضای روانی بازار را هدف قرار داده بود، آزمونی سنگین برای تاب‌آوری اقتصادی ایالت محسوب می‌شد.</p>
+                <p>در هفته‌های نخست آن تنش‌ها، نرخ بیمه محموله‌های تجاری به شدت بالا رفت، برخی شرکت‌های حمل‌ونقل بین‌المللی پروازهای باری خود را به حالت تعلیق درآوردند و نگرانی از کمبود کالا در فروشگاه‌های بزرگ بالا گرفت. اما اقدام سریع فرمانداری در ایجاد صندوق تضمین ریسک حمل‌ونقل، استقرار سامانه‌های حفاظتی در اطراف پایانه‌های حیاتی و بازسازی شبانه‌روزی مسیرهای آسیب‌دیده، ورق را بسیار سریع‌تر از انتظار برگرداند.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ../ads.js) -->
+                <aside data-ad-slot="slot4" class="ad-slot-placeholder"></aside>
+                <p>سخنان قاطع محمد علی‌نیا مبنی بر اینکه «لاسونتراس اکنون پس از درگیری‌های هوایی دشمن به سوی پیشرفت در حال حرکت است و کسی نمی‌تواند جلوی آن را بگیرد»، در محافل اقتصادی ایالت به عنوان پیامی برای تثبیت امنیت سرمایه‌گذاری تفسیر شده است. در واقع، بازگشت شرکت‌های بیمه بین‌المللی به نرخ‌های عادی و ثبت قراردادهای جدید تجاری برای سه‌ماهه نخست ۲۰۲۷ نشان می‌دهد بازار این پیام را جدی گرفته است.</p>
+                <p>تحلیلگران امنیتی و اقتصادی تأکید می‌کنند که پیوند میان امنیت آسمان و رونق گمرک، یکی از درس‌های بزرگ سال ۲۰۲۶ برای مدیران لاسونتراس بوده است؛ از همین رو در طرح توسعه گمرک ۷۰۰ هزار تریلی سن فیرو نیز استانداردهای پدافند غیرعامل، انبارهای پراکنده و شبکه‌های برق پشتیبان به‌طور کامل لحاظ شده‌اند تا هیچ حادثه‌ای نتواند دوباره شریان تجارت ایالت را متوقف کند.</p>
+                <h2>چالش‌های واقعی پیش روی سال ۲۰۲۷؛ از ترافیک جاده‌ها تا تأمین انرژی</h2>
+                <p>با وجود تمام آمارهای امیدوارکننده، بررسی میدانی نشان می‌دهد مسیر رسیدن به اهداف بزرگ سال ۲۰۲۷ کاملاً بی‌مانع نیست. نخستین چالش، فشار فزاینده بر بزرگراه‌های منتهی به سن فیرو و محورهای کویری لاسونتراس است؛ جاده‌هایی که اکنون باید تردد ده‌ها هزار تریلی سنگین بیشتر را تحمل کنند و نیازمند تعریض، روکش آسفالت مقاوم و ساخت مجتمع‌های خدماتی جدید برای رانندگان هستند.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ../ads.js) -->
+                <aside data-ad-slot="slot1" class="ad-slot-placeholder"></aside>
+                <p>چالش دوم، تأمین پایدار برق و آب برای پارک‌های لجستیکی، سردخانه‌های صنعتی و سامانه‌های هوشمند گمرکی است. مدیران شهرک‌های صنعتی هشدار داده‌اند که بدون بهره‌برداری به موقع از نیروگاه‌های خورشیدی کویری و پست‌های برق تازه در حومه سن فیرو و لاسونتراس، اوج مصرف تابستان ۲۰۲۷ می‌تواند هزینه‌های عملیاتی شرکت‌ها را افزایش دهد.</p>
+                <p>چالش سوم، کمبود نیروی متخصص در حوزه مدیریت زنجیره تأمین دیجیتال و رانندگان پایه یک دارای گواهینامه حمل کالاهای ویژه است. دانشگاه‌ها و مراکز فنی‌وحرفه‌ای ایالت در همکاری با اتاق بازرگانی دوره‌های فشرده آموزشی را آغاز کرده‌اند تا این شکاف مهارتی پیش از تکمیل فازهای جدید گمرک سن فیرو پر شود.</p>
+                <p>علاوه بر این، برخی فعالان بخش خصوصی در گفت‌وگو با گلهای رنگارنگ خواستار آن شده‌اند که هم‌زمان با خرید زمین‌های اطراف گمرک سن فیرو، شفافیت در واگذاری انبارهای جدید و حمایت از شرکت‌های بومی و کوچک‌مقیاس نیز تضمین شود تا منافع این جهش بزرگ تجاری تنها در اختیار چند شرکت غول‌پیکر متمرکز نماند.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ../ads.js) -->
+                <aside data-ad-slot="slot2" class="ad-slot-placeholder"></aside>
+                <h2>چشم‌انداز ۲۰۲۷؛ بازتعریف نقشه تجاری منطقه</h2>
+                <p>با کنار هم گذاشتن تمام این قطعات — از جهش شش‌ماهه واردات و صادرات و رکورد تخلیه روزانه بیش از ۱٬۰۰۰ تُن بار تا خرید اراضی پیرامونی گمرک سن فیرو برای رسیدن به ظرفیت فراتر از ۷۰۰ هزار تریلی — روشن است که ایالت لاسونتراس وارد فاز تازه‌ای از وزن‌کشی اقتصادی شده است.</p>
+                <p>اگر جدول زمانی توسعه زیرساخت‌ها طبق وعده فرمانداری و نهادهای اقتصادی پیش برود، سال ۲۰۲۷ می‌تواند سالی باشد که در آن لاسونتراس نه فقط یک مصرف‌کننده یا مسیر عبوری ساده، بلکه مرکز فرماندهی تجارت، ترانزیت و لجستیک هوشمند در سراسر منطقه لقب بگیرد.</p>
+                <p>برای صاحبان صنایع، کشاورزان، رانندگان ناوگان سنگین و شهروندان عادی در سن فیرو، لوس سانتوس و لاسونتراس، این ارقام بزرگ معنایی کاملاً ملموس دارد: اشتغال پایدارتر، دسترسی سریع‌تر به کالاها، درآمدهای بیشتر برای بودجه عمرانی شهرها و احساس غرور از ایالتی که پس از روزهای دشوار امنیتی، دوباره با قدرت روی پای خود ایستاده است.</p>
+                <!-- جایگاه تبلیغ چرخشی بعد از هر ۳ پاراگراف (متصل به ../ads.js) -->
+                <aside data-ad-slot="slot3" class="ad-slot-placeholder"></aside>
+                <p>چراغ‌های گمرک مرکزی سن فیرو و پایانه‌های باری لاسونتراس در این بعدازظهر زمستانی ۲۵ دسامبر همچنان روشن است؛ نشانه‌ای زنده از اینکه نبض تجارت در شهرهای لاسونتراس نه‌تنها کند نشده، بلکه خود را برای بزرگ‌ترین جهش اقتصادی یک دهه اخیر آماده می‌کند.</p>
+            </div>
+
+            <div class="article-contributors">
+                <p style="margin-bottom:6px;"><strong>رضا ملکی</strong> خبرنگار ارشد حوزه اقتصاد، تجارت، گمرک و زیرساخت‌های حمل‌ونقل در تحریریه گلهای رنگارنگ است.</p>
+                <p style="margin-bottom:6px;"><strong>فرهاد رادمنش</strong> تحلیلگر امور راهبردی و سیاست‌های ایالتی در گلهای رنگارنگ است.</p>
+                <p style="margin-bottom:6px;"><strong>سارا احمدی</strong> خبرنگار حوزه فرمانداری، دولت و نهادهای تصمیم‌گیرنده در گلهای رنگارنگ است.</p>
+                <p><strong>مهسا کرمی</strong> خبرنگار گزارش‌های میدانی و تحولات شهری در تحریریه گلهای رنگارنگ است.</p>
+            </div>
+        </article>
+    </main>
+
+    <!-- بخش گسترده اخبار پیشنهادی پرونده لاسونتراس + منتخب سردبیران -->
+    <section class="editorial-discovery-wrap" aria-label="سایر گزارش‌های پرونده لاسونتراس">
+        <div class="editorial-discovery-grid">
+            <div class="disc-main-col">
+                <div class="disc-section-head">
+                    <h2 class="disc-section-title">ادامه پرونده ویژه لاسونتراس در آستانه ۲۰۲۷</h2>
+                    <a href="index.html" class="disc-section-link">صفحه اخبار لاسونتراس ←</a>
+                </div>
+
+                <div class="disc-cards-grid">
+                    <a href="lv-news1.html" class="disc-photo-card">
+                        <div class="disc-card-img-box">
+                            <img src="../products/lv1.jpg" data-base="lv1" data-dir="../products/" alt="لاسونتراس در آستانه ۲۰۲۷؛ قدرت، تجارت و مرزهایی که دوباره تعریف می‌شوند" onerror="tryNextImg(this)">
+                        </div>
+                        <div class="disc-card-title">لاسونتراس در آستانه ۲۰۲۷؛ قدرت، تجارت و مرزهایی که دوباره تعریف می‌شوند</div>
+                        <span class="disc-card-meta">۵ دقیقه مطالعه</span>
+                    </a>
+
+                    <a href="lv-news2.html" class="disc-photo-card">
+                        <div class="disc-card-img-box">
+                            <img src="../products/lv2.jpg" data-base="lv2" data-dir="../products/" alt="از فرمانداری تا اتاق‌های تصمیم‌گیری؛ مسئولان لاسونتراس از آینده ایالت چه می‌گویند؟" onerror="tryNextImg(this)">
+                        </div>
+                        <div class="disc-card-title">از فرمانداری تا اتاق‌های تصمیم‌گیری؛ مسئولان لاسونتراس از آینده ایالت چه می‌گویند؟</div>
+                        <span class="disc-card-meta">۲۰ دقیقه مطالعه • زنده</span>
+                    </a>
+
+                    <a href="lv-news4.html" class="disc-photo-card">
+                        <div class="disc-card-img-box">
+                            <img src="../products/lv4.jpg" data-base="lv4" data-dir="../products/" alt="تحولات لحظه‌ای لاسونتراس؛ آخرین تصمیمات مرزی، اقتصادی و امنیتی برای سال ۲۰۲۷" onerror="tryNextImg(this)">
+                        </div>
+                        <div class="disc-card-title">تحولات لحظه‌ای لاسونتراس؛ آخرین تصمیمات مرزی، اقتصادی و امنیتی برای سال ۲۰۲۷</div>
+                        <span class="disc-card-meta">۸ دقیقه مطالعه • زنده</span>
+                    </a>
+
+                    <a href="../N1/news53.html" class="disc-photo-card">
+                        <div class="disc-card-img-box">
+                            <img src="../products/69.jpg" data-base="69" data-dir="../products/" alt="میلیاردر، جاسوس مظنون و نبرد بر سر هوش مصنوعی" onerror="tryNextImg(this)">
+                        </div>
+                        <div class="disc-card-title">میلیاردر، جاسوس مظنون و نبرد بر سر هوش مصنوعی</div>
+                        <span class="disc-card-meta">۱۰ دقیقه مطالعه</span>
+                    </a>
+                </div>
+            </div>
+
+            <aside class="disc-side-col" aria-label="منتخب اخبار سایت">
+                <div class="disc-section-head">
+                    <h2 class="disc-section-title">منتخب اخبار گلهای رنگارنگ</h2>
+                    <a href="../index.html" class="disc-section-link">صفحه اصلی ←</a>
+                </div>
+                <ul class="disc-trending-list">
+                    <li class="disc-trending-item">
+                        <a href="lv-news2.html" class="disc-trending-link">
+                            <span class="disc-trending-kicker">زنده • فرمانداری لاسونتراس</span>
+                            <span class="disc-trending-headline">از فرمانداری تا اتاق‌های تصمیم‌گیری؛ مسئولان لاسونتراس از آینده ایالت چه می‌گویند؟</span>
+                        </a>
+                    </li>
+                    <li class="disc-trending-item">
+                        <a href="lv-news1.html" class="disc-trending-link">
+                            <span class="disc-trending-kicker">پرونده ویژه • لاسونتراس</span>
+                            <span class="disc-trending-headline">لاسونتراس در آستانه ۲۰۲۷؛ قدرت، تجارت و مرزهایی که دوباره تعریف می‌شوند</span>
+                        </a>
+                    </li>
+                    <li class="disc-trending-item">
+                        <a href="lv-news4.html" class="disc-trending-link">
+                            <span class="disc-trending-kicker">زنده • لاسونتراس</span>
+                            <span class="disc-trending-headline">تحولات لحظه‌ای لاسونتراس؛ آخرین تصمیمات مرزی، اقتصادی و امنیتی برای سال ۲۰۲۷</span>
+                        </a>
+                    </li>
+                    <li class="disc-trending-item">
+                        <a href="../N1/news53.html" class="disc-trending-link">
+                            <span class="disc-trending-kicker">گزارش تحقیقی • پرونده انویدیا</span>
+                            <span class="disc-trending-headline">میلیاردر، جاسوس مظنون و نبرد بر سر هوش مصنوعی</span>
+                        </a>
+                    </li>
+                    <li class="disc-trending-item">
+                        <a href="../N1/news50.html" class="disc-trending-link">
+                            <span class="disc-trending-kicker">آمریکا • پنتاگون و دفاع</span>
+                            <span class="disc-trending-headline">جنگ هگست علیه فرهنگ «بی‌خدا» و «سمی»، ارتش آمریکا را زیر و رو کرده است</span>
+                        </a>
+                    </li>
+                    <li class="disc-trending-item">
+                        <a href="../N1/news52.html" class="disc-trending-link">
+                            <span class="disc-trending-kicker">اقلیم و فناوری</span>
+                            <span class="disc-trending-headline">آیا هوش مصنوعی می‌تواند به نجات اقلیم کمک کند یا جریان نفت را تداوم می‌بخشد؟</span>
+                        </a>
+                    </li>
+                </ul>
+            </aside>
+        </div>
+    </section>
+
+    <!-- جایگاه تبلیغ پایانی صفحه (متصل به ../ads.js) -->
+    <aside data-ad-slot="slot4" class="ad-slot-placeholder"></aside>
+
+    <!-- فوتر مینیمال سفید -->
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-brand">گُـلـهاےِ رَنگـارَنـگـــ</div>
+            <div class="footer-row">
+                <a href="../pages/terms.html">Terms of Use</a>
+                <a href="../pages/privacy.html">Privacy Policy</a>
+                <a href="../pages/cookies.html">+Manage Cookies</a>
+                <a href="../pages/adchoices.html">Ad Choices</a>
+                <a href="../pages/accessibility.html">Accessibility & CC</a>
+                <a href="../pages/newsletters.html">Newsletters</a>
+                <a href="../pages/transcripts.html">Transcripts</a>
+                <a href="../pages/sitemap.html">Sitemap</a>
+                <a href="../pages/about.html" class="about-link">درباره ما</a>
+            </div>
+            <div class="footer-copyright">
+                <p dir="ltr">© 2026 Golhaye Rangarang Company</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        (function updateEnglishDate() {
+            const el = document.getElementById('nytLiveDate');
+            if (!el) return;
+            function renderDate() {
+                const now = new Date();
+                el.textContent = new Intl.DateTimeFormat('en-US', {
+                    weekday: 'long', month: 'long', day: 'numeric', year: 'numeric'
+                }).format(now);
+            }
+            renderDate();
+            setInterval(renderDate, 60000);
+        })();
+
+        function openDrawer() {
+            const drawer = document.getElementById('navDrawer');
+            const backdrop = document.getElementById('drawerBackdrop');
+            const btn = document.getElementById('menuBtn');
+            if (drawer.classList.contains('open')) {
+                closeDrawer();
+            } else {
+                drawer.classList.add('open');
+                backdrop.classList.add('open');
+                btn.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        function closeDrawer() {
+            document.getElementById('navDrawer').classList.remove('open');
+            document.getElementById('drawerBackdrop').classList.remove('open');
+            document.getElementById('menuBtn').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        function toggleAcc(button) {
+            const item = button.closest('.nav-acc-item');
+            const wasExpanded = item.classList.contains('expanded');
+            document.querySelectorAll('.nav-acc-item.expanded').forEach((openItem) => {
+                openItem.classList.remove('expanded');
+            });
+            if (!wasExpanded) item.classList.add('expanded');
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeDrawer();
+        });
+    </script>
+    <!-- اتصال آماده به فایل مرکزی تبلیغات (پس از تایید و آپلود ads.js خودکار فعال می‌شود) -->
+    <script src="../ads.js" defer></script>
+</body>
+</html>
