@@ -4,13 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#ffffff">
-    <meta name="description" content="گزارش جامع و مفصل اخبار ورزشی هفته منتهی به ۱۸ دسامبر ۲۰۲۶ همراه با آرشیو هفته قبل - گُـلـهاےِ رَنگـارَنـگـــ">
+    <meta name="description" content="اخبار ورزشی جهان تا ۲۸ دسامبر ۲۰۲۶ - گُـلـهاےِ رَنگـارَنـگـــ">
 
     <link rel="icon" type="image/png" href="../products/icon-512.png?v=2">
     <link rel="apple-touch-icon" href="../products/icon-512.png?v=2">
     <link rel="manifest" href="../manifest.json?v=2">
 
-    <title>اخبار ورزشی هفته (۱۸ دسامبر ۲۰۲۶) | گُـلـهاےِ رَنگـارَنـگـــ</title>
+    <title>اخبار ورزشی | گُـلـهاےِ رَنگـارَنـگـــ</title>
 
     <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
 
@@ -39,7 +39,6 @@
         }
 
         * { box-sizing: border-box; margin: 0; padding: 0; }
-
         html { scroll-behavior: smooth; }
         html, body {
             max-width: 100%;
@@ -47,16 +46,14 @@
             background-color: var(--bg);
             color: var(--ink);
             font-family: 'Vazirmatn', 'IRANSans', Tahoma, Arial, sans-serif;
-            line-height: 1.85;
+            line-height: 1.8;
             -webkit-font-smoothing: antialiased;
         }
-
         body {
             min-height: 100vh;
             display: flex;
             flex-direction: column;
         }
-
         a { color: inherit; text-decoration: none; }
 
         /* هدر مینیمال روزنامه‌ای */
@@ -132,7 +129,6 @@
             line-height: 1.25;
             white-space: nowrap;
         }
-
         .subbar-row {
             display: flex;
             align-items: center;
@@ -154,10 +150,7 @@
             transition: background-color 0.2s, border-color 0.2s;
             white-space: nowrap;
         }
-        .back-pill:hover {
-            background-color: #f4f4f4;
-            border-color: #121212;
-        }
+        .back-pill:hover { background-color: #f4f4f4; border-color: #121212; }
         .nyt-live-date {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
             font-size: 12px;
@@ -191,7 +184,6 @@
             z-index: 200;
         }
         .drawer-backdrop.open { opacity: 1; visibility: visible; }
-
         .nav-drawer {
             position: fixed;
             top: 0;
@@ -208,7 +200,6 @@
             box-shadow: -8px 0 30px rgba(0, 0, 0, 0.14);
         }
         .nav-drawer.open { transform: translateX(0); }
-
         .drawer-head {
             display: flex;
             align-items: center;
@@ -291,18 +282,18 @@
         .nav-sub-links a:hover { background-color: #ededed; color: #000000; }
         .nav-sub-links a.active-link { font-weight: 700; color: #000000; }
 
-        /* بدنه اصلی صفحه */
-        .article-container {
-            max-width: 780px;
+        /* بدنه اصلی صفحه دسته‌بندی (سبک فهرست پیوسته روزنامه‌ای) */
+        .section-container {
+            max-width: 900px;
             width: 100%;
-            margin: 26px auto 52px auto;
+            margin: 24px auto 48px auto;
             padding: 0 18px;
             flex: 1;
         }
         .breadcrumb {
             font-size: 12px;
             color: var(--muted);
-            margin-bottom: 12px;
+            margin-bottom: 10px;
             display: flex;
             align-items: center;
             gap: 6px;
@@ -310,327 +301,188 @@
         }
         .breadcrumb a:hover { text-decoration: underline; color: var(--ink); }
 
-        .page-headline {
+        .section-head {
+            padding-bottom: 14px;
+            margin-bottom: 4px;
+            border-bottom: 2px solid #121212;
+        }
+        .section-title {
             font-size: 30px;
             font-weight: 900;
             color: #121212;
-            line-height: 1.42;
-            margin-bottom: 10px;
+            line-height: 1.38;
+            margin-bottom: 4px;
         }
-        .page-subtitle {
-            font-size: 15.5px;
-            color: #4a4a4a;
-            line-height: 1.85;
-            margin-bottom: 18px;
-        }
-        .hero-figure {
-            margin: 0 0 20px 0;
-        }
-        .hero-figure img {
-            width: 100%;
-            max-height: 440px;
-            object-fit: cover;
-            display: block;
-            background-color: #f3f3f3;
-            border: 1px solid #eaeaea;
-        }
-        .article-meta {
-            padding: 13px 0;
-            margin-bottom: 26px;
-            border-top: 1px solid #e4e4e4;
-            border-bottom: 1px solid #e4e4e4;
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            justify-content: space-between;
-            gap: 8px 16px;
-        }
-        .article-author {
+        .section-desc {
             font-size: 14px;
-            font-weight: 800;
-            color: #121212;
-        }
-        .article-update {
-            font-size: 12px;
-            color: var(--light-muted);
-            font-weight: 600;
+            color: #555555;
+            line-height: 1.75;
         }
 
-        
-        
-        .recipe-toc {
+        /* فید پیوسته خبرها (تیتر + چکیده + عکس کوچک‌تر سمت چپ) */
+        .nyt-stream {
             display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            margin: 0 0 28px 0;
-            padding-bottom: 18px;
-            border-bottom: 1px solid #e4e4e4;
+            flex-direction: column;
         }
-        .recipe-toc a {
-            display: inline-block;
-            padding: 6px 12px;
-            font-size: 13px;
-            font-weight: 700;
-            color: #121212;
-            background-color: #f6f6f6;
-            border: 1px solid #e0e0e0;
-            border-radius: 20px;
-            transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+        .nyt-stream-item {
+            display: grid;
+            grid-template-columns: 1fr 196px;
+            gap: 20px;
+            align-items: start;
+            padding: 20px 0;
+            border-bottom: 1px solid #e2e2e2;
+            text-align: right;
+            transition: opacity 0.2s ease;
         }
-        .recipe-toc a:hover,
-        .recipe-toc a.active-pill {
-            background-color: #121212;
-            color: #ffffff;
-            border-color: #121212;
+        .nyt-stream-item.no-thumb {
+            grid-template-columns: 1fr;
         }
-        .recipe-section.is-hidden {
-            display: none;
-        }
-        .show-all-wrap {
-            display: none;
-            margin-top: 22px;
-            padding-top: 18px;
-            border-top: 1px solid #e4e4e4;
-            text-align: center;
-        }
-        .show-all-wrap.visible {
-            display: block;
-        }
-        .show-all-btn {
-            display: inline-block;
-            padding: 9px 20px;
-            font-size: 13.5px;
-            font-weight: 700;
-            color: #121212;
-            background-color: #ffffff;
-            border: 1.5px solid #121212;
-            border-radius: 6px;
-            cursor: pointer;
-            font-family: 'Vazirmatn', 'IRANSans', sans-serif;
-            transition: background-color 0.2s, color 0.2s;
-        }
-        .show-all-btn:hover {
-            background-color: #121212;
-            color: #ffffff;
-        }
-        .recipe-section {
-            padding: 28px 0 34px 0;
-            border-bottom: 2px solid #121212;
-            scroll-margin-top: 118px;
-        }
-        .recipe-section:first-of-type {
-            padding-top: 6px;
-        }
-        .recipe-section:last-of-type {
+        .nyt-stream-item:last-child {
             border-bottom: none;
         }
-        .recipe-head {
-            margin-bottom: 14px;
+        .nyt-stream-item:hover {
+            opacity: 0.78;
         }
-        .recipe-title {
-            font-size: 24px;
-            font-weight: 900;
+        .nyt-stream-kicker {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 800;
+            color: #567b95;
+            margin-bottom: 4px;
+            letter-spacing: 0.1px;
+        }
+        .nyt-stream-title {
+            font-size: 19px;
+            font-weight: 800;
             color: #121212;
-            line-height: 1.45;
-            margin-bottom: 3px;
+            line-height: 1.48;
+            margin-bottom: 6px;
         }
-        .recipe-title-en {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
-            font-size: 13px;
-            font-weight: 600;
-            color: #767676;
-            direction: ltr;
-            text-align: right;
-            display: block;
-        }
-        .recipe-photo-figure {
-            margin: 0 0 18px 0;
-        }
-        .recipe-photo-box {
-            width: 100%;
-            aspect-ratio: 16 / 10;
-            max-height: 430px;
+        .nyt-stream-excerpt {
+            font-size: 13.5px;
+            color: #525252;
+            line-height: 1.78;
+            margin-bottom: 6px;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
             overflow: hidden;
-            background-color: #f3f3f3;
-            border: 1px solid #eaeaea;
         }
-        .recipe-photo-box img {
+        .nyt-stream-meta {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 700;
+            color: #767676;
+        }
+        .nyt-stream-thumb {
+            width: 196px;
+            height: 130px;
+            background-color: #f2f2f2;
+            overflow: hidden;
+            flex-shrink: 0;
+            border: 1px solid #ebebeb;
+        }
+        .nyt-stream-thumb img {
             width: 100%;
             height: 100%;
             object-fit: cover;
             display: block;
         }
-        .recipe-info-bar {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px 14px;
-            padding: 12px 14px;
-            margin-bottom: 20px;
-            background-color: #fafafa;
-            border: 1px solid #e6e6e6;
-            border-radius: 6px;
-            font-size: 13px;
-            color: #333333;
+
+        /* بخش گزارش‌های ویژه پیوسته */
+        .editorial-divider-section {
+            margin-top: 28px;
+            padding-top: 22px;
+            border-top: 2px solid #121212;
         }
-        .recipe-info-item strong {
-            color: #121212;
-            font-weight: 800;
+        .editorial-divider-section.first-block {
+            margin-top: 18px;
+            padding-top: 0;
+            border-top: none;
         }
-        .recipe-subhead {
-            font-size: 16.5px;
-            font-weight: 800;
+        .editorial-sec-head {
+            font-size: 21px;
+            font-weight: 900;
             color: #121212;
-            margin: 20px 0 10px 0;
+            margin-bottom: 14px;
+            line-height: 1.45;
+        }
+        .editorial-hero-compact {
+            margin: 0 0 20px 0;
+        }
+        .editorial-hero-compact img {
+            width: 100%;
+            max-height: 300px;
+            object-fit: cover;
+            display: block;
+            background-color: #f3f3f3;
+            border: 1px solid #eaeaea;
+        }
+        .longform-body {
+            font-size: 15.5px;
+            color: #262626;
+            line-height: 2;
+        }
+        .longform-body p {
+            margin-bottom: 16px;
+            text-align: justify;
+        }
+        .cat-subhead {
+            font-size: 18px;
+            font-weight: 900;
+            color: #121212;
+            line-height: 1.5;
+            margin: 24px 0 10px 0;
             padding-right: 10px;
             border-right: 3px solid #121212;
         }
-        .recipe-subhead.secondary {
-            font-size: 15px;
-            border-right-color: #567b95;
-            color: #2b2b2b;
-        }
-        .recipe-list {
-            list-style: disc;
-            padding-right: 22px;
-            margin-bottom: 14px;
-        }
-        .recipe-list li {
-            font-size: 15px;
-            color: var(--text);
-            line-height: 1.9;
-            margin-bottom: 6px;
-        }
-        .recipe-steps {
-            list-style: decimal;
-            padding-right: 22px;
-            margin-bottom: 16px;
-        }
-        .recipe-steps li {
-            font-size: 15.5px;
-            color: var(--text);
-            line-height: 1.95;
-            margin-bottom: 10px;
-        }
-        .recipe-note {
-            margin-top: 18px;
-            padding: 14px 16px;
-            background-color: #fafafa;
-            border: 1px solid #e2e2e2;
-            border-right: 3px solid #567b95;
-            font-size: 14.5px;
-            color: #333333;
-            line-height: 1.9;
-        }
-        .recipe-note strong {
-            color: #121212;
-        }
-        @media (max-width: 600px) {
-            .recipe-title { font-size: 20px; }
-            .recipe-list li, .recipe-steps li { font-size: 14.5px; }
-            .recipe-info-bar { font-size: 12.5px; padding: 10px 12px; }
-        }
-
-
-
-        .recipe-cat-tabs {
+        .cat-subhead:first-child { margin-top: 4px; }
+        .brief-list {
             display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            margin: 0 0 14px 0;
+            flex-direction: column;
+            gap: 20px;
+            margin-top: 22px;
+            padding-top: 20px;
+            border-top: 1px solid #e2e2e2;
         }
-        .recipe-cat-btn {
-            padding: 7px 14px;
-            font-family: 'Vazirmatn', 'IRANSans', sans-serif;
-            font-size: 13px;
-            font-weight: 800;
-            color: #222222;
-            background-color: #ffffff;
-            border: 1.5px solid #d4d4d4;
-            border-radius: 6px;
-            cursor: pointer;
-            transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+        .brief-item {
+            padding-bottom: 18px;
+            border-bottom: 1px solid #e6e6e6;
         }
-        .recipe-cat-btn:hover {
-            border-color: #121212;
-        }
-        .recipe-cat-btn.active {
-            background-color: #121212;
-            border-color: #121212;
-            color: #ffffff;
-        }
-        .recipe-group-banner {
-            margin: 10px 0 8px 0;
-            padding: 10px 14px;
-            background-color: #f7f7f7;
-            border-right: 3px solid #121212;
-            font-size: 14px;
-            font-weight: 800;
-            color: #121212;
-        }
-        .recipe-group-banner.archive {
-            margin-top: 26px;
-            border-right-color: #567b95;
-            color: #2c2c2c;
-        }
-        .recipe-group-banner.is-hidden {
-            display: none;
-        }
-        .recipe-cat-badge {
+        .brief-item:last-child { border-bottom: none; padding-bottom: 0; }
+        .brief-kicker {
             display: inline-block;
             font-size: 11px;
             font-weight: 800;
             color: #567b95;
             margin-bottom: 4px;
         }
-
-
-        .brief-list {
-            display: flex;
-            flex-direction: column;
-            gap: 24px;
-        }
-        .brief-item {
-            padding-bottom: 22px;
-            border-bottom: 1px solid #e4e4e4;
-        }
-        .brief-item:last-child {
-            border-bottom: none;
-            padding-bottom: 0;
-        }
-        .brief-kicker {
-            display: inline-block;
-            font-size: 11.5px;
-            font-weight: 800;
-            color: #567b95;
-            margin-bottom: 6px;
-        }
         .brief-title {
-            font-size: 20px;
+            font-size: 18px;
             font-weight: 900;
             color: #121212;
             line-height: 1.5;
-            margin-bottom: 9px;
+            margin-bottom: 7px;
         }
         .brief-text {
-            font-size: 15.5px;
+            font-size: 14.5px;
             color: var(--text);
-            line-height: 2;
+            line-height: 1.92;
             text-align: justify;
         }
         .brief-meta-line {
-            margin-top: 9px;
-            font-size: 12px;
+            margin-top: 7px;
+            font-size: 11.5px;
             color: #666666;
             font-weight: 600;
         }
         .brief-subhead {
-            font-size: 17px;
+            font-size: 16.5px;
             font-weight: 900;
             color: #121212;
-            margin: 8px 0 14px 0;
-            padding: 8px 12px;
-            background-color: #f7f7f7;
-            border-right: 3px solid #121212;
+            padding-bottom: 7px;
+            margin: 22px 0 12px 0;
+            border-bottom: 2px solid #121212;
         }
         .score-chips {
             display: flex;
@@ -648,190 +500,14 @@
             border: 1px solid #e0e0e0;
             border-radius: 4px;
         }
-        @media (max-width: 600px) {
-            .brief-title { font-size: 18px; }
-            .brief-text { font-size: 14.5px; text-align: right; }
-        }
 
+        .ad-slot-placeholder:empty { display: none; }
 
-        /* تب‌های دسته‌بندی (این هفته / آرشیو) */
-        .cat-tabs-bar {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            margin: 0 0 24px 0;
-            padding-bottom: 14px;
-            border-bottom: 1px solid #e2e2e2;
-        }
-        .cat-tab-btn {
-            font-family: 'Vazirmatn', 'IRANSans', sans-serif;
-            font-size: 13px;
-            font-weight: 700;
-            padding: 7px 15px;
-            border-radius: 20px;
-            border: 1px solid #d0d0d0;
-            background-color: #ffffff;
-            color: #333333;
-            cursor: pointer;
-            transition: all 0.2s ease;
-        }
-        .cat-tab-btn:hover {
-            border-color: #121212;
-            color: #121212;
-        }
-        .cat-tab-btn.active {
-            background-color: #121212;
-            border-color: #121212;
-            color: #ffffff;
-        }
-        .cat-tab-panel {
-            display: none;
-        }
-        .cat-tab-panel.active {
-            display: block;
-        }
-        .cat-panel-badge {
-            display: inline-block;
-            font-size: 11.5px;
-            font-weight: 800;
-            color: #567b95;
-            background-color: #f0f5f9;
-            padding: 3px 10px;
-            border-radius: 4px;
-            margin-bottom: 18px;
-        }
-        .longform-body {
-            font-size: 16px;
-            color: #262626;
-            line-height: 2.05;
-        }
-        .longform-body p {
-            margin-bottom: 18px;
-            text-align: justify;
-        }
-        .longform-body p:last-child {
-            margin-bottom: 0;
-        }
-        .cat-subhead {
-            font-size: 19.5px;
-            font-weight: 900;
-            color: #121212;
-            line-height: 1.5;
-            margin: 28px 0 12px 0;
-            padding-right: 10px;
-            border-right: 3px solid #121212;
-        }
-        .cat-subhead:first-child {
-            margin-top: 6px;
-        }
-
-        /* کارت‌های آرشیو خبرها در صفحات دسته‌بندی */
-        .archive-cards-list {
-            display: flex;
-            flex-direction: column;
-            gap: 20px;
-        }
-        .archive-story-card {
-            display: block;
-            border: 1px solid #e2e2e2;
-            border-top: 2px solid #121212;
-            background-color: #ffffff;
-            padding: 18px 18px 20px 18px;
-            transition: opacity 0.2s ease;
-            text-align: right;
-        }
-        .archive-story-card:hover {
-            opacity: 0.86;
-        }
-        .archive-card-kicker {
-            display: inline-block;
-            font-size: 11.5px;
-            font-weight: 800;
-            color: #567b95;
-            margin-bottom: 6px;
-        }
-        .archive-card-title {
-            font-size: 20.5px;
-            font-weight: 900;
-            color: #121212;
-            line-height: 1.48;
-            margin-bottom: 8px;
-        }
-        .archive-card-excerpt {
-            font-size: 14.5px;
-            color: #555555;
-            line-height: 1.85;
-            margin-bottom: 10px;
-        }
-        .archive-card-meta {
-            display: inline-block;
-            font-size: 11.5px;
-            font-weight: 700;
-            color: #767676;
-        }
-        .archive-card-photo {
-            width: 100%;
-            overflow: hidden;
-            background-color: #f3f3f3;
-            margin-top: 14px;
-        }
-        .archive-card-photo img {
-            width: 100%;
-            height: auto;
-            max-height: 400px;
-            object-fit: cover;
-            display: block;
-        }
-        .archive-card-credit {
-            margin-top: 6px;
-            font-size: 11px;
-            color: #888888;
-            text-align: left;
-        }
-        .nyt-diagram-wrap {
-            margin-top: 16px;
-            width: 100%;
-            overflow: hidden;
-        }
-        .nyt-diagram-svg {
-            width: 100%;
-            height: auto;
-            display: block;
-            font-family: 'Vazirmatn', 'IRANSans', Tahoma, Arial, sans-serif;
-        }
-        .nyt-diagram-credit {
-            font-size: 11px;
-            color: #888888;
-            text-align: left;
-            margin-top: 6px;
-        }
-        .brief-subhead {
-            font-size: 17px;
-            font-weight: 900;
-            color: #121212;
-            padding-bottom: 8px;
-            margin-bottom: 14px;
-            border-bottom: 2px solid #121212;
-        }
-        .brief-meta-line {
-            margin-top: 8px;
-            font-size: 12px;
-            color: #666666;
-            font-weight: 600;
-        }
-        @media (max-width: 600px) {
-            .cat-tab-btn {
-                font-size: 12px;
-                padding: 6px 12px;
-            }
-            .archive-card-title {
-                font-size: 18px;
-            }
-            .longform-body {
-                font-size: 15px;
-            }
-            .longform-body p {
-                text-align: right;
+        @media (min-width: 1024px) {
+            .nyt-header-inner, .nyt-double-rule, .footer-inner {
+                max-width: 100%;
+                padding-left: 34px;
+                padding-right: 34px;
             }
         }
 
@@ -850,43 +526,58 @@
         .footer-row a.about-link { font-weight: 700; color: var(--ink); }
         .footer-copyright { text-align: center; color: var(--light-muted); font-size: 11px; line-height: 2; padding-top: 14px; border-top: 1px solid #ececec; }
 
-        @media (max-width: 600px) {
+        @media (max-width: 640px) {
             .masthead-row { grid-template-columns: 38px 1fr 38px; padding: 10px 0 9px 0; }
             .masthead-logo { width: 32px; height: 32px; }
             .masthead-title { font-size: 20px; }
-            .article-container { margin: 20px auto 40px auto; padding: 0 15px; }
-            .page-headline { font-size: 23px; }
-            .page-subtitle { font-size: 14.5px; }
+            .section-container { margin: 18px auto 36px auto; padding: 0 15px; }
+            .section-title { font-size: 23px; }
+            .nyt-stream-item {
+                grid-template-columns: 1fr 112px;
+                gap: 12px;
+                padding: 16px 0;
+            }
+            .nyt-stream-title { font-size: 15.5px; line-height: 1.5; }
+            .nyt-stream-excerpt { font-size: 12.5px; -webkit-line-clamp: 2; }
+            .nyt-stream-thumb { width: 112px; height: 82px; }
+            .longform-body { font-size: 14.5px; }
+            .longform-body p, .brief-text { text-align: right; }
+            .brief-title { font-size: 16.5px; }
         }
     </style>
     <script>
         function tryNextImg(img) {
             const base = img.getAttribute('data-base');
             const dir = img.getAttribute('data-dir') || '../products/';
+            const altBases = (img.getAttribute('data-alt-bases') || '').split(',').map(s => s.trim()).filter(Boolean);
             if (!base) { img.style.opacity = '0'; return; }
+            const exts = ['.jpg', '.jpeg', '.png', '.webp', '.JPG', '.JPEG', '.PNG'];
             const capBase = base.charAt(0).toUpperCase() + base.slice(1);
-            const candidates = [
-                dir + base + '.jpeg',
-                dir + base + '.png',
-                dir + base + '.webp',
-                dir + base + '.JPG',
-                dir + base + '.JPEG',
-                dir + base + '.PNG',
-                dir + capBase + '.jpg',
-                dir + capBase + '.jpeg',
-                dir + capBase + '.png',
-                '../' + base + '.jpg',
-                '../' + base + '.jpeg',
-                '../' + base + '.png'
-            ];
+            const candidates = [];
+            exts.slice(1).forEach(ext => candidates.push(dir + base + ext));
+            candidates.push(dir + capBase + '.jpg', dir + capBase + '.jpeg', dir + capBase + '.png');
+            altBases.forEach((ab) => {
+                const capAb = ab.charAt(0).toUpperCase() + ab.slice(1);
+                exts.forEach(ext => candidates.push(dir + ab + ext));
+                candidates.push(dir + capAb + '.jpg', dir + capAb + '.jpeg', dir + capAb + '.png');
+            });
+            candidates.push('../' + base + '.jpg', '../' + base + '.jpeg', '../' + base + '.png');
             let step = parseInt(img.getAttribute('data-try') || '0', 10);
             if (step < candidates.length) {
                 img.setAttribute('data-try', String(step + 1));
                 img.src = candidates[step];
             } else {
                 img.onerror = null;
-                if (img.closest('figure')) img.closest('figure').style.display = 'none';
-                else img.style.display = 'none';
+                const thumb = img.closest('.nyt-stream-thumb');
+                if (thumb) {
+                    const row = thumb.closest('.nyt-stream-item');
+                    thumb.style.display = 'none';
+                    if (row) row.classList.add('no-thumb');
+                } else if (img.closest('figure')) {
+                    img.closest('figure').style.display = 'none';
+                } else {
+                    img.style.display = 'none';
+                }
             }
         }
         window.addEventListener('DOMContentLoaded', function() {
@@ -917,7 +608,7 @@
 
             <div class="subbar-row">
                 <a href="../index.html" class="back-pill">← صفحه اصلی</a>
-                <div class="nyt-live-date" id="nytLiveDate" dir="ltr">Friday, December 18, 2026</div>
+                <div class="nyt-live-date" id="nytLiveDate" dir="ltr">Monday, December 28, 2026</div>
             </div>
         </div>
     </header>
@@ -945,7 +636,7 @@
                         <a href="government.html">دولت</a>
                         <a href="elections.html">انتخابات</a>
                         <a href="society.html">جامعه</a>
-                        <a href="../LASVENTRAS/index.html" class="active-link">اخبار ایالت لاسونتراس</a>
+                        <a href="../LASVENTRAS/index.html">اخبار ایالت لاسونتراس</a>
                     </div>
                 </div>
             </div>
@@ -1041,7 +732,7 @@
                 </button>
                 <div class="nav-acc-panel">
                     <div class="nav-sub-links">
-                        <a href="games.html">بازی‌ها</a>
+                        <a href="../games/index.html">بازی‌ها</a>
                         <a href="entertainment.html">سرگرمی</a>
                     </div>
                 </div>
@@ -1081,7 +772,7 @@
                 </button>
                 <div class="nav-acc-panel">
                     <div class="nav-sub-links">
-                        <a href="sports.html">ورزش</a>
+                        <a href="sports.html" class="active-link">ورزش</a>
                         <a href="matches.html">پوشش مسابقات</a>
                     </div>
                 </div>
@@ -1089,130 +780,69 @@
         </div>
     </aside>
 
-    <main class="article-container">
+    <main class="section-container">
         <nav class="breadcrumb" aria-label="مسیر صفحه">
             <a href="../index.html">صفحه اصلی</a>
             <span>/</span>
             <span>ورزش</span>
             <span>/</span>
-            <strong>اخبار ورزشی این هفته</strong>
+            <strong>اخبار ورزشی</strong>
         </nav>
 
-        <article>
-            <h1 class="page-headline">اخبار ورزشی هفته (تا ۱۸ دسامبر ۲۰۲۶)</h1>
-            <p class="page-subtitle">گزارش جامع رویدادهای ورزش جهان در هفته منتهی به ۱۸ دسامبر ۲۰۲۶؛ از قهرمانی پیاپی پاری‌سن‌ژرمن در جام بین‌قاره‌ای فیفا، شگفتی‌سازی مملودی ساندونز و کوپا دل ری تا دربی رم، تنیس نسل آینده، NBA و NFL.</p>
+        <div class="section-head">
+            <h1 class="section-title">اخبار ورزشی</h1>
+            <p class="section-desc">گزارش جامع و به‌روز رویدادهای ورزش جهان تا ۲۸ دسامبر ۲۰۲۶؛ از باکسینگ‌دی لیگ برتر انگلیس تا کریسمس NBA، پلی‌آف NFL، بوکس دبی و آستانه تنیس آزاد استرالیا.</p>
+        </div>
 
-            <figure class="hero-figure">
-                <img src="../products/weekly-sports.jpg" data-base="weekly-sports" data-dir="../products/" alt="اخبار ورزشی هفته ۱۸ دسامبر ۲۰۲۶" onerror="tryNextImg(this)">
+        <section class="editorial-divider-section first-block" aria-label="گزارش جامع اخبار ورزشی">
+            <figure class="editorial-hero-compact">
+                <img src="../products/weekly-sports.jpg" data-base="weekly-sports" data-dir="../products/" alt="اخبار ورزشی ۲۸ دسامبر ۲۰۲۶" onerror="tryNextImg(this)">
             </figure>
-
-            <div class="article-meta">
-                <div class="article-author">تحریریه ورزشی گُـلـهاےِ رَنگـارَنـگـــ</div>
-                <div class="article-update">به‌روزرسانی: جمعه ۱۸ دسامبر ۲۰۲۶ • هر هفته به‌روزرسانی می‌شود</div>
+            <div class="longform-body">
+                <h2 class="cat-subhead">لیگ برتر انگلیس و بازگشت باشکوه باکسینگ‌دی ۲۰۲۶: توقف آرسنال و لیورپول، خیز سیتی و برایتون</h2>
+                <p>فوتبال انگلیس در روزهای ۲۶ و ۲۷ دسامبر ۲۰۲۶ بار دیگر شکوه سنتی و پرهیجان «باکسینگ‌دی» را زنده کرد؛ سنتی که با برگزاری هفت مسابقه در روز شنبه و سه دیدار حساس در روز یکشنبه، جدول فصل ۲۷–۲۰۲۶ لیگ برتر را در آستانه سال نو میلادی دستخوش تغییرهای سرنوشت‌ساز کرد.</p>
+                <p>در مهم‌ترین نتیجه روز یکشنبه ۲۷ دسامبر، آرسنال صدرنشین در ورزشگاه سلهرست پارک برابر کریستال پالاس با تساوی یک بر یک متوقف شد تا دو امتیاز ارزشمند در کورس قهرمانی از دست بدهد. پس از نیمه نخست بدون گل، هر دو تیم در نیمه دوم به گل رسیدند و تلاش‌های پایانی توپچی‌ها برای زدن گل برتری با دفاع فشرده پالاس بی‌نتیجه ماند.</p>
+                <p>با وجود این توقف، آرسنال با ۳۸ امتیاز همچنان صدرنشین جدول باقی مانده است، اما فاصله این تیم با تعقیب‌کنندگان در میانه فشرده‌ترین مقطع فصل به شکل محسوسی کاهش یافته است. شاگردان میکل آرتتا که در ۲۰ دسامبر در نبردی تماشایی ۳ بر ۲ از سد منچستریونایتد گذشته بودند، حالا باید بلافاصله برای دیدار حساس خارج از خانه برابر فولام در ۳۰ دسامبر آماده شوند.</p>
+                <p>بزرگ‌ترین برنده هفته هفدهم، منچسترسیتی بود که شنبه شب ۲۶ دسامبر در ورزشگاه پرشور سنت جیمز پارک با نتیجه ۲ بر ۱ نیوکاسل یونایتد را شکست داد و روند شکست‌ناپذیری خود در لیگ برتر را به هفت بازی پیاپی رساند.</p>
+                <p>در این مسابقه، ارلینگ هالند و جرمی دوکو گل‌های پیروزی‌بخش سیتی را به ثمر رساندند و گل تساوی موقت جیکوب مورفی را بی‌اثر کردند. نمایش مقتدرانه سیتی در انتقال‌های سریع و کنترل میانه زمین نشان داد تیم پپ گواردیولا درست در زمان حساس زمستان به اوج هماهنگی رسیده است.</p>
+                <p>در سوی دیگر، لیورپول در سفری غیرمنتظره به ورزشگاه ام‌کی‌ام مقابل هال سیتی به تساوی یک بر یک رضایت داد تا فرصت نزدیک‌تر شدن به صدر جدول را از دست بدهد. هال سیتی با سازمان‌دهی دفاعی منظم توانست قرمزهای آنفیلد را مهار کند و جایگاه خود در نیمه بالایی جدول را حفظ نماید.</p>
+                <p>شگفتی‌ساز بی‌رقیب این روزهای فوتبال انگلیس اما برایتون اند هوو آلبیون است؛ مرغ‌های دریایی در روز باکسینگ‌دی در ورزشگاه کراون کاتج با نتیجه خیره‌کننده ۴ بر صفر فولام را در هم کوبیدند و با تفاضل گل عالی به رده دوم جدول صعود کردند. برایتون در بازی پیشین خود در ۲۰ دسامبر نیز ایپسویچ تاون را با همین نتیجه ۴ بر صفر شکست داده بود و با خط حمله‌ای آتشین به مدعی جدی سهمیه و حتی کورس قهرمانی تبدیل شده است.</p>
+                <p>استون ویلا نیز روند صعودی چشمگیر خود را ادامه داد و پس از پیروزی ارزشمند ۲ بر صفر در استمفورد بریج برابر چلسی در ۲۱ دسامبر، در روز باکسینگ‌دی نیز در ویلا پارک ۲ بر صفر لیدز یونایتد را مغلوب کرد تا خود را به جمع پنج تیم برتر جدول برساند.</p>
+                <p>چلسی که از شکست برابر ویلا زیر فشار انتقادها بود، روز یکشنبه ۲۷ دسامبر در ورزشگاه کاونتری سیتی پاسخ محکمی داد و با نتیجه ۳ بر ۱ به پیروزی رسید تا با روحیه‌ای بهتر به استقبال دو بازی پایانی سال و آغاز ژانویه برود.</p>
+                <p>در اولدترافورد نیز هواداران منچستریونایتد سرانجام نفسی به راحتی کشیدند؛ شیاطین سرخ که در قعر جدول فصل ۲۷–۲۰۲۶ روزهای بسیار بحرانی و کم‌سابقه‌ای را تجربه می‌کنند، روز یکشنبه با نتیجه ۲ بر صفر ناتینگهام فارست را شکست دادند تا یکی از حیاتی‌ترین پیروزی‌های فصل خود را در نبرد بقا و بازگشت به آرامش کسب کنند.</p>
+                <p>در سایر دیدارهای هفته هفدهم، تاتنهام هاتسپر با یک گل بورنموث را در لندن شکست داد، ساندرلند در خانه جدید اورتون یعنی ورزشگاه هیل دیکینسون ۲ بر صفر پیروز شد و تقابل ایپسویچ تاون و برنتفورد با تساوی بدون گل خاتمه یافت.</p>
+                <p>فرصت استراحتی برای تیم‌های انگلیسی وجود ندارد؛ هفته هجدهم لیگ برتر از فردا سه‌شنبه ۲۹ دسامبر با دیدارهای اورتون مقابل منچسترسیتی، تاتنهام مقابل برایتون و هال سیتی برابر لیدز آغاز می‌شود و چهارشنبه ۳۰ دسامبر نیز با دوئل‌های جذاب استون ویلا مقابل لیورپول، فولام برابر آرسنال و منچستریونایتد برابر ساندرلند ادامه خواهد یافت.</p>
+                <h2 class="cat-subhead">بسکتبال NBA در روز کریسمس ۲۰۲۶: شب ۴۱ امتیازی ومبانیاما، یازدهمین برد پیاپی بوستون و تاریخ‌سازی لبران و برانی</h2>
+                <p>پنج دیدار سنتی روز کریسمس در لیگ بسکتبال حرفه‌ای آمریکا (NBA) در ۲۵ دسامبر ۲۰۲۶ یکی از تماشایی‌ترین و پربحث‌ترین شب‌های فصل را رقم زد؛ جایی که سن‌آنتونیو اسپرز، بوستون سلتیکس، اکلاهما سیتی تاندر و دنور ناگتس پیروزی‌های بزرگ و پیام‌داری را جشن گرفتند.</p>
+                <p>در حساس‌ترین مسابقه شب در سالن مدیسون اسکوئر گاردن و در تکرار فینال گذشته NBA، ویکتور ومبانیاما نمایشی فرازمینی ارائه داد و با ثبت ۴۱ امتیاز و ۱۳ ریباند، سن‌آنتونیو اسپرز را به پیروزی نفس‌گیر ۹۳ بر ۹۱ برابر نیویورک نیکس رساند.</p>
+                <p>ومبانیاما که هنگام معرفی بازیکنان با سوت‌های ممتد هواداران نیویورک روبه‌رو شده بود، خیلی زود سالن را به سکوت واداشت؛ اسپرز در کوارتر نخست یک ران‌ِ ۱۴ بر صفر به راه انداخت و نیکس بیش از پنج دقیقه از گلزنی عاجز ماند. با این برد، سن‌آنتونیو با کارنامه درخشان ۲۷ پیروزی و تنها ۶ شکست، بهترین رکورد کل لیگ را در اختیار گرفت.</p>
+                <p>در سوی مقابل، بحران در اردوی قهرمان مدافع عنوان یعنی نیویورک نیکس عمیق‌تر شد؛ این تیم با چهارمین شکست پیاپی به رکورد ۱۵ برد و ۱۶ باخت سقوط کرد، آن هم تنها چند روز پس از آنکه کارل-آنتونی تاونز بر سر تمدید قرارداد ۲۲۰ میلیون دلاری با نیکس به توافق رسیده بود.</p>
+                <p>در بوستون، سلتیکس بار دیگر قدرت بی‌رحمانه خود در هر دو سوی زمین را به رخ کشید و با درهم کوبیدن میامی هیت، یازدهمین پیروزی پیاپی خود را ثبت کرد. جیسون تیتوم تنها در نیمه نخست ۲۰ امتیاز گرفت و بوستون که در نیمه اول ۶۰ بر ۴۱ پیش افتاده بود، در نیمه دوم نیز ۶۸ بر ۳۶ میامی را زیر فشار خرد کرد تا دومین باخت سنگین متوالی هیت پس از شکست ۳۳ امتیازی برابر شیکاگو بولز رقم بخورد.</p>
+                <p>در سانفرانسیسکو، نیکولا یوکیچ شبی تاریخی دیگر را پشت سر گذاشت و با ثبت دویست‌وپنجمین تریپل-دابل دوران حرفه‌ای خود، دنور ناگتس را در زمین گلدن استیت واریرز به پیروزی ارزشمندی هدایت کرد. واریرز که در چهاردهمین حضور پیاپی خود در روز کریسمس ۲۰ بار توپ را از دست داد، به رکورد ۱۵ برد و ۱۶ باخت افت کرد و دنور با بهبود آمار خود به ۱۷–۱۲ روحیه‌ای تازه گرفت.</p>
+                <p>در مینه‌سوتا نیز اکلاهما سیتی تاندر — که این فصل با موجی از مصدومیت‌های سنگین دست‌به‌گریبان بوده — در نخستین میزبانی تاریخ تیمبرولوز در روز کریسمس، با پرتاب‌های دقیق در نیمه دوم توانست پیروزی مهمی خارج از خانه به دست آورد و مینه‌سوتا را به رکورد ۲۱–۱۱ بفرستد.</p>
+                <p>در لس‌آنجلس نیز صحنه‌ای تاریخی و احساسی در کتاب رکوردهای NBA ثبت شد؛ لبران جیمز و پسرش برانی جیمز برای نخستین بار به عنوان رقیب در زمین مسابقه روبه‌روی یکدیگر قرار گرفتند و لبران در پایان شب با پیروزی زمین را ترک کرد تا یکی از ماندگارترین تصاویر ورزشی پایان سال ۲۰۲۶ ثبت شود.</p>
+                <h2 class="cat-subhead">فوتبال آمریکایی NFL: شگفتی کریسمس، پایان رکورد ۱۸ برد پیاپی دنور و صعود بیرز و لاینز به پلی‌آف</h2>
+                <p>لیگ فوتبال آمریکایی (NFL) در هفته شانزدهم و دیدارهای ویژه کریسمس ۲۰۲۶ صحنه درام‌های فراموش‌نشدنی بود که تکلیف بخش بزرگی از معادلات پلی‌آف را در هر دو کنفرانس روشن کرد.</p>
+                <p>در دراماتیک‌ترین پایان هفته، جاش آلن، کوارتربک ستاره بوفالو بیلز، تنها یک دقیقه و ده ثانیه پیش از سوت پایان یک پاس تاچ‌داون ۴۶ یاردی دقیق به دی‌جی مور ارسال کرد تا بوفالو در ورزشگاه مایل های با نتیجه ۲۴ بر ۲۰ دنور برانکوز را شکست دهد.</p>
+                <p>این پیروزی نه‌تنها جایگاه بیلز را در کنفرانس AFC تقویت کرد، بلکه به رکورد تاریخی و بی‌سابقه دنور برانکوز — ۱۸ پیروزی پیاپی در بازی‌های با اختلاف یک امتیاز — پایان داد. در درایو پایانی، بو نیکس برانکوز را تا زمین بوفالو پیش برد اما فامبل پَت برایانت در خط ۲۳ یارد و ریکاوری ایمانی هوکر، امید میزبان را برای همیشه خاموش کرد.</p>
+                <p>در کنفرانس NFC، شیکاگو بیرز با هدایت کیلب ویلیامز و دو تاچ‌داون زمینی دی‌آندره سویفت در نیمه دوم، توانست در نبردی نفس‌گیر ۲۱ بر ۱۹ از سد رقیب سنتی خود گرین‌بی پکرز بگذرد و برای نخستین بار در دو دهه گذشته، دو فصل پیاپی صعود به پلی‌آف را قطعی کند.</p>
+                <p>این شکست پکرز هم‌زمان صعود دیترویت لاینز به مرحله حذفی را نیز مسجل کرد و رقابت برای رتبه‌های برتر NFC را پیش از دو هفته پایانی فصل عادی به اوج رساند.</p>
+                <p>در سیاتل، سی‌هاوکس نمایشی دفاعی و بی‌نقص برابر لس‌آنجلس رمز ارائه داد؛ خط حمله رمز در کل نیمه دوم تنها به ۱۱۰ یارد و ۳ امتیاز محدود شد و سیاتل با کسب ۱۰ امتیاز پیاپی بدون پاسخ، جایگاه خود در سهمیه وایلدکارت NFC را به شکل چشمگیری مستحکم کرد.</p>
+                <p>در فیلادلفیا و زیر باران شدید، هیوستون تکسانز با تاچ‌داون دقایق پایانی ماروین هریسون جونیور توانست فیلادلفیا ایگلز را مغلوب کند. هم‌زمان جو بورو با ثبت چهار پاس تاچ‌داون پیروزی پرگلی را برای سینسیناتی بنگالز رقم زد و واشنگتن کامندرز نیز با بازگشتی دیرهنگام مینه‌سوتا وایکینگز را شکست داد.</p>
+                <p>در حاشیه اخبار NFL نیز انتقاد علنی سی‌دی لمب، رسیور دالاس کابویز، از جریمه‌های انضباطی لیگ و همچنین گمانه‌زنی درباره احتمال بازگشت دریک می، کوارتربک نیوانگلند پتریوتس در هفته هجدهم، از پربحث‌ترین سوژه‌های رسانه‌های ورزشی آمریکا بود.</p>
+                <h2 class="cat-subhead">بوکس، فوتبال اروپا، دارت قهرمانی جهان و آستانه فصل ۲۰۲۷ تنیس</h2>
+                <p>در دنیای بوکس و ورزش‌های رزمی، رویداد روز کریسمس در دبی با یکی از شوکه‌کننده‌ترین نتایج سال همراه شد؛ جیک پل که قصد داشت با بازگشتی پرسر‌وصدا جایگاه خود را در بوکس تثبیت کند، با ناک‌اوتی سنگین و بی‌رحمانه مقابل سدریک دومبه، ستاره فرانسوی ورزش‌های رزمی، شکست خورد تا آینده حرفه‌ای او در هاله‌ای از ابهام قرار گیرد.</p>
+                <p>در فوتبال باشگاهی قاره اروپا، لیگ‌های اسپانیا، آلمان و فرانسه در میانه تعطیلات زمستانی کوتاه خود به سر می‌برند و باشگاه‌ها هم‌زمان خود را برای باز شدن پنجره نقل‌وانتقالات ژانویه ۲۰۲۷ در چند روز آینده آماده می‌کنند. در مادرید، کادر فنی رئال مادرید زیر فشار یافتن جانشینی مطمئن در خط دفاعی پس از مصدومیت طولانی‌مدت دین هویسن قرار دارد و بارسلونا نیز به دنبال حفظ تعادل مالی در پنجره زمستانی است.</p>
+                <p>در فوتبال ایتالیا، رقابت نفس‌گیر میان لاتزیو، آاس رم، اینترمیلان و آث میلان در صدر جدول سری آ برای ازسرگیری مسابقات در نخستین هفته ژانویه ۲۰۲۷ داغ‌تر از همیشه دنبال می‌شود و مدیران باشگاه‌ها مذاکرات پشت‌پرده برای خریدهای زمستانی را کلید زده‌اند.</p>
+                <p>در فوتبال باشگاهی آمریکا، خبر تلخ روزهای اخیر اعلام رسمی توقف فعالیت باشگاه تاریخی «نیویورک کاسموس» به دلیل معوقات دستمزد و فروپاشی ساختار مالکیتی بود؛ خبری که واکنش احساسی چهره‌های قدیمی فوتبال جهان را که خاطرات دوران پله و بکن‌باوئر را در این باشگاه به یاد دارند، برانگیخت.</p>
+                <p>در بریتانیا، مسابقات قهرمانی جهان دارت PDC در سالن الکساندرا پالاس لندن پس از وقفه کریسمس از روز ۲۷ دسامبر با مراحل حذفی حساس از سر گرفته شده است و ستارگان برتر دارت جهان در برابر سالن‌های پر از تماشاگر برای رسیدن به فینال اوایل ژانویه مبارزه می‌کنند.</p>
+                <p>در دنیای تنیس، کاروان بازیکنان برتر جهان وارد استرالیا شده است تا از پایان همین روزها رقابت‌های تیمی «یونایتد کاپ» و تورنمنت‌های بریزبن و آدلاید را به عنوان پیش‌درآمد نخستین گرنداسلم سال ۲۰۲۷ یعنی تنیس آزاد استرالیا آغاز کند. نگاه‌ها به تقابل نسل تازه به رهبری کارلوس آلکاراس، یانیک سینر و مارتین لاندالوسه در کنار بازگشت ستارگان باتجربه دوخته شده است.</p>
+                <p>در فرمول یک نیز تیم‌ها در کارخانه‌های خود در انگلیس و ایتالیا وارد فاز نهایی آماده‌سازی شاسی‌ها و تست‌های پیش‌فصل ۲۰۲۷ شده‌اند؛ جایی که فراری تلاش می‌کند مشکل گرم شدن لاستیک‌ها را برای لوئیس همیلتون و شارل لکلرک برطرف کند و مرسدس و مک‌لارن به دنبال حفظ برتری خود برابر ردبول هستند.</p>
+                <p>در مجموع، ورزش جهان در ۲۸ دسامبر ۲۰۲۶ بدون لحظه‌ای توقف به سمت سال نو می‌تازد؛ روزهایی که در آن لیگ برتر انگلیس دو دور مسابقه متوالی در پیش دارد، NBA در اوج هیجان نیم‌فصل است و NFL تنها دو گام تا آغاز پلی‌آف‌های سرنوشت‌ساز ژانویه فاصله دارد.</p>
             </div>
+        </section>
 
-            <div class="cat-tabs-bar" role="tablist" aria-label="انتخاب هفته ورزشی">
-                <button type="button" class="cat-tab-btn active" data-tab="latest" onclick="switchCatTab('latest')">اخبار ورزشی این هفته (۱۸ دسامبر ۲۰۲۶)</button>
-                <button type="button" class="cat-tab-btn" data-tab="archive" onclick="switchCatTab('archive')">آرشیو هفته قبل (۱۲ دسامبر ۲۰۲۶)</button>
-            </div>
-
-            <div class="cat-tab-panel active" id="panel-latest">
-                <span class="cat-panel-badge">ویژه‌نامه ورزشی هفته • ۱۲ تا ۱۸ دسامبر ۲۰۲۶</span>
-                <div class="longform-body">
-                    <h2 class="cat-subhead">جام بین‌قاره‌ای فیفا ۲۰۲۶: دفاع مقتدرانه پاری‌سن‌ژرمن از تاج جهانی در قطر</h2>
-                    <p>مهم‌ترین رویداد فوتبال باشگاهی جهان در هفته منتهی به ۱۸ دسامبر ۲۰۲۶، دیدار نهایی جام بین‌قاره‌ای فیفا بود که چهارشنبه ۱۶ دسامبر در ورزشگاه ۴۵ هزار نفری احمد بن علی در الریان قطر برگزار شد. پاری‌سن‌ژرمن، قهرمان اروپا، با هدایت لوئیس انریکه موفق شد با نتیجه ۲ بر صفر از سد مملودی ساندونز آفریقای جنوبی بگذرد و برای دومین سال پیاپی جام جهانی باشگاهی فیفا را به پاریس ببرد.</p>
-
-                    <p>گل نخست این دیدار در اواخر نیمه اول توسط فران تورس به ثمر رسید تا مقاومت تاکتیکی و منسجم نماینده آفریقا شکسته شود. در نیمه دوم، مملودی ساندونز بارها با پاس‌کاری‌های منظم و شجاعانه دروازه پاریسی‌ها را تهدید کرد، اما در دقایق پایانی کوئنتین انجانتو، پدیده ۱۹ ساله پاری‌سن‌ژرمن، با شوتی دقیق و تماشایی گل دوم را وارد دروازه رونون ویلیامز کرد تا خیال هواداران پاریس از ثبت یک قهرمانی تاریخی دیگر آسوده شود.</p>
-
-                    <p>رسیدن مملودی ساندونز به فینال الریان خود یکی از بزرگ‌ترین شگفتی‌های سال ۲۰۲۶ بود. این تیم آفریقای جنوبی پیش‌تر در دیدار جام چلنجر فیفا در روز ۱۲ دسامبر در ورزشگاه جاسم بن حمد دوحه، دست به کار بزرگی زد و پالمیراس برزیل — قهرمان جام لیبرتادورس ۲۰۲۶ که پیش از آن تولوکای مکزیک را پشت سر گذاشته بود — را در ضربات پنالتی شکست داد و به نخستین باشگاه آفریقایی تبدیل شد که دو قهرمان قاره‌ای را پیاپی حذف کرده و به فینال جام بین‌قاره‌ای می‌رسد.</p>
-
-                    <p>مارکینیوش، کاپیتان پاری‌سن‌ژرمن، و وارن زئیر-امری پیش از این مسابقه از انگیزه مضاعف تیمشان برای ثبت نام خود در تاریخ باشگاه سخن گفته بودند و در زمین نیز با کنترل بی‌نقص میانه میدان — در کنار درخشش ویتینیا — ثابت کردند پاریس همچنان معیار نخست فوتبال باشگاهی جهان در پایان سال ۲۰۲۶ است. در سوی دیگر، ستارگان مملودی ساندونز از جمله نونو سانتوس، مارسلو آلنده و دروازه‌بان نامدارشان رونون ویلیامز با وجود شکست در فینال، به خاطر نمایش جسورانه مقابل غول فرانسوی مورد ستایش گسترده کارشناسان بین‌المللی قرار گرفتند.</p>
-
-                    <h2 class="cat-subhead">فوتبال اسپانیا و کوپا دل ری ۲۷–۲۰۲۶: خبرهای تلخ مصدومیت برای رئال مادرید</h2>
-                    <p>در فوتبال اسپانیا، هفته جاری با رقابت‌های جام حذفی (کوپا دل ری) ۲۷–۲۰۲۶ و حواشی پرسر‌و‌صدای دو باشگاه بزرگ مادرید همراه بود. رئال مادرید ضربه سنگینی در خط دفاعی دریافت کرد و باشگاه تأیید نمود دین هویسن، مدافع جوان و کلیدی این تیم، به دلیل مصدومیت جدید تا سال ۲۰۲۷ از میادین دور خواهد بود؛ غیبتی که برنامه‌ریزی کادر فنی رئال را در هفته‌های فشرده زمستانی با چالش جدی روبه‌رو کرده است.</p>
-
-                    <p>کادر فنی رئال مادرید همچنین برای دیدار جام حذفی مقابل آویلا دست به تغییرات گسترده‌ای در ترکیب اصلی زد و به چند ستاره کلیدی از جمله کیلیان امباپه و جود بلینگهام استراحت داد تا با آمادگی کامل وارد رقابت‌های پایانی دسامبر در لالیگا شوند. در حاشیه اخبار رئال، ژوزه مورینیو نیز در واکنش به جنجال‌های اخیر سکوهای سانتیاگو برنابئو به دفاع تمام‌قد از وینیسیوس جونیور پرداخت و گفت زمان آن رسیده است که فشار و انتقادهای پیوسته علیه این ستاره برزیلی متوقف شود.</p>
-
-                    <p>در سوی دیگر پایتخت اسپانیا، اتلتیکو مادرید در جام حذفی برابر آروسا صف‌آرایی کرد و با ترکیبی ترکیبی از بازیکنان باتجربه و استعدادهای آکادمی، مأموریت صعود به مرحله بعدی را دنبال کرد. بارسلونا نیز پس از پیروزی روحیه‌بخش هفته گذشته برابر منچسترسیتی در لیگ قهرمانان، تلاش می‌کند با حفظ تمرکز در لالیگا و جام حذفی، فاصله خود در کورس قهرمانی را حفظ کند.</p>
-
-                    <h2 class="cat-subhead">سری آ ایتالیا: پیروزی ماندگار لاتزیو در دربی حساس پایتخت</h2>
-                    <p>در فوتبال ایتالیا، ورزشگاه المپیک رم روز یکشنبه ۱۳ دسامبر میزبان یکی از حساس‌ترین نسخه‌های تاریخ «دربی دلا کاپیتاله» بود؛ جایی که لاتزیو و آاس رم در شرایطی که هر دو در صدر جدول سری آ قرار داشتند به مصاف هم رفتند. لاتزیو با ارائه نمایشی هجومی و منظم توانست با نتیجه ۲ بر ۱ رقیب دیرینه را شکست دهد و صدرنشینی خود را پیش از تعطیلات کریسمس تثبیت کند.</p>
-
-                    <p>گوستاو ایساکسن و ماتیا زاکانی با تحرک مداوم در جناحین، خط دفاعی رم را بارها غافلگیر کردند و در مقابل، حملات پائولو دیبالا و برایان کریستانته در دقایق پایانی برای جبران نتیجه کافی نبود. این برد نه‌تنها روحیه هواداران لاتزیو را به اوج رساند، بلکه رقابت میان لاتزیو، رم، اینترمیلان و آث میلان را در صدر جدول سری آ به یکی از نزدیک‌ترین کورس‌های قهرمانی اروپا در فصل ۲۷–۲۰۲۶ تبدیل کرد.</p>
-
-                    <h2 class="cat-subhead">لیگ برتر انگلیس و بوندس‌لیگا: بحران منچستریونایتد و جدال مدعیان</h2>
-                    <p>در انگلیس، بحث پیرامون بحران عمیق منچستریونایتد همچنان داغ‌ترین سوژه برنامه‌های تحلیلی و مطبوعات ورزشی است. در روزهای اخیر، اظهارات تند یکی از ستارگان پیشین باشگاه که برونو فرناندز را «نقطه ضعف» خواند و گفت او دیگر نباید در اولدترافورد بماند، موجی از واکنش‌ها را میان هواداران و کارشناسان انگلیسی برانگیخت.</p>
-
-                    <p>در بالای جدول لیگ برتر و جام اتحادیه، لیورپول با درخشش استعدادهای جوان خود از جمله تری نیونی در میانه میدان، نشان داد عمق ترکیب بالایی برای عبور از فشرده‌ترین مقطع فصل در آستانه باکسینگ‌دی دارد. آرسنال و منچسترسیتی نیز پس از کشمکش‌های اروپایی هفته قبل، تمرکز خود را بر امتیازگیری کامل در دیدارهای پایانی دسامبر گذاشته‌اند تا با کمترین فاصله وارد ژانویه ۲۰۲۷ شوند.</p>
-
-                    <p>در بوندس‌لیگای آلمان، بایرن مونیخ پس از شکست عجیب و پرگل هفته گذشته در لیگ قهرمانان مقابل اسلاویا پراگ، زیر ذره‌بین رسانه‌های آلمانی قرار دارد و ونسان کمپانی بر اصلاح ساختار دفاعی تیم در انتقال‌های سریع تأکید کرده است. در مقابل، بایر لورکوزن با تداوم روند پیروزی‌های پیاپی و بازگشت‌های چشمگیر در دیدارهایی که عقب می‌افتد، بار دیگر به جدی‌ترین رقیب بایرن در مسیر قهرمانی تبدیل شده است.</p>
-
-                    <h2 class="cat-subhead">فوتبال قاره آمریکا: فینال جام MLS و برنامه‌ریزی کروز آزول در مکزیک</h2>
-                    <p>در فوتبال آمریکای شمالی، هفته منتهی به ۱۸ دسامبر با هیجان دیدار پایانی جام MLS ۲۰۲۶ و همچنین اخبار نقل‌وانتقالاتی فصل آینده همراه است. در لیگ مکزیک (Liga MX) نیز باشگاه کروز آزول با قطعی کردن نخستین خرید کلیدی خود، رسماً هدف‌گذاری برای کسب سه‌گانه تاریخی و قهرمانی در جام قهرمانان کونکاکاف را اعلام کرده است.</p>
-
-                    <p>در فوتبال زنان جهان نیز یکی از اخبار احساسی هفته، اعلام تصمیم نادیا ندیم — ستاره پرآوازه تیم ملی دانمارک — مبنی بر خداحافظی از فوتبال حرفه‌ای پس از جام جهانی زنان بود؛ تصمیمی که با موجی از پیام‌های قدردانی از سوی هم‌تیمی‌ها و هواداران فوتبال در سراسر جهان همراه شد.</p>
-
-                    <h2 class="cat-subhead">تنیس: قهرمانی مارتین لاندالوسه در فینال نسل آینده در ایتالیا</h2>
-                    <p>در رقابت‌های تنیس فینال نسل آینده (Next Gen ATP Finals) در شهر رجیو کالابریای ایتالیا، مارتین لاندالوسه، پدیده ۲۰ ساله اسپانیایی، روز ۱۳ دسامبر در فینال با غلبه بر داروین بلانچ آمریکایی جام قهرمانی را بالای سر برد و نهمین قهرمان تاریخ این تورنمنت معتبر شد.</p>
-
-                    <p>لاندالوسه با پیوستن به فهرست قهرمانانی چون یانیک سینر و کارلوس آلکاراس، خود را به عنوان یکی از مدعیان جدی صعود به جمع ۱۰ تنیسور برتر جهان در فصل ۲۰۲۷ مطرح کرد و به عنوان مهم‌ترین چهره جوان تنیس اروپا در آستانه رقابت‌های آزاد استرالیا ۲۰۲۷ شناخته می‌شود.</p>
-
-                    <h2 class="cat-subhead">بسکتبال NBA: پس‌لرزه‌های قهرمانی بوستون و شب‌های داغ آستانه کریسمس</h2>
-                    <p>در لیگ بسکتبال حرفه‌ای آمریکا (NBA)، پس از قهرمانی بوستون سلتیکس در جام NBA 2026، رقابت‌های فصل عادی در هفته جاری با دیدارهای حساس در هر دو کنفرانس شرق و غرب پیگیری شد. رویارویی لس‌آنجلس لیکرز با مینه‌سوتا تیمبرولوز، نبرد دنور ناگتس با آتلانتا هاکس و مصاف فیلادلفیا سونتی‌سیکسرز با دالاس ماوریکس از جمله پربیننده‌ترین دیدارهای هفته بودند.</p>
-
-                    <p>در کنار رقابت‌های فنی، تنش و درگیری جنجالی نیکولا یوکیچ و جا مورانت که به اخراج هر دو بازیکن انجامید، تیتر نخست رسانه‌های ورزشی آمریکا شد و بحث‌های داغی درباره استانداردهای داوری و تنش فزاینده میان تیم‌های مدعی کنفرانس غرب در آستانه بازی‌های ویژه روز کریسمس به راه انداخت.</p>
-
-                    <h2 class="cat-subhead">فوتبال آمریکایی NFL و رقابت‌های جهانی پایان سال</h2>
-                    <p>در لیگ فوتبال آمریکایی (NFL)، هفته پانزدهم با معادلات پیچیده پلی‌آف در هر دو کنفرانس AFC و NFC آغاز شده و کارشناسان در حال تحلیل سرنوشت‌سازترین دیدارهای این آخر هفته هستند؛ جایی که یک پیروزی یا شکست می‌تواند بلیت صعود به مرحله حذفی یا برتری میزبانی در ژانویه را تعیین کند.</p>
-
-                    <p>هم‌زمان در بریتانیا، مسابقات قهرمانی جهان دارت PDC در الکساندرا پالاس لندن با شگفتی‌های متعدد و رکورد تماشاگران در جریان است و بدین ترتیب، ورزش جهان در هجدهم دسامبر ۲۰۲۶ با تقویمی سرشار از هیجان به استقبال دو هفته پایانی سال میلادی می‌رود.</p>
-                </div>
-                <!-- پایان پنل جدید -->
-            </div>
-
-            <div class="cat-tab-panel" id="panel-archive">
-                <span class="cat-panel-badge">آرشیو هفته قبل • ۱۲ دسامبر ۲۰۲۶</span>
-                <div class="brief-list">
-                <section class="brief-item">
-                    <span class="brief-kicker">بوکس سنگین‌وزن جهان • کاردیف</span>
-                    <h2 class="brief-title">آنتونی جاشوا در نبرد تاریخی کاردیف، تایسون فیوری را شکست داد و قهرمان WBA شد</h2>
-                    <p class="brief-text">در یکی از موردانتظارترین مبارزات تاریخ بوکس بریتانیا در استادیوم پرینسیپالیتی کاردیف، آنتونی جاشوا پس از ۱۲ راند نفس‌گیر با رأی اکثریت داوران (۱۱۶–۱۱۲، ۱۱۶–۱۱۲ و ۱۱۴–۱۱۴) از سد تایسون فیوری گذشت و کمربند قهرمانی «سوپر» سنگین‌وزن WBA را از آن خود کرد. با این پیروزی رکورد حرفه‌ای جاشوا به ۳۱ برد و ۴ باخت رسید. در دیگر مبارزه مهم همین شب، مارتین باکوله موفق شد در راند سوم دیونتی وایلدر را ناک‌اوت کند.</p>
-                </section>
-
-                <section class="brief-item">
-                    <span class="brief-kicker">فوتبال اروپا • هفته ششم لیگ قهرمانان</span>
-                    <h2 class="brief-title">شب‌های پرگل و شگفتی‌ساز در اروپا؛ برد رئال در لندن، پیروزی بارسلونا برابر سیتی و شکست سنگین بایرن</h2>
-                    <p class="brief-text">هفته ششم مرحله لیگی لیگ قهرمانان اروپا ۲۷–۲۰۲۶ در روزهای ۸ و ۹ دسامبر با نتایج غیرمنتظره‌ای همراه بود. رئال مادرید در ورزشگاه امارات با نتیجه ۴ بر ۲ آرسنال را شکست داد و بارسلونا در نوکمپ ۲ بر ۱ از سد منچسترسیتی گذشت. بزرگ‌ترین شگفتی هفته در مونیخ رقم خورد؛ جایی که اسلاویا پراگ در یک بازی هشت‌گله ۵ بر ۳ بایرن مونیخ را مغلوب کرد. همچنین پورتو در آنفیلد ۲ بر ۱ لیورپول را شکست داد، بروسیا دورتموند با همین نتیجه برابر اینتر میلان پیروز شد و دیدار استون ویلا و پاری‌سن‌ژرمن با تساوی ۱–۱ پایان یافت.</p>
-                    <div class="score-chips">
-                        <span class="score-chip">آرسنال ۲ – ۴ رئال مادرید</span>
-                        <span class="score-chip">بارسلونا ۲ – ۱ منچسترسیتی</span>
-                        <span class="score-chip">بایرن مونیخ ۳ – ۵ اسلاویا پراگ</span>
-                        <span class="score-chip">لیورپول ۱ – ۲ پورتو</span>
-                        <span class="score-chip">دورتموند ۲ – ۱ اینتر میلان</span>
-                        <span class="score-chip">استون ویلا ۱ – ۱ پاری‌سن‌ژرمن</span>
-                    </div>
-                </section>
-
-                <section class="brief-item">
-                    <span class="brief-kicker">بسکتبال • جام NBA 2026</span>
-                    <h2 class="brief-title">بوستون سلتیکس قهرمان جام NBA 2026 شد؛ برد تاریخی میامی برابر کلیولند</h2>
-                    <p class="brief-text">در دیدار نهایی جام NBA 2026 در ایندیاناپولیس، بوستون سلتیکس با نمایش دفاعی منسجم ۹۴ بر ۸۴ سن آنتونیو اسپرز را شکست داد و جام قهرمانی را بالای سر برد. در دیدارهای فصل عادی این هفته نیز میامی هیت با اختلاف خیره‌کننده ۵۰ امتیاز (۱۳۹ بر ۸۹) کلیولند کاوالیرز را در هم کوبید، گلدن استیت واریرز با نتیجه ۱۴۲ بر ۱۱۷ از سد دنور ناگتس گذشت و اکلاهما سیتی تاندر ۱۲۳ بر ۱۰۴ فینیکس سانز را مغلوب کرد.</p>
-                </section>
-
-                <section class="brief-item">
-                    <span class="brief-kicker">فرمول یک • پس از پایان فصل ۲۰۲۶</span>
-                    <h2 class="brief-title">همیلتون: فراری با موتور قوی‌تر قهرمان فصل ۲۰۲۶ می‌شد</h2>
-                    <p class="brief-text">لوئیس همیلتون پس از پایان فصل ۲۰۲۶ فرمول یک اعلام کرد اگر تیم فراری موتور قدرتمندتری در اختیار داشت، می‌توانست عنوان قهرمانی را به دست آورد. همیلتون و شارل لکلرک فصل را در رده‌های پنجم و ششم جدول رانندگان و با فاصله قابل توجه پشت سر آندره‌آ کیمی آنتونلی به پایان رساندند. مهندسان فراری مشکل گرم شدن کند لاستیک‌ها در خودروی SF-26 را به عنوان اولویت اصلی برای اصلاح در فصل ۲۰۲۷ شناسایی کرده‌اند.</p>
-                </section>
-
-                <section class="brief-item">
-                    <span class="brief-kicker">فوتبال جهان • جام بین‌قاره‌ای فیفا و رقابت‌های پایانی سال</span>
-                    <h2 class="brief-title">چشم‌ها به دوحه برای فینال جام بین‌قاره‌ای؛ رقابت داغ در تنیس Next Gen و UFC 335</h2>
-                    <p class="brief-text">رقابت‌های جام بین‌قاره‌ای فیفا ۲۰۲۶ در قطر به مرحله حساس خود رسیده و پاری‌سن‌ژرمن در فینال ۱۶ دسامبر منتظر حریف خود از مسیر دیدارهای حذفی میان نمایندگان آمریکای جنوبی، کونکاکاف و مملودی ساندونز آفریقای جنوبی است. هم‌زمان در دنیای تنیس، فینال‌های Next Gen ATP در شهر رجیو کالابریا ایتالیا (۹ تا ۱۳ دسامبر) با حضور ستارگان جوان دنبال می‌شود و رویداد رزمی UFC 335 نیز مهم‌ترین برنامه پایان این هفته است.</p>
-                </section>
-            </div>
-            </div>
-        </article>
+        <aside data-ad-slot="slot4" class="ad-slot-placeholder"></aside>
     </main>
 
     <footer>
@@ -1235,7 +865,7 @@
         </div>
     </footer>
 
-            <script>
+    <script>
         (function updateEnglishDate() {
             const el = document.getElementById('nytLiveDate');
             if (!el) return;
@@ -1279,26 +909,10 @@
             if (!wasExpanded) item.classList.add('expanded');
         }
 
-
-        function switchCatTab(tabId) {
-            document.querySelectorAll('.cat-tab-btn').forEach((b) => {
-                b.classList.toggle('active', b.getAttribute('data-tab') === tabId);
-            });
-            document.querySelectorAll('.cat-tab-panel').forEach((p) => {
-                p.classList.toggle('active', p.id === 'panel-' + tabId);
-            });
-        }
-        window.addEventListener('DOMContentLoaded', function() {
-            const params = new URLSearchParams(window.location.search);
-            const cat = params.get('cat');
-            if (cat && document.getElementById('panel-' + cat)) {
-                switchCatTab(cat);
-            }
-        });
-
         document.addEventListener('keydown', (e) => {
             if (e.key === 'Escape') closeDrawer();
         });
     </script>
+    <script src="../ads.js" defer></script>
 </body>
 </html>
