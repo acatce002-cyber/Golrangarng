@@ -6,8 +6,8 @@
     <meta name="theme-color" content="#ffffff">
     <meta name="description" content="دولت - گُـلـهاےِ رَنگـارَنـگـــ">
 
-    <link rel="icon" type="image/png" href="../products/Icon-512.png?v=2">
-    <link rel="apple-touch-icon" href="../products/Icon-512.png?v=2">
+    <link rel="icon" type="image/png" href="../products/icon-512.png?v=2">
+    <link rel="apple-touch-icon" href="../products/icon-512.png?v=2">
     <link rel="manifest" href="../manifest.json?v=2">
 
     <title>دولت | گُـلـهاےِ رَنگـارَنـگـــ</title>
@@ -28,36 +28,35 @@
 
         :root {
             --ink: #121212;
-            --text: #2c2c2c;
-            --muted: #666666;
+            --text: #2b2b2b;
+            --muted: #5a5a5a;
             --light-muted: #767676;
             --bg: #ffffff;
+            --surface: #fafafa;
             --border: #e2e2e2;
             --border-dark: #121212;
-            --accent: #c02828;
+            --accent: #567b95;
         }
 
         * { box-sizing: border-box; margin: 0; padding: 0; }
-
+        html { scroll-behavior: smooth; }
         html, body {
             max-width: 100%;
             overflow-x: hidden;
             background-color: var(--bg);
             color: var(--ink);
             font-family: 'Vazirmatn', 'IRANSans', Tahoma, Arial, sans-serif;
-            line-height: 1.75;
+            line-height: 1.8;
             -webkit-font-smoothing: antialiased;
         }
-
         body {
             min-height: 100vh;
             display: flex;
             flex-direction: column;
         }
-
         a { color: inherit; text-decoration: none; }
 
-        /* هدر مینیمال سبک نیویورک تایمز */
+        /* هدر مینیمال روزنامه‌ای */
         .nyt-header {
             background-color: #ffffff;
             width: 100%;
@@ -130,7 +129,6 @@
             line-height: 1.25;
             white-space: nowrap;
         }
-
         .subbar-row {
             display: flex;
             align-items: center;
@@ -152,10 +150,7 @@
             transition: background-color 0.2s, border-color 0.2s;
             white-space: nowrap;
         }
-        .back-pill:hover {
-            background-color: #f4f4f4;
-            border-color: #121212;
-        }
+        .back-pill:hover { background-color: #f4f4f4; border-color: #121212; }
         .nyt-live-date {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
             font-size: 12px;
@@ -189,7 +184,6 @@
             z-index: 200;
         }
         .drawer-backdrop.open { opacity: 1; visibility: visible; }
-
         .nav-drawer {
             position: fixed;
             top: 0;
@@ -206,7 +200,6 @@
             box-shadow: -8px 0 30px rgba(0, 0, 0, 0.14);
         }
         .nav-drawer.open { transform: translateX(0); }
-
         .drawer-head {
             display: flex;
             align-items: center;
@@ -289,12 +282,12 @@
         .nav-sub-links a:hover { background-color: #ededed; color: #000000; }
         .nav-sub-links a.active-link { font-weight: 700; color: #000000; }
 
-        /* بدنه صفحه بخش */
-        .main-content {
-            max-width: 1200px;
+        /* بدنه اصلی صفحه دسته‌بندی (سبک فهرست پیوسته روزنامه‌ای) */
+        .section-container {
+            max-width: 900px;
             width: 100%;
-            margin: 26px auto 40px auto;
-            padding: 0 16px;
+            margin: 24px auto 48px auto;
+            padding: 0 18px;
             flex: 1;
         }
         .breadcrumb {
@@ -307,55 +300,215 @@
             flex-wrap: wrap;
         }
         .breadcrumb a:hover { text-decoration: underline; color: var(--ink); }
-        .section-page-head {
-            padding-bottom: 18px;
-            margin-bottom: 26px;
-            border-bottom: 2px solid var(--border-dark);
+
+        .section-head {
+            padding-bottom: 14px;
+            margin-bottom: 4px;
+            border-bottom: 2px solid #121212;
         }
-        .section-page-title {
+        .section-title {
             font-size: 30px;
             font-weight: 900;
-            color: var(--ink);
-            line-height: 1.4;
-            margin-bottom: 6px;
+            color: #121212;
+            line-height: 1.38;
+            margin-bottom: 4px;
         }
-        .section-page-desc {
+        .section-desc {
             font-size: 14px;
-            color: var(--muted);
+            color: #555555;
+            line-height: 1.75;
         }
 
-        /* گرید آماده برای اخبار این بخش */
-        .news-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 22px;
-            margin-bottom: 24px;
-        }
-        .news-card {
+        /* فید پیوسته خبرها (تیتر + چکیده + عکس کوچک‌تر سمت چپ) */
+        .nyt-stream {
             display: flex;
             flex-direction: column;
-            border-bottom: 1px solid #ececec;
-            padding-bottom: 16px;
         }
-        .news-card-image {
-            width: 100%;
-            aspect-ratio: 16 / 10;
-            overflow: hidden;
-            background-color: #f0f0f0;
-            margin-bottom: 12px;
+        .nyt-stream-item {
+            display: grid;
+            grid-template-columns: 1fr 196px;
+            gap: 20px;
+            align-items: start;
+            padding: 20px 0;
+            border-bottom: 1px solid #e2e2e2;
+            text-align: right;
+            transition: opacity 0.2s ease;
         }
-        .news-card-image img { width: 100%; height: 100%; object-fit: cover; display: block; }
-        .news-card-title { font-size: 15.5px; font-weight: 700; color: var(--ink); line-height: 1.6; margin-bottom: 8px; }
-        .news-card-meta { margin-top: auto; font-size: 11px; color: var(--light-muted); display: flex; justify-content: space-between; }
-
-        .empty-slot {
-            padding: 36px 20px;
-            border: 1px dashed #d8d8d8;
-            border-radius: 6px;
-            background-color: #fcfcfc;
-            text-align: center;
-            color: var(--light-muted);
+        .nyt-stream-item.no-thumb {
+            grid-template-columns: 1fr;
+        }
+        .nyt-stream-item:last-child {
+            border-bottom: none;
+        }
+        .nyt-stream-item:hover {
+            opacity: 0.78;
+        }
+        .nyt-stream-kicker {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 800;
+            color: #567b95;
+            margin-bottom: 4px;
+            letter-spacing: 0.1px;
+        }
+        .nyt-stream-title {
+            font-size: 19px;
+            font-weight: 800;
+            color: #121212;
+            line-height: 1.48;
+            margin-bottom: 6px;
+        }
+        .nyt-stream-excerpt {
             font-size: 13.5px;
+            color: #525252;
+            line-height: 1.78;
+            margin-bottom: 6px;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+        .nyt-stream-meta {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 700;
+            color: #767676;
+        }
+        .nyt-stream-thumb {
+            width: 196px;
+            height: 130px;
+            background-color: #f2f2f2;
+            overflow: hidden;
+            flex-shrink: 0;
+            border: 1px solid #ebebeb;
+        }
+        .nyt-stream-thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* بخش گزارش‌های ویژه پیوسته */
+        .editorial-divider-section {
+            margin-top: 28px;
+            padding-top: 22px;
+            border-top: 2px solid #121212;
+        }
+        .editorial-divider-section.first-block {
+            margin-top: 18px;
+            padding-top: 0;
+            border-top: none;
+        }
+        .editorial-sec-head {
+            font-size: 21px;
+            font-weight: 900;
+            color: #121212;
+            margin-bottom: 14px;
+            line-height: 1.45;
+        }
+        .editorial-hero-compact {
+            margin: 0 0 20px 0;
+        }
+        .editorial-hero-compact img {
+            width: 100%;
+            max-height: 300px;
+            object-fit: cover;
+            display: block;
+            background-color: #f3f3f3;
+            border: 1px solid #eaeaea;
+        }
+        .longform-body {
+            font-size: 15.5px;
+            color: #262626;
+            line-height: 2;
+        }
+        .longform-body p {
+            margin-bottom: 16px;
+            text-align: justify;
+        }
+        .cat-subhead {
+            font-size: 18px;
+            font-weight: 900;
+            color: #121212;
+            line-height: 1.5;
+            margin: 24px 0 10px 0;
+            padding-right: 10px;
+            border-right: 3px solid #121212;
+        }
+        .cat-subhead:first-child { margin-top: 4px; }
+        .brief-list {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            margin-top: 22px;
+            padding-top: 20px;
+            border-top: 1px solid #e2e2e2;
+        }
+        .brief-item {
+            padding-bottom: 18px;
+            border-bottom: 1px solid #e6e6e6;
+        }
+        .brief-item:last-child { border-bottom: none; padding-bottom: 0; }
+        .brief-kicker {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 800;
+            color: #567b95;
+            margin-bottom: 4px;
+        }
+        .brief-title {
+            font-size: 18px;
+            font-weight: 900;
+            color: #121212;
+            line-height: 1.5;
+            margin-bottom: 7px;
+        }
+        .brief-text {
+            font-size: 14.5px;
+            color: var(--text);
+            line-height: 1.92;
+            text-align: justify;
+        }
+        .brief-meta-line {
+            margin-top: 7px;
+            font-size: 11.5px;
+            color: #666666;
+            font-weight: 600;
+        }
+        .brief-subhead {
+            font-size: 16.5px;
+            font-weight: 900;
+            color: #121212;
+            padding-bottom: 7px;
+            margin: 22px 0 12px 0;
+            border-bottom: 2px solid #121212;
+        }
+        .score-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 12px;
+        }
+        .score-chip {
+            display: inline-block;
+            padding: 4px 10px;
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #121212;
+            background-color: #f4f4f4;
+            border: 1px solid #e0e0e0;
+            border-radius: 4px;
+        }
+
+        .ad-slot-placeholder:empty { display: none; }
+
+        @media (min-width: 1024px) {
+            .nyt-header-inner, .nyt-double-rule, .footer-inner {
+                max-width: 100%;
+                padding-left: 34px;
+                padding-right: 34px;
+            }
         }
 
         /* فوتر مینیمال سفید */
@@ -373,17 +526,66 @@
         .footer-row a.about-link { font-weight: 700; color: var(--ink); }
         .footer-copyright { text-align: center; color: var(--light-muted); font-size: 11px; line-height: 2; padding-top: 14px; border-top: 1px solid #ececec; }
 
-        @media (max-width: 900px) {
-            .news-grid { grid-template-columns: repeat(2, 1fr); }
-        }
-        @media (max-width: 600px) {
+        @media (max-width: 640px) {
             .masthead-row { grid-template-columns: 38px 1fr 38px; padding: 10px 0 9px 0; }
             .masthead-logo { width: 32px; height: 32px; }
             .masthead-title { font-size: 20px; }
-            .section-page-title { font-size: 23px; }
-            .news-grid { grid-template-columns: 1fr; }
+            .section-container { margin: 18px auto 36px auto; padding: 0 15px; }
+            .section-title { font-size: 23px; }
+            .nyt-stream-item {
+                grid-template-columns: 1fr 112px;
+                gap: 12px;
+                padding: 16px 0;
+            }
+            .nyt-stream-title { font-size: 15.5px; line-height: 1.5; }
+            .nyt-stream-excerpt { font-size: 12.5px; -webkit-line-clamp: 2; }
+            .nyt-stream-thumb { width: 112px; height: 82px; }
+            .longform-body { font-size: 14.5px; }
+            .longform-body p, .brief-text { text-align: right; }
+            .brief-title { font-size: 16.5px; }
         }
     </style>
+    <script>
+        function tryNextImg(img) {
+            const base = img.getAttribute('data-base');
+            const dir = img.getAttribute('data-dir') || '../products/';
+            const altBases = (img.getAttribute('data-alt-bases') || '').split(',').map(s => s.trim()).filter(Boolean);
+            if (!base) { img.style.opacity = '0'; return; }
+            const exts = ['.jpg', '.jpeg', '.png', '.webp', '.JPG', '.JPEG', '.PNG'];
+            const capBase = base.charAt(0).toUpperCase() + base.slice(1);
+            const candidates = [];
+            exts.slice(1).forEach(ext => candidates.push(dir + base + ext));
+            candidates.push(dir + capBase + '.jpg', dir + capBase + '.jpeg', dir + capBase + '.png');
+            altBases.forEach((ab) => {
+                const capAb = ab.charAt(0).toUpperCase() + ab.slice(1);
+                exts.forEach(ext => candidates.push(dir + ab + ext));
+                candidates.push(dir + capAb + '.jpg', dir + capAb + '.jpeg', dir + capAb + '.png');
+            });
+            candidates.push('../' + base + '.jpg', '../' + base + '.jpeg', '../' + base + '.png');
+            let step = parseInt(img.getAttribute('data-try') || '0', 10);
+            if (step < candidates.length) {
+                img.setAttribute('data-try', String(step + 1));
+                img.src = candidates[step];
+            } else {
+                img.onerror = null;
+                const thumb = img.closest('.nyt-stream-thumb');
+                if (thumb) {
+                    const row = thumb.closest('.nyt-stream-item');
+                    thumb.style.display = 'none';
+                    if (row) row.classList.add('no-thumb');
+                } else if (img.closest('figure')) {
+                    img.closest('figure').style.display = 'none';
+                } else {
+                    img.style.display = 'none';
+                }
+            }
+        }
+        window.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('img[data-base]').forEach(function(img) {
+                if (img.complete && img.naturalWidth === 0) tryNextImg(img);
+            });
+        });
+    </script>
 </head>
 <body>
 
@@ -406,7 +608,7 @@
 
             <div class="subbar-row">
                 <a href="../index.html" class="back-pill">← صفحه اصلی</a>
-                <div class="nyt-live-date" id="nytLiveDate" dir="ltr">Monday, December 7, 2026</div>
+                <div class="nyt-live-date" id="nytLiveDate" dir="ltr">Monday, December 28, 2026</div>
             </div>
         </div>
     </header>
@@ -431,10 +633,10 @@
                 <div class="nav-acc-panel">
                     <div class="nav-sub-links">
                         <a href="us-news.html">اخبار آمریکا</a>
-                        <a href="government.html">دولت</a>
+                        <a href="government.html" class="active-link">دولت</a>
                         <a href="elections.html">انتخابات</a>
                         <a href="society.html">جامعه</a>
-                        <a href="../LASVENTRAS/index.html" class="active-link">اخبار ایالت لاسونتراس</a>
+                        <a href="../LASVENTRAS/index.html">اخبار ایالت لاسونتراس</a>
                     </div>
                 </div>
             </div>
@@ -530,7 +732,7 @@
                 </button>
                 <div class="nav-acc-panel">
                     <div class="nav-sub-links">
-                        <a href="games.html">بازی‌ها</a>
+                        <a href="../games/index.html">بازی‌ها</a>
                         <a href="entertainment.html">سرگرمی</a>
                     </div>
                 </div>
@@ -578,7 +780,7 @@
         </div>
     </aside>
 
-    <main class="main-content">
+    <main class="section-container">
         <nav class="breadcrumb" aria-label="مسیر صفحه">
             <a href="../index.html">صفحه اصلی</a>
             <span>/</span>
@@ -587,15 +789,114 @@
             <strong>دولت</strong>
         </nav>
 
-        <div class="section-page-head">
-            <h1 class="section-page-title">دولت</h1>
-            <p class="section-page-desc">اخبار دولت، کاخ سفید و سیاست‌گذاری‌ها</p>
+        <div class="section-head">
+            <h1 class="section-title">دولت</h1>
+            <p class="section-desc">اخبار کاخ سفید، کنگره، پنتاگون و سیاست‌گذاری‌های دولت فدرال ایالات متحده.</p>
         </div>
 
-        <!-- خبرهای این بخش در اینجا قرار می‌گیرند -->
-        <div class="empty-slot">
-            بخش <strong>دولت</strong> آماده انتشار اخبار جدید است.
-        </div>
+        <section class="nyt-stream" aria-label="فهرست گزارش‌های دولت">
+            <article>
+                <a href="../N1/news50.html" class="nyt-stream-item">
+                    <div>
+                        <span class="nyt-stream-kicker">پنتاگون و وزارت دفاع</span>
+                        <h2 class="nyt-stream-title">جنگ هگست علیه فرهنگ «بی‌خدا» و «سمی»، ارتش آمریکا را زیر و رو کرده است</h2>
+                        <p class="nyt-stream-excerpt">باور مسیحیِ به‌شدت مردسالارانه پیت هگست، وزیر دفاع، محور اصلی کارزار او برای احیای «روحیه جنگجویی» در ارتش بوده است.</p>
+                        <span class="nyt-stream-meta">۸ دقیقه مطالعه</span>
+                    </div>
+                    <div class="nyt-stream-thumb">
+                        <img src="../products/60.jpg" data-base="60" data-dir="../products/" alt="جنگ هگست علیه فرهنگ «بی‌خدا» و «سمی»، ارتش آمریکا را زیر و رو کرده است" onerror="tryNextImg(this)">
+                    </div>
+                </a>
+            </article>
+
+            <article>
+                <a href="../N1/news36.html" class="nyt-stream-item no-thumb">
+                    <div>
+                        <span class="nyt-stream-kicker">سنا و کابینه</span>
+                        <h2 class="nyt-stream-title">لوتنیک امروز درباره انویدیا و چین در برابر سنا شهادت می‌دهد</h2>
+                        <p class="nyt-stream-excerpt">جلسه استماع وزیر بازرگانی در سنا درباره صادرات تراشه‌های پیشرفته هوش مصنوعی و نظارت‌های دولتی.</p>
+                        <span class="nyt-stream-meta">پوشش خبری</span>
+                    </div>
+                </a>
+            </article>
+
+            <article>
+                <a href="../N1/news27.html" class="nyt-stream-item">
+                    <div>
+                        <span class="nyt-stream-kicker">کاخ سفید و نهادهای فدرال</span>
+                        <h2 class="nyt-stream-title">ترامپ استفاده از منصوبان سیاسی را در سراسر دولت فدرال گسترش داده است</h2>
+                        <p class="nyt-stream-excerpt">رئیس‌جمهور ترامپ شمار بیشتری از متحدان خود را که نیازی به تأیید سنا ندارند در نهادهای کلیدی گماشته است؛ اقدامی که هم‌زمان با کوچک‌تر شدن نیروی کار غیرنظامی پیش رفته است.</p>
+                        <span class="nyt-stream-meta">۷ دقیقه مطالعه</span>
+                    </div>
+                    <div class="nyt-stream-thumb">
+                        <img src="../products/5.jpg" data-base="5" data-dir="../products/" alt="ترامپ استفاده از منصوبان سیاسی را در سراسر دولت فدرال گسترش داده است" onerror="tryNextImg(this)">
+                    </div>
+                </a>
+            </article>
+
+            <article>
+                <a href="../N1/news25.html" class="nyt-stream-item no-thumb">
+                    <div>
+                        <span class="nyt-stream-kicker">مجلس نمایندگان</span>
+                        <h2 class="nyt-stream-title">آینده کمیته مجلس نمایندگان که جنسن هوانگ را زیر فشار گذاشت، در هاله‌ای از ابهام است</h2>
+                        <p class="nyt-stream-excerpt">بررسی جایگاه و سرنوشت کمیته ویژه‌ای که تحقیقات جنجالی درباره صادرات تراشه و انویدیا را هدایت می‌کرد.</p>
+                        <span class="nyt-stream-meta">۴ دقیقه مطالعه</span>
+                    </div>
+                </a>
+            </article>
+
+            <article>
+                <a href="../N1/news23.html" class="nyt-stream-item">
+                    <div>
+                        <span class="nyt-stream-kicker">کنگره • بودجه</span>
+                        <h2 class="nyt-stream-title">سنا لایحه بودجه را تصویب کرد و از تعطیلی دولت جلوگیری نمود</h2>
+                        <p class="nyt-stream-excerpt">این طرح هیچ محدودیتی بر جنگ با ایران اعمال نمی‌کند و امید دموکرات‌ها را بر باد داد.</p>
+                        <span class="nyt-stream-meta">۳ دقیقه مطالعه</span>
+                    </div>
+                    <div class="nyt-stream-thumb">
+                        <img src="../products/1.jpg" data-base="1" data-dir="../products/" alt="سنا لایحه بودجه را تصویب کرد و از تعطیلی دولت جلوگیری نمود" onerror="tryNextImg(this)">
+                    </div>
+                </a>
+            </article>
+
+            <article>
+                <a href="../N1/news21.html" class="nyt-stream-item no-thumb">
+                    <div>
+                        <span class="nyt-stream-kicker">مجلس نمایندگان • اختیارات جنگی</span>
+                        <h2 class="nyt-stream-title">مجلس نمایندگان بار دیگر طرحی را برای محدود کردن اختیارات ترامپ در ادامه جنگ با ایران تصویب کرد</h2>
+                        <p class="nyt-stream-excerpt">رأی‌گیری تازه مجلس نمایندگان برای اعمال محدودیت بر ادامه عملیات نظامی دولت بدون مجوز مستقیم کنگره.</p>
+                        <span class="nyt-stream-meta">۱ دقیقه مطالعه</span>
+                    </div>
+                </a>
+            </article>
+
+            <article>
+                <a href="../N1/news20.html" class="nyt-stream-item no-thumb">
+                    <div>
+                        <span class="nyt-stream-kicker">سنا • سیاست خارجی</span>
+                        <h2 class="nyt-stream-title">سناتورها خشم و سرخوردگی خود را از جنگ ایران و اداره‌کنندگان آن ابراز کردند</h2>
+                        <p class="nyt-stream-excerpt">انتقادهای صریح و فزاینده سناتورها در جلسات واشنگتن از روند مدیریت جنگ و نبود چشم‌انداز روشن.</p>
+                        <span class="nyt-stream-meta">۴ دقیقه مطالعه</span>
+                    </div>
+                </a>
+            </article>
+
+            <article>
+                <a href="../N1/news16.html" class="nyt-stream-item">
+                    <div>
+                        <span class="nyt-stream-kicker">اختصاصی گلهای رنگارنگ • پنتاگون</span>
+                        <h2 class="nyt-stream-title">فرمانده ارشد آمریکا در پیامی محرمانه پیش از جنگ ایران خواستار برنامه‌ریزی بیشتر شده بود</h2>
+                        <p class="nyt-stream-excerpt">فرمانده نیروهای آمریکایی در خاورمیانه خطرات حمله به ایران بدون داشتن اهداف روشن‌تر برای مرحله پس از آن را تشریح کرده بود.</p>
+                        <span class="nyt-stream-meta">۶ دقیقه مطالعه</span>
+                    </div>
+                    <div class="nyt-stream-thumb">
+                        <img src="../products/commander.jpg" data-base="commander" data-dir="../products/" alt="فرمانده ارشد آمریکا در پیامی محرمانه پیش از جنگ ایران خواستار برنامه‌ریزی بیشتر شده بود" onerror="tryNextImg(this)">
+                    </div>
+                </a>
+            </article>
+        </section>
+
+        <aside data-ad-slot="slot4" class="ad-slot-placeholder"></aside>
     </main>
 
     <footer>
@@ -666,5 +967,6 @@
             if (e.key === 'Escape') closeDrawer();
         });
     </script>
+    <script src="../ads.js" defer></script>
 </body>
 </html>

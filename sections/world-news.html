@@ -4,13 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#ffffff">
-    <meta name="description" content="گزارش جامع اتفاقات مهم جهان تا ۱۸ دسامبر ۲۰۲۶ همراه با آرشیو هفته قبل و آرشیو گزارش‌های ویژه آلمان - گُـلـهاےِ رَنگـارَنـگـــ">
+    <meta name="description" content="اخبار کشورهای جهان - گُـلـهاےِ رَنگـارَنـگـــ">
 
     <link rel="icon" type="image/png" href="../products/icon-512.png?v=2">
     <link rel="apple-touch-icon" href="../products/icon-512.png?v=2">
     <link rel="manifest" href="../manifest.json?v=2">
 
-    <title>اتفاقات جهان در هفته (۱۸ دسامبر ۲۰۲۶) | گُـلـهاےِ رَنگـارَنـگـــ</title>
+    <title>اخبار کشورهای جهان | گُـلـهاےِ رَنگـارَنـگـــ</title>
 
     <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
 
@@ -39,7 +39,6 @@
         }
 
         * { box-sizing: border-box; margin: 0; padding: 0; }
-
         html { scroll-behavior: smooth; }
         html, body {
             max-width: 100%;
@@ -47,16 +46,14 @@
             background-color: var(--bg);
             color: var(--ink);
             font-family: 'Vazirmatn', 'IRANSans', Tahoma, Arial, sans-serif;
-            line-height: 1.85;
+            line-height: 1.8;
             -webkit-font-smoothing: antialiased;
         }
-
         body {
             min-height: 100vh;
             display: flex;
             flex-direction: column;
         }
-
         a { color: inherit; text-decoration: none; }
 
         /* هدر مینیمال روزنامه‌ای */
@@ -132,7 +129,6 @@
             line-height: 1.25;
             white-space: nowrap;
         }
-
         .subbar-row {
             display: flex;
             align-items: center;
@@ -154,10 +150,7 @@
             transition: background-color 0.2s, border-color 0.2s;
             white-space: nowrap;
         }
-        .back-pill:hover {
-            background-color: #f4f4f4;
-            border-color: #121212;
-        }
+        .back-pill:hover { background-color: #f4f4f4; border-color: #121212; }
         .nyt-live-date {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
             font-size: 12px;
@@ -191,7 +184,6 @@
             z-index: 200;
         }
         .drawer-backdrop.open { opacity: 1; visibility: visible; }
-
         .nav-drawer {
             position: fixed;
             top: 0;
@@ -208,7 +200,6 @@
             box-shadow: -8px 0 30px rgba(0, 0, 0, 0.14);
         }
         .nav-drawer.open { transform: translateX(0); }
-
         .drawer-head {
             display: flex;
             align-items: center;
@@ -291,18 +282,18 @@
         .nav-sub-links a:hover { background-color: #ededed; color: #000000; }
         .nav-sub-links a.active-link { font-weight: 700; color: #000000; }
 
-        /* بدنه اصلی صفحه */
-        .article-container {
-            max-width: 780px;
+        /* بدنه اصلی صفحه دسته‌بندی (سبک فهرست پیوسته روزنامه‌ای) */
+        .section-container {
+            max-width: 900px;
             width: 100%;
-            margin: 26px auto 52px auto;
+            margin: 24px auto 48px auto;
             padding: 0 18px;
             flex: 1;
         }
         .breadcrumb {
             font-size: 12px;
             color: var(--muted);
-            margin-bottom: 12px;
+            margin-bottom: 10px;
             display: flex;
             align-items: center;
             gap: 6px;
@@ -310,327 +301,188 @@
         }
         .breadcrumb a:hover { text-decoration: underline; color: var(--ink); }
 
-        .page-headline {
+        .section-head {
+            padding-bottom: 14px;
+            margin-bottom: 4px;
+            border-bottom: 2px solid #121212;
+        }
+        .section-title {
             font-size: 30px;
             font-weight: 900;
             color: #121212;
-            line-height: 1.42;
-            margin-bottom: 10px;
+            line-height: 1.38;
+            margin-bottom: 4px;
         }
-        .page-subtitle {
-            font-size: 15.5px;
-            color: #4a4a4a;
-            line-height: 1.85;
-            margin-bottom: 18px;
-        }
-        .hero-figure {
-            margin: 0 0 20px 0;
-        }
-        .hero-figure img {
-            width: 100%;
-            max-height: 440px;
-            object-fit: cover;
-            display: block;
-            background-color: #f3f3f3;
-            border: 1px solid #eaeaea;
-        }
-        .article-meta {
-            padding: 13px 0;
-            margin-bottom: 26px;
-            border-top: 1px solid #e4e4e4;
-            border-bottom: 1px solid #e4e4e4;
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            justify-content: space-between;
-            gap: 8px 16px;
-        }
-        .article-author {
+        .section-desc {
             font-size: 14px;
-            font-weight: 800;
-            color: #121212;
-        }
-        .article-update {
-            font-size: 12px;
-            color: var(--light-muted);
-            font-weight: 600;
+            color: #555555;
+            line-height: 1.75;
         }
 
-        
-        
-        .recipe-toc {
+        /* فید پیوسته خبرها (تیتر + چکیده + عکس کوچک‌تر سمت چپ) */
+        .nyt-stream {
             display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            margin: 0 0 28px 0;
-            padding-bottom: 18px;
-            border-bottom: 1px solid #e4e4e4;
+            flex-direction: column;
         }
-        .recipe-toc a {
-            display: inline-block;
-            padding: 6px 12px;
-            font-size: 13px;
-            font-weight: 700;
-            color: #121212;
-            background-color: #f6f6f6;
-            border: 1px solid #e0e0e0;
-            border-radius: 20px;
-            transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+        .nyt-stream-item {
+            display: grid;
+            grid-template-columns: 1fr 196px;
+            gap: 20px;
+            align-items: start;
+            padding: 20px 0;
+            border-bottom: 1px solid #e2e2e2;
+            text-align: right;
+            transition: opacity 0.2s ease;
         }
-        .recipe-toc a:hover,
-        .recipe-toc a.active-pill {
-            background-color: #121212;
-            color: #ffffff;
-            border-color: #121212;
+        .nyt-stream-item.no-thumb {
+            grid-template-columns: 1fr;
         }
-        .recipe-section.is-hidden {
-            display: none;
-        }
-        .show-all-wrap {
-            display: none;
-            margin-top: 22px;
-            padding-top: 18px;
-            border-top: 1px solid #e4e4e4;
-            text-align: center;
-        }
-        .show-all-wrap.visible {
-            display: block;
-        }
-        .show-all-btn {
-            display: inline-block;
-            padding: 9px 20px;
-            font-size: 13.5px;
-            font-weight: 700;
-            color: #121212;
-            background-color: #ffffff;
-            border: 1.5px solid #121212;
-            border-radius: 6px;
-            cursor: pointer;
-            font-family: 'Vazirmatn', 'IRANSans', sans-serif;
-            transition: background-color 0.2s, color 0.2s;
-        }
-        .show-all-btn:hover {
-            background-color: #121212;
-            color: #ffffff;
-        }
-        .recipe-section {
-            padding: 28px 0 34px 0;
-            border-bottom: 2px solid #121212;
-            scroll-margin-top: 118px;
-        }
-        .recipe-section:first-of-type {
-            padding-top: 6px;
-        }
-        .recipe-section:last-of-type {
+        .nyt-stream-item:last-child {
             border-bottom: none;
         }
-        .recipe-head {
-            margin-bottom: 14px;
+        .nyt-stream-item:hover {
+            opacity: 0.78;
         }
-        .recipe-title {
-            font-size: 24px;
-            font-weight: 900;
+        .nyt-stream-kicker {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 800;
+            color: #567b95;
+            margin-bottom: 4px;
+            letter-spacing: 0.1px;
+        }
+        .nyt-stream-title {
+            font-size: 19px;
+            font-weight: 800;
             color: #121212;
-            line-height: 1.45;
-            margin-bottom: 3px;
+            line-height: 1.48;
+            margin-bottom: 6px;
         }
-        .recipe-title-en {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
-            font-size: 13px;
-            font-weight: 600;
-            color: #767676;
-            direction: ltr;
-            text-align: right;
-            display: block;
-        }
-        .recipe-photo-figure {
-            margin: 0 0 18px 0;
-        }
-        .recipe-photo-box {
-            width: 100%;
-            aspect-ratio: 16 / 10;
-            max-height: 430px;
+        .nyt-stream-excerpt {
+            font-size: 13.5px;
+            color: #525252;
+            line-height: 1.78;
+            margin-bottom: 6px;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
             overflow: hidden;
-            background-color: #f3f3f3;
-            border: 1px solid #eaeaea;
         }
-        .recipe-photo-box img {
+        .nyt-stream-meta {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 700;
+            color: #767676;
+        }
+        .nyt-stream-thumb {
+            width: 196px;
+            height: 130px;
+            background-color: #f2f2f2;
+            overflow: hidden;
+            flex-shrink: 0;
+            border: 1px solid #ebebeb;
+        }
+        .nyt-stream-thumb img {
             width: 100%;
             height: 100%;
             object-fit: cover;
             display: block;
         }
-        .recipe-info-bar {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px 14px;
-            padding: 12px 14px;
-            margin-bottom: 20px;
-            background-color: #fafafa;
-            border: 1px solid #e6e6e6;
-            border-radius: 6px;
-            font-size: 13px;
-            color: #333333;
+
+        /* بخش گزارش‌های ویژه پیوسته */
+        .editorial-divider-section {
+            margin-top: 28px;
+            padding-top: 22px;
+            border-top: 2px solid #121212;
         }
-        .recipe-info-item strong {
-            color: #121212;
-            font-weight: 800;
+        .editorial-divider-section.first-block {
+            margin-top: 18px;
+            padding-top: 0;
+            border-top: none;
         }
-        .recipe-subhead {
-            font-size: 16.5px;
-            font-weight: 800;
+        .editorial-sec-head {
+            font-size: 21px;
+            font-weight: 900;
             color: #121212;
-            margin: 20px 0 10px 0;
+            margin-bottom: 14px;
+            line-height: 1.45;
+        }
+        .editorial-hero-compact {
+            margin: 0 0 20px 0;
+        }
+        .editorial-hero-compact img {
+            width: 100%;
+            max-height: 300px;
+            object-fit: cover;
+            display: block;
+            background-color: #f3f3f3;
+            border: 1px solid #eaeaea;
+        }
+        .longform-body {
+            font-size: 15.5px;
+            color: #262626;
+            line-height: 2;
+        }
+        .longform-body p {
+            margin-bottom: 16px;
+            text-align: justify;
+        }
+        .cat-subhead {
+            font-size: 18px;
+            font-weight: 900;
+            color: #121212;
+            line-height: 1.5;
+            margin: 24px 0 10px 0;
             padding-right: 10px;
             border-right: 3px solid #121212;
         }
-        .recipe-subhead.secondary {
-            font-size: 15px;
-            border-right-color: #567b95;
-            color: #2b2b2b;
-        }
-        .recipe-list {
-            list-style: disc;
-            padding-right: 22px;
-            margin-bottom: 14px;
-        }
-        .recipe-list li {
-            font-size: 15px;
-            color: var(--text);
-            line-height: 1.9;
-            margin-bottom: 6px;
-        }
-        .recipe-steps {
-            list-style: decimal;
-            padding-right: 22px;
-            margin-bottom: 16px;
-        }
-        .recipe-steps li {
-            font-size: 15.5px;
-            color: var(--text);
-            line-height: 1.95;
-            margin-bottom: 10px;
-        }
-        .recipe-note {
-            margin-top: 18px;
-            padding: 14px 16px;
-            background-color: #fafafa;
-            border: 1px solid #e2e2e2;
-            border-right: 3px solid #567b95;
-            font-size: 14.5px;
-            color: #333333;
-            line-height: 1.9;
-        }
-        .recipe-note strong {
-            color: #121212;
-        }
-        @media (max-width: 600px) {
-            .recipe-title { font-size: 20px; }
-            .recipe-list li, .recipe-steps li { font-size: 14.5px; }
-            .recipe-info-bar { font-size: 12.5px; padding: 10px 12px; }
-        }
-
-
-
-        .recipe-cat-tabs {
+        .cat-subhead:first-child { margin-top: 4px; }
+        .brief-list {
             display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            margin: 0 0 14px 0;
+            flex-direction: column;
+            gap: 20px;
+            margin-top: 22px;
+            padding-top: 20px;
+            border-top: 1px solid #e2e2e2;
         }
-        .recipe-cat-btn {
-            padding: 7px 14px;
-            font-family: 'Vazirmatn', 'IRANSans', sans-serif;
-            font-size: 13px;
-            font-weight: 800;
-            color: #222222;
-            background-color: #ffffff;
-            border: 1.5px solid #d4d4d4;
-            border-radius: 6px;
-            cursor: pointer;
-            transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+        .brief-item {
+            padding-bottom: 18px;
+            border-bottom: 1px solid #e6e6e6;
         }
-        .recipe-cat-btn:hover {
-            border-color: #121212;
-        }
-        .recipe-cat-btn.active {
-            background-color: #121212;
-            border-color: #121212;
-            color: #ffffff;
-        }
-        .recipe-group-banner {
-            margin: 10px 0 8px 0;
-            padding: 10px 14px;
-            background-color: #f7f7f7;
-            border-right: 3px solid #121212;
-            font-size: 14px;
-            font-weight: 800;
-            color: #121212;
-        }
-        .recipe-group-banner.archive {
-            margin-top: 26px;
-            border-right-color: #567b95;
-            color: #2c2c2c;
-        }
-        .recipe-group-banner.is-hidden {
-            display: none;
-        }
-        .recipe-cat-badge {
+        .brief-item:last-child { border-bottom: none; padding-bottom: 0; }
+        .brief-kicker {
             display: inline-block;
             font-size: 11px;
             font-weight: 800;
             color: #567b95;
             margin-bottom: 4px;
         }
-
-
-        .brief-list {
-            display: flex;
-            flex-direction: column;
-            gap: 24px;
-        }
-        .brief-item {
-            padding-bottom: 22px;
-            border-bottom: 1px solid #e4e4e4;
-        }
-        .brief-item:last-child {
-            border-bottom: none;
-            padding-bottom: 0;
-        }
-        .brief-kicker {
-            display: inline-block;
-            font-size: 11.5px;
-            font-weight: 800;
-            color: #567b95;
-            margin-bottom: 6px;
-        }
         .brief-title {
-            font-size: 20px;
+            font-size: 18px;
             font-weight: 900;
             color: #121212;
             line-height: 1.5;
-            margin-bottom: 9px;
+            margin-bottom: 7px;
         }
         .brief-text {
-            font-size: 15.5px;
+            font-size: 14.5px;
             color: var(--text);
-            line-height: 2;
+            line-height: 1.92;
             text-align: justify;
         }
         .brief-meta-line {
-            margin-top: 9px;
-            font-size: 12px;
+            margin-top: 7px;
+            font-size: 11.5px;
             color: #666666;
             font-weight: 600;
         }
         .brief-subhead {
-            font-size: 17px;
+            font-size: 16.5px;
             font-weight: 900;
             color: #121212;
-            margin: 8px 0 14px 0;
-            padding: 8px 12px;
-            background-color: #f7f7f7;
-            border-right: 3px solid #121212;
+            padding-bottom: 7px;
+            margin: 22px 0 12px 0;
+            border-bottom: 2px solid #121212;
         }
         .score-chips {
             display: flex;
@@ -648,190 +500,14 @@
             border: 1px solid #e0e0e0;
             border-radius: 4px;
         }
-        @media (max-width: 600px) {
-            .brief-title { font-size: 18px; }
-            .brief-text { font-size: 14.5px; text-align: right; }
-        }
 
+        .ad-slot-placeholder:empty { display: none; }
 
-        /* تب‌های دسته‌بندی (این هفته / آرشیو) */
-        .cat-tabs-bar {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            margin: 0 0 24px 0;
-            padding-bottom: 14px;
-            border-bottom: 1px solid #e2e2e2;
-        }
-        .cat-tab-btn {
-            font-family: 'Vazirmatn', 'IRANSans', sans-serif;
-            font-size: 13px;
-            font-weight: 700;
-            padding: 7px 15px;
-            border-radius: 20px;
-            border: 1px solid #d0d0d0;
-            background-color: #ffffff;
-            color: #333333;
-            cursor: pointer;
-            transition: all 0.2s ease;
-        }
-        .cat-tab-btn:hover {
-            border-color: #121212;
-            color: #121212;
-        }
-        .cat-tab-btn.active {
-            background-color: #121212;
-            border-color: #121212;
-            color: #ffffff;
-        }
-        .cat-tab-panel {
-            display: none;
-        }
-        .cat-tab-panel.active {
-            display: block;
-        }
-        .cat-panel-badge {
-            display: inline-block;
-            font-size: 11.5px;
-            font-weight: 800;
-            color: #567b95;
-            background-color: #f0f5f9;
-            padding: 3px 10px;
-            border-radius: 4px;
-            margin-bottom: 18px;
-        }
-        .longform-body {
-            font-size: 16px;
-            color: #262626;
-            line-height: 2.05;
-        }
-        .longform-body p {
-            margin-bottom: 18px;
-            text-align: justify;
-        }
-        .longform-body p:last-child {
-            margin-bottom: 0;
-        }
-        .cat-subhead {
-            font-size: 19.5px;
-            font-weight: 900;
-            color: #121212;
-            line-height: 1.5;
-            margin: 28px 0 12px 0;
-            padding-right: 10px;
-            border-right: 3px solid #121212;
-        }
-        .cat-subhead:first-child {
-            margin-top: 6px;
-        }
-
-        /* کارت‌های آرشیو خبرها در صفحات دسته‌بندی */
-        .archive-cards-list {
-            display: flex;
-            flex-direction: column;
-            gap: 20px;
-        }
-        .archive-story-card {
-            display: block;
-            border: 1px solid #e2e2e2;
-            border-top: 2px solid #121212;
-            background-color: #ffffff;
-            padding: 18px 18px 20px 18px;
-            transition: opacity 0.2s ease;
-            text-align: right;
-        }
-        .archive-story-card:hover {
-            opacity: 0.86;
-        }
-        .archive-card-kicker {
-            display: inline-block;
-            font-size: 11.5px;
-            font-weight: 800;
-            color: #567b95;
-            margin-bottom: 6px;
-        }
-        .archive-card-title {
-            font-size: 20.5px;
-            font-weight: 900;
-            color: #121212;
-            line-height: 1.48;
-            margin-bottom: 8px;
-        }
-        .archive-card-excerpt {
-            font-size: 14.5px;
-            color: #555555;
-            line-height: 1.85;
-            margin-bottom: 10px;
-        }
-        .archive-card-meta {
-            display: inline-block;
-            font-size: 11.5px;
-            font-weight: 700;
-            color: #767676;
-        }
-        .archive-card-photo {
-            width: 100%;
-            overflow: hidden;
-            background-color: #f3f3f3;
-            margin-top: 14px;
-        }
-        .archive-card-photo img {
-            width: 100%;
-            height: auto;
-            max-height: 400px;
-            object-fit: cover;
-            display: block;
-        }
-        .archive-card-credit {
-            margin-top: 6px;
-            font-size: 11px;
-            color: #888888;
-            text-align: left;
-        }
-        .nyt-diagram-wrap {
-            margin-top: 16px;
-            width: 100%;
-            overflow: hidden;
-        }
-        .nyt-diagram-svg {
-            width: 100%;
-            height: auto;
-            display: block;
-            font-family: 'Vazirmatn', 'IRANSans', Tahoma, Arial, sans-serif;
-        }
-        .nyt-diagram-credit {
-            font-size: 11px;
-            color: #888888;
-            text-align: left;
-            margin-top: 6px;
-        }
-        .brief-subhead {
-            font-size: 17px;
-            font-weight: 900;
-            color: #121212;
-            padding-bottom: 8px;
-            margin-bottom: 14px;
-            border-bottom: 2px solid #121212;
-        }
-        .brief-meta-line {
-            margin-top: 8px;
-            font-size: 12px;
-            color: #666666;
-            font-weight: 600;
-        }
-        @media (max-width: 600px) {
-            .cat-tab-btn {
-                font-size: 12px;
-                padding: 6px 12px;
-            }
-            .archive-card-title {
-                font-size: 18px;
-            }
-            .longform-body {
-                font-size: 15px;
-            }
-            .longform-body p {
-                text-align: right;
+        @media (min-width: 1024px) {
+            .nyt-header-inner, .nyt-double-rule, .footer-inner {
+                max-width: 100%;
+                padding-left: 34px;
+                padding-right: 34px;
             }
         }
 
@@ -850,43 +526,58 @@
         .footer-row a.about-link { font-weight: 700; color: var(--ink); }
         .footer-copyright { text-align: center; color: var(--light-muted); font-size: 11px; line-height: 2; padding-top: 14px; border-top: 1px solid #ececec; }
 
-        @media (max-width: 600px) {
+        @media (max-width: 640px) {
             .masthead-row { grid-template-columns: 38px 1fr 38px; padding: 10px 0 9px 0; }
             .masthead-logo { width: 32px; height: 32px; }
             .masthead-title { font-size: 20px; }
-            .article-container { margin: 20px auto 40px auto; padding: 0 15px; }
-            .page-headline { font-size: 23px; }
-            .page-subtitle { font-size: 14.5px; }
+            .section-container { margin: 18px auto 36px auto; padding: 0 15px; }
+            .section-title { font-size: 23px; }
+            .nyt-stream-item {
+                grid-template-columns: 1fr 112px;
+                gap: 12px;
+                padding: 16px 0;
+            }
+            .nyt-stream-title { font-size: 15.5px; line-height: 1.5; }
+            .nyt-stream-excerpt { font-size: 12.5px; -webkit-line-clamp: 2; }
+            .nyt-stream-thumb { width: 112px; height: 82px; }
+            .longform-body { font-size: 14.5px; }
+            .longform-body p, .brief-text { text-align: right; }
+            .brief-title { font-size: 16.5px; }
         }
     </style>
     <script>
         function tryNextImg(img) {
             const base = img.getAttribute('data-base');
             const dir = img.getAttribute('data-dir') || '../products/';
+            const altBases = (img.getAttribute('data-alt-bases') || '').split(',').map(s => s.trim()).filter(Boolean);
             if (!base) { img.style.opacity = '0'; return; }
+            const exts = ['.jpg', '.jpeg', '.png', '.webp', '.JPG', '.JPEG', '.PNG'];
             const capBase = base.charAt(0).toUpperCase() + base.slice(1);
-            const candidates = [
-                dir + base + '.jpeg',
-                dir + base + '.png',
-                dir + base + '.webp',
-                dir + base + '.JPG',
-                dir + base + '.JPEG',
-                dir + base + '.PNG',
-                dir + capBase + '.jpg',
-                dir + capBase + '.jpeg',
-                dir + capBase + '.png',
-                '../' + base + '.jpg',
-                '../' + base + '.jpeg',
-                '../' + base + '.png'
-            ];
+            const candidates = [];
+            exts.slice(1).forEach(ext => candidates.push(dir + base + ext));
+            candidates.push(dir + capBase + '.jpg', dir + capBase + '.jpeg', dir + capBase + '.png');
+            altBases.forEach((ab) => {
+                const capAb = ab.charAt(0).toUpperCase() + ab.slice(1);
+                exts.forEach(ext => candidates.push(dir + ab + ext));
+                candidates.push(dir + capAb + '.jpg', dir + capAb + '.jpeg', dir + capAb + '.png');
+            });
+            candidates.push('../' + base + '.jpg', '../' + base + '.jpeg', '../' + base + '.png');
             let step = parseInt(img.getAttribute('data-try') || '0', 10);
             if (step < candidates.length) {
                 img.setAttribute('data-try', String(step + 1));
                 img.src = candidates[step];
             } else {
                 img.onerror = null;
-                if (img.closest('figure')) img.closest('figure').style.display = 'none';
-                else img.style.display = 'none';
+                const thumb = img.closest('.nyt-stream-thumb');
+                if (thumb) {
+                    const row = thumb.closest('.nyt-stream-item');
+                    thumb.style.display = 'none';
+                    if (row) row.classList.add('no-thumb');
+                } else if (img.closest('figure')) {
+                    img.closest('figure').style.display = 'none';
+                } else {
+                    img.style.display = 'none';
+                }
             }
         }
         window.addEventListener('DOMContentLoaded', function() {
@@ -917,7 +608,7 @@
 
             <div class="subbar-row">
                 <a href="../index.html" class="back-pill">← صفحه اصلی</a>
-                <div class="nyt-live-date" id="nytLiveDate" dir="ltr">Friday, December 18, 2026</div>
+                <div class="nyt-live-date" id="nytLiveDate" dir="ltr">Monday, December 28, 2026</div>
             </div>
         </div>
     </header>
@@ -945,7 +636,7 @@
                         <a href="government.html">دولت</a>
                         <a href="elections.html">انتخابات</a>
                         <a href="society.html">جامعه</a>
-                        <a href="../LASVENTRAS/index.html" class="active-link">اخبار ایالت لاسونتراس</a>
+                        <a href="../LASVENTRAS/index.html">اخبار ایالت لاسونتراس</a>
                     </div>
                 </div>
             </div>
@@ -957,7 +648,7 @@
                 </button>
                 <div class="nav-acc-panel">
                     <div class="nav-sub-links">
-                        <a href="world-news.html">اخبار کشورهای جهان</a>
+                        <a href="world-news.html" class="active-link">اخبار کشورهای جهان</a>
                         <a href="international.html">روابط بین‌الملل</a>
                     </div>
                 </div>
@@ -1041,7 +732,7 @@
                 </button>
                 <div class="nav-acc-panel">
                     <div class="nav-sub-links">
-                        <a href="games.html">بازی‌ها</a>
+                        <a href="../games/index.html">بازی‌ها</a>
                         <a href="entertainment.html">سرگرمی</a>
                     </div>
                 </div>
@@ -1089,38 +780,157 @@
         </div>
     </aside>
 
-    <main class="article-container">
+    <main class="section-container">
         <nav class="breadcrumb" aria-label="مسیر صفحه">
             <a href="../index.html">صفحه اصلی</a>
             <span>/</span>
             <span>جهان</span>
             <span>/</span>
-            <strong>اتفاقات هفته در جهان</strong>
+            <strong>اخبار کشورهای جهان</strong>
         </nav>
 
-        <article>
-            <h1 class="page-headline">اتفاقات مهم جهان در هفته (تا ۱۸ دسامبر ۲۰۲۶)</h1>
-            <p class="page-subtitle">مروری جامع بر مهم‌ترین تحولات سیاسی، دیپلماتیک و امنیتی جهان در هفته منتهی به ۱۸ دسامبر ۲۰۲۶؛ به همراه آرشیو هفته قبل و آرشیو گزارش‌های ویژه آلمان.</p>
+        <div class="section-head">
+            <h1 class="section-title">اخبار کشورهای جهان</h1>
+            <p class="section-desc">تازه‌ترین گزارش‌های بین‌المللی، امنیت اروپا، کشفیات علمی و فضایی و مرور تحولات مهم جهان.</p>
+        </div>
 
-            <figure class="hero-figure">
-                <img src="../products/weekly-world.jpg" data-base="weekly-world" data-dir="../products/" alt="اتفاقات هفته در جهان ۱۸ دسامبر ۲۰۲۶" onerror="tryNextImg(this)">
+        <section class="nyt-stream" aria-label="فهرست گزارش‌های اخبار کشورهای جهان">
+            <article>
+                <a href="../N1/news51.html" class="nyt-stream-item">
+                    <div>
+                        <span class="nyt-stream-kicker">علم و فضا • کیهان‌شناسی</span>
+                        <h2 class="nyt-stream-title">پیش از بیگ‌بنگ چه بود؟ و ۱۰ معمای بزرگ دیگر کیهان</h2>
+                        <p class="nyt-stream-excerpt">کیهان آکنده از پرسش‌های بی‌پاسخ است؛ تلاش برای گشودن این رازها می‌تواند حقایق ژرفی درباره ماهیت واقعیت و جایگاه ما در آن آشکار سازد.</p>
+                        <span class="nyt-stream-meta">۸ دقیقه مطالعه</span>
+                    </div>
+                    <div class="nyt-stream-thumb">
+                        <img src="../products/63.jpg" data-base="63" data-dir="../products/" alt="پیش از بیگ‌بنگ چه بود؟ و ۱۰ معمای بزرگ دیگر کیهان" onerror="tryNextImg(this)">
+                    </div>
+                </a>
+            </article>
+
+            <article>
+                <a href="../N1/news38.html" class="nyt-stream-item no-thumb">
+                    <div>
+                        <span class="nyt-stream-kicker">اروپا • آلمان</span>
+                        <h2 class="nyt-stream-title">آلمان در آستانه اعطای اختیارات گسترده جدید به سازمان‌های اطلاعاتی است</h2>
+                        <p class="nyt-stream-excerpt">قانون جدید در میانه تنش‌های فزاینده با روسیه، در پی تقویت سرویس‌های جاسوسی است که متحدان آن‌ها را ناکارآمد خوانده‌اند؛ اما منتقدان می‌گویند این قانون آزادی‌های مدنی را پایمال می‌کند.</p>
+                        <span class="nyt-stream-meta">۶ دقیقه مطالعه</span>
+                    </div>
+                </a>
+            </article>
+
+            <article>
+                <a href="../N1/news39.html" class="nyt-stream-item">
+                    <div>
+                        <span class="nyt-stream-kicker">اروپا • امنیت و اطلاعات</span>
+                        <h2 class="nyt-stream-title">واحد اطلاعاتی مرموز روسیه که اروپا را هدف قرار داده است</h2>
+                        <p class="nyt-stream-excerpt">کارشناسان می‌گویند «مرکز ۱۶» سال‌هاست به‌طور پنهانی به سامانه‌های دیگر کشورها سرک کشیده است، اما حملات در لهستان و بریتانیا از تشدید این عملیات حکایت دارد.</p>
+                        <span class="nyt-stream-meta">۵ دقیقه مطالعه</span>
+                    </div>
+                    <div class="nyt-stream-thumb">
+                        <img src="../products/47.jpg" data-base="47" data-dir="../products/" alt="واحد اطلاعاتی مرموز روسیه که اروپا را هدف قرار داده است" onerror="tryNextImg(this)">
+                    </div>
+                </a>
+            </article>
+
+            <article>
+                <a href="../N1/news40.html" class="nyt-stream-item no-thumb">
+                    <div>
+                        <span class="nyt-stream-kicker">اروپا • تحلیل امنیتی</span>
+                        <h2 class="nyt-stream-title">چرا اروپا برای متوقف کردن جنگ سایه روسیه در تقلا است</h2>
+                        <p class="nyt-stream-excerpt">بررسی موانع قانونی، اطلاعاتی و سیاسی اتحادیه اروپا در مقابله با عملیات خرابکارانه و حملات ترکیبی منتسب به مسکو.</p>
+                        <span class="nyt-stream-meta">۴ دقیقه مطالعه</span>
+                    </div>
+                </a>
+            </article>
+
+            <article>
+                <a href="../N1/news32.html" class="nyt-stream-item">
+                    <div>
+                        <span class="nyt-stream-kicker">جنگ روسیه و اوکراین</span>
+                        <h2 class="nyt-stream-title">فرمانده ارتش بریتانیا هشدار داد: روسیه در پی تشدید حملات خرابکارانه در اروپاست</h2>
+                        <p class="nyt-stream-excerpt">یک ارزیابی ازطبقه‌بندی‌خارج‌شده اطلاعاتی بریتانیا نشان می‌دهد کرملین در سال پیش رو به تلاش‌ها برای تضعیف حمایت ناتو از اوکراین ادامه خواهد داد.</p>
+                        <span class="nyt-stream-meta">۵ دقیقه مطالعه</span>
+                    </div>
+                    <div class="nyt-stream-thumb">
+                        <img src="../products/23.jpg" data-base="23" data-dir="../products/" alt="فرمانده ارتش بریتانیا هشدار داد: روسیه در پی تشدید حملات خرابکارانه در اروپاست" onerror="tryNextImg(this)">
+                    </div>
+                </a>
+            </article>
+
+            <article>
+                <a href="../N1/news29.html" class="nyt-stream-item">
+                    <div>
+                        <span class="nyt-stream-kicker">اروپا • بالکان</span>
+                        <h2 class="nyt-stream-title">انفجارهای کارخانه‌های صربستان در الگویی از هرج‌ومرج می‌گنجد</h2>
+                        <p class="nyt-stream-excerpt">بازرسان هنوز پاسخی درباره علت انفجارها در کارخانه مواد منفجره یا آتش‌سوزی در کارخانه خودروهای نظامی صربستان ندارند.</p>
+                        <span class="nyt-stream-meta">۴ دقیقه مطالعه</span>
+                    </div>
+                    <div class="nyt-stream-thumb">
+                        <img src="../products/13.jpg" data-base="13" data-dir="../products/" alt="انفجارهای کارخانه‌های صربستان در الگویی از هرج‌ومرج می‌گنجد" onerror="tryNextImg(this)">
+                    </div>
+                </a>
+            </article>
+
+            <article>
+                <a href="../N1/news26.html" class="nyt-stream-item">
+                    <div>
+                        <span class="nyt-stream-kicker">علم و فضا</span>
+                        <h2 class="nyt-stream-title">این منظومه سه‌ستاره‌ای آن‌قدر عجیب است که اخترشناسان از وجود آن شگفت‌زده شده‌اند</h2>
+                        <p class="nyt-stream-excerpt">این مجموعه از نظر کیهانی عجیب‌وغریب است و از یک کوتوله سرخ و دو کوتوله سفید تشکیل شده است.</p>
+                        <span class="nyt-stream-meta">۳ دقیقه مطالعه</span>
+                    </div>
+                    <div class="nyt-stream-thumb">
+                        <img src="../products/4.jpg" data-base="4" data-dir="../products/" alt="این منظومه سه‌ستاره‌ای آن‌قدر عجیب است که اخترشناسان از وجود آن شگفت‌زده شده‌اند" onerror="tryNextImg(this)">
+                    </div>
+                </a>
+            </article>
+
+            <article>
+                <a href="../N1/news3.html" class="nyt-stream-item">
+                    <div>
+                        <span class="nyt-stream-kicker">اروپا • آلمان</span>
+                        <h2 class="nyt-stream-title">حزب راست افراطی برای نخستین بار پس از جنگ جهانی دوم در یکی از ایالت‌های آلمان به قدرت رسید</h2>
+                        <p class="nyt-stream-excerpt">حزب «آلترناتیو برای آلمان» نخست‌وزیری ایالت زاکسن-آنهالت را به دست آورد و به هشت دهه سلطه احزاب میانه‌رو بر سیاست ایالتی و فدرال پایان داد.</p>
+                        <span class="nyt-stream-meta">۴ دقیقه مطالعه</span>
+                    </div>
+                    <div class="nyt-stream-thumb">
+                        <img src="../products/afd-germany.jpg" data-base="afd-germany" data-dir="../products/" alt="حزب راست افراطی برای نخستین بار پس از جنگ جهانی دوم در یکی از ایالت‌های آلمان به قدرت رسید" onerror="tryNextImg(this)">
+                    </div>
+                </a>
+            </article>
+
+            <article>
+                <a href="../N1/news4.html" class="nyt-stream-item no-thumb">
+                    <div>
+                        <span class="nyt-stream-kicker">اروپا • تحلیل سیاسی</span>
+                        <h2 class="nyt-stream-title">حزب «آلترناتیو برای آلمان» در زاکسن-آنهالت به قدرت رسید؛ برنامه آن‌ها چیست؟</h2>
+                        <p class="nyt-stream-excerpt">نگاهی دقیق به اولویت‌های اجرایی، مهاجرتی و آموزشی دولت جدید ایالتی به رهبری حزب راست افراطی در شرق آلمان.</p>
+                        <span class="nyt-stream-meta">گزارش تحلیلی</span>
+                    </div>
+                </a>
+            </article>
+
+            <article>
+                <a href="../N1/news5.html" class="nyt-stream-item no-thumb">
+                    <div>
+                        <span class="nyt-stream-kicker">اروپا • پروفایل</span>
+                        <h2 class="nyt-stream-title">فروشنده سابقی که راست افراطی را در آلمان به قدرت رساند</h2>
+                        <p class="nyt-stream-excerpt">پرتره‌ای از اولریش زیگموند و مسیری که او را از کار فروشندگی به صدر سیاست ایالتی زاکسن-آنهالت رساند.</p>
+                        <span class="nyt-stream-meta">۶ دقیقه مطالعه</span>
+                    </div>
+                </a>
+            </article>
+        </section>
+
+        <section class="editorial-divider-section" aria-label="مرور تحولات جهان">
+            <h2 class="editorial-sec-head">مرور تحولات مهم جهان</h2>
+            <figure class="editorial-hero-compact">
+                <img src="../products/weekly-world.jpg" data-base="weekly-world" data-dir="../products/" alt="مرور تحولات جهان" onerror="tryNextImg(this)">
             </figure>
-
-            <div class="article-meta">
-                <div class="article-author">تحریریه بین‌الملل گُـلـهاےِ رَنگـارَنـگـــ</div>
-                <div class="article-update">به‌روزرسانی: جمعه ۱۸ دسامبر ۲۰۲۶ • هر هفته به‌روزرسانی می‌شود</div>
-            </div>
-
-            <div class="cat-tabs-bar" role="tablist" aria-label="انتخاب بخش اخبار جهان">
-                <button type="button" class="cat-tab-btn active" data-tab="latest" onclick="switchCatTab('latest')">اتفاقات این هفته (۱۸ دسامبر ۲۰۲۶)</button>
-                <button type="button" class="cat-tab-btn" data-tab="archive" onclick="switchCatTab('archive')">آرشیو هفته قبل (۱۲ دسامبر ۲۰۲۶)</button>
-                <button type="button" class="cat-tab-btn" data-tab="germany" onclick="switchCatTab('germany')">آرشیو گزارش‌های ویژه آلمان</button>
-            </div>
-
-            <div class="cat-tab-panel active" id="panel-latest">
-                <span class="cat-panel-badge">مرور جامع جهان • ۱۲ تا ۱۸ دسامبر ۲۰۲۶</span>
-                <div class="longform-body">
-                    <h2 class="cat-subhead">آمریکا: لغو قاطع وتوی ترامپ درباره اسناد اپستین و ممنوعیت خودروهای متصل</h2>
+            <div class="longform-body">
+                <h2 class="cat-subhead">آمریکا: لغو قاطع وتوی ترامپ درباره اسناد اپستین و ممنوعیت خودروهای متصل</h2>
                     <p>ایالات متحده یکی از پرالتهاب‌ترین هفته‌های قانون‌گذاری سال ۲۰۲۶ را پشت سر گذاشت. کنگره آمریکا در اقدامی دوحزبی و کم‌سابقه، با رأی قاطع وتوی رئیس‌جمهور دونالد ترامپ درباره لایحه انتشار اسناد بیشتر مربوط به پرونده جفری اپستین را لغو کرد تا دستگاه قضایی و نهادهای فدرال ملزم به افشای مدارک باقی‌مانده شوند.</p>
 
                     <p>در مصوبه‌ای مهم دیگر در کنگره، قانون‌گذاران آمریکایی طرح ممنوعیت واردات، تولید و فروش خودروهای متصل به اینترنت و فناوری‌های مرتبط با چین، روسیه، ایران و کره شمالی را به تصویب رساندند و آن را برای امضا به رئیس‌جمهور ترامپ ارسال کردند. طراحان این قانون تأکید دارند نرم‌افزارها و حسگرهای خودروهای هوشمند می‌تواند به ابزاری برای گردآوری اطلاعات حساس درباره زیرساخت‌ها و شهروندان آمریکا تبدیل شود.</p>
@@ -1165,13 +975,8 @@
                     <p>در میان خبرهای پرتنش نظامی و سیاسی، کشورهای آسیایی و اروپایی در حاشیه نشست‌های دیپلماتیک این هفته بر تقویت همکاری در حوزه فناوری‌های انرژی تجدیدپذیر برای کاهش انتشار کربن و مصون‌سازی اقتصاد خود در برابر نوسانات قیمت سوخت‌های فسیلی تأکید کردند.</p>
 
                     <p>مجموع رویدادهای هفته منتهی به ۱۸ دسامبر ۲۰۲۶ نشان می‌دهد جهان در آستانه سال ۲۰۲۷ با ترکیبی پیچیده از بحران‌های دریایی، جنگ‌های سایبری مبتنی بر هوش مصنوعی و بازآرایی ائتلاف‌های سیاسی و تجاری روبه‌رو است.</p>
-                </div>
-                <!-- پایان پنل جدید -->
             </div>
-
-            <div class="cat-tab-panel" id="panel-archive">
-                <span class="cat-panel-badge">آرشیو هفته قبل • ۱۲ دسامبر ۲۰۲۶</span>
-                <div class="brief-list">
+            <div class="brief-list">
                 <section class="brief-item">
                     <span class="brief-kicker">آمریکای شمالی • واشنگتن</span>
                     <h2 class="brief-title">سنا با تصویب بودجه موقت مانع تعطیلی دولت شد؛ چالش کنگره بر سر جنگ ایران</h2>
@@ -1208,38 +1013,9 @@
                     <p class="brief-text">با تشدید آتش‌سوزی‌های گسترده در بخش‌هایی از حوضه آمازون، شبکه روبه‌گسترشی از آتش‌نشانان داوطلب محلی و جوامع بومی در خط مقدم مهار شعله‌ها قرار گرفته‌اند. فعالان محیط زیست شرایط امسال را «جنگ اقلیمی» توصیف کرده و خواستار پشتیبانی فوری بین‌المللی برای حفاظت از ریه‌های زمین و معیشت ساکنان بومی این منطقه شده‌اند.</p>
                 </section>
             </div>
-            </div>
+        </section>
 
-            <div class="cat-tab-panel" id="panel-germany">
-                <span class="cat-panel-badge">آرشیو گزارش‌های ویژه آلمان (منتقل‌شده از صفحه اصلی)</span>
-                <div class="archive-cards-list">
-                    <a href="../N1/news3.html" class="archive-story-card">
-                        <span class="archive-card-kicker">اروپا • آلمان</span>
-                        <h3 class="archive-card-title">حزب راست افراطی برای نخستین بار پس از جنگ جهانی دوم در یکی از ایالت‌های آلمان به قدرت رسید</h3>
-                        <p class="archive-card-excerpt">حزب «آلترناتیو برای آلمان» نخست‌وزیری ایالت زاکسن-آنهالت را به دست آورد و به هشت دهه سلطه احزاب میانه‌رو بر سیاست ایالتی و فدرال پایان داد.</p>
-                        <span class="archive-card-meta">۴ دقیقه مطالعه</span>
-                        <div class="archive-card-photo">
-                            <img src="../products/afd-germany.jpg" data-base="afd-germany" data-dir="../products/" alt="اولریش زیگموند از حزب آلترناتیو برای آلمان" onerror="tryNextImg(this)">
-                        </div>
-                        <div class="archive-card-credit">عکس: مارکوس شرایبر</div>
-                    </a>
-
-                    <a href="../N1/news4.html" class="archive-story-card">
-                        <span class="archive-card-kicker">اروپا • تحلیل سیاسی</span>
-                        <h3 class="archive-card-title">حزب «آلترناتیو برای آلمان» در زاکسن-آنهالت به قدرت رسید؛ برنامه آن‌ها چیست؟</h3>
-                        <p class="archive-card-excerpt">نگاهی دقیق به اولویت‌های اجرایی، مهاجرتی و آموزشی دولت جدید ایالتی به رهبری حزب راست افراطی در شرق آلمان.</p>
-                        <span class="archive-card-meta">گزارش تحلیلی</span>
-                    </a>
-
-                    <a href="../N1/news5.html" class="archive-story-card">
-                        <span class="archive-card-kicker">اروپا • پروفایل</span>
-                        <h3 class="archive-card-title">فروشنده سابقی که راست افراطی را در آلمان به قدرت رساند</h3>
-                        <p class="archive-card-excerpt">پرتره‌ای از اولریش زیگموند و مسیری که او را از کار فروشندگی به صدر سیاست ایالتی زاکسن-آنهالت رساند.</p>
-                        <span class="archive-card-meta">۶ دقیقه مطالعه</span>
-                    </a>
-                </div>
-            </div>
-        </article>
+        <aside data-ad-slot="slot4" class="ad-slot-placeholder"></aside>
     </main>
 
     <footer>
@@ -1262,7 +1038,7 @@
         </div>
     </footer>
 
-            <script>
+    <script>
         (function updateEnglishDate() {
             const el = document.getElementById('nytLiveDate');
             if (!el) return;
@@ -1306,26 +1082,10 @@
             if (!wasExpanded) item.classList.add('expanded');
         }
 
-
-        function switchCatTab(tabId) {
-            document.querySelectorAll('.cat-tab-btn').forEach((b) => {
-                b.classList.toggle('active', b.getAttribute('data-tab') === tabId);
-            });
-            document.querySelectorAll('.cat-tab-panel').forEach((p) => {
-                p.classList.toggle('active', p.id === 'panel-' + tabId);
-            });
-        }
-        window.addEventListener('DOMContentLoaded', function() {
-            const params = new URLSearchParams(window.location.search);
-            const cat = params.get('cat');
-            if (cat && document.getElementById('panel-' + cat)) {
-                switchCatTab(cat);
-            }
-        });
-
         document.addEventListener('keydown', (e) => {
             if (e.key === 'Escape') closeDrawer();
         });
     </script>
+    <script src="../ads.js" defer></script>
 </body>
 </html>

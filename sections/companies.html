@@ -4,13 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#ffffff">
-    <meta name="description" content="گزارش‌های ویژه شرکت‌ها، انویدیا و اقتصاد فناوری - گُـلـهاےِ رَنگـارَنـگـــ">
+    <meta name="description" content="شرکت‌ها و فناوری - گُـلـهاےِ رَنگـارَنـگـــ">
 
     <link rel="icon" type="image/png" href="../products/icon-512.png?v=2">
     <link rel="apple-touch-icon" href="../products/icon-512.png?v=2">
     <link rel="manifest" href="../manifest.json?v=2">
 
-    <title>شرکت‌ها و غول‌های فناوری | گُـلـهاےِ رَنگـارَنـگـــ</title>
+    <title>شرکت‌ها و فناوری | گُـلـهاےِ رَنگـارَنـگـــ</title>
 
     <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
 
@@ -39,7 +39,6 @@
         }
 
         * { box-sizing: border-box; margin: 0; padding: 0; }
-
         html { scroll-behavior: smooth; }
         html, body {
             max-width: 100%;
@@ -47,16 +46,14 @@
             background-color: var(--bg);
             color: var(--ink);
             font-family: 'Vazirmatn', 'IRANSans', Tahoma, Arial, sans-serif;
-            line-height: 1.85;
+            line-height: 1.8;
             -webkit-font-smoothing: antialiased;
         }
-
         body {
             min-height: 100vh;
             display: flex;
             flex-direction: column;
         }
-
         a { color: inherit; text-decoration: none; }
 
         /* هدر مینیمال روزنامه‌ای */
@@ -132,7 +129,6 @@
             line-height: 1.25;
             white-space: nowrap;
         }
-
         .subbar-row {
             display: flex;
             align-items: center;
@@ -154,10 +150,7 @@
             transition: background-color 0.2s, border-color 0.2s;
             white-space: nowrap;
         }
-        .back-pill:hover {
-            background-color: #f4f4f4;
-            border-color: #121212;
-        }
+        .back-pill:hover { background-color: #f4f4f4; border-color: #121212; }
         .nyt-live-date {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
             font-size: 12px;
@@ -191,7 +184,6 @@
             z-index: 200;
         }
         .drawer-backdrop.open { opacity: 1; visibility: visible; }
-
         .nav-drawer {
             position: fixed;
             top: 0;
@@ -208,7 +200,6 @@
             box-shadow: -8px 0 30px rgba(0, 0, 0, 0.14);
         }
         .nav-drawer.open { transform: translateX(0); }
-
         .drawer-head {
             display: flex;
             align-items: center;
@@ -291,18 +282,18 @@
         .nav-sub-links a:hover { background-color: #ededed; color: #000000; }
         .nav-sub-links a.active-link { font-weight: 700; color: #000000; }
 
-        /* بدنه اصلی صفحه */
-        .article-container {
-            max-width: 780px;
+        /* بدنه اصلی صفحه دسته‌بندی (سبک فهرست پیوسته روزنامه‌ای) */
+        .section-container {
+            max-width: 900px;
             width: 100%;
-            margin: 26px auto 52px auto;
+            margin: 24px auto 48px auto;
             padding: 0 18px;
             flex: 1;
         }
         .breadcrumb {
             font-size: 12px;
             color: var(--muted);
-            margin-bottom: 12px;
+            margin-bottom: 10px;
             display: flex;
             align-items: center;
             gap: 6px;
@@ -310,327 +301,188 @@
         }
         .breadcrumb a:hover { text-decoration: underline; color: var(--ink); }
 
-        .page-headline {
+        .section-head {
+            padding-bottom: 14px;
+            margin-bottom: 4px;
+            border-bottom: 2px solid #121212;
+        }
+        .section-title {
             font-size: 30px;
             font-weight: 900;
             color: #121212;
-            line-height: 1.42;
-            margin-bottom: 10px;
+            line-height: 1.38;
+            margin-bottom: 4px;
         }
-        .page-subtitle {
-            font-size: 15.5px;
-            color: #4a4a4a;
-            line-height: 1.85;
-            margin-bottom: 18px;
-        }
-        .hero-figure {
-            margin: 0 0 20px 0;
-        }
-        .hero-figure img {
-            width: 100%;
-            max-height: 440px;
-            object-fit: cover;
-            display: block;
-            background-color: #f3f3f3;
-            border: 1px solid #eaeaea;
-        }
-        .article-meta {
-            padding: 13px 0;
-            margin-bottom: 26px;
-            border-top: 1px solid #e4e4e4;
-            border-bottom: 1px solid #e4e4e4;
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            justify-content: space-between;
-            gap: 8px 16px;
-        }
-        .article-author {
+        .section-desc {
             font-size: 14px;
-            font-weight: 800;
-            color: #121212;
-        }
-        .article-update {
-            font-size: 12px;
-            color: var(--light-muted);
-            font-weight: 600;
+            color: #555555;
+            line-height: 1.75;
         }
 
-        
-        
-        .recipe-toc {
+        /* فید پیوسته خبرها (تیتر + چکیده + عکس کوچک‌تر سمت چپ) */
+        .nyt-stream {
             display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            margin: 0 0 28px 0;
-            padding-bottom: 18px;
-            border-bottom: 1px solid #e4e4e4;
+            flex-direction: column;
         }
-        .recipe-toc a {
-            display: inline-block;
-            padding: 6px 12px;
-            font-size: 13px;
-            font-weight: 700;
-            color: #121212;
-            background-color: #f6f6f6;
-            border: 1px solid #e0e0e0;
-            border-radius: 20px;
-            transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+        .nyt-stream-item {
+            display: grid;
+            grid-template-columns: 1fr 196px;
+            gap: 20px;
+            align-items: start;
+            padding: 20px 0;
+            border-bottom: 1px solid #e2e2e2;
+            text-align: right;
+            transition: opacity 0.2s ease;
         }
-        .recipe-toc a:hover,
-        .recipe-toc a.active-pill {
-            background-color: #121212;
-            color: #ffffff;
-            border-color: #121212;
+        .nyt-stream-item.no-thumb {
+            grid-template-columns: 1fr;
         }
-        .recipe-section.is-hidden {
-            display: none;
-        }
-        .show-all-wrap {
-            display: none;
-            margin-top: 22px;
-            padding-top: 18px;
-            border-top: 1px solid #e4e4e4;
-            text-align: center;
-        }
-        .show-all-wrap.visible {
-            display: block;
-        }
-        .show-all-btn {
-            display: inline-block;
-            padding: 9px 20px;
-            font-size: 13.5px;
-            font-weight: 700;
-            color: #121212;
-            background-color: #ffffff;
-            border: 1.5px solid #121212;
-            border-radius: 6px;
-            cursor: pointer;
-            font-family: 'Vazirmatn', 'IRANSans', sans-serif;
-            transition: background-color 0.2s, color 0.2s;
-        }
-        .show-all-btn:hover {
-            background-color: #121212;
-            color: #ffffff;
-        }
-        .recipe-section {
-            padding: 28px 0 34px 0;
-            border-bottom: 2px solid #121212;
-            scroll-margin-top: 118px;
-        }
-        .recipe-section:first-of-type {
-            padding-top: 6px;
-        }
-        .recipe-section:last-of-type {
+        .nyt-stream-item:last-child {
             border-bottom: none;
         }
-        .recipe-head {
-            margin-bottom: 14px;
+        .nyt-stream-item:hover {
+            opacity: 0.78;
         }
-        .recipe-title {
-            font-size: 24px;
-            font-weight: 900;
+        .nyt-stream-kicker {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 800;
+            color: #567b95;
+            margin-bottom: 4px;
+            letter-spacing: 0.1px;
+        }
+        .nyt-stream-title {
+            font-size: 19px;
+            font-weight: 800;
             color: #121212;
-            line-height: 1.45;
-            margin-bottom: 3px;
+            line-height: 1.48;
+            margin-bottom: 6px;
         }
-        .recipe-title-en {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
-            font-size: 13px;
-            font-weight: 600;
-            color: #767676;
-            direction: ltr;
-            text-align: right;
-            display: block;
-        }
-        .recipe-photo-figure {
-            margin: 0 0 18px 0;
-        }
-        .recipe-photo-box {
-            width: 100%;
-            aspect-ratio: 16 / 10;
-            max-height: 430px;
+        .nyt-stream-excerpt {
+            font-size: 13.5px;
+            color: #525252;
+            line-height: 1.78;
+            margin-bottom: 6px;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
             overflow: hidden;
-            background-color: #f3f3f3;
-            border: 1px solid #eaeaea;
         }
-        .recipe-photo-box img {
+        .nyt-stream-meta {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 700;
+            color: #767676;
+        }
+        .nyt-stream-thumb {
+            width: 196px;
+            height: 130px;
+            background-color: #f2f2f2;
+            overflow: hidden;
+            flex-shrink: 0;
+            border: 1px solid #ebebeb;
+        }
+        .nyt-stream-thumb img {
             width: 100%;
             height: 100%;
             object-fit: cover;
             display: block;
         }
-        .recipe-info-bar {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px 14px;
-            padding: 12px 14px;
-            margin-bottom: 20px;
-            background-color: #fafafa;
-            border: 1px solid #e6e6e6;
-            border-radius: 6px;
-            font-size: 13px;
-            color: #333333;
+
+        /* بخش گزارش‌های ویژه پیوسته */
+        .editorial-divider-section {
+            margin-top: 28px;
+            padding-top: 22px;
+            border-top: 2px solid #121212;
         }
-        .recipe-info-item strong {
-            color: #121212;
-            font-weight: 800;
+        .editorial-divider-section.first-block {
+            margin-top: 18px;
+            padding-top: 0;
+            border-top: none;
         }
-        .recipe-subhead {
-            font-size: 16.5px;
-            font-weight: 800;
+        .editorial-sec-head {
+            font-size: 21px;
+            font-weight: 900;
             color: #121212;
-            margin: 20px 0 10px 0;
+            margin-bottom: 14px;
+            line-height: 1.45;
+        }
+        .editorial-hero-compact {
+            margin: 0 0 20px 0;
+        }
+        .editorial-hero-compact img {
+            width: 100%;
+            max-height: 300px;
+            object-fit: cover;
+            display: block;
+            background-color: #f3f3f3;
+            border: 1px solid #eaeaea;
+        }
+        .longform-body {
+            font-size: 15.5px;
+            color: #262626;
+            line-height: 2;
+        }
+        .longform-body p {
+            margin-bottom: 16px;
+            text-align: justify;
+        }
+        .cat-subhead {
+            font-size: 18px;
+            font-weight: 900;
+            color: #121212;
+            line-height: 1.5;
+            margin: 24px 0 10px 0;
             padding-right: 10px;
             border-right: 3px solid #121212;
         }
-        .recipe-subhead.secondary {
-            font-size: 15px;
-            border-right-color: #567b95;
-            color: #2b2b2b;
-        }
-        .recipe-list {
-            list-style: disc;
-            padding-right: 22px;
-            margin-bottom: 14px;
-        }
-        .recipe-list li {
-            font-size: 15px;
-            color: var(--text);
-            line-height: 1.9;
-            margin-bottom: 6px;
-        }
-        .recipe-steps {
-            list-style: decimal;
-            padding-right: 22px;
-            margin-bottom: 16px;
-        }
-        .recipe-steps li {
-            font-size: 15.5px;
-            color: var(--text);
-            line-height: 1.95;
-            margin-bottom: 10px;
-        }
-        .recipe-note {
-            margin-top: 18px;
-            padding: 14px 16px;
-            background-color: #fafafa;
-            border: 1px solid #e2e2e2;
-            border-right: 3px solid #567b95;
-            font-size: 14.5px;
-            color: #333333;
-            line-height: 1.9;
-        }
-        .recipe-note strong {
-            color: #121212;
-        }
-        @media (max-width: 600px) {
-            .recipe-title { font-size: 20px; }
-            .recipe-list li, .recipe-steps li { font-size: 14.5px; }
-            .recipe-info-bar { font-size: 12.5px; padding: 10px 12px; }
-        }
-
-
-
-        .recipe-cat-tabs {
+        .cat-subhead:first-child { margin-top: 4px; }
+        .brief-list {
             display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            margin: 0 0 14px 0;
+            flex-direction: column;
+            gap: 20px;
+            margin-top: 22px;
+            padding-top: 20px;
+            border-top: 1px solid #e2e2e2;
         }
-        .recipe-cat-btn {
-            padding: 7px 14px;
-            font-family: 'Vazirmatn', 'IRANSans', sans-serif;
-            font-size: 13px;
-            font-weight: 800;
-            color: #222222;
-            background-color: #ffffff;
-            border: 1.5px solid #d4d4d4;
-            border-radius: 6px;
-            cursor: pointer;
-            transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+        .brief-item {
+            padding-bottom: 18px;
+            border-bottom: 1px solid #e6e6e6;
         }
-        .recipe-cat-btn:hover {
-            border-color: #121212;
-        }
-        .recipe-cat-btn.active {
-            background-color: #121212;
-            border-color: #121212;
-            color: #ffffff;
-        }
-        .recipe-group-banner {
-            margin: 10px 0 8px 0;
-            padding: 10px 14px;
-            background-color: #f7f7f7;
-            border-right: 3px solid #121212;
-            font-size: 14px;
-            font-weight: 800;
-            color: #121212;
-        }
-        .recipe-group-banner.archive {
-            margin-top: 26px;
-            border-right-color: #567b95;
-            color: #2c2c2c;
-        }
-        .recipe-group-banner.is-hidden {
-            display: none;
-        }
-        .recipe-cat-badge {
+        .brief-item:last-child { border-bottom: none; padding-bottom: 0; }
+        .brief-kicker {
             display: inline-block;
             font-size: 11px;
             font-weight: 800;
             color: #567b95;
             margin-bottom: 4px;
         }
-
-
-        .brief-list {
-            display: flex;
-            flex-direction: column;
-            gap: 24px;
-        }
-        .brief-item {
-            padding-bottom: 22px;
-            border-bottom: 1px solid #e4e4e4;
-        }
-        .brief-item:last-child {
-            border-bottom: none;
-            padding-bottom: 0;
-        }
-        .brief-kicker {
-            display: inline-block;
-            font-size: 11.5px;
-            font-weight: 800;
-            color: #567b95;
-            margin-bottom: 6px;
-        }
         .brief-title {
-            font-size: 20px;
+            font-size: 18px;
             font-weight: 900;
             color: #121212;
             line-height: 1.5;
-            margin-bottom: 9px;
+            margin-bottom: 7px;
         }
         .brief-text {
-            font-size: 15.5px;
+            font-size: 14.5px;
             color: var(--text);
-            line-height: 2;
+            line-height: 1.92;
             text-align: justify;
         }
         .brief-meta-line {
-            margin-top: 9px;
-            font-size: 12px;
+            margin-top: 7px;
+            font-size: 11.5px;
             color: #666666;
             font-weight: 600;
         }
         .brief-subhead {
-            font-size: 17px;
+            font-size: 16.5px;
             font-weight: 900;
             color: #121212;
-            margin: 8px 0 14px 0;
-            padding: 8px 12px;
-            background-color: #f7f7f7;
-            border-right: 3px solid #121212;
+            padding-bottom: 7px;
+            margin: 22px 0 12px 0;
+            border-bottom: 2px solid #121212;
         }
         .score-chips {
             display: flex;
@@ -648,190 +500,14 @@
             border: 1px solid #e0e0e0;
             border-radius: 4px;
         }
-        @media (max-width: 600px) {
-            .brief-title { font-size: 18px; }
-            .brief-text { font-size: 14.5px; text-align: right; }
-        }
 
+        .ad-slot-placeholder:empty { display: none; }
 
-        /* تب‌های دسته‌بندی (این هفته / آرشیو) */
-        .cat-tabs-bar {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            margin: 0 0 24px 0;
-            padding-bottom: 14px;
-            border-bottom: 1px solid #e2e2e2;
-        }
-        .cat-tab-btn {
-            font-family: 'Vazirmatn', 'IRANSans', sans-serif;
-            font-size: 13px;
-            font-weight: 700;
-            padding: 7px 15px;
-            border-radius: 20px;
-            border: 1px solid #d0d0d0;
-            background-color: #ffffff;
-            color: #333333;
-            cursor: pointer;
-            transition: all 0.2s ease;
-        }
-        .cat-tab-btn:hover {
-            border-color: #121212;
-            color: #121212;
-        }
-        .cat-tab-btn.active {
-            background-color: #121212;
-            border-color: #121212;
-            color: #ffffff;
-        }
-        .cat-tab-panel {
-            display: none;
-        }
-        .cat-tab-panel.active {
-            display: block;
-        }
-        .cat-panel-badge {
-            display: inline-block;
-            font-size: 11.5px;
-            font-weight: 800;
-            color: #567b95;
-            background-color: #f0f5f9;
-            padding: 3px 10px;
-            border-radius: 4px;
-            margin-bottom: 18px;
-        }
-        .longform-body {
-            font-size: 16px;
-            color: #262626;
-            line-height: 2.05;
-        }
-        .longform-body p {
-            margin-bottom: 18px;
-            text-align: justify;
-        }
-        .longform-body p:last-child {
-            margin-bottom: 0;
-        }
-        .cat-subhead {
-            font-size: 19.5px;
-            font-weight: 900;
-            color: #121212;
-            line-height: 1.5;
-            margin: 28px 0 12px 0;
-            padding-right: 10px;
-            border-right: 3px solid #121212;
-        }
-        .cat-subhead:first-child {
-            margin-top: 6px;
-        }
-
-        /* کارت‌های آرشیو خبرها در صفحات دسته‌بندی */
-        .archive-cards-list {
-            display: flex;
-            flex-direction: column;
-            gap: 20px;
-        }
-        .archive-story-card {
-            display: block;
-            border: 1px solid #e2e2e2;
-            border-top: 2px solid #121212;
-            background-color: #ffffff;
-            padding: 18px 18px 20px 18px;
-            transition: opacity 0.2s ease;
-            text-align: right;
-        }
-        .archive-story-card:hover {
-            opacity: 0.86;
-        }
-        .archive-card-kicker {
-            display: inline-block;
-            font-size: 11.5px;
-            font-weight: 800;
-            color: #567b95;
-            margin-bottom: 6px;
-        }
-        .archive-card-title {
-            font-size: 20.5px;
-            font-weight: 900;
-            color: #121212;
-            line-height: 1.48;
-            margin-bottom: 8px;
-        }
-        .archive-card-excerpt {
-            font-size: 14.5px;
-            color: #555555;
-            line-height: 1.85;
-            margin-bottom: 10px;
-        }
-        .archive-card-meta {
-            display: inline-block;
-            font-size: 11.5px;
-            font-weight: 700;
-            color: #767676;
-        }
-        .archive-card-photo {
-            width: 100%;
-            overflow: hidden;
-            background-color: #f3f3f3;
-            margin-top: 14px;
-        }
-        .archive-card-photo img {
-            width: 100%;
-            height: auto;
-            max-height: 400px;
-            object-fit: cover;
-            display: block;
-        }
-        .archive-card-credit {
-            margin-top: 6px;
-            font-size: 11px;
-            color: #888888;
-            text-align: left;
-        }
-        .nyt-diagram-wrap {
-            margin-top: 16px;
-            width: 100%;
-            overflow: hidden;
-        }
-        .nyt-diagram-svg {
-            width: 100%;
-            height: auto;
-            display: block;
-            font-family: 'Vazirmatn', 'IRANSans', Tahoma, Arial, sans-serif;
-        }
-        .nyt-diagram-credit {
-            font-size: 11px;
-            color: #888888;
-            text-align: left;
-            margin-top: 6px;
-        }
-        .brief-subhead {
-            font-size: 17px;
-            font-weight: 900;
-            color: #121212;
-            padding-bottom: 8px;
-            margin-bottom: 14px;
-            border-bottom: 2px solid #121212;
-        }
-        .brief-meta-line {
-            margin-top: 8px;
-            font-size: 12px;
-            color: #666666;
-            font-weight: 600;
-        }
-        @media (max-width: 600px) {
-            .cat-tab-btn {
-                font-size: 12px;
-                padding: 6px 12px;
-            }
-            .archive-card-title {
-                font-size: 18px;
-            }
-            .longform-body {
-                font-size: 15px;
-            }
-            .longform-body p {
-                text-align: right;
+        @media (min-width: 1024px) {
+            .nyt-header-inner, .nyt-double-rule, .footer-inner {
+                max-width: 100%;
+                padding-left: 34px;
+                padding-right: 34px;
             }
         }
 
@@ -850,43 +526,58 @@
         .footer-row a.about-link { font-weight: 700; color: var(--ink); }
         .footer-copyright { text-align: center; color: var(--light-muted); font-size: 11px; line-height: 2; padding-top: 14px; border-top: 1px solid #ececec; }
 
-        @media (max-width: 600px) {
+        @media (max-width: 640px) {
             .masthead-row { grid-template-columns: 38px 1fr 38px; padding: 10px 0 9px 0; }
             .masthead-logo { width: 32px; height: 32px; }
             .masthead-title { font-size: 20px; }
-            .article-container { margin: 20px auto 40px auto; padding: 0 15px; }
-            .page-headline { font-size: 23px; }
-            .page-subtitle { font-size: 14.5px; }
+            .section-container { margin: 18px auto 36px auto; padding: 0 15px; }
+            .section-title { font-size: 23px; }
+            .nyt-stream-item {
+                grid-template-columns: 1fr 112px;
+                gap: 12px;
+                padding: 16px 0;
+            }
+            .nyt-stream-title { font-size: 15.5px; line-height: 1.5; }
+            .nyt-stream-excerpt { font-size: 12.5px; -webkit-line-clamp: 2; }
+            .nyt-stream-thumb { width: 112px; height: 82px; }
+            .longform-body { font-size: 14.5px; }
+            .longform-body p, .brief-text { text-align: right; }
+            .brief-title { font-size: 16.5px; }
         }
     </style>
     <script>
         function tryNextImg(img) {
             const base = img.getAttribute('data-base');
             const dir = img.getAttribute('data-dir') || '../products/';
+            const altBases = (img.getAttribute('data-alt-bases') || '').split(',').map(s => s.trim()).filter(Boolean);
             if (!base) { img.style.opacity = '0'; return; }
+            const exts = ['.jpg', '.jpeg', '.png', '.webp', '.JPG', '.JPEG', '.PNG'];
             const capBase = base.charAt(0).toUpperCase() + base.slice(1);
-            const candidates = [
-                dir + base + '.jpeg',
-                dir + base + '.png',
-                dir + base + '.webp',
-                dir + base + '.JPG',
-                dir + base + '.JPEG',
-                dir + base + '.PNG',
-                dir + capBase + '.jpg',
-                dir + capBase + '.jpeg',
-                dir + capBase + '.png',
-                '../' + base + '.jpg',
-                '../' + base + '.jpeg',
-                '../' + base + '.png'
-            ];
+            const candidates = [];
+            exts.slice(1).forEach(ext => candidates.push(dir + base + ext));
+            candidates.push(dir + capBase + '.jpg', dir + capBase + '.jpeg', dir + capBase + '.png');
+            altBases.forEach((ab) => {
+                const capAb = ab.charAt(0).toUpperCase() + ab.slice(1);
+                exts.forEach(ext => candidates.push(dir + ab + ext));
+                candidates.push(dir + capAb + '.jpg', dir + capAb + '.jpeg', dir + capAb + '.png');
+            });
+            candidates.push('../' + base + '.jpg', '../' + base + '.jpeg', '../' + base + '.png');
             let step = parseInt(img.getAttribute('data-try') || '0', 10);
             if (step < candidates.length) {
                 img.setAttribute('data-try', String(step + 1));
                 img.src = candidates[step];
             } else {
                 img.onerror = null;
-                if (img.closest('figure')) img.closest('figure').style.display = 'none';
-                else img.style.display = 'none';
+                const thumb = img.closest('.nyt-stream-thumb');
+                if (thumb) {
+                    const row = thumb.closest('.nyt-stream-item');
+                    thumb.style.display = 'none';
+                    if (row) row.classList.add('no-thumb');
+                } else if (img.closest('figure')) {
+                    img.closest('figure').style.display = 'none';
+                } else {
+                    img.style.display = 'none';
+                }
             }
         }
         window.addEventListener('DOMContentLoaded', function() {
@@ -917,7 +608,7 @@
 
             <div class="subbar-row">
                 <a href="../index.html" class="back-pill">← صفحه اصلی</a>
-                <div class="nyt-live-date" id="nytLiveDate" dir="ltr">Friday, December 18, 2026</div>
+                <div class="nyt-live-date" id="nytLiveDate" dir="ltr">Monday, December 28, 2026</div>
             </div>
         </div>
     </header>
@@ -945,7 +636,7 @@
                         <a href="government.html">دولت</a>
                         <a href="elections.html">انتخابات</a>
                         <a href="society.html">جامعه</a>
-                        <a href="../LASVENTRAS/index.html" class="active-link">اخبار ایالت لاسونتراس</a>
+                        <a href="../LASVENTRAS/index.html">اخبار ایالت لاسونتراس</a>
                     </div>
                 </div>
             </div>
@@ -972,7 +663,7 @@
                     <div class="nav-sub-links">
                         <a href="economy.html">اقتصاد</a>
                         <a href="markets.html">بازارهای مالی</a>
-                        <a href="companies.html">شرکت‌ها</a>
+                        <a href="companies.html" class="active-link">شرکت‌ها</a>
                     </div>
                 </div>
             </div>
@@ -1041,7 +732,7 @@
                 </button>
                 <div class="nav-acc-panel">
                     <div class="nav-sub-links">
-                        <a href="games.html">بازی‌ها</a>
+                        <a href="../games/index.html">بازی‌ها</a>
                         <a href="entertainment.html">سرگرمی</a>
                     </div>
                 </div>
@@ -1089,145 +780,170 @@
         </div>
     </aside>
 
-    <main class="article-container">
+    <main class="section-container">
         <nav class="breadcrumb" aria-label="مسیر صفحه">
             <a href="../index.html">صفحه اصلی</a>
             <span>/</span>
             <span>اقتصاد و تجارت</span>
             <span>/</span>
-            <strong>شرکت‌ها</strong>
+            <strong>شرکت‌ها و فناوری</strong>
         </nav>
 
-        <article>
-            <h1 class="page-headline">شرکت‌ها و غول‌های فناوری</h1>
-            <p class="page-subtitle">آرشیو گزارش‌های تحقیقی و اختصاصی درباره جنسن هوانگ، انویدیا، زنجیره تأمین تراشه‌ها و شرکت‌های بزرگ فناوری.</p>
+        <div class="section-head">
+            <h1 class="section-title">شرکت‌ها و فناوری</h1>
+            <p class="section-desc">گزارش‌های تحقیقی و تحلیلی درباره غول‌های فناوری، هوش مصنوعی، امنیت سایبری، انرژی و زنجیره تأمین جهانی.</p>
+        </div>
 
-            <div class="article-meta">
-                <div class="article-author">تحریریه اقتصاد و شرکت‌ها گُـلـهاےِ رَنگـارَنـگـــ</div>
-                <div class="article-update">به‌روزرسانی: جمعه ۱۸ دسامبر ۲۰۲۶</div>
-            </div>
-
-            <div class="cat-tabs-bar" role="tablist" aria-label="انتخاب بخش شرکت‌ها">
-                <button type="button" class="cat-tab-btn active" data-tab="latest" onclick="switchCatTab('latest')">آرشیو گزارش‌های ویژه انویدیا</button>
-                <button type="button" class="cat-tab-btn" data-tab="recent" onclick="switchCatTab('recent')">تازه‌ترین گزارش‌های شرکت‌ها</button>
-            </div>
-
-            <div class="cat-tab-panel active" id="panel-latest">
-                <span class="cat-panel-badge">آرشیو اختصاصی گلهای رنگارنگ (منتقل‌شده از صفحه اصلی)</span>
-                <div class="archive-cards-list">
-                    <a href="../N1/news1.html" class="archive-story-card">
-                        <span class="archive-card-kicker">اختصاصی گلهای رنگارنگ • مالیات و شرکت‌ها</span>
-                        <h3 class="archive-card-title">ترفندهای فرار مالیاتی جنسن هوانگ همگام با افزایش ثروتش بزرگ‌تر شده‌اند</h3>
-                        <p class="archive-card-excerpt">مدیرعامل انویدیا سهامی به ارزش ده‌ها میلیارد دلار را در ساختارهایی پنهان کرده که برای دور زدن مالیات بر ارث طراحی شده‌اند.</p>
-                        <span class="archive-card-meta">گزارش تحقیقی</span>
-                    </a>
-
-                    <a href="../N1/news2.html" class="archive-story-card">
-                        <span class="archive-card-kicker">اختصاصی گلهای رنگارنگ • زنجیره تأمین تراشه</span>
-                        <h3 class="archive-card-title">چین چگونه از یک خلأ قانونی برای دسترسی به تراشه‌های انویدیا و سرمایه آمریکایی بهره برد</h3>
-                        <p class="archive-card-excerpt">بررسی‌ها نشان می‌دهد ده‌ها پروژه مرکز داده در جنوب شرق آسیا پیوندهای عمیقی با چین دارند؛ از جمله بسیاری از آن‌ها که با میلیاردها دلار سرمایه‌گذاری آمریکایی پشتیبانی می‌شوند.</p>
-                        <div class="nyt-diagram-wrap">
-                        <svg class="nyt-diagram-svg" viewBox="0 0 420 436" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="نمودار چگونگی دسترسی شرکت‌های چینی به تراشه‌های انویدیا و سرمایه آمریکایی از طریق مراکز داده در جنوب شرق آسیا">
-                            <defs>
-                                <linearGradient id="usGlow" x1="0" y1="0" x2="0" y2="1">
-                                    <stop offset="0%" stop-color="#f7fbfe" stop-opacity="0.25"/>
-                                    <stop offset="70%" stop-color="#e3f1fa" stop-opacity="0.85"/>
-                                    <stop offset="100%" stop-color="#cbe5f6" stop-opacity="1"/>
-                                </linearGradient>
-                                <linearGradient id="cnGlow" x1="0" y1="0" x2="0" y2="1">
-                                    <stop offset="0%" stop-color="#f8d7ce" stop-opacity="1"/>
-                                    <stop offset="35%" stop-color="#fbe9e4" stop-opacity="0.85"/>
-                                    <stop offset="100%" stop-color="#ffffff" stop-opacity="0.2"/>
-                                </linearGradient>
-                                <marker id="arrowBlack" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
-                                    <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#121212"/>
-                                </marker>
-                                <marker id="arrowGray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
-                                    <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#9a9a9a"/>
-                                </marker>
-                            </defs>
-
-                            <!-- کادر بالایی: ایالات متحده -->
-                            <rect x="12" y="12" width="396" height="146" rx="22" fill="url(#usGlow)" stroke="#c7e1f2" stroke-width="1.2"/>
-                            <text x="375" y="72" text-anchor="middle" fill="#88a8bd" font-size="12" font-weight="700">ایالات</text>
-                            <text x="375" y="90" text-anchor="middle" fill="#88a8bd" font-size="12" font-weight="700">متحده</text>
-
-                            <!-- انویدیا -->
-                            <text x="288" y="40" text-anchor="middle" fill="#121212" font-size="15.5" font-weight="800">انویدیا</text>
-                            <text x="288" y="59" text-anchor="middle" fill="#444444" font-size="12" font-weight="500">تراشه‌ساز آمریکایی</text>
-
-                            <!-- فلش خاکستری رو به بالا: پیوندهای مالی -->
-                            <line x1="220" y1="114" x2="220" y2="68" stroke="#9a9a9a" stroke-width="1.6" marker-end="url(#arrowGray)"/>
-                            <text x="168" y="96" text-anchor="middle" fill="#777777" font-size="11.5" font-weight="600">پیوندهای مالی</text>
-
-                            <!-- سرمایه‌گذاران آمریکایی -->
-                            <text x="195" y="133" text-anchor="middle" fill="#666666" font-size="13.5" font-weight="700">سرمایه‌گذاران آمریکایی</text>
-
-                            <!-- فلش خاکستری رو به پایین: وام‌ها و تأمین مالی -->
-                            <line x1="220" y1="144" x2="220" y2="214" stroke="#9a9a9a" stroke-width="1.6" marker-end="url(#arrowGray)"/>
-                            <text x="160" y="186" text-anchor="middle" fill="#777777" font-size="11.5" font-weight="600">وام‌ها و تأمین مالی</text>
-
-                            <!-- فلش مشکی اصلی: فروش تراشه -->
-                            <line x1="295" y1="68" x2="295" y2="214" stroke="#121212" stroke-width="2" marker-end="url(#arrowBlack)"/>
-                            <text x="345" y="133" text-anchor="middle" fill="#121212" font-size="12" font-weight="700">فروش تراشه</text>
-
-                            <!-- خط چین ممنوعیت فروش مستقیم به چین -->
-                            <path d="M 228 55 L 76 55 Q 52 55 52 79 L 52 340" fill="none" stroke="#333333" stroke-width="1.4" stroke-dasharray="3.5,3.5"/>
-                            <text x="132" y="296" text-anchor="middle" fill="#222222" font-size="11" font-weight="600">تراشه‌های پیشرفته</text>
-                            <text x="132" y="314" text-anchor="middle" fill="#222222" font-size="11" font-weight="600">قابل فروش به چین نیستند</text>
-
-                            <!-- بخش میانی: مراکز داده در جنوب شرق آسیا -->
-                            <text x="255" y="236" text-anchor="middle" fill="#121212" font-size="14.5" font-weight="800">مراکز داده در</text>
-                            <text x="255" y="256" text-anchor="middle" fill="#121212" font-size="14.5" font-weight="800">جنوب شرق آسیا</text>
-
-                            <!-- فلش مشکی پایینی: قدرت پردازش هوش مصنوعی -->
-                            <line x1="295" y1="266" x2="295" y2="354" stroke="#121212" stroke-width="2" marker-end="url(#arrowBlack)"/>
-                            <text x="350" y="300" text-anchor="middle" fill="#121212" font-size="11.5" font-weight="700">قدرت پردازش</text>
-                            <text x="350" y="318" text-anchor="middle" fill="#121212" font-size="11.5" font-weight="700">هوش مصنوعی</text>
-
-                            <!-- کادر پایینی: چین -->
-                            <rect x="12" y="340" width="396" height="82" rx="20" fill="url(#cnGlow)" stroke="#f0c7bc" stroke-width="1.2"/>
-                            <text x="72" y="387" text-anchor="middle" fill="#c98d7d" font-size="13" font-weight="700">چین</text>
-
-                            <!-- علامت ضربدر روی مرز چین -->
-                            <circle cx="52" cy="340" r="8.5" fill="#121212"/>
-                            <path d="M 48.5 336.5 L 55.5 343.5 M 55.5 336.5 L 48.5 343.5" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
-
-                            <!-- شرکت‌های چینی -->
-                            <text x="295" y="379" text-anchor="middle" fill="#121212" font-size="14.5" font-weight="800">شرکت‌های</text>
-                            <text x="295" y="399" text-anchor="middle" fill="#121212" font-size="14.5" font-weight="800">چینی</text>
-                        </svg>
-                        <div class="nyt-diagram-credit">گلهای رنگارنگ</div>
+        <section class="nyt-stream" aria-label="فهرست گزارش‌های شرکت‌ها و فناوری">
+            <article>
+                <a href="../N1/news54.html" class="nyt-stream-item">
+                    <div>
+                        <span class="nyt-stream-kicker">گزارش تحقیقی • زنجیره تأمین و قاچاق تراشه</span>
+                        <h2 class="nyt-stream-title">کهنه‌ترین متحد انویدیا به درِ پشتی قاچاق تراشه به چین تبدیل شد</h2>
+                        <p class="nyt-stream-excerpt">شرکت سرورسازی سوپرمیکرو، که سه دهه وفادارترین شریک سخت‌افزاری انویدیا بود، در کانون تحقیقات بین‌المللی درباره ارسال غیرمستقیم میلیاردها دلار تراشه هوش مصنوعی به چین قرار گرفته است.</p>
+                        <span class="nyt-stream-meta">۱۰ دقیقه مطالعه</span>
                     </div>
-                    </a>
-                </div>
-            </div>
+                    <div class="nyt-stream-thumb">
+                        <img src="../products/70.jpg" data-base="70" data-dir="../products/" alt="کهنه‌ترین متحد انویدیا به درِ پشتی قاچاق تراشه به چین تبدیل شد" onerror="tryNextImg(this)">
+                    </div>
+                </a>
+            </article>
 
-            <div class="cat-tab-panel" id="panel-recent">
-                <span class="cat-panel-badge">تازه‌ترین گزارش‌های شرکت‌ها و فناوری</span>
-                <div class="archive-cards-list">
-                    <a href="../N1/news34.html" class="archive-story-card">
-                        <span class="archive-card-kicker">اختصاصی گلهای رنگارنگ</span>
-                        <h3 class="archive-card-title">چگونه کارزار پنهانی و پرفشار نفوذ انویدیا، قواعد هوش مصنوعی را بازنویسی کرد</h3>
-                        <p class="archive-card-excerpt">رابطه پنهانی جنسن هوانگ تنها بخشی از ماجراست؛ کارزار لابی‌گری فشرده انویدیا به تغییرات بزرگی در سیاست‌های کنترل صادرات دولت ترامپ انجامید.</p>
-                    </a>
+            <article>
+                <a href="../N1/news55.html" class="nyt-stream-item no-thumb">
+                    <div>
+                        <span class="nyt-stream-kicker">فناوری و شرکت‌ها</span>
+                        <h2 class="nyt-stream-title">درون رابطه ایلان ماسک با جنسن هوانگ</h2>
+                        <p class="nyt-stream-excerpt">چگونه پیوند شخصی و تجاری دو چهره بانفوذ دنیای فناوری مسیر زیرساخت‌های هوش مصنوعی و ابررایانه‌ها را شکل داده است.</p>
+                        <span class="nyt-stream-meta">۵ دقیقه مطالعه</span>
+                    </div>
+                </a>
+            </article>
 
-                    <a href="../N1/news37.html" class="archive-story-card">
-                        <span class="archive-card-kicker">فناوری و تجارت</span>
-                        <h3 class="archive-card-title">تراشه‌سازان سال‌ها از پاسخ‌گویی گریخته‌اند؛ آیا ماجرای انویدیا متفاوت خواهد بود؟</h3>
-                        <p class="archive-card-excerpt">ایالات متحده مدت‌هاست صادرات به رقبای خود را محدود کرده است؛ اما تراشه‌ها همچنان با مجازات اندک به دست چین و روسیه می‌رسند.</p>
-                        <span class="archive-card-meta">۵ دقیقه مطالعه</span>
-                    </a>
+            <article>
+                <a href="../N1/news56.html" class="nyt-stream-item no-thumb">
+                    <div>
+                        <span class="nyt-stream-kicker">فوری • پرونده تراشه‌ها</span>
+                        <h2 class="nyt-stream-title">سنگاپور علیه مگاسپید اتهامات کیفری مطرح می‌کند</h2>
+                        <p class="nyt-stream-excerpt">مقام‌های قضایی سنگاپور در پی پرونده ارسال غیرقانونی سرورها و تراشه‌های هوش مصنوعی، علیه شرکت مگاسپید اعلام جرم کردند.</p>
+                        <span class="nyt-stream-meta">۳ دقیقه مطالعه</span>
+                    </div>
+                </a>
+            </article>
 
-                    <a href="../N1/news30.html" class="archive-story-card">
-                        <span class="archive-card-kicker">زنجیره تأمین جهانی</span>
-                        <h3 class="archive-card-title">کمبود عناصر خاکی کمیاب، حساسیت دیدار ترامپ و شی را افزایش داده است</h3>
-                        <p class="archive-card-excerpt">قیمت برخی از این فلزات به بیش از ۱۰۰ برابر قیمت آن‌ها در چین رسیده است و اختلال در عرضه می‌تواند تولید تراشه‌های پیشرفته انویدیا را تهدید کند.</p>
-                        <span class="archive-card-meta">۶ دقیقه مطالعه</span>
-                    </a>
-                </div>
-            </div>
-        </article>
+            <article>
+                <a href="../N1/news53.html" class="nyt-stream-item">
+                    <div>
+                        <span class="nyt-stream-kicker">فناوری و امنیت ملی</span>
+                        <h2 class="nyt-stream-title">میلیاردر، جاسوس مظنون و نبرد بر سر هوش مصنوعی</h2>
+                        <p class="nyt-stream-excerpt">ماجرای اطراف جنسن هوانگ، مدیرعامل انویدیا، بیش از رابطه‌های عاطفی را فاش کرده است. پشت بلندپروازی‌های هوش مصنوعی چین، شبکه‌ای جهانی از تسهیل‌گران قرار دارد، از جمله در آمریکا.</p>
+                        <span class="nyt-stream-meta">۱۰ دقیقه مطالعه</span>
+                    </div>
+                    <div class="nyt-stream-thumb">
+                        <img src="../products/69.jpg" data-base="69" data-dir="../products/" alt="میلیاردر، جاسوس مظنون و نبرد بر سر هوش مصنوعی" onerror="tryNextImg(this)">
+                    </div>
+                </a>
+            </article>
+
+            <article>
+                <a href="../N1/news52.html" class="nyt-stream-item">
+                    <div>
+                        <span class="nyt-stream-kicker">اقلیم، انرژی و فناوری</span>
+                        <h2 class="nyt-stream-title">آیا هوش مصنوعی می‌تواند به نجات اقلیم کمک کند یا جریان نفت را تداوم می‌بخشد؟</h2>
+                        <p class="nyt-stream-excerpt">رهبران فناوری زمانی هوش مصنوعی را ابزاری قدرتمند در برابر گرمایش زمین معرفی می‌کردند؛ اما شرکت‌های نفتی اکنون از آن برای تولید سریع‌تر و ارزان‌تر سوخت‌های فسیلی استفاده می‌کنند.</p>
+                        <span class="nyt-stream-meta">۶ دقیقه مطالعه</span>
+                    </div>
+                    <div class="nyt-stream-thumb">
+                        <img src="../products/66.jpg" data-base="66" data-dir="../products/" alt="آیا هوش مصنوعی می‌تواند به نجات اقلیم کمک کند یا جریان نفت را تداوم می‌بخشد؟" onerror="tryNextImg(this)">
+                    </div>
+                </a>
+            </article>
+
+            <article>
+                <a href="../N1/news45.html" class="nyt-stream-item">
+                    <div>
+                        <span class="nyt-stream-kicker">امنیت سایبری</span>
+                        <h2 class="nyt-stream-title">چگونه هکرها عمیق‌ترین اسرار شما را می‌دزدند</h2>
+                        <p class="nyt-stream-excerpt">عصر باج‌افزارهای ساده که فقط فایل‌ها را قفل می‌کردند به پایان رسیده است؛ گروه‌های تبهکار سایبری اکنون با سرقت مستقیم اطلاعات شخصی و سازمانی قربانیان را هدف قرار می‌دهند.</p>
+                        <span class="nyt-stream-meta">۶ دقیقه مطالعه</span>
+                    </div>
+                    <div class="nyt-stream-thumb">
+                        <img src="../products/52.jpg" data-base="52" data-dir="../products/" alt="چگونه هکرها عمیق‌ترین اسرار شما را می‌دزدند" onerror="tryNextImg(this)">
+                    </div>
+                </a>
+            </article>
+
+            <article>
+                <a href="../N1/news49.html" class="nyt-stream-item">
+                    <div>
+                        <span class="nyt-stream-kicker">امنیت دیجیتال</span>
+                        <h2 class="nyt-stream-title">چگونه از اطلاعات خصوصی خود در برابر هکرها محافظت کنیم</h2>
+                        <p class="nyt-stream-excerpt">در شرایطی که حملات فیشینگ هوش مصنوعی، سرقت هویت و بدافزارهای اطلاعات‌دزد همه‌گیر شده‌اند، راهنمای گام‌به‌گام برای محافظت از حساب‌ها و داده‌های شخصی.</p>
+                        <span class="nyt-stream-meta">۷ دقیقه مطالعه</span>
+                    </div>
+                    <div class="nyt-stream-thumb">
+                        <img src="../products/56.jpg" data-base="56" data-dir="../products/" alt="چگونه از اطلاعات خصوصی خود در برابر هکرها محافظت کنیم" onerror="tryNextImg(this)">
+                    </div>
+                </a>
+            </article>
+
+            <article>
+                <a href="../N1/news34.html" class="nyt-stream-item no-thumb">
+                    <div>
+                        <span class="nyt-stream-kicker">اختصاصی گلهای رنگارنگ</span>
+                        <h2 class="nyt-stream-title">چگونه کارزار پنهانی و پرفشار نفوذ انویدیا، قواعد هوش مصنوعی را بازنویسی کرد</h2>
+                        <p class="nyt-stream-excerpt">رابطه پنهانی جنسن هوانگ تنها بخشی از ماجراست؛ کارزار لابی‌گری فشرده انویدیا به تغییرات بزرگی در سیاست‌های کنترل صادرات دولت ترامپ انجامید.</p>
+                        <span class="nyt-stream-meta">گزارش تحقیقی</span>
+                    </div>
+                </a>
+            </article>
+
+            <article>
+                <a href="../N1/news37.html" class="nyt-stream-item no-thumb">
+                    <div>
+                        <span class="nyt-stream-kicker">فناوری و تجارت</span>
+                        <h2 class="nyt-stream-title">تراشه‌سازان سال‌ها از پاسخ‌گویی گریخته‌اند؛ آیا ماجرای انویدیا متفاوت خواهد بود؟</h2>
+                        <p class="nyt-stream-excerpt">ایالات متحده مدت‌هاست صادرات به رقبای خود را محدود کرده است؛ اما تراشه‌ها همچنان با مجازات اندک به دست چین و روسیه می‌رسند.</p>
+                        <span class="nyt-stream-meta">۵ دقیقه مطالعه</span>
+                    </div>
+                </a>
+            </article>
+
+            <article>
+                <a href="../N1/news30.html" class="nyt-stream-item no-thumb">
+                    <div>
+                        <span class="nyt-stream-kicker">زنجیره تأمین جهانی</span>
+                        <h2 class="nyt-stream-title">کمبود عناصر خاکی کمیاب، حساسیت دیدار ترامپ و شی را افزایش داده است</h2>
+                        <p class="nyt-stream-excerpt">قیمت برخی از این فلزات به بیش از ۱۰۰ برابر قیمت آن‌ها در چین رسیده است و اختلال در عرضه می‌تواند تولید تراشه‌های پیشرفته انویدیا را تهدید کند.</p>
+                        <span class="nyt-stream-meta">۶ دقیقه مطالعه</span>
+                    </div>
+                </a>
+            </article>
+
+            <article>
+                <a href="../N1/news1.html" class="nyt-stream-item no-thumb">
+                    <div>
+                        <span class="nyt-stream-kicker">اختصاصی گلهای رنگارنگ • مالیات و شرکت‌ها</span>
+                        <h2 class="nyt-stream-title">ترفندهای فرار مالیاتی جنسن هوانگ همگام با افزایش ثروتش بزرگ‌تر شده‌اند</h2>
+                        <p class="nyt-stream-excerpt">مدیرعامل انویدیا سهامی به ارزش ده‌ها میلیارد دلار را در ساختارهایی پنهان کرده که برای دور زدن مالیات بر ارث طراحی شده‌اند.</p>
+                        <span class="nyt-stream-meta">گزارش تحقیقی</span>
+                    </div>
+                </a>
+            </article>
+
+            <article>
+                <a href="../N1/news2.html" class="nyt-stream-item no-thumb">
+                    <div>
+                        <span class="nyt-stream-kicker">اختصاصی گلهای رنگارنگ • زنجیره تأمین تراشه</span>
+                        <h2 class="nyt-stream-title">چین چگونه از یک خلأ قانونی برای دسترسی به تراشه‌های انویدیا و سرمایه آمریکایی بهره برد</h2>
+                        <p class="nyt-stream-excerpt">بررسی‌ها نشان می‌دهد ده‌ها پروژه مرکز داده در جنوب شرق آسیا پیوندهای عمیقی با چین دارند؛ از جمله بسیاری از آن‌ها که با میلیاردها دلار سرمایه‌گذاری آمریکایی پشتیبانی می‌شوند.</p>
+                        <span class="nyt-stream-meta">گزارش تحقیقی</span>
+                    </div>
+                </a>
+            </article>
+        </section>
+
+        <aside data-ad-slot="slot4" class="ad-slot-placeholder"></aside>
     </main>
 
     <footer>
@@ -1250,7 +966,7 @@
         </div>
     </footer>
 
-            <script>
+    <script>
         (function updateEnglishDate() {
             const el = document.getElementById('nytLiveDate');
             if (!el) return;
@@ -1294,26 +1010,10 @@
             if (!wasExpanded) item.classList.add('expanded');
         }
 
-
-        function switchCatTab(tabId) {
-            document.querySelectorAll('.cat-tab-btn').forEach((b) => {
-                b.classList.toggle('active', b.getAttribute('data-tab') === tabId);
-            });
-            document.querySelectorAll('.cat-tab-panel').forEach((p) => {
-                p.classList.toggle('active', p.id === 'panel-' + tabId);
-            });
-        }
-        window.addEventListener('DOMContentLoaded', function() {
-            const params = new URLSearchParams(window.location.search);
-            const cat = params.get('cat');
-            if (cat && document.getElementById('panel-' + cat)) {
-                switchCatTab(cat);
-            }
-        });
-
         document.addEventListener('keydown', (e) => {
             if (e.key === 'Escape') closeDrawer();
         });
     </script>
+    <script src="../ads.js" defer></script>
 </body>
 </html>
